@@ -98,7 +98,12 @@ fn map_char(lang: Lang, ch: char, prev: Option<char>, next: Option<char>, out: &
         | '\u{2032}' => "'",
         '\u{2026}' => "...",
         '\u{00D7}' => "x",
-        '\u{00AD}' | '\u{200B}' | '\u{200C}' | '\u{200D}' | '\u{2060}' | '\u{FEFF}' => "",
+        '\u{00AD}'
+        | '\u{200B}'
+        | '\u{200C}'
+        | '\u{200D}'
+        | '\u{2060}'..='\u{2064}'
+        | '\u{FEFF}' => "",
         '\u{0300}'..='\u{036F}' => "",
         _ if ch.is_whitespace() => " ",
         _ => match base_letter(ch) {
@@ -170,7 +175,8 @@ fn strip_footnotes(raw: &str) -> String {
     while let Some(open) = rest.find('[') {
         let (before, from_open) = rest.split_at(open);
         out.push_str(before);
-        match footnote_len(from_open) {
+        let after_word = out.chars().next_back().is_some_and(char::is_alphanumeric);
+        match footnote_len(from_open).filter(|_| !after_word) {
             Some(len) => rest = &from_open[len..],
             None => {
                 out.push('[');
@@ -246,13 +252,13 @@ mod tests {
             (Lang::En, "", vec![]),
             (
                 Lang::En,
-                "fact.[1] More[12] text[note 3].",
-                vec![text("fact. More text.")],
+                "fact.[1] More [12] text [note 3]. Then,[4] end",
+                vec![text("fact. More text . Then, end")],
             ),
             (
                 Lang::De,
-                "Satz[Anm. 2] und mehr",
-                vec![text("Satz und mehr")],
+                "Satz.[Anm. 2] und mehr",
+                vec![text("Satz. und mehr")],
             ),
             (
                 Lang::En,
@@ -260,6 +266,11 @@ mod tests {
                 vec![text("[citation] [1a] [x y 1]")],
             ),
             (Lang::En, "array[i] and [a]", vec![text("array[i] and [a]")]),
+            (
+                Lang::En,
+                "array[25] and x\u{00E9}[3]",
+                vec![text("array[25] and xe[3]")],
+            ),
             (
                 Lang::En,
                 "Erd\u{0151}s caf\u{00E9} na\u{00EF}ve",
@@ -282,10 +293,12 @@ mod tests {
             ),
             (Lang::En, "\u{0153}uvre \u{00C6}", vec![text("oeuvre AE")]),
             (Lang::En, "e\u{0301}", vec![text("e")]),
+            (Lang::En, "ph\u{014D}\u{0302}s", vec![text("phos")]),
+            (Lang::De, "pho\u{0308}s", vec![text("phos")]),
             (
                 Lang::En,
-                "soft\u{00AD}hyphen zero\u{200B}width",
-                vec![text("softhyphen zerowidth")],
+                "soft\u{00AD}hyphen zero\u{200B}width \u{2060}x\u{2060} \u{2061}\u{2062}\u{2063}\u{2064}\u{FEFF}y\u{200C}\u{200D}",
+                vec![text("softhyphen zerowidth x y")],
             ),
             (
                 Lang::En,
