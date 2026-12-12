@@ -276,3 +276,28 @@ computer-science: Binary search
 computer-science: Linked list
 computer-science: Computational complexity theory
 computer-science: Source code
+computer-science: Computer science
+computer-science: Computer programming
+computer-science: Logic gate
+computer-science: Integrated circuit
+computer-science: Random-access memory
+computer-science: File system
+computer-science: Graphical user interface
+computer-science: Assembly language
+computer-science: Object-oriented programming
+computer-science: Functional programming
+computer-science: Array (data structure)
+computer-science: Stack (abstract data type)
+computer-science: Queue (abstract data type)
+computer-science: Regular expression
+computer-science: Big O notation
+computer-science: Lambda calculus
+computer-science: Formal language
+computer-science: Finite-state machine
+computer-science: Information theory
+computer-science: Neural network (machine learning)
+computer-science: Public-key cryptography
+computer-science: Internet protocol suite
+computer-science: Computer security
+computer-science: Computer graphics
+computer-science: Unicode

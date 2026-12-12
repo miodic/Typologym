@@ -1,0 +1,209 @@
+title: Landau-Symbole
+qid: Q269878
+lang: de
+topic: computer-science
+revision: 271419669
+url: https://de.wikipedia.org/wiki/Landau-Symbole
+license: CC BY-SA 4.0
+
+Landau-Symbole (auch O-Notation, englisch big O notation) werden in der Mathematik und in der Informatik verwendet, um das asymptotische Verhalten von Funktionen und Folgen zu beschreiben.
+
+In der Informatik werden sie bei der Analyse von Algorithmen verwendet und geben ein Maß für die Anzahl der Elementarschritte oder der Speichereinheiten in Abhängigkeit von der Größe des gegebenen Problems an.
+
+Die Komplexitätstheorie verwendet sie, um Probleme danach zu klassifizieren, wie "schwierig" oder aufwändig sie zu lösen sind. Zu "leichten" Problemen existiert ein Algorithmus, dessen Laufzeit sich durch ein Polynom beschränken lässt; als "schwer" gelten Probleme, für die man keinen Algorithmus gefunden hat, der weniger schnell als exponentiell wächst. Man nennt sie (nicht) polynomiell lösbar.
+
+# Geschichte des O-Symbols
+
+Erstmals drückte der deutsche Zahlentheoretiker Paul Bachmann 1894 "durch das Zeichen $O(n)$ eine Größe aus [...], deren Ordnung in Bezug auf $n$ die Ordnung von $n$ nicht überschreitet [...]". Der ebenfalls deutsche Zahlentheoretiker Edmund Landau, durch den die $O$- und $o$-Symbolik bekannt wurde und mit dessen Namen sie insbesondere im deutschen Sprachraum heute verbunden ist, übernahm Bachmanns Bezeichnung und führte zudem die $o$-Bezeichnung für "von kleiner Ordnung" ein.
+
+# Definition
+
+Im Folgenden werden die Definitionen der einzelnen Symbole tabellarisch aufgeführt. Für das Symbol $\Omega$ werden dabei zwei verschiedene Definitionen in der analytischen Zahlentheorie und der Komplexitätstheorie unterschieden, wie in einem eigenen Abschnitt diskutiert (siehe unten).
+
+Dabei bezeichnen $f$ und $g$ entweder
+
+## Definition mit Limes superior und inferior
+
+Formal lassen sich die Landau-Symbole mittels Limes superior und Limes inferior folgendermaßen definieren:
+
+In der Praxis existieren meist die Grenzwerte $\lim \tfrac{f(x)}{g(x)}$, sodass die Abschätzung des Limes superior oft durch die (einfachere) Berechnung eines Grenzwerts ersetzt werden kann.
+
+## Definition mit Quantoren
+
+Äquivalent zur Definition mit Limessymbolen können für einen metrischen Raum $(X;d)$, insbesondere also für die Fälle $X=\R$ und $X=\N$, folgende Definitionen mit Quantoren verwendet werden:
+
+Analoge Definitionen lassen sich auch für den Fall $x\to -\infty$ sowie für einseitige Grenzwerte geben.
+
+## Korollar
+
+Für jede Funktion $f$ werden durch
+
+~~~
+\Omega(f), \mathcal{O}(f), \Theta(f), o(f), \omega(f)
+~~~
+
+jeweils Mengen von Funktionen beschrieben. Es gelten folgende Beziehungen zwischen diesen:
+
+~~~
+\begin{align} \Theta (f)&\subseteq \mathcal{O}(f) \\ \Theta (f)&\subseteq \Omega (f) \\ \Theta (f)&= \mathcal{O}(f) \cap \Omega (f) \\ \omega (f)&\subseteq \Omega (f) \\ o(f)&\subseteq\mathcal{O}(f) \\ \O \,&=\, \omega (f) \cap o(f) \end{align}
+~~~
+
+# Verschiedene Definitionen für das Omega-Symbol
+
+Es gibt in der Mathematik zwei sehr häufige und inkonsistente Definitionen für
+
+~~~
+f(x)=\Omega(g(x))\ (x\rightarrow a),
+~~~
+
+wobei $a$ eine reelle Zahl, $\infty$ oder $-\infty$ ist, wo die reellen Funktionen $f$ und $g$ auf einer Umgebung von $a$ definiert sind und $g$ in dieser Umgebung positiv ist.
+
+Die erste wird in der analytischen Zahlentheorie benutzt und die andere in der Komplexitätstheorie. Diese Situation kann zu Verwechslungen führen.
+
+## Die Hardy-Littlewoodsche Definition
+
+Im Jahr 1914 führten Godfrey Harold Hardy und John Edensor Littlewood das Symbol $\Omega$ mit der Bedeutung
+
+~~~
+f(x)=\Omega(g(x))\ (x\rightarrow\infty)\;\Leftrightarrow\;\limsup_{x \to \infty} \left|\frac{f(x)}{g(x)}\right|> 0
+~~~
+
+ein. Also ist $f(x)=\Omega(g(x))$ die Negation von $f(x)=o(g(x))$.
+
+Im Jahr 1916 führten dieselben Verfasser zwei neue Symbole $\Omega_R$ und $\Omega_L$ mit den Bedeutungen
+
+~~~
+f(x)=\Omega_R(g(x))\ (x\rightarrow\infty)\;\Leftrightarrow\;\limsup_{x \to \infty} \frac{f(x)}{g(x)}> 0
+~~~
+
+~~~
+f(x)=\Omega_L(g(x))\ (x\rightarrow\infty)\;\Leftrightarrow\;\liminf_{x \to \infty} \frac{f(x)}{g(x)}< 0
+~~~
+
+ein. Also ist $f(x)=\Omega_R(g(x))$ die Negation von $f(x)<o(g(x))$ und $f(x)=\Omega_L(g(x))$ die Negation von $f(x)>o(g(x))$.
+
+Im Gegensatz zu einer späteren Aussage von Donald E. Knuth verwendete Landau diese drei Symbole im Jahre 1924 mit den gleichen Bedeutungen.
+
+Diese Hardy-Littlewood-Symbole sind Prototypen, sie werden nie genau so verwendet. $\Omega_R$ ist zu $\Omega_+$ und $\Omega_L$ zu $\Omega_-$ geworden.
+
+Diese drei Symbole $\Omega, \Omega_+, \Omega_-$ sowie $f(x)=\Omega_\pm(g(x))$ (dies bedeutet, dass die beiden Eigenschaften $f(x)=\Omega_+(g(x))$ und $f(x)=\Omega_-(g(x))$ erfüllt sind) werden heute noch systematisch in der analytischen Zahlentheorie verwendet.
+
+Wir haben
+
+~~~
+\sin x=\Omega(1)\ (x\rightarrow\infty)
+~~~
+
+und speziell
+
+~~~
+\sin x=\Omega_\pm(1)\ (x\rightarrow\infty).
+~~~
+
+Wir haben
+
+~~~
+\sin x+1=\Omega(1)\ (x\rightarrow\infty)
+~~~
+
+und speziell
+
+~~~
+\sin x+1=\Omega_+(1)\ (x\rightarrow\infty)
+~~~
+
+aber
+
+~~~
+\sin x+1\not=\Omega_-(1)\ (x\rightarrow\infty).
+~~~
+
+Die strenge Notation $f \in \Omega(g)$ wird in der Zahlentheorie nie benutzt und man schreibt weniger streng immer $f =\Omega(g)$. Dies bedeutet hier "$f$ ist ein Omega von $g$".
+
+## Die Knuthsche Definition
+
+Im Jahr 1976 veröffentlichte Donald E. Knuth einen Artikel, dessen Hauptziel es ist, eine andere Verwendung des $\Omega$-Symbols zu rechtfertigen. Er bemüht sich, seine Leser zu überzeugen, dass, abgesehen von einigen älteren Werken (wie dem 1951 erschienenen Buch von Edward C. Titchmarsh), die Hardy-Littlewoodsche Definition fast nie benutzt wird. Er schreibt, dass er bei Landau keine Anwendung finden konnte und dass George Polya, der bei Landau studierte, die Einschätzung bestätigte, dass Landau das $\Omega$-Symbol wohl nicht verwendet hat (tatsächlich findet sich eine Nutzung in einer Abhandlung von 1924). Knuth schreibt: "For all the applications I have seen so far in computer science, a stronger requirement [...] is much more appropriate." Er verwendet das Symbol $\Omega$, um diese stärkere Anforderung zu beschreiben: "Unfortunately, Hardy and Littlewood didn't define $\Omega(f(n))$ as I wanted to."
+
+Unter der Gefahr von Missverständnissen und Verwirrung definiert er auch
+
+~~~
+f(x)=\Omega(g(x))\Leftrightarrow g(x)=O(f(x))
+~~~
+
+# Beispiele und Notation
+
+Bei der Verwendung der Landau-Symbole wird die darin verwendete Funktion häufig verkürzt angegeben. Statt zum Beispiel $\mathcal{O}(g) \text{ mit }g\colon \mathbb{R}\to\mathbb{R},n\mapsto n^3$ schreibt man häufig verkürzend $\mathcal{O}(n^3).$ Dies wird auch in den folgenden Beispielen so gehandhabt.
+
+## Anwendung in der Komplexitätstheorie
+
+In der Komplexitätstheorie werden die Landau-Symbole vor allem verwendet, um den (minimalen, mittleren oder maximalen) Zeit- oder Speicherplatzbedarf eines Algorithmus zu beschreiben. Man spricht dann von Zeitkomplexität bzw. Platzkomplexität. Die Komplexität kann vom verwendeten Maschinenmodell abhängen. In der Regel nimmt man jedoch ein "normales" Modell an, zum Beispiel ein der Turingmaschine äquivalentes.
+
+Die folgende Tabelle gibt einen Überblick über die Verwendung des $\mathcal{O}$-Symbols im Kontext der Zeitkomplexität. Die Beispiele enthalten allesamt monoton wachsende Vergleichsfunktionen $g$, bei denen es auf ihr Verhalten bei $n \to \infty$ ankommt. (Als Name des Arguments wird gerne $n$ genommen - oft ohne eine Erläuterung, weil es sich sehr häufig um eine Anzahl handelt.) Sie sind in dieser Hinsicht aufsteigend geordnet, d. h. die Komplexitätsklasse einer Zeile ist in den Komplexitätsklassen aller darunter befindlichen Zeilen enthalten.
+
+## Anwendung bei Grenzwerten
+
+Die Landau-Notation wird verwendet, um das asymptotische Verhalten bei Annäherung an einen endlichen oder unendlichen Grenzwert zu beschreiben. Das große $\mathcal{O}$ wird verwendet, um eine maximale Größenordnung anzugeben. So gilt beispielsweise nach der Stirlingformel für das asymptotische Verhalten der Fakultät
+
+~~~
+n! = \sqrt{2 \pi n}~{\left(\frac{n}{e} \right)}^n \left(1 + \mathcal{O} \left(\frac{1}{n} \right) \right)
+n\to \infty
+~~~
+
+und
+
+~~~
+n! = \mathcal{O} \left(\sqrt{n} \sdot \left(\frac{n}{e} \right)^n \right)
+n\to \infty
+~~~
+
+Der Faktor $\sqrt{2\pi}$ ist dabei nur eine Konstante und kann für die Abschätzung der Größenordnung vernachlässigt werden.
+
+Die Landau-Notation kann auch benutzt werden, um den Fehlerterm einer Approximation zu beschreiben. Beispielsweise besagt
+
+~~~
+e^x=1+x+x^2/2+\mathcal{O}(x^3)\qquad
+x\to 0
+~~~
+
+dass der Absolutbetrag des Approximationsfehlers kleiner als eine Konstante mal $x^3$ für $x$ hinreichend nahe bei Null ist.
+
+Das kleine $o$ wird verwendet, um zu sagen, dass ein Ausdruck vernachlässigbar klein gegenüber dem angegebenen Ausdruck ist. Für differenzierbare Funktionen gilt beispielsweise
+
+~~~
+f(x+h)=f(x)+hf'(x)+o(h)\qquad
+h\to 0
+~~~
+
+der Fehler bei Approximation durch die Tangente geht also schneller als linear gegen $0$.
+
+# Notationsfallen
+
+## Symbolisches Gleichheitszeichen
+
+Oft wird in der Mathematik bei der Landau-Notation das Gleichheitszeichen verwendet. Es handelt sich dabei aber um eine rein symbolische Schreibweise und nicht um eine Gleichheitsaussage, auf die beispielsweise die Gesetze der Transitivität oder der Symmetrie anwendbar sind: Eine Aussage wie $f(x)=\mathcal{O}(g(x))$ ist keine Gleichung und keine Seite ist durch die andere bestimmt. Aus $f_1(x)=\mathcal{O}(g(x))$ und $f_2(x)=\mathcal{O}(g(x))$ folgt nicht, dass $f_1$ und $f_2$ gleich sind. Genauso wenig kann man aus $f(x)=\mathcal{O}(g_1(x))$ und $f(x)=\mathcal{O}(g_2(x))$ schließen, dass $\mathcal{O}(g_1(x))$ und $\mathcal{O}(g_2(x))$ dieselbe Klasse sind oder die eine in der anderen enthalten ist.
+
+Tatsächlich handelt es sich bei $\mathcal{O}(g(x))$ um eine Menge, welche alle diejenigen Funktionen enthält, welche höchstens so schnell wachsen wie $g(x)$. Die Schreibweise $f(x) \in \mathcal{O}(g(x))$ ist also formal korrekt.
+
+Die Notation mit dem Gleichheitszeichen wie in $f=\mathcal{O}(g)$ wird trotzdem in der Praxis ausgiebig genutzt. Beispielsweise soll der Ausdruck $f(n)=h(n)+\Theta(g(n))$ besagen, dass es Konstanten $c_1$ und $c_2$ gibt, sodass
+
+~~~
+h(n)+c_1\cdot g(n)\,\leq\, f(n)\,\leq\, h(n)+c_2\cdot g(n)
+~~~
+
+für hinreichend große $n$ gilt.
+
+## Vergessener Grenzwert
+
+Eine weitere Falle besteht darin, dass oft nicht angegeben wird, auf welchen Grenzwert sich das Landausymbol bezieht. Der Grenzwert ist aber wesentlich; so ist beispielsweise
+
+~~~
+\tfrac{1}{x}\in o\left(\tfrac{1}{\sqrt{x}}\right)
+~~~
+
+für $x\!\uparrow \!\infty$, nicht aber für den einseitigen Grenzwert $x\!\downarrow \!0$ mit
+
+~~~
+\tfrac{1}{x} \in \mathcal O\left(\tfrac{1}{\sqrt{x}}\right)(x\!\downarrow \!0)~.
+~~~
+
+Jedoch wird normalerweise der zu betrachtende Grenzwert aus dem Zusammenhang klar und Mehrdeutigkeiten treten nur selten auf.
