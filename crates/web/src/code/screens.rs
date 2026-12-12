@@ -1,7 +1,7 @@
 //! The screens of the code section: the code home, the problem screen with its clock and verdict panel, and the code part of the profile.
 //! Each `*_page` loads its data from the server and hands it to the screen that renders it.
 //!
-//! A run starts at the first edit or the first submission, whichever comes first, and ends at the first accepted submission; a failed submission leaves the clock running.
+//! A run starts at the first edit or the first submission, whichever comes first, and ends at the first accepted submission; a failed submission leaves the clock running, and a run longer than `api::MAX_ELAPSED_MS` expires.
 
 use alloc::format;
 use alloc::string::{String, ToString};
@@ -10,8 +10,8 @@ use core::future::Future;
 use core::time::Duration;
 
 use api::{
-    CodeDomainId, CodeDomainSummary, CodeProfile, Difficulty, JudgeStatus, ProblemId, ProblemView,
-    Submission, SubmissionResult, Verdict,
+    CodeDomainId, CodeDomainSummary, CodeProfile, Difficulty, JudgeStatus, MAX_ELAPSED_MS,
+    ProblemId, ProblemView, Submission, SubmissionResult, Verdict,
 };
 use corpus::Lang;
 use leptos::either::{Either, EitherOf3, EitherOf8};
@@ -163,6 +163,7 @@ enum Panel {
     Checking,
     Answer(SubmissionResult),
     Failed(Failure),
+    Expired,
 }
 
 pub(crate) fn problem_screen<S, Fut>(
@@ -198,6 +199,7 @@ where
         tests: _,
     } = problem;
 
+    let log_id = StoredValue::new(format!("{domain}/{id}"));
     let stop_clock = move || {
         if let Some(handle) = ticker.try_get_value().flatten() {
             handle.clear();
@@ -205,14 +207,28 @@ where
         }
     };
     on_cleanup(stop_clock);
+    let expire = move || {
+        stop_clock();
+        elapsed.set(MAX_ELAPSED_MS);
+        panel.set(Panel::Expired);
+        leptos::logging::log!("code run expired problem={}", log_id.get_value());
+    };
     let start_clock = move || {
-        if started.get_untracked().is_some() || solved.get_untracked().is_some() {
+        if started.get_untracked().is_some()
+            || solved.get_untracked().is_some()
+            || panel.get_untracked() == Panel::Expired
+        {
             return;
         }
         let start = now_ms();
         started.set(Some(start));
         let tick = move || {
-            _ = elapsed.try_set(ms_since(start));
+            let ms = ms_since(start);
+            if ms > MAX_ELAPSED_MS {
+                expire();
+            } else {
+                _ = elapsed.try_set(ms);
+            }
         };
         ticker.set_value(set_interval_with_handle(tick, Duration::from_millis(200)).ok());
     };
@@ -225,9 +241,8 @@ where
         run.update(|n| *n += 1);
     };
 
-    let log_id = StoredValue::new(format!("{domain}/{id}"));
     let send = move || {
-        let busy = matches!(panel.get_untracked(), Panel::Checking);
+        let busy = matches!(panel.get_untracked(), Panel::Checking | Panel::Expired);
         if busy
             || solved.get_untracked().is_some()
             || judge.get_untracked() == JudgeStatus::Unavailable
@@ -239,6 +254,10 @@ where
         };
         start_clock();
         let elapsed_ms = started.get_untracked().map_or(0, ms_since);
+        if elapsed_ms > MAX_ELAPSED_MS {
+            expire();
+            return;
+        }
         panel.set(Panel::Checking);
         let log_id = log_id.get_value();
         spawn_local(async move {
@@ -284,18 +303,23 @@ where
     };
     let clock = move || {
         let shown = figures::clock(Duration::from_millis(elapsed.get()));
-        let class = match (started.get().is_some(), solved.get().is_some()) {
-            (_, true) => "clock solved",
-            (true, false) => "clock running",
-            (false, false) => "clock",
+        let class = if solved.get().is_some() {
+            "clock solved"
+        } else if panel.get() == Panel::Expired {
+            "clock expired"
+        } else if started.get().is_some() {
+            "clock running"
+        } else {
+            "clock"
         };
         view! { <span class=class>{shown}</span> }
     };
     let can_submit = move || {
         judge.get() == JudgeStatus::Ready
             && solved.get().is_none()
-            && !matches!(panel.get(), Panel::Checking)
+            && !matches!(panel.get(), Panel::Checking | Panel::Expired)
     };
+    let over = move || solved.get().is_some() || panel.get() == Panel::Expired;
     let function_name = function.clone();
     let panel_view = move || match panel.get() {
         Panel::Empty => EitherOf3::A(
@@ -310,9 +334,15 @@ where
             target,
             result,
         ))),
-        Panel::Failed(failure) => EitherOf3::C(Either::Right(view! {
+        Panel::Failed(failure) => EitherOf3::C(Either::Right(Either::Left(view! {
             <div class="verdict bad" role="status"><p class="error">{failure_text(lang.get(), failure)}</p></div>
-        })),
+        }))),
+        Panel::Expired => EitherOf3::C(Either::Right(Either::Right(view! {
+            <div class="verdict bad" role="status">
+                <p class="verdict-title">{message(Msg::CodeExpired)}</p>
+                <p class="muted">{message(Msg::CodeExpiredHint)}</p>
+            </div>
+        }))),
     };
 
     view! {
@@ -336,15 +366,16 @@ where
                     <div class="editor-bar">
                         {clock}
                         <span class="muted key-hint">{move || message(Msg::CodeSubmitKey)}</span>
-                        {move || match solved.get() {
-                            None => Either::Left(view! {
+                        {move || if over() {
+                            Either::Right(view! {
+                                <button class="button" on:click=move |_| new_run()>{move || message(Msg::CodeAgain)}</button>
+                            })
+                        } else {
+                            Either::Left(view! {
                                 <button class="button primary" disabled=move || !can_submit() on:click=move |_| send()>
                                     {move || message(Msg::CodeSubmit)}
                                 </button>
-                            }),
-                            Some(_) => Either::Right(view! {
-                                <button class="button" on:click=move |_| new_run()>{move || message(Msg::CodeAgain)}</button>
-                            }),
+                            })
                         }}
                     </div>
                 </div>

@@ -6,9 +6,9 @@ use achievements::text_achievements;
 use api::{
     AchievementState, ArticleSummary, Attempt, AttemptResult, Category, ChallengeRequest,
     CodeDomainId, CodeDomainSummary, CodeProfile, CodeSolve, Domain, DomainId, DomainLibrary,
-    ErrorCode, JudgeStatus, Lang, LeaderboardEntry, NewAttempt, NewPlayer, ParagraphIdx, PassageId,
-    PassageResponse, Player, PlayerId, PlayerName, ProblemId, ProblemView, Profile, Resume,
-    SetLang, Submission, SubmissionResult, Verdict,
+    ErrorCode, JudgeStatus, Lang, LeaderboardEntry, MAX_ELAPSED_MS, NewAttempt, NewPlayer,
+    ParagraphIdx, PassageId, PassageResponse, Player, PlayerId, PlayerName, ProblemId, ProblemView,
+    Profile, Resume, SetLang, Submission, SubmissionResult, Verdict,
 };
 use axum::extract::rejection::{JsonRejection, QueryRejection};
 use axum::extract::{Path, Query, State};
@@ -476,7 +476,6 @@ async fn leaderboard(
 }
 
 const MAX_CODE_BYTES: usize = 64 * 1024;
-const MAX_ELAPSED_MS: u64 = 24 * 60 * 60 * 1000;
 
 #[derive(Debug, Deserialize)]
 struct PlayerQuery {
