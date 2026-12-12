@@ -5,6 +5,7 @@ use alloc::vec::Vec;
 use core::fmt::Write;
 use core::time::Duration;
 
+use api::Mark;
 use corpus::Lang;
 
 /// The WPM a time estimate assumes for a player with no best yet.
@@ -52,7 +53,7 @@ pub(crate) fn percent(permille: u32, lang: Lang) -> String {
 }
 
 /// A whole number with the thousands separator of the language: `12.345` or `12,345`.
-pub(crate) fn thousands(n: u32, lang: Lang) -> String {
+pub(crate) fn thousands(n: u64, lang: Lang) -> String {
     let sep = match lang {
         Lang::De => '.',
         Lang::En => ',',
@@ -75,6 +76,60 @@ pub(crate) fn wpm(wpm: f64) -> String {
     } else {
         String::from("0")
     }
+}
+
+/// A best as the library and the result show it: `78 WPM · 99,7 %` in German and `78 WPM · 99.7%` in English.
+pub(crate) fn mark(mark: Mark, lang: Lang) -> String {
+    alloc::format!(
+        "{}\u{a0}WPM · {}",
+        wpm(mark.wpm),
+        percent(ratio_permille(mark.accuracy), lang)
+    )
+}
+
+/// A total time typed: `12\u{a0}min` below an hour, `3\u{a0}h 5\u{a0}min` from there, rounded down to the minute.
+pub(crate) fn time_total(ms: u64) -> String {
+    let minutes = ms / 60_000;
+    let (h, m) = (minutes / 60, minutes % 60);
+    if h == 0 {
+        alloc::format!("{m}\u{a0}min")
+    } else {
+        alloc::format!("{h}\u{a0}h {m}\u{a0}min")
+    }
+}
+
+/// The calendar date of `local_ms`, milliseconds since the Unix epoch in local time: `12.03.2026` or `12 Mar 2026`.
+pub(crate) fn date(local_ms: i64, lang: Lang) -> String {
+    const MONTHS: [&str; 12] = [
+        "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
+    ];
+    let (year, month, day) = civil(local_ms.div_euclid(86_400_000));
+    match lang {
+        Lang::De => alloc::format!("{day:02}.{month:02}.{year}"),
+        Lang::En => {
+            let name = usize::try_from(month - 1)
+                .ok()
+                .and_then(|i| MONTHS.get(i))
+                .copied()
+                .unwrap_or("");
+            alloc::format!("{day} {name} {year}")
+        }
+    }
+}
+
+/// The proleptic Gregorian year, month, and day of `days` since 1970-01-01.
+const fn civil(days: i64) -> (i64, i64, i64) {
+    // Why: this is Howard Hinnant's `civil_from_days`, with eras of 400 years starting on 1 March.
+    let z = days + 719_468;
+    let era = z.div_euclid(146_097);
+    let doe = z.rem_euclid(146_097);
+    let yoe = (doe - doe / 1460 + doe / 36_524 - doe / 146_096) / 365;
+    let doy = doe - (365 * yoe + yoe / 4 - yoe / 100);
+    let mp = (5 * doy + 2) / 153;
+    let day = doy - (153 * mp + 2) / 5 + 1;
+    let month = if mp < 10 { mp + 3 } else { mp - 9 };
+    let year = yoe + era * 400 + if month <= 2 { 1 } else { 0 };
+    (year, month, day)
 }
 
 /// `m:ss`, or `h:mm:ss` from one hour on.
@@ -224,6 +279,53 @@ mod tests {
         assert_eq!(duration_estimate(151, Lang::En), "2.6\u{a0}h");
         assert_eq!(wpm(41.6), "42");
         assert_eq!(wpm(f64::NAN), "0");
+    }
+
+    #[test]
+    fn mark_format() {
+        let mark = Mark {
+            wpm: 78.4,
+            accuracy: 0.9975,
+        };
+        assert_eq!(super::mark(mark, Lang::De), "78\u{a0}WPM · 99,7 %");
+        assert_eq!(super::mark(mark, Lang::En), "78\u{a0}WPM · 99.7%");
+        let perfect = Mark {
+            wpm: 2.0,
+            accuracy: 1.0,
+        };
+        assert_eq!(super::mark(perfect, Lang::De), "2\u{a0}WPM · 100,0 %");
+        let error = Mark {
+            wpm: f64::NAN,
+            accuracy: 0.999_99,
+        };
+        assert_eq!(
+            super::mark(error, Lang::En),
+            "0\u{a0}WPM · 99.9%",
+            "one error never reads 100 %"
+        );
+    }
+
+    #[test]
+    fn totals_and_dates() {
+        assert_eq!(time_total(0), "0\u{a0}min");
+        assert_eq!(time_total(59_999), "0\u{a0}min");
+        assert_eq!(time_total(3_599_999), "59\u{a0}min");
+        assert_eq!(time_total(3_600_000), "1\u{a0}h 0\u{a0}min");
+        assert_eq!(time_total(36_000_000 + 300_000), "10\u{a0}h 5\u{a0}min");
+        assert_eq!(thousands(1_000_000, Lang::De), "1.000.000");
+        let cases = [
+            (0, "01.01.1970", "1 Jan 1970"),
+            (86_399_999, "01.01.1970", "1 Jan 1970"),
+            (-1, "31.12.1969", "31 Dec 1969"),
+            (951_782_400_000, "29.02.2000", "29 Feb 2000"),
+            (1_797_033_600_000, "12.12.2026", "12 Dec 2026"),
+            (4_107_456_000_000, "28.02.2100", "28 Feb 2100"),
+            (4_107_542_400_000, "01.03.2100", "1 Mar 2100"),
+        ];
+        for (ms, de, en) in cases {
+            assert_eq!(date(ms, Lang::De), de, "{ms}");
+            assert_eq!(date(ms, Lang::En), en, "{ms}");
+        }
     }
 
     #[test]

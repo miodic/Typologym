@@ -16,6 +16,7 @@ mod i18n;
 mod layout;
 mod library;
 mod players;
+mod prefs;
 mod profile;
 mod result;
 mod runs;
