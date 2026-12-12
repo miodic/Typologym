@@ -1,6 +1,13 @@
 [workspace]
 resolver = "3"
-members = ["crates/app"]
+members = [
+    "crates/api",
+    "crates/corpus",
+    "crates/fetch",
+    "crates/server",
+    "crates/typing",
+    "crates/web",
+]
 
 # Workspace members must specify `version.workspace = true`, etc.
 [workspace.package]
@@ -13,6 +20,8 @@ publish = false
 # workspace appears here, with its version. A member claims one with
 # `DEP.workspace = true`.
 [workspace.dependencies]
+corpus = { path = "crates/corpus" }
+serde = { version = "1", default-features = false, features = ["derive", "alloc"] }
 
 # workspace members Cargo.toml must contain
 # [lints]
