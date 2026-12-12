@@ -77,7 +77,6 @@ messages! {
     CodeProgress => "Fortschritt", "Progress";
     CodeEfficient => "effizient", "efficient";
     CodeAchievements => "Code-Erfolge", "Code achievements";
-    CodeEarnedOn => "erreicht am", "earned";
     CodeNotSolved => "noch nicht gelöst", "not solved yet";
     CodePreviousBest => "Bisherige Bestleistung", "Previous best";
     Short => "Kurz", "Short";

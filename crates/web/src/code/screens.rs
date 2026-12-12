@@ -17,8 +17,6 @@ use corpus::Lang;
 use leptos::either::{Either, EitherOf3, EitherOf8};
 use leptos::prelude::*;
 use leptos::task::spawn_local;
-use leptos::wasm_bindgen::JsValue;
-use leptos::web_sys::js_sys;
 
 use super::data::{Attempt, localized};
 use super::editor::editor;
@@ -547,43 +545,15 @@ fn profile_part(
             }
         })
         .collect_view();
-    let achievements = achievements
-        .into_iter()
-        .map(|state| {
-            let (title, condition) = (state.achievement.title, state.achievement.condition);
-            let earned = state.earned_ms;
-            view! {
-                <li class=if earned.is_some() { "achievement earned" } else { "achievement" }>
-                    <span class="achievement-title">{move || String::from(localized(&title, lang.get()))}</span>
-                    <span class="achievement-note">
-                        {move || match earned {
-                            Some(ms) => format!("{} {}", message(Msg::CodeEarnedOn), date(ms, lang.get())),
-                            None => String::from(localized(&condition, lang.get())),
-                        }}
-                    </span>
-                </li>
-            }
-        })
-        .collect_view();
     view! {
         <section class="card code-profile">
             <h2>{move || message(Msg::Code)}</h2>
             <h3>{move || message(Msg::CodeProgress)}</h3>
             <ul class="code-progress-list">{rows}</ul>
             <h3>{move || message(Msg::CodeAchievements)}</h3>
-            <ul class="achievements">{achievements}</ul>
+            {crate::profile::achievement_grid(lang, achievements)}
         </section>
     }
-}
-
-/// A date in the browser's time zone: `12.12.2026` or `12/12/2026`.
-fn date(ms: i64, lang: Lang) -> String {
-    let locale = match lang {
-        Lang::De => "de-DE",
-        Lang::En => "en-GB",
-    };
-    let date = js_sys::Date::new(&JsValue::from_f64(ms as f64));
-    String::from(date.to_locale_date_string(locale, &JsValue::UNDEFINED))
 }
 
 fn player_id(ctx: Ctx) -> Option<api::PlayerId> {
