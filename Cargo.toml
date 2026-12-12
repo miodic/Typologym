@@ -6,6 +6,7 @@ members = [
     "crates/coding",
     "crates/corpus",
     "crates/fetch",
+    "crates/judge",
     "crates/server",
     "crates/typing",
     "crates/web",
@@ -29,9 +30,12 @@ coding = { path = "crates/coding" }
 corpus = { path = "crates/corpus" }
 ego-tree = "0.11"
 gloo-net = { version = "0.6", default-features = false, features = ["http", "json"] }
+landlock = "0.4"
 leptos = { version = "0.8.23", features = ["csr"] }
+libc = "0.2"
 rusqlite = { version = "0.37", features = ["bundled"] }
 scraper = { version = "0.29", default-features = false }
+seccompiler = "0.5"
 serde = { version = "1", default-features = false, features = ["derive", "alloc"] }
 serde_json = "1"
 tokio = { version = "1", default-features = false, features = ["rt", "net", "signal", "time"] }
