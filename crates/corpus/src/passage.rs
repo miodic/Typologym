@@ -143,20 +143,26 @@ struct Wire {
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 enum WireError {
-    RunKind,
-    EmptyRun,
-    ParagraphStarts,
+    BothKinds { run: usize },
+    NoKind { run: usize },
+    EmptyRun { run: usize },
+    StartsBackwards { start: usize, previous: usize },
+    StartPastEnd { start: usize, tokens: usize },
 }
 
 impl fmt::Display for WireError {
     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
-        f.write_str(match self {
-            Self::RunKind => "a passage run needs exactly one of `type` and `show`",
-            Self::EmptyRun => "a passage run of type `type` is empty",
-            Self::ParagraphStarts => {
-                "the paragraph starts of a passage decrease or point past its tokens"
+        match *self {
+            Self::BothKinds { run } => write!(f, "run {run} has both `type` and `show`"),
+            Self::NoKind { run } => write!(f, "run {run} has neither `type` nor `show`"),
+            Self::EmptyRun { run } => write!(f, "run {run} has an empty `type`"),
+            Self::StartsBackwards { start, previous } => {
+                write!(f, "paragraph start {start} after {previous}")
             }
-        })
+            Self::StartPastEnd { start, tokens } => {
+                write!(f, "paragraph start {start} past {tokens} tokens")
+            }
+        }
     }
 }
 
@@ -165,28 +171,28 @@ impl TryFrom<Wire> for Passage {
 
     fn try_from(wire: Wire) -> Result<Self, Self::Error> {
         let mut tokens = Vec::with_capacity(wire.runs.len());
-        for run in wire.runs {
-            match (run.typed, run.show) {
+        for (run, RunIn { style, typed, show }) in wire.runs.into_iter().enumerate() {
+            match (typed, show) {
                 (Some(typed), None) => {
                     if typed.is_empty() {
-                        return Err(WireError::EmptyRun);
+                        return Err(WireError::EmptyRun { run });
                     }
-                    tokens.extend(typed.chars().map(|ch| Token::Type {
-                        ch,
-                        style: run.style,
-                    }));
+                    tokens.extend(typed.chars().map(|ch| Token::Type { ch, style }));
                 }
-                (None, Some(text)) => tokens.push(Token::Show {
-                    text,
-                    style: run.style,
-                }),
-                (Some(_), Some(_)) | (None, None) => return Err(WireError::RunKind),
+                (None, Some(text)) => tokens.push(Token::Show { text, style }),
+                (Some(_), Some(_)) => return Err(WireError::BothKinds { run }),
+                (None, None) => return Err(WireError::NoKind { run }),
             }
         }
         let starts = &wire.paragraph_starts;
-        let ordered = starts.windows(2).all(|pair| pair[0] <= pair[1]);
-        if !ordered || starts.last().is_some_and(|&last| last > tokens.len()) {
-            return Err(WireError::ParagraphStarts);
+        if let Some(&[previous, start]) = starts.array_windows().find(|&&[a, b]| a > b) {
+            return Err(WireError::StartsBackwards { start, previous });
+        }
+        if let Some(&start) = starts.last().filter(|&&last| last > tokens.len()) {
+            return Err(WireError::StartPastEnd {
+                start,
+                tokens: tokens.len(),
+            });
         }
         Ok(Self {
             tokens,
@@ -241,18 +247,18 @@ impl Article {
                 .iter()
                 .position(|block| matches!(block, Block::Paragraph(_)))?;
             let range = first..first + 1;
-            (self.measure(range.clone()).typable >= SHORT_FLOOR).then_some(range)
+            (self.typable(range.clone()) >= SHORT_FLOOR).then_some(range)
         };
         match category {
             Category::Short => short(),
             Category::Medium => {
-                let medium = self.measure(intro.clone());
-                let equals_short = short().is_some_and(|short| self.measure(short) == medium);
-                (medium.typable > 0 && !equals_short).then_some(intro)
+                let medium = self.typable(intro.clone());
+                let equals_short = short().is_some_and(|short| self.typable(short) == medium);
+                (medium > 0 && !equals_short).then_some(intro)
             }
             Category::Long => {
-                let medium = self.measure(intro.clone());
-                if medium.typable > LONG_TARGET {
+                let medium = self.typable(intro.clone());
+                if medium > LONG_TARGET {
                     return None;
                 }
                 let section_ends = self
@@ -273,34 +279,24 @@ impl Article {
                     .chain(core::iter::once(all.end));
                 let long = section_ends
                     .map(|end| 0..end)
-                    .find(|range| self.measure(range.clone()).typable > LONG_TARGET)?;
-                let measured = self.measure(long.clone());
-                (measured != medium && measured != self.measure(all)).then_some(long)
+                    .find(|range| self.typable(range.clone()) > LONG_TARGET)?;
+                let typable = self.typable(long.clone());
+                (typable != medium && typable != self.typable(all)).then_some(long)
             }
             Category::Marathon => Some(all),
         }
     }
 
-    fn measure(&self, range: Range<usize>) -> Measure {
-        let mut measure = Measure::default();
+    fn typable(&self, range: Range<usize>) -> usize {
+        let mut typable = 0;
         if let Some(blocks) = self.blocks.get(range) {
             walk(blocks, |piece| match piece {
-                Piece::Type(..) => {
-                    measure.tokens += 1;
-                    measure.typable += 1;
-                }
-                Piece::Show(..) => measure.tokens += 1,
-                Piece::ParagraphStart => {}
+                Piece::Type(..) => typable += 1,
+                Piece::Show(..) | Piece::ParagraphStart => {}
             });
         }
-        measure
+        typable
     }
-}
-
-#[derive(Debug, Default, Clone, Copy, PartialEq, Eq)]
-struct Measure {
-    tokens: usize,
-    typable: usize,
 }
 
 enum Piece<'a> {
@@ -500,6 +496,20 @@ mod tests {
                 ]),
                 vec![Short, Marathon],
             ),
+            (
+                article(vec![para(300), Block::Skip("code".to_string())]),
+                vec![Short, Marathon],
+            ),
+            (
+                article(vec![
+                    para(300),
+                    section("A"),
+                    para(10_001),
+                    section("B"),
+                    Block::Skip("code".to_string()),
+                ]),
+                vec![Short, Marathon],
+            ),
         ];
         for (article, expected) in cases {
             assert_eq!(categories(&article), expected, "{:?}", article.blocks.len());
@@ -657,15 +667,37 @@ mod tests {
 
     #[test]
     fn wire_rejects() {
-        for bad in [
-            r#"{"runs":[{"style":"text"}],"paragraph_starts":[0],"first_paragraph":0}"#,
-            r#"{"runs":[{"style":"text","type":"a","show":"b"}],"paragraph_starts":[0],"first_paragraph":0}"#,
-            r#"{"runs":[{"style":"text","type":""}],"paragraph_starts":[0],"first_paragraph":0}"#,
-            r#"{"runs":[{"style":"text","type":"ab"}],"paragraph_starts":[1,0],"first_paragraph":0}"#,
-            r#"{"runs":[{"style":"text","type":"ab"}],"paragraph_starts":[3],"first_paragraph":0}"#,
-            r#"{"runs":[{"style":"Text","type":"ab"}],"paragraph_starts":[0],"first_paragraph":0}"#,
+        let wire = |runs: &str, starts: &str| {
+            alloc::format!(
+                r#"{{"runs":[{runs}],"paragraph_starts":[{starts}],"first_paragraph":0}}"#
+            )
+        };
+        let ab = r#"{"style":"text","type":"ab"}"#;
+        for (bad, message) in [
+            (
+                wire(&alloc::format!(r#"{ab},{{"style":"text"}}"#), "0"),
+                "run 1 has neither `type` nor `show`",
+            ),
+            (
+                wire(r#"{"style":"text","type":"a","show":"b"}"#, "0"),
+                "run 0 has both `type` and `show`",
+            ),
+            (
+                wire(
+                    &alloc::format!(r#"{ab},{ab},{{"style":"text","type":""}}"#),
+                    "0",
+                ),
+                "run 2 has an empty `type`",
+            ),
+            (wire(ab, "0,2,1"), "paragraph start 1 after 2"),
+            (wire(ab, "0,3"), "paragraph start 3 past 2 tokens"),
+            (
+                wire(r#"{"style":"Text","type":"ab"}"#, "0"),
+                "unknown variant `Text`",
+            ),
         ] {
-            assert!(serde_json::from_str::<Passage>(bad).is_err(), "{bad}");
+            let error = serde_json::from_str::<Passage>(&bad).unwrap_err();
+            assert!(error.to_string().contains(message), "{bad}: {error}");
         }
     }
 }

@@ -11,21 +11,32 @@ use tokio::signal::unix::{SignalKind, signal};
 fn main() -> ExitCode {
     match run() {
         Ok(()) => ExitCode::SUCCESS,
-        Err(err) => {
-            let mut report = format!("typologym: {err}");
-            let mut source = core::error::Error::source(&err);
+        Err(error) => {
+            let mut report = format!("typologym: {error}");
+            let mut source = core::error::Error::source(&error);
             while let Some(cause) = source {
                 report.push_str(": ");
                 report.push_str(&cause.to_string());
                 source = cause.source();
             }
             eprintln!("{report}");
-            match err {
+            match error {
                 Error::UnknownArgument(_) | Error::MissingValue(_) => {
                     eprintln!("{USAGE}");
                     ExitCode::from(2)
                 }
-                _ => ExitCode::FAILURE,
+                Error::DataDir { .. }
+                | Error::Database { .. }
+                | Error::JournalMode { .. }
+                | Error::SchemaTooNew { .. }
+                | Error::ReadCorpus { .. }
+                | Error::ParseCorpus { .. }
+                | Error::LangMismatch { .. }
+                | Error::DuplicateArticle { .. }
+                | Error::Runtime(_)
+                | Error::Signal(_)
+                | Error::Bind { .. }
+                | Error::Serve(_) => ExitCode::FAILURE,
             }
         }
     }
@@ -41,10 +52,7 @@ fn run() -> Result<(), Error> {
     let corpus = CorpusIndex::load(&config.corpus_dir)?;
     let articles = corpus.len();
     let state = AppState::new(store, corpus, config.site_dir.clone());
-    let runtime = tokio::runtime::Builder::new_current_thread()
-        .enable_io()
-        .build()
-        .map_err(Error::Runtime)?;
+    let runtime = server::runtime()?;
     runtime.block_on(async {
         let mut interrupt = signal(SignalKind::interrupt()).map_err(Error::Signal)?;
         let mut terminate = signal(SignalKind::terminate()).map_err(Error::Signal)?;
@@ -53,11 +61,11 @@ fn run() -> Result<(), Error> {
             .await
             .map_err(|source| Error::Bind { addr, source })?;
         eprintln!(
-            "typologym listening on http://{addr} with {articles} articles, data in {}",
+            "typologym listening addr={addr} articles={articles} data={}",
             config.data_dir.display()
         );
-        let shutdown = poll_fn(move |cx| {
-            if interrupt.poll_recv(cx).is_ready() || terminate.poll_recv(cx).is_ready() {
+        let shutdown = poll_fn(move |context| {
+            if interrupt.poll_recv(context).is_ready() || terminate.poll_recv(context).is_ready() {
                 Poll::Ready(())
             } else {
                 Poll::Pending

@@ -46,7 +46,7 @@ const MIGRATIONS: [&str; 1] = ["
 
 #[derive(Debug, Clone)]
 pub struct Store {
-    conn: Arc<Mutex<Connection>>,
+    connection: Arc<Mutex<Connection>>,
 }
 
 #[derive(Debug, Clone, Copy, PartialEq)]
@@ -74,8 +74,8 @@ impl Store {
             path: path.into(),
             source,
         };
-        let conn = Connection::open(path).map_err(database)?;
-        let mode: String = conn
+        let connection = Connection::open(path).map_err(database)?;
+        let mode: String = connection
             .query_row("PRAGMA journal_mode = WAL", [], |row| row.get(0))
             .map_err(database)?;
         if !mode.eq_ignore_ascii_case("wal") {
@@ -84,29 +84,30 @@ impl Store {
                 mode,
             });
         }
-        Self::init(conn, path)
+        Self::init(connection, path)
     }
 
     pub fn open_in_memory() -> Result<Self, Error> {
         let path = Path::new(":memory:");
-        let conn = Connection::open_in_memory().map_err(|source| Error::Database {
+        let connection = Connection::open_in_memory().map_err(|source| Error::Database {
             path: path.into(),
             source,
         })?;
-        Self::init(conn, path)
+        Self::init(connection, path)
     }
 
-    fn init(mut conn: Connection, path: &Path) -> Result<Self, Error> {
+    fn init(mut connection: Connection, path: &Path) -> Result<Self, Error> {
         let database = |source| Error::Database {
             path: path.into(),
             source,
         };
-        conn.pragma_update(None, "foreign_keys", true)
+        connection
+            .pragma_update(None, "foreign_keys", true)
             .map_err(database)?;
-        let tx = conn
+        let transaction = connection
             .transaction_with_behavior(TransactionBehavior::Immediate)
             .map_err(database)?;
-        let found: u32 = tx
+        let found: u32 = transaction
             .query_row("PRAGMA user_version", [], |row| row.get(0))
             .map_err(database)?;
         let known = u32::try_from(MIGRATIONS.len()).unwrap_or(u32::MAX);
@@ -119,28 +120,31 @@ impl Store {
                 known,
             })?;
         for migration in pending {
-            tx.execute_batch(migration).map_err(database)?;
+            transaction.execute_batch(migration).map_err(database)?;
         }
         if !pending.is_empty() {
-            tx.pragma_update(None, "user_version", known)
+            transaction
+                .pragma_update(None, "user_version", known)
                 .map_err(database)?;
         }
-        tx.commit().map_err(database)?;
+        transaction.commit().map_err(database)?;
         Ok(Self {
-            conn: Arc::new(Mutex::new(conn)),
+            connection: Arc::new(Mutex::new(connection)),
         })
     }
 
     fn lock(&self) -> MutexGuard<'_, Connection> {
         // Why: a panic inside the lock rolls back its open transaction so the connection stays consistent.
-        self.conn.lock().unwrap_or_else(PoisonError::into_inner)
+        self.connection
+            .lock()
+            .unwrap_or_else(PoisonError::into_inner)
     }
 
     pub(crate) fn players(&self) -> rusqlite::Result<Vec<Player>> {
-        let conn = self.lock();
-        let mut stmt =
-            conn.prepare_cached("SELECT id, name, lang FROM players ORDER BY name_key, id")?;
-        stmt.query_map([], player)?.collect()
+        let connection = self.lock();
+        let mut statement = connection
+            .prepare_cached("SELECT id, name, lang FROM players ORDER BY name_key, id")?;
+        statement.query_map([], player)?.collect()
     }
 
     pub(crate) fn player(&self, id: PlayerId) -> rusqlite::Result<Option<Player>> {
@@ -159,19 +163,21 @@ impl Store {
         now_ms: i64,
     ) -> rusqlite::Result<Option<Player>> {
         let lang = Lang::De;
-        let conn = self.lock();
-        let inserted = conn.execute(
+        let connection = self.lock();
+        let inserted = connection.execute(
             "INSERT INTO players (name, name_key, lang, created_ms) VALUES (?1, ?2, ?3, ?4)",
             params![name.as_str(), name.key(), lang.as_str(), now_ms],
         );
         match inserted {
             Ok(_) => Ok(Some(Player {
-                id: PlayerId::from(conn.last_insert_rowid()),
+                id: PlayerId::from(connection.last_insert_rowid()),
                 name,
                 lang,
             })),
-            Err(err) if err.sqlite_error_code() == Some(ErrorCode::ConstraintViolation) => Ok(None),
-            Err(err) => Err(err),
+            Err(error) if error.sqlite_error_code() == Some(ErrorCode::ConstraintViolation) => {
+                Ok(None)
+            }
+            Err(error) => Err(error),
         }
     }
 
@@ -192,9 +198,9 @@ impl Store {
     ) -> rusqlite::Result<Option<Recorded>> {
         let id = attempt.passage();
         let revision = sql_revision(attempt.revision())?;
-        let mut conn = self.lock();
-        let tx = conn.transaction_with_behavior(TransactionBehavior::Immediate)?;
-        let known = tx
+        let mut connection = self.lock();
+        let transaction = connection.transaction_with_behavior(TransactionBehavior::Immediate)?;
+        let known = transaction
             .query_row(
                 "SELECT 1 FROM players WHERE id = ?1",
                 [attempt.player().get()],
@@ -205,7 +211,7 @@ impl Store {
             return Ok(None);
         }
         let previous_best_wpm: Option<f64> = if attempt.counts_for_best() {
-            tx.query_row(
+            transaction.query_row(
                 "SELECT MAX(wpm) FROM attempts
                  WHERE player_id = ?1 AND qid = ?2 AND lang = ?3 AND category = ?4
                    AND revision = ?5 AND completed = 1",
@@ -221,7 +227,7 @@ impl Store {
         } else {
             None
         };
-        tx.execute(
+        transaction.execute(
             "INSERT INTO attempts (player_id, qid, lang, category, revision, typed, errors,
                  elapsed_ms, wpm, accuracy, completed, start_paragraph, end_paragraph, ended_ms)
              VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11, ?12, ?13, ?14)",
@@ -242,7 +248,7 @@ impl Store {
                 ended_ms,
             ],
         )?;
-        tx.commit()?;
+        transaction.commit()?;
         let personal_best =
             attempt.counts_for_best() && previous_best_wpm.is_none_or(|best| attempt.wpm() > best);
         Ok(Some(Recorded {
@@ -252,13 +258,15 @@ impl Store {
     }
 
     pub(crate) fn attempts(&self, player: PlayerId) -> rusqlite::Result<Vec<StoredAttempt>> {
-        let conn = self.lock();
-        let mut stmt = conn.prepare_cached(
+        let connection = self.lock();
+        let mut statement = connection.prepare_cached(
             "SELECT qid, lang, category, revision, typed, errors, elapsed_ms, wpm, accuracy,
                  completed, start_paragraph, end_paragraph, ended_ms
              FROM attempts WHERE player_id = ?1 ORDER BY ended_ms DESC, id DESC",
         )?;
-        stmt.query_map([player.get()], stored_attempt)?.collect()
+        statement
+            .query_map([player.get()], stored_attempt)?
+            .collect()
     }
 
     pub(crate) fn leaderboard(
@@ -266,8 +274,8 @@ impl Store {
         id: PassageId,
         revision: Revision,
     ) -> rusqlite::Result<Vec<LeaderboardEntry>> {
-        let conn = self.lock();
-        let mut stmt = conn.prepare_cached(
+        let connection = self.lock();
+        let mut statement = connection.prepare_cached(
             "SELECT p.name, a.wpm, a.accuracy, a.ended_ms, MAX(a.wpm) AS best
              FROM attempts a JOIN players p ON p.id = a.player_id
              WHERE a.qid = ?1 AND a.lang = ?2 AND a.category = ?3 AND a.revision = ?4
@@ -276,7 +284,7 @@ impl Store {
              ORDER BY best DESC, a.ended_ms ASC
              LIMIT 10",
         )?;
-        let rows = stmt.query_map(
+        let rows = statement.query_map(
             params![
                 id.qid.get().get(),
                 id.lang.as_str(),
@@ -286,7 +294,7 @@ impl Store {
             |row| {
                 let name: String = row.get(0)?;
                 Ok(LeaderboardEntry {
-                    name: PlayerName::try_from(name).map_err(|err| conversion(0, err))?,
+                    name: PlayerName::try_from(name).map_err(|error| conversion(0, error))?,
                     wpm: row.get(1)?,
                     accuracy: row.get(2)?,
                     ended_ms: row.get(3)?,
@@ -299,14 +307,14 @@ impl Store {
 
 fn sql_revision(revision: Revision) -> rusqlite::Result<i64> {
     i64::try_from(revision.get())
-        .map_err(|err| rusqlite::Error::ToSqlConversionFailure(Box::new(err)))
+        .map_err(|error| rusqlite::Error::ToSqlConversionFailure(Box::new(error)))
 }
 
 fn player(row: &Row<'_>) -> rusqlite::Result<Player> {
     let name: String = row.get(1)?;
     Ok(Player {
         id: PlayerId::from(row.get::<_, i64>(0)?),
-        name: PlayerName::try_from(name).map_err(|err| conversion(1, err))?,
+        name: PlayerName::try_from(name).map_err(|error| conversion(1, error))?,
         lang: parsed(row, 2)?,
     })
 }
@@ -341,9 +349,12 @@ where
     T::Err: core::error::Error + Send + Sync + 'static,
 {
     let text: String = row.get(idx)?;
-    text.parse().map_err(|err| conversion(idx, err))
+    text.parse().map_err(|error| conversion(idx, error))
 }
 
-fn conversion(idx: usize, err: impl core::error::Error + Send + Sync + 'static) -> rusqlite::Error {
-    rusqlite::Error::FromSqlConversionFailure(idx, Type::Text, Box::new(err))
+fn conversion(
+    idx: usize,
+    error: impl core::error::Error + Send + Sync + 'static,
+) -> rusqlite::Error {
+    rusqlite::Error::FromSqlConversionFailure(idx, Type::Text, Box::new(error))
 }

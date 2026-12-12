@@ -71,15 +71,15 @@ impl IntoResponse for ApiError {
 }
 
 impl From<rusqlite::Error> for ApiError {
-    fn from(err: rusqlite::Error) -> Self {
-        Self::new(ErrorCode::Internal, format!("the database failed: {err}"))
+    fn from(error: rusqlite::Error) -> Self {
+        Self::new(ErrorCode::Internal, format!("the database failed: {error}"))
     }
 }
 
 impl From<crate::Error> for ApiError {
-    fn from(err: crate::Error) -> Self {
-        let mut detail = err.to_string();
-        let mut source = core::error::Error::source(&err);
+    fn from(error: crate::Error) -> Self {
+        let mut detail = error.to_string();
+        let mut source = core::error::Error::source(&error);
         while let Some(cause) = source {
             let _ = write!(detail, ": {cause}");
             source = cause.source();
@@ -93,10 +93,10 @@ where
     F: FnOnce() -> ApiResult<T> + Send + 'static,
     T: Send + 'static,
 {
-    tokio::task::spawn_blocking(work).await.map_err(|err| {
+    tokio::task::spawn_blocking(work).await.map_err(|error| {
         ApiError::new(
             ErrorCode::Internal,
-            format!("a blocking task failed: {err}"),
+            format!("a blocking task failed: {error}"),
         )
     })?
 }
@@ -111,11 +111,11 @@ fn now_ms() -> i64 {
 
 fn player_id(id: &str) -> ApiResult<PlayerId> {
     id.parse()
-        .map_err(|err: api::InvalidValue| ApiError::not_found(err.to_string()))
+        .map_err(|error: api::InvalidValue| ApiError::not_found(error.to_string()))
 }
 
 fn passage_id((qid, lang, category): &(String, String, String)) -> ApiResult<PassageId> {
-    let not_found = |err: api::InvalidValue| ApiError::not_found(err.to_string());
+    let not_found = |error: api::InvalidValue| ApiError::not_found(error.to_string());
     Ok(PassageId {
         qid: qid.parse().map_err(not_found)?,
         lang: lang.parse().map_err(not_found)?,
@@ -136,8 +136,8 @@ async fn create_player(
     body: Result<Json<NewPlayer>, JsonRejection>,
 ) -> ApiResult<(StatusCode, Json<Player>)> {
     let invalid = |detail: String| ApiError::new(ErrorCode::InvalidName, detail);
-    let Json(body) = body.map_err(|err| invalid(err.body_text()))?;
-    let name = PlayerName::try_from(body.name).map_err(|err| invalid(err.to_string()))?;
+    let Json(body) = body.map_err(|error| invalid(error.body_text()))?;
+    let name = PlayerName::try_from(body.name).map_err(|error| invalid(error.to_string()))?;
     blocking(move || {
         let taken = format!("the name `{name}` is taken");
         let player = state
@@ -155,7 +155,7 @@ async fn set_lang(
     body: Result<Json<SetLang>, JsonRejection>,
 ) -> ApiResult<Json<Player>> {
     let id = player_id(&id)?;
-    let Json(SetLang { lang }) = body.map_err(|err| ApiError::not_found(err.body_text()))?;
+    let Json(SetLang { lang }) = body.map_err(|error| ApiError::not_found(error.body_text()))?;
     blocking(move || {
         let player = state
             .store
@@ -191,12 +191,12 @@ async fn articles(
     State(state): State<AppState>,
     query: Result<Query<ArticlesQuery>, QueryRejection>,
 ) -> ApiResult<Json<Vec<ArticleSummary>>> {
-    let Query(query) = query.map_err(|err| ApiError::not_found(err.body_text()))?;
+    let Query(query) = query.map_err(|error| ApiError::not_found(error.body_text()))?;
     let lang = query
         .lang
         .map(|lang| lang.parse::<Lang>())
         .transpose()
-        .map_err(|err| ApiError::not_found(err.to_string()))?;
+        .map_err(|error| ApiError::not_found(error.to_string()))?;
     Ok(Json(state.corpus.summaries(lang)))
 }
 
@@ -234,7 +234,7 @@ async fn record(
     State(state): State<AppState>,
     body: Result<Json<NewAttempt>, JsonRejection>,
 ) -> ApiResult<Json<AttemptResult>> {
-    let Json(new) = body.map_err(|err| ApiError::invalid_attempt(err.body_text()))?;
+    let Json(new) = body.map_err(|error| ApiError::invalid_attempt(error.body_text()))?;
     let id = new.passage;
     blocking(move || {
         let entry = state

@@ -102,7 +102,11 @@ fn map_char(lang: Lang, ch: char, prev: Option<char>, next: Option<char>, out: &
         | '\u{200B}'
         | '\u{200C}'
         | '\u{200D}'
+        | '\u{200E}'
+        | '\u{200F}'
+        | '\u{202A}'..='\u{202E}'
         | '\u{2060}'..='\u{2064}'
+        | '\u{2066}'..='\u{2069}'
         | '\u{FEFF}' => "",
         '\u{0300}'..='\u{036F}' => "",
         _ if ch.is_whitespace() => " ",
@@ -299,6 +303,16 @@ mod tests {
                 Lang::En,
                 "soft\u{00AD}hyphen zero\u{200B}width \u{2060}x\u{2060} \u{2061}\u{2062}\u{2063}\u{2064}\u{FEFF}y\u{200C}\u{200D}",
                 vec![text("softhyphen zerowidth x y")],
+            ),
+            (
+                Lang::En,
+                "left\u{200E}to\u{200F}right \u{202A}a\u{202B}b\u{202C}c\u{202D}d\u{202E}e",
+                vec![text("lefttoright abcde")],
+            ),
+            (
+                Lang::De,
+                "iso\u{2066}la\u{2067}te\u{2068}d\u{2069} \u{2066}1\u{2069}",
+                vec![text("isolated 1")],
             ),
             (
                 Lang::En,
