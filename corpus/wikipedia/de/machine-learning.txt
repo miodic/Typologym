@@ -2,7 +2,7 @@ title: Maschinelles Lernen
 qid: Q2539
 lang: de
 topic: computer-science
-revision: 271996321
+revision: 272994845
 url: https://de.wikipedia.org/wiki/Maschinelles_Lernen
 license: CC BY-SA 4.0
 

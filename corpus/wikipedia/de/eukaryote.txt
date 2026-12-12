@@ -1,0 +1,87 @@
+title: Eukaryoten
+qid: Q19088
+lang: de
+topic: biology
+revision: 272070584
+url: https://de.wikipedia.org/wiki/Eukaryoten
+license: CC BY-SA 4.0
+
+Eukaryoten oder Eukaryonten (Eukaryota) (von altgriechisch {εὖ} eu, deutsch 'richtig', 'gut' und {κάρυον} karyon, deutsch 'Nuss', 'Kern') sind eine Domäne der Lebewesen, deren Zellen (Eucyten) einen echten Kern und eine reiche Kompartimentierung haben (Tiere, Pflanzen und Pilze). Hierin unterscheiden sie sich von den beiden übrigen Domänen im System der Lebewesen, den prokaryotischen Bakterien und Archaeen (letztere früher auch Urbakterien genannt), beide mit procytischen Zellen.
+
+# Merkmale
+
+Die Zellen der Eukaryoten haben meistens einen Durchmesser von 10 bis 30 {µ}m. Sie sind in der Regel wesentlich größer als die von Prokaryoten, ihr Volumen beträgt etwa das 100- bis 10.000-Fache. Für ein reibungsloses Funktionieren der zellulären Abläufe über größere Entfernungen innerhalb der Zelle sind ein höherer Organisationsgrad und eine Aufteilung des Zellraums in Kompartimente (abgegrenzte Räume) sowie Transport zwischen diesen Kompartimenten günstig. Aus diesem Grund sind eukaryotische Zellen mittels Zellorganellen strukturiert, welche wie die Organe eines Körpers verschiedene Funktionen ausüben. Das namensgebende Organell ist der Zellkern mit dem Hauptanteil des genetischen Materials der eukaryotischen Zellen. Weitere Gene kommen je nach Art in Mitochondrien (Organellen, die durch chemische Reaktionen Energie zur Verfügung stellen), in Einzelfällen auch in den ihnen verwandten Hydrogenosomen sowie in fast allen Plastiden (unter anderem in den Photosynthese betreibenden Chloroplasten) vor. Dem intrazellulären Transport dienen die Organellen des Endomembransystems.
+
+Struktur und Form wird den eukaryotischen Zellen durch das Cytoskelett verliehen, das auch der Fortbewegung dient. Es ist aus Mikrotubuli, Intermediärfilamenten und Mikrofilamenten aufgebaut. Einige Eukaryoten, beispielsweise Pflanzen und Pilze, haben auch Zellwände, die die Zellen außerhalb der Cytoplasmamembran einschließen und ihre Form bestimmen.
+
+Eine weitere Besonderheit der Eukaryoten liegt in der Proteinbiosynthese: Anders als Prokaryoten sind Eukaryoten in der Lage, mittels derselben DNA-Information durch alternatives Spleißen unterschiedliche Proteine herzustellen.
+
+# Mehrzelligkeit
+
+Eukaryoten können Einzeller oder mehrzellige Lebewesen sein. Diese bestehen aus einer größeren Zahl von Zellen mit gemeinsamem Stoffwechsel, wobei spezielle Zelltypen bestimmte Aufgaben übernehmen. Die meisten bekannten Mehrzeller sind Eukaryoten, darunter die Pflanzen, Tiere und mehrzelligen Pilze.
+
+# Systematik
+
+Der Name verweist auf das Vorhandensein eines Zellkerns (Eukaryota/Eukaryonta/Eucarya/Eukarya; zu altgriechisch {εὖ} eu, deutsch 'gut', 'echt' und {κάρυον} karyon, deutsch 'Nuss').
+
+In der biologischen Systematik bilden die Eukaryoten eine der drei Domänen, also der höchsten Kategorien zur Klassifizierung von Lebewesen. Die aktuelle Systematik der Eukaryoten wurde von Adl et al. 2019 aufgestellt. Sie gliedert die Eukaryoten wie folgt:
+
+Daneben existieren zahlreiche Taxa mit unsicherer Stellung (incertae sedis), darunter:
+
+Weitere Taxa incertae sedis sind die Formgruppe der "Excavates", früher betrachtet als super-group Excavata, einzellige Organismen, die mehrheitlich begeißelt sind; darunter:
+
+# Systematik nach Cavalier-Smith
+
+Thomas Cavalier-Smith gliedert die Eukaryoten wie folgt:
+
+^*) syn. Ancyromonadida
+
+# Entwicklungsgeschichte
+
+## Mikrofossilien
+
+Die ältesten makroskopischen, mehrzelligen, möglicherweise eukaryotischen Fossilien sind 1,5 Milliarden Jahre alt. Es ist nicht bekannt, ob die hypothetischen evolutionären Vorläufer der Eukaryoten - die sogenannten Urkaryoten - bereits Organellen besaßen (diese wären aufgrund des nachteiligen Oberflächen-Volumen-Verhältnisses nötig gewesen) oder sie erst im Laufe ihrer Evolution hin zu den eigentlichen Eukaryoten erwarben. Die bekannteste Theorie zur Entstehung der Organellen ist die Endosymbiontentheorie, die besagt, dass Mitochondrien und Chloroplasten auf Bakterien zurückgehen, die von den zellbiologisch "primitiven", räuberisch lebenden Urkaryoten ursprünglich als Nahrung aufgenommen und von denen einige durch Zufall nicht verdaut wurden, sondern eine Symbiose mit dem Urkaryoten eingingen.
+
+## LECA
+
+Der letzte gemeinsame Vorfahr aller heutigen Eukaryoten - in der meist englischen Fachliteratur auch als Last Eukaryotic Common Ancestor (LECA), bezeichnet - sollte sowohl einen abgegrenzten Zellkern als auch Mitochondrien besessen haben, da alle bisher untersuchten Eukaryoten Mitochondrien, mitochondrienartige Organellen oder zumindest Kern-DNA von mitochondrialem Ursprung (übertragen durch lateralen Gentransfer) besitzen. Zwar führte Thomas Cavalier-Smith für rezente amitochondriale Einzeller mit Zellkern, die er für evolutionäre Relikte aus der Zeit vor LECA hielt, die Bezeichnung Archezoa ein, jedoch mehrten sich nachfolgend Hinweise darauf, dass es sich bei den Archezoen um sekundär amitochondriale echte Eukaryoten handelt, das heißt um Abkömmlinge von LECA.
+
+## Mitochondrienerwerb
+
+Als Alternative zur Urkaryoten-Hypothese wurde 1998 von Bill Martin und Miklos Müller mit der sog. Wasserstoff-Hypothese (en. hydrogen hypothesis) der Erwerb von Mitochondrien durch Archaeen vorgeschlagen. Es hat sich nämlich gezeigt, dass die DNA rezenter (heutiger) Asgard-Archaeen enger mit der DNA in den eukaryotischen Zellkernen verwandt ist, als mit der DNA anderer Archaeen. Die Asgard-Archaeen leben in anoxischen Sedimenten der Ozeane und können mit Bakterien in Symbiose leben. Dies entspricht den Voraussetzungen der Wasserstoff-Hypothese, wonach die ersten eukaryotischen Zellen (Eucyten) durch Erwerb der Mitochondrien unter anoxischen Bedingungen entstanden sind.
+
+Nach 12 Jahren Forschungsarbeit berichteten Mikrobiologen 2019, erfolgreich ein sich nur sehr langsam vermehrendes Lokiarchaeon aus Tiefseeschlamm isoliert und kultiviert zu haben. Candidatus Prometheoarchaeum syntrophicum ist ein, nach Vergleich seines Genoms nahe mit den Eukaryoten verwandtes, extrem langsam wachsendes heterotrophes Archaeon, das Energie aus dem Abbau von Peptiden und Aminosäuren gewinnt und dabei Wasserstoff produziert und abgibt. Das Archaeon gedeiht nur in obligater Syntrophie mit Wasserstoff-metabolierenden Organismen, einer davon ein sulfatreduzierendes Delta-Proteobakterium der Desulfovibrionales. Die Autoren nehmen an, dass treibende Kraft der Endosymbiose, die zu den Eukaryoten führte, ein zweites, in ihrem Modellsystem nicht vorhandenes Bakterium, das künftige Mitochondrium, gewesen wäre, dessen Aufgabe zunächst primär die Beseitigung von für das obligat anaerobe Archaeon giftigen Sauerstoffs gewesen sei. Die Rolle des Mitochondriums im Energiestoffwechsel wäre demnach erst sekundär entstanden. Die Autoren halten eine Schlüsselrolle des Wasserstoff-Metabolismus selbst, wie in alternativen Szenarien der Endosymbiontentheorie vorgeschlagen, für unplausibel. Dementsprechend wäre das Wasserstoff-verwertende Bakterium selbst nicht zum Endosymbionten geworden. Die Hypothese setzt einen frühen Ursprung des Mitochondriums in einer noch primitiven, Archaeen-artigen Wirtszelle voraus und unterscheidet sich darin von alternativen Szenarien wie der "Archezoa"-Hypothese von Thomas Cavalier-Smith, nach denen ein fast fertiger Pro-Eukaryot erst spät ein Mitochondrium erworben hätte. Dementsprechend wäre ein "Einfangen" des künftigen Mitochondriums über Phagocytose unplausibel, da es an den nötigen internen Strukturen wie einem Cytoskelett gefehlt hätte. Interessanterweise verfügt Prometheoarchaeum aber über tentakel-artige Zellfortsätze, mit denen ein ähnlicher Organismus im Archaikum den hypothetischen Endosymbionten alternativ quasi umschlungen haben könnte.
+
+Im Jahr 2023 identifizierten Laura Eme, Daniel Tamarit et al. auf Basis einer vergleichenden Analyse von Asgard-Genomen die Ordnung Hodarchaeales innerhalb der Heimdallarchaeia als Schwesterklade der Eukaryoten unter den zu diesem Zeitpunkt bekannten Archaeen.
+
+## Asgardviren
+
+Dieser Erwerb könnte vor oder gleichzeitig mit dem des Zellkerns stattgefunden haben und könnte eventuell viralen Ursprung sein (Virale Eukaryogenese, "viral eukaryogenesis", ein Teil der "Out-of-Virus-Hypothese"). Als Kandidaten werden DNA-Viren beispielsweise unter Riesenviren der Nucleocytoviricota (alias Nucleocytoplasmic large DNA viruses, NCLDVs), wie etwa die vorgeschlagenen "Medusaviridae" gehandelt. Aber auch der "Pseudomonas Phage 201phi2-1" aus der Gattung Phikzvirus, ein Riesen-Bakteriophage (Caudoviricetes, Morphotyp Myoviren), bildet bei der Infektion einer Bakterienzelle eine kernähnliche Struktur, die Proteine abhängig von ihrer Funktion trennt. Diese kernartige Struktur und ihre Schlüsseleigenschaften wurden auch in verwandten Phagen gefunden. Auftrieb bekam diese Hypothese 2021/22 durch die Entdeckung verschiedener Viren der Asgard-Archaeen (kurz Asgardviren genannt). Diese zeigen Merkmale prokaryotischer Viren (z. B. mit Kopf-Schwanz-Aufbau - Klasse Caudoviricetes, oder ellipsoid- bis spindelförmiger Aufbau - Familien Ovaliviridae, Bicaudaviridae und Fuselloviridae) als auch eukaryotischer Viren (wie der NCLDVs).
+
+## Reihenfolge
+
+Eine im Herbst 2020 veröffentlichte Studie legt anhand von umfangreichen Genomanalysen tatsächlich nahe, dass - obwohl bisher noch keine primär amitochondrialen Eukaryoten gefunden wurden - die Vorfahren der Eukaryonten zuerst ihr komplexes Genom mit den zugehörigen Strukturen, und danach die Mitochondrien (oder Vorläufer davon) erworben haben. Eine Zusammenfassung dieser Diskussion auf dem Stand von 2019 findet sich bei Traci Watson; zu den unterschiedlichen Standpunkten siehe Guglielmini et al. (2019) und Koonin und Yutin (2018).
+
+Die Entstehung der Chloroplasten der Photosynthese betreibenden Eukaryoten durch Endosymbiose stellt einen zeitlich späteren Vorgang dar. Zunächst wurden Cyanobakterien von nicht-phototrophen Eukaryoten aufgenommen, was möglicherweise in dieser Form (primäre Endosymbiose) nur einmal geschah. Die anderen Plastiden (Leukoplasten etc.) leiten sich von diesen ab.
+
+Später entstanden komplexe Plastiden (mit mehr als doppelter Membran und ggf. Nukleosom) durch eine sekundäre Endosymbiose, d. h. (weitere) nicht-phototrophe Eukaryoten nahmen (aus der primären Endosymbiose entstandene) phototrophe Eukaryoten durch Endosymbiose auf (so etwa bei den Apicomplexa).
+
+# Forschungsgeschichte
+
+Die Einteilung von Lebewesen in Prokaryoten und Eukaryoten wurde erstmals von Edouard Chatton für Protisten deutlich herausgestellt und 1925 veröffentlicht.
+
+Diese Einteilung trat zunächst mit der Einführung des Drei-Domänen-Systems durch Carl Woese 1977 in den Hintergrund, eines Ansatzes, der das zelluläre Leben in die drei Domänen Bakterien, Archaeen und Eukaryoten aufteilt.
+
+Im Jahr 1984 wurde von James A. Lake und Kollegen die Eozyten-Hypothese vorgeschlagen: Man hatte entdeckt, dass bei der Form der Ribosomen in der Archaeen-Gruppe der "Crenarchaeota" (heute Klasse Thermoprotei, ursprüngliche Bezeichnung "Eozyten") und der Eukaryoten eine erstaunliche Ähnlichkeit besteht, dass aber die Form der Ribosomen sowohl bei den Bakterien als auch bei einer anderen Archaeen-Gruppe, den Methanobacteriati (früher "Euryarchaeota" i. w. S. oder "Euryarchaeida"), deutlich davon abweicht. Es wurde daher vermutet, dass die Eukaryoten aus den "Crenarchaeota" (d. h. Thermoprotei) hervorgegangen sind.
+
+Trotz weiterer Hinweise in den 1980er Jahren bekam die Eozyten-Hypothese erst in den 2000er Jahren mit dem Fortschritt der Genom-Analyse neuen Auftrieb. In einer ganzen Reihe von Archaeen wurden Gene entdeckt, die man in ähnlicher Form auch in Eukaryoten findet. Entsprechend den Ergebnissen einiger Studien wurde in einer Abwandlung statt der "Crenarchaeota"/Thermoprotei die diesen nahestehende Gruppe der Nitrososphaeria (damals "Thaumarchaeota") als Ursprung der Eukaryoten vorgeschlagen - die "Crenarchaeota" und "Thaumarchaeota" werden zusammen im Phylum Thermoproteota und weiteren Archaeen-Gruppen im Reich Thermoproteati (früher "TACK-Superphylum") zusammengefasst.
+
+Mit dem Aufkommen der Metagenomanalyse ließen sich seit 2015 in Proben aus der Nähe von Hydrothermalquellen Kandidaten für Archaeen-Gruppen identifizieren, die den Eukaryoten noch viel näher stehen müssen, als alle zuvor betrachteten Gruppen. Die erste Gruppe war die der Promethearchaeia (ursprünglich "Lokiarchaeota"), gefunden bei einem hydrothermalen Vent namens "Lokis Schloss" im Arktischen Ozean zwischen Mohns- und Knipovitsch-Kamm. Da diese Erkenntnisse zunächst lediglich aus einer Metagenom-Analyse stammten und man die betreffenden Mikroben damals noch nicht kultivieren konnte, kam allen fraglichen Taxa lediglich ein 'Kandidatenstatus' zu, gekennzeichnet durch die Anführungszeichen und/oder ein vorgestelltes "Candidatus"; inzwischen gibt es teilweise neue, offizielle Bezeichnungen.
+
+Die "Lokiarchaeota" werden aufgrund von Ähnlichkeit im Genom mit einigen ebenfalls in diesem Zusammenhang vorgeschlagenen Gruppen ("Thorarchaeota", "Odinarchaeota" und "Heimdallarchaeota") zu einem Reich Promethearchaeati (Asgard-Archaeen) zusammengefasst, die unter den Archaeen den Eukaryoten somit am nächsten steht und ein Schwester-Reich zu den Thermoproteati (TACK) darstellen.
+
+Um der engen Verwandtschaft der Archaeen mit den Eukaryoten Rechnung zu tragen, hat Thomas Cavalier-Smith sie bereits 2002 in ein gemeinsames Taxon Neomura gestellt, das damit eine Schwestergruppe zu den Bakterien darstellt - allerdings hatte er ursprünglich angenommen, dass die Trennung von Eukaryoten und Archaeen frühzeitig erfolgte, nicht dass die Eukaryoten aus der "Mitte" der Archaeen oder speziell der Asgard-Archaeen entspringen.
+
+Diese neue Einteilung wird unterstützt durch neuere Erkenntnisse, wonach die Verwendung des DNA-Genoms als Träger der Erbinformationen bei Bakterien einerseits und Archaeen und Eukaryoten andererseits unterschiedlichen (möglicherweise viralen: anderer Teil der "Out-of-Virus-Hypothese") Ursprungs zu sein scheint. Der letzte gemeinsame Vorfahr aller heute bekannten Lebewesen wäre dann ein archaischer zellulärer Organismus der RNA-Welt (mit Ribosomen, d. h. Protein-Synthese) gewesen.
+
+Weitere Unterstützung bekommt die Theorie durch Untersuchung des Aufbaus der membranständigen F- und V-/A-Typ-ATPasen. Die F-Typ-ATPasen der Mitochondrien und Chloroplasten sind mit denen der Bakterien homolog (wie nach der Endosymbiosetheorie zu erwarten). Die V-Typ-ATPasen an Zytoplasma-Membranen (Vakuolen) der Eukaryoten sind zu denen der Archaeen homolog, was eine Abstammung der Eukaryoten aus einem Zweig der Archaeen stützt. Vereinzelte Ausnahmen (F-Typ-ATPasen bei einigen Archaeen-Species und V-Typ-ATPasen bei einigen Bakteriengruppen) werden auf horizontalen Gentransfer zurückgeführt. Zentrale Untereinheiten der ATPasen sind über alle Lebewesen homolog, was für einen LUCA mit einer zumindest primitiven Membranhülle spricht.

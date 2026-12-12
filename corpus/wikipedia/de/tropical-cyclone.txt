@@ -1,0 +1,67 @@
+title: Tropischer Wirbelsturm
+qid: Q8092
+lang: de
+topic: earth-science
+revision: 267424180
+url: https://de.wikipedia.org/wiki/Tropischer_Wirbelsturm
+license: CC BY-SA 4.0
+
+Ein tropischer Wirbelsturm ist ein Tiefdrucksystem mit organisierter Konvektion, schweren Gewittern und einer geschlossenen Bodenwindzirkulation um das Zentrum. Tropische Wirbelstürme entstehen, wie der Name es sagt, für gewöhnlich nur in den Tropen oder Subtropen. Aufgrund der Corioliskraft rotieren sie dabei zyklonal. Das heißt, auf der Südhalbkugel drehen tropische Wirbelstürme im Uhrzeigersinn und auf der Nordhalbkugel entgegen dem Uhrzeigersinn. Diese Rotation ist zugleich Ursache der typischen, spiralförmig angeordneten Wolkenbänder solcher Stürme. Die Windgeschwindigkeit eines tropischen Wirbelsturms kann über 300 km/h erreichen. Die Fortbewegungsgeschwindigkeit des Tiefdrucksystems beträgt jedoch lediglich 15-30 km/h.
+
+Tropische Wirbelstürme können sich im Durchmesser hunderte Kilometer ausdehnen. Sie bestehen über See meist einige Tage bis zwei Wochen. Wenn sie auf Land treffen, können sie auf tausenden von Quadratkilometern katastrophale Schäden anrichten.
+
+# Benennung
+
+Tropische Wirbelstürme mit einer Windgeschwindigkeit, die einem Orkan entspricht - Windstärke 12 auf der Beaufortskala (das entspricht mehr als 64 Knoten oder 118 km/h) - , tragen je nach ihrem Entstehungsgebiet unterschiedliche Bezeichnungen:
+
+## Tropensturm
+
+Als Tropensturm werden Winde mit einer Geschwindigkeit von 17 m/s bezeichnet. Ab diesem Wert erhalten sie offiziell einen Namen.
+
+## Hurrikan
+
+Als Hurrikane werden tropische Wirbelstürme im Atlantik, Nordpazifik östlich von 180{°} Länge und im Südpazifik östlich von 160{°} Ost, im Karibischen Meer und im Golf von Mexiko bezeichnet, wenn sie eine maximale Mittelwindstärke von über 64 Knoten erreichen. Auf dem Mittelmeer werden gelegentlich Stürme beobachtet, die tropischen Wirbelstürmen ähneln. Ein solcher Sturm wird auch Medicane genannt, eine Kombination aus den Ausdrücken Mediterranean Sea (englisch für Mittelmeer) und Hurricane (englisch für Hurrikan).
+
+Die Einstufung eines Hurrikans in verschiedene Stärken erfolgt über die Saffir-Simpson-Hurrikan-Windskala, die offiziell allerdings nur für den Atlantik sowie den Nordpazifik östlich der Datumsgrenze gilt.
+
+## Taifun
+
+Als Taifune werden tropische Wirbelstürme in Ost- und Südostasien sowie im nordwestlichen Teil des Pazifischen Ozeans, westlich der internationalen Datumsgrenze und nördlich des Äquators bezeichnet.
+
+## Zyklon
+
+Als Zyklone werden tropische Wirbelstürme im ganzen Indischen Ozean und im südlichen Pazifischen Ozean bezeichnet.
+
+Im Indischen Ozean ereignen sich als Zyklone bezeichnete tropische Wirbelstürme sowohl nördlich (im Golf von Bengalen und im Arabischen Meer) als auch südlich des Äquators (im Bereich von Mauritius, La Reunion, Madagaskar und der afrikanischen Ostküste sowie in der Region der australischen Westküste, dort werden sie Willy-Willy genannt).
+
+Im Pazifischen Ozean werden ausschließlich die südlich des Äquators und westlich von 160{°} Ost vorkommenden tropischen Wirbelstürme als Zyklone bezeichnet. Im Gegensatz zum Nordpazifik verlaufen die Bahnen der tropischen Wirbelstürme, die im Südpazifik entstehen, fast ausschließlich westlich von 160{°} Ost (durch Polynesien, Melanesien, die Korallensee, den Golf von Carpentaria und die Arafurasee).
+
+# Entstehung
+
+Vor allem im Spätsommer und Herbst verdunsten von der Meeresoberfläche große Wassermengen, die mit der warmen Luft aufsteigen. Sie beginnen sich aufgrund der Corioliskraft zu drehen - ein riesiger Wirbel entsteht. In dessen Mitte befindet sich das "Auge", eine weitgehend windfreie, niederschlagsfreie und wolkenarme Zone im Zentrum des Hurrikans. Der Durchzug des Auges wurde früher oft mit dem Ende des Sturms verwechselt; Menschen, die sich währenddessen ins Freie begaben, wurden häufig vom erneut und schnell einsetzenden Sturm überrascht.
+
+Direkt um das Auge liegt die "Eyewall" (dt. "Augenwand"), die aus hochreichenden Wolken besteht und in der im Allgemeinen die höchsten Windgeschwindigkeiten auftreten. Die Windrichtung in der Eyewall wird durch die Zentrifugalkraft beeinflusst (Gradientwind). In starken Hurrikanen können sich mehrere Eyewalls ausbilden. Unter Umständen kann eine äußere Eyewall die innere Eyewall ersetzen. Man spricht in diesem Zusammenhang von einer "zyklischen Eyewall-Neubildung" (englisch: eyewall replacement cycle).
+
+Erreicht ein tropischer Wirbelsturm die Küste und gelangt über Land, wird der Wirbel schwächer, weil der Nachschub an feuchtwarmer Luft fehlt.
+
+## Entstehungsorte
+
+Die meisten tropischen Wirbelstürme entstehen wegen der günstigen Wassertemperaturen innerhalb einer Zone, die um den Äquator zwischen dem südlichen und dem nördlichen 30. Breitengrad liegt. Da die Corioliskraft, die ablenkende Kraft der Erdrotation, erst ab 5 Grad nördlicher und südlicher Breite stark genug ist, um eine Drehbewegung der Zyklone einzuleiten, ist das Äquatorgebiet selbst als Entstehungszone für tropische Wirbelstürme nahezu ausgeschlossen, was jedoch nicht heißen muss, dass sie dort nicht vorkommen. In diesen Zonen zwischen nördlichen und südlichen 5. und 30. Breitengrad entstehen die meisten tropischen Wirbelstürme aus Wellenstörungen in der Passatströmung, den "Easterly Waves". Außerdem wird das Entstehen eines tropischen Wirbelsturms noch durch die innertropische Konvergenzzone (ITC) zusätzlich unterstützt: Die ITC sorgt für aufsteigende Luftmassen und starke Konvektion, weil hier oberflächennah die beiden Passatwinde aufeinanderstoßen (Konvergenz). In ca. 12-15 km Höhe streben die Luftmassen nach dem Aufsteigen wieder auseinander (Höhendivergenz).
+
+Traditionell werden sieben Verbreitungsgebiete unterschieden:
+
+Im südlichen Atlantik und im südöstlichen Pazifik gibt es sehr selten tropische Wirbelstürme, da hier die kalten Meeresströmungen Benguela- und Humboldtstrom die tropischen Ozeane deutlich abkühlen, sodass die erforderliche Wassertemperatur von mindestens 26 {°}C selten erreicht wird. Dazu kommen über dem Südatlantik oft starke und damit ungünstige Höhenwinde. Am 26. März 2004 wurde vor Brasilien mit Zyklon Catarina der bislang einzige bekannte tropische Wirbelsturm des Südatlantiks beobachtet, dessen andauernde Windgeschwindigkeiten Hurrikanstärke erreichten. Aus früheren Jahren sind zwar einige weitere tropische Stürme bekannt, diese erreichten jedoch nicht Windgeschwindigkeiten von mehr als 63 km/h.
+
+Schon mehrfach traten im Mittelmeerraum hurrikanähnliche Tiefs auf, sogar die Ausbildung eines Auges wurde bei einzelnen Systemen beobachtet. Im November 2011 stufte erstmals auch der amerikanische Wetterdienst (NOAA) ein Mittelmeertief als Tropischen Sturm ein. Es bekam die Bezeichnung 01M. Einen konventionellen Hurrikan-Namen bekam es dagegen nicht, da die Zuständigkeiten für das Mittelmeer bisher nicht geklärt sind.
+
+# Gefahren
+
+Tropische Wirbelstürme zählen zu den Naturereignissen, die sich zu Naturgefahren ausweiten können, wenn Menschen, Natur und Sachwerte bedroht werden. Tritt ein Schadensereignis tatsächlich ein, wird aus dem Naturereignis eine Naturkatastrophe. Die Wirkungen von Wind und Regen können schwere Zerstörungen hervorrufen. Zum ersten durch die mechanische Gewalt des Windes selbst, zum zweiten durch die sehr starken anhaltenden Niederschläge und zum dritten durch Sturmfluten. Dabei wütet ein tropischer Wirbelsturm aufgrund seiner großen räumlichen Ausdehnung an einem Ort oft über Stunden. Im Folgenden werden die unterschiedlichen Bedrohungen, die von tropischen Wirbelstürme ausgehen, näher erläutert:
+
+Die meisten Todesopfer forderte der Zyklon in Ostpakistan 1970 in Bangladesch, damals starben rund 300.000 Menschen. Hurrikan Katrina verursachte hingegen 2005 mit einer Schadenssumme von über 100 Milliarden US-Dollar den größten finanziellen Schaden. Der stärkste Sturm bei Erreichen der Küste war 1969 Hurrikan Camille, der an der US-Golfküste eine Dauerwindgeschwindigkeit von 306 km/h erreichte. Der bisher langlebigste beobachtete tropische Wirbelsturm war Hurrikan John, der 1994 rund 31 Tage über den Pazifik zog. Der in der Ausdehnung größte verzeichnete tropische Wirbelsturm war 1979 Taifun Tip mit einem Durchmesser von 2.200 km.
+
+# Globale Erwärmung
+
+Tropische Wirbelstürme beziehen ihre Energie aus warmem Oberflächenwasser der Meere. Bei der in den letzten Jahrzehnten beobachteten leichten Erwärmung der Oberflächentemperatur steht deshalb im Prinzip mehr Energie zur Verdunstung von Wasser zur Verfügung, die Wirbelstürme intensiver und gefährlicher machen kann.
+
+Der IPCC hielt in seinem 2021 erschienenen Sechsten Sachstandsbericht fest, dass der globale Anteil schwerer tropischer Wirbelstürme der Kategorien 3 bis 5 mit einer Wahrscheinlichkeit von mehr als 66 % in den vergangenen 4 Jahrzehnten zugenommen hat und dass der Breitengrad, in denen sie im westlichen Nordpazifik ihre maximale Stärke erreichten, mit 90 bis 100 % Wahrscheinlichkeit nach Norden gewandert ist. Diese Veränderungen sind demnach nicht alleine mit natürlicher Variabilität erklärbar. Allerdings gibt es nur geringes Vertrauen bezüglich der Häufigkeit, mit der tropische Wirbelstürme aller Kategorien auftreten. Attributionsstudien und Physik deuten darauf hin, dass der menschengemachte Klimawandel Starkregenereignisse, die mit tropischen Wirbelstürmen einhergehen, verstärkt. Für das Erkennen eines klaren Trendes in der Vergangenheit liegen allerdings noch nicht genügend Daten vor. Bei fortschreitender Erwärmung ist gemäß IPCC global ein höherer Anteil von schweren tropischen Wirbelstürme der Kategorien 4 und 5 genauso zu erwarten wie eine Zunahme der maximalen Windgeschwindigkeiten bei den stärksten Wirbelstürmen.

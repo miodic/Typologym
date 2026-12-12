@@ -1,0 +1,128 @@
+title: Formale Sprache
+qid: Q192161
+lang: de
+topic: computer-science
+revision: 272121325
+url: https://de.wikipedia.org/wiki/Formale_Sprache
+license: CC BY-SA 4.0
+
+Eine formale Sprache ist eine abstrakte Sprache, bei der im Unterschied zu natürlichen Sprachen oft nicht die Kommunikation im Vordergrund steht, sondern die Definition und Anwendung formaler Systeme im engeren Sinn und der Logik im weiteren, allgemeinen Sinn. Eine formale Sprache besteht aus einer bestimmten Menge von Symbolketten (im Allgemeinen Zeichenketten) ("Wörter" der Sprache), die aus einem Zeichen-/Symbolvorrat ("Alphabet", Grundsymbole) zusammengesetzt werden können. Während die Logik die Begrifflichkeit "Formale Sprache" untersucht, finden formale Sprachen z. B. in der Mathematik, in der Linguistik und der theoretischen Informatik eine praktische Anwendung.
+
+Formale Sprachen eignen sich zur (logisch) präzisen Beschreibung des Umgangs mit Zeichenketten. So können zum Beispiel Datenformate oder ganze Programmiersprachen spezifiziert werden. Zusammen mit einer formalen Semantik erhalten die definierten Zeichenketten eine (logische) Bedeutung. Bei einer Programmiersprache kann damit einer Programmieranweisung (als Teil der formalen Sprache) ein eindeutiges Maschinenverhalten (als Teil der Semantik) zugeordnet werden.
+
+Aufbauend auf formalen Sprachen können aber auch Logikkalküle definiert werden, mit denen mathematische Schlüsse gezogen werden können. In Verbindung mit formal definierten Programmiersprachen können Kalküle helfen, Programme auf ihre Korrektheit zu überprüfen.
+
+# Definition
+
+Eine formale Sprache $L$ über einem Alphabet $\Sigma$ ist eine Teilmenge der Kleeneschen Hülle des Alphabets: $L \subseteq \Sigma^*$.
+
+Ein Alphabet $\Sigma$ legt die Zeichen fest, aus denen ein Wort der Sprache gebildet werden kann. Zum Beispiel kann man die Dezimaldarstellung jeder natürlichen Zahl aus dem Alphabet $\Sigma = \{ 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 \}$ bilden.
+
+Alle aus einem gegebenen Alphabet $\Sigma$ beliebig bildbaren Wörter mit endlicher Länge (Länge 0 oder länger), deren jeder einzelne Buchstabe Element von $\Sigma$ ist, diese größtmögliche Wortmenge zum Alphabet $\Sigma$, nennt man die Kleenesche Hülle des Alphabetes $\Sigma$, kurz $\Sigma^*$. Eine formale Sprache über einem Alphabet $\Sigma$ ist also eine bestimmte Teilmenge der Kleeneschen Hülle ihres Alphabets - im Allgemeinen ist also nicht jede beliebige Zeichenkombination ein gültiges Wort der Sprache.
+
+Formale Sprachen können leer, endlich oder unendlich sein; maximal können sie die gesamte Kleenesche Hülle ihres Alphabetes umfassen. Sie können über eine mathematische Bedingung an ihre Wörter definiert sein: "Die Sprache ... ist die Menge aller Wörter, für die gilt ...".
+
+Die in der theoretischen Informatik auftretenden Sprachen sind jedoch meistens spezieller durch ein bestimmtes Ersetzungsverfahren definiert - Regeln, wie die Alphabet-Zeichen kombiniert sein/werden dürfen. Von den Ersetzungsverfahren gibt es verschiedene Typen: Semi-Thue-Systeme, Chomsky-Grammatiken, Lindenmayer-Systeme u. a. Bei solchen Ersetzungsverfahren geht man beispielsweise von einer spezifischen Start-Zeichenkette aus, die man durch wiederholte ("rekursive") Anwendung der Regeln (Text-Ersetzungen) schrittweise in Wortgebilde überführt, die dann als ganzes, oder nur ein vorgegebener Abschnitt davon, als Wörter der Sprache gelten. Man redet hier auch von generativen Grammatiken, weil die Wörter einer Sprache über solche Textsubstitutionen schrittweise erzeugt werden. Umgekehrt kann man Sprachen auch definieren als die Menge aller Wörter, aus denen (über das Ersetzungsverfahren der Sprache) ein bestimmtes vorgegebenes Wort oder eines von mehreren vorgegebenen Wörtern erzeugbar ist. ("Es gehört alles zur Sprache, was sich über die Regeln auf ... zurückführen lässt.")
+
+# Abgrenzung von natürlichen Sprachen
+
+Mit Hilfe formaler Sprachen können auch natürliche Sprachen modelliert werden, vor allem deren Syntax. Beim Vergleich formaler Sprachen mit natürlichen Sprachen ist aber zu beachten, dass natürliche Sprachen oberhalb der elementaren Laut-Zeichen mindestens die zwei übereinander liegenden Hierarchieebenen des Wortes und des Satzes besitzen. Die Regeln für deren Aufbau trennt man gewöhnlich in Morphologie zum einen und in Syntax zum anderen. In formalen Sprachen dagegen liegt über dem elementaren Alphabet-Zeichen oft nur die eine Hierarchieebene des formalen Wortes, man redet im Hinblick auf den Bau der Wörter formalsprachlich von Syntax. Wenn eine natürliche Sprache mittels einer formalen modelliert wird, dann werden also die Sätze der natürlichen Sprache in formalsprachlicher Betrachtung Wörter genannt.
+
+# Operationen auf formalen Sprachen
+
+Zwei Sprachen $L_1$ über dem Alphabet $\Sigma_1$ und $L_2$ über dem Alphabet $\Sigma_2$ sind banalerweise beide Sprachen auch über $\Sigma_1 \cup \Sigma_2$, also Mengen von Wörtern aus $(\Sigma_1 \cup \Sigma_2)^*$. Deshalb sind auch
+
+Sprachen über $\Sigma_1 \cup \Sigma_2$.
+
+Weitere Operationen auf Sprachen sind:
+
+## Konkatenation
+
+Die Konkatenation zweier Sprachen $L_1$ und $L_2$ ist die Sprache der Wörter, die durch Hintereinanderschreibung (Konkatenation) je eines beliebigen Wortes $u$ aus $L_1$ und $v$ aus $L_2$ entsteht:
+
+~~~
+L_1 \circ L_2 := \{ uv \mid u \in L_1, v \in L_2 \}
+~~~
+
+So sind zum Beispiel die Konkatenationen von verschiedenen Sprachen über dem Alphabet $\Sigma = \{ a ,\, b \}$:
+
+~~~
+\{ a \} \circ \{ ab \} = \{ aab \}
+\{ a ,\, bb \} \circ \{ aa ,\, b \} = \{ aaa ,\, ab ,\, bbaa ,\, bbb \}
+\{ abb ,\, bab \} \circ \{ \varepsilon ,\, aab ,\, bb \} = \{ abb ,\, bab ,\, abbaab ,\, babaab ,\, abbbb ,\, babbb \}
+~~~
+
+Das neutrale Element der Konkatenation ist die Sprache, welche nur das leere Wort enthält. So gilt für jede beliebige Sprache $L$:
+
+~~~
+L \circ \{ \varepsilon \} = \{ \varepsilon \} \circ L = L
+~~~
+
+Das absorbierende Element der Konkatenation ist die leere Sprache, sodass für jede Sprache $L \subseteq \Sigma^*$ gilt:
+
+~~~
+L \circ \{ \} = \{ \} \circ L = \{ \}
+~~~
+
+Die Konkatenation von Sprachen ist wie die Konkatenation von Wörtern assoziativ, aber nicht kommutativ. So ist zum Beispiel:
+
+~~~
+(\{ a ,\, bab \} \circ \{ a ,\, b \}) \circ \{ ab \} = \{ a ,\, bab \} \circ (\{ a ,\, b \} \circ \{ ab \}) = \{ aaab ,\, abab ,\, babaab ,\, babbab \}
+~~~
+
+aber:
+
+~~~
+\{ a ,\, bab \} \circ \{ a ,\, b \} = \{ aa ,\, ab ,\, baba ,\, babb \} \not= \{ aa ,\, abab ,\, ba ,\, bbab \} = \{ a ,\, b \} \circ \{ a ,\, bab \}
+~~~
+
+Da außerdem die Potenzmenge der Kleeneschen Hülle eines beliebigen Alphabets $\Sigma$ (die gleich der Menge aller Sprachen ist, die aus $\Sigma$ gebildet werden können) abgeschlossen bezüglich Konkatenation ist, bildet sie zusammen mit der Konkatenation als Operator und der Sprache des leeren Wortes als neutrales Element ein Monoid.
+
+## Potenz
+
+Die Potenz $L^n$ einer Sprache ist die $n$-fache Konkatenation dieser Sprache mit sich selbst. Sie ist rekursiv definiert mit:
+
+~~~
+L^0 := \{\varepsilon\}
+~~~
+
+~~~
+L^{n+1} := L^n \circ L
+n \in \mathbb{N}_0
+~~~
+
+So sind zum Beispiel:
+
+~~~
+\lbrace aa ,\, abab ,\, bbab ,\, ba \rbrace^0 = \lbrace \varepsilon \rbrace
+\lbrace a ,\, b \rbrace^2 = \lbrace a ,\, b \rbrace^1 \,\circ\, \lbrace a ,\, b \rbrace = (\lbrace a ,\, b \rbrace^0 \,\circ\, \lbrace a ,\, b \rbrace) \,\circ\, \lbrace a ,\, b \rbrace = (\lbrace \varepsilon \rbrace \,\circ\, \lbrace a ,\, b \rbrace) \,\circ\, \lbrace a ,\, b \rbrace = \lbrace aa ,\, ab ,\, ba ,\, bb \rbrace
+\lbrace a \rbrace^4 = \lbrace a \rbrace \,\circ\, \lbrace a \rbrace \,\circ\, \lbrace a \rbrace \,\circ\, \lbrace a \rbrace = \lbrace aaaa \rbrace
+~~~
+
+Im Speziellen gilt für jede einelementige, formale Sprache $L = \lbrace w \rbrace$ (mit $w \in \Sigma^\ast$) und jedes $n \in \mathbb{N}_0$:
+
+~~~
+L^n = \lbrace w \rbrace^n = \lbrace w^n \rbrace
+~~~
+
+## Kleene-*-Abschluss und Kleene-+-Abschluss
+
+Der Kleene-*-Abschluss $L^*$ (Kleenesche Hülle, auch Iteration genannt) und der Kleene-+-Abschluss $L^+$ (positive Hülle) einer formalen Sprache $L$ sind definiert über die Vereinigung der Potenzsprachen von $L$:
+
+~~~
+L^* := \bigcup_{i\in\mathbb N_0}L^i
+~~~
+
+~~~
+L^+ := \bigcup_{i\in\mathbb N} L^i
+~~~
+
+# Historisches
+
+Als eine der ersten formalen Sprachen wird Gottlob Freges Begriffsschrift erachtet, eine wie Frege schrieb "Formelsprache des reinen Denkens". Axel Thues im Jahre 1914 eingeführtes Semi-Thue-System, das verwendet werden kann, um Zeichenketten zu transformieren, hatte ebenfalls Einfluss auf die Entwicklung formaler Grammatiken.
+
+## Zitat
+
+Die heutige Grundlagenforschung ist beherrscht
+
+Heinrich Scholz traf sich 1944 mit Konrad Zuse, der im Zuge seiner Doktorarbeit an seinem Plankalkül arbeitete. Im März 1945 sprach ihm Scholz für die Anwendung seines Logikkalküls seine Anerkennung aus.

@@ -1,0 +1,111 @@
+title: Oxidationszahl
+qid: Q484152
+lang: de
+topic: chemistry
+revision: 272888640
+url: https://de.wikipedia.org/wiki/Oxidationszahl
+license: CC BY-SA 4.0
+
+Oxidationszahlen (auch Oxidationszustand, elektrochemische Wertigkeit) sind das Ergebnis einer formalistischen Modellvorstellung vom Aufbau der Moleküle. Oxidationszahlen geben die hypothetischen Ionenladungen der Atome in einer chemischen Verbindung oder in einem mehratomigen Ion an für den hypothetischen Fall, dass die Verbindung bzw. das mehratomige Ion nur aus einatomigen Ionen aufgebaut ist, wobei gemeinsame Bindungselektronen dem Atom mit der höheren Elektronegativität zugerechnet werden. Daraus folgt, dass die Summe der Oxidationszahlen aller Atome einer Verbindung oder eines mehratomigen Ions gleich der Ladung der Verbindung oder des Ions sein muss. Aufgrund ihrer Einfachheit, ihrer hohen Vorhersagekraft und ihrer breiten Anwendbarkeit hat diese Betrachtungsweise eine große Bedeutung in der Chemie. Als eine Art Buchhaltungssystem ermöglichen es Oxidationszahlen schnell und übersichtlich nachzuvollziehen, welche Atome der an einer Reaktion beteiligten Substanzen durch Aufnahme von Elektronen reduziert wurden bzw. welche Atome durch eine entsprechende Abgabe von Elektronen oxidiert wurden.
+
+Die einfach zu ermittelnden Oxidationszahlen sind in der anorganischen und organischen Chemie zum Verständnis von Redoxreaktionen wichtig und bei der Formulierung von Redoxgleichungen sehr hilfreich. Die höchst mögliche bzw. die niedrigst mögliche Oxidationszahl hat ein Atom in einer Verbindung oder in einem Ion dann erreicht, wenn es so viele Elektronen abgegeben bzw. aufgenommen hat, dass es die nächsthöhere bzw. nächstniedrigere Edelgaskonfiguration erreicht. Eine Übersicht der möglichen Oxidationszahlen von chemischen Elementen findet sich in der Liste der Oxidationsstufen der chemischen Elemente. Die Ermittlung der Oxidationszahlen von Atomen in Verbindungen und Ionen folgt einigen einfachen Regeln.
+
+# Angabe von Oxidationszahlen: Beispiele und Reaktionsgleichungen
+
+Während tatsächliche Ionenladungen in Formeln als Ladungszahlen mit nachgestelltem + oder - geschrieben und hinter der Formel platziert werden, werden bei der Angabe von Oxidationszahlen in Formeln das + oder - als Vorzeichen dem Wert vorangestellt und oberhalb der Atomsymbole platziert. In Texten und Namensbezeichnungen können Oxidationszahlen sowohl mit arabischen als auch mit römischen Ziffern angegeben werden. Im Falle der Oxidationszahl null wird {±}0 geschrieben.
+
+Die Angabe der oxidation number ist wichtig bei der Nomenklatur von anorganischen Salzen, z. B. im Falle von Eisen(III)-chlorid und Eisen(II)-chlorid, und bei der Benennung von Metallkomplexen, bei denen die Oxidationszahl immer die Oxidationszahl des Zentralatoms angibt, z. B. im Falle von Kaliumhexacyanidoferrat(II) und Kaliumhexacyanidoferrat(III). Verwendet werden nur ganzzahlige Oxidationszahlen, die außer der Zahl 0 immer als römische Zahlen angegeben werden. Bei der Darstellung von Oxidationszahlen in Formeln werden sie meist als arabische Ziffern angegeben und sind in der Regel ganzzahlig.
+
+~~~
+\mathrm{ {\overset{+1}{K}} {\overset{+7}{Mn}} {\overset{-2}{O_4}} }
+\mathrm{ {\overset{+4}{Mn}} {\overset{-2}{O_2}} }
+\mathrm{ {\overset{+6}{S}} {\overset{-2}{O_4^{2-}}} }
+\mathrm{ {\overset{+4}{S}} {\overset{-2}{O_3^{2-}}} }
+\mathrm{ {\overset{-3}{N}} {\overset{+1}{H_3}} }
+\mathrm{ {\overset{-3}{N}} {\overset{+1}{H_4^+}} }
+\mathrm{ {\overset{+1}{H_2}} {\overset{-2}{S}} }
+\mathrm{ {\overset{0}{O}}\mathord=\mathord{\overset{0}{O}} }
+\mathrm{ {\overset{+2}{Fe^{2+}}} }
+~~~
+
+Bei der Formulierung von Redoxgleichungen werden üblicherweise nur die Oxidationszahlen der Atome angegeben, die oxidiert bzw. reduziert werden, weil sich die Oxidationszahlen der übrigen Atome nicht ändern. Die Anzahl der ausgetauschten Elektronen muss bei der Überprüfung der Ladungsbilanz einer Redoxgleichung berücksichtigt werden. Sie muss zwingend genau so groß sein wie die Differenz der beiden Oxidationszahlen. Die Atombilanzen müssen ausgeglichen werden durch die im Reaktionsmedium vorhandene Begleitsubstanzen, wie z. B. Wasser H2O und Säure (Hydroxoniumionen H3O^+) oder Base (Hydroxylionen OH^-). Als Endkontrolle muss dann auch die Ladungsbilanz der Reaktionsgleichung stimmen.
+
+Beispiel: Zwei Teilreaktionen von Redoxreaktionen mit dem Permanganat-Anion als Oxidationsmittel, das unterschiedlich reduziert wird, entweder in saurer Lösung, oder in basischer Lösung.
+
+~~~
+\mathrm{ {\overset{+7}{Mn}} O_4^- \ + \ 8 \ H_3O^+ + 5 \ e^- \longrightarrow {\overset{+2}{Mn}}{}^{2+} + 12 \ H_2O}
+~~~
+
+~~~
+\mathrm{ {\overset{+7}{Mn}} O_4^- \ + \ 2 \ H_2O + 3 \ e^- \longrightarrow {\overset{+4}{Mn}}O_2{} + 4 \ OH^-}
+~~~
+
+Eine stöchiometrisch ablaufende Redoxreaktion ist z. B. die Tollensprobe, bei der Acetaldehyd mit Ag^+ zu Essigsäure oxidiert wird und elementares Ag entsteht.
+
+~~~
+\mathrm{ CH_3 \mathord- {\overset{+1}{C}}HO \ + \ 2 \ {\overset{+1}{Ag}{}^+} + 2 \ OH^- \longrightarrow \ CH_3 \mathord- {\overset{+3}{C}}OOH \ + \ 2 \ {\overset{0}{Ag}} \ + \ \ H_2O }
+~~~
+
+Bei stöchiometrisch richtig aufgestellten Redoxreaktionen ist die Summe der Oxidationszahlen der Edukte gleich der Summe der Oxidationszahlen der Produkte.
+
+# Bedeutung und Nutzen
+
+Die Oxidationszahl eines Atoms kann der formalen Beschreibung der Elektronendichte bei einem Atom dienen, wobei eine positive Oxidationszahl eine verringerte Elektronendichte (gegenüber dem Zustand im Element) und eine negative Oxidationszahl eine erhöhte Elektronendichte anzeigt. Als rein formale Größe korreliert die Oxidationszahl jedoch nur schlecht mit der tatsächlichen Elektronendichte- beziehungsweise Ladungsverteilung.
+
+Oxidationszahlen haben eine große Bedeutung bei der sachgerechten Formulierung und Bestimmung der Stöchiometrie von Redoxreaktionen. Sie dienen dazu, die unterschiedlichen Oxidationsstufen und ihre Veränderungen bei Redoxreaktionen darzustellen und die Anzahl der ausgetauschten Elektronen zu ermitteln. Eine Verringerung der Oxidationszahl einer Atomsorte bei einer Redoxreaktion bedeutet, dass diese Atomsorte reduziert wurde; analog bedeutet eine Erhöhung der Oxidationszahl einer Atomsorte, dass diese Atomsorte oxidiert wurde.
+
+Nach IUPAC können die Bezeichnungen oxidation state und oxidation number verwendet werden. Die Bezeichnung oxidation state (Oxidationszustand) entspricht in ihrer Bedeutung der Oxidationszahl und wird in der organischen Chemie häufig benutzt, um verschiedene Substanzklassen hinsichtlich ihres Oxidationszustandes zu vergleichen, z. B. mit den folgenden Aussagen: Carbonsäuren sind im gleichen Oxidationszustand wie Carbonsäureester und andere strukturell vergleichbare Derivate von Carbonsäuren wie z. B. auch Carbonsäurechloride. Carbonsäuren und ihre Derivate sind aber in einem höheren Oxidationszustand als Aldehyde und Alkohole und in einem niedrigeren Oxidationszustand als das Kohlendioxid.
+
+Durch den Vergleich von Oxidationszahlen lässt sich schnell erkennen, dass die Umsetzung eines primären Alkohols zu einem Aldehyd und auch die Umsetzung eines Aldehyds zu einer Carbonsäure beides Oxidationen sind.
+
+~~~
+\mathrm{ {\overset{-3}{C}}H_3 \mathord- {\overset{-1}{C}}H_2OH}
+\mathrm{ {\overset{-3}{C}}H_3 \mathord- {\overset{+1}{C}}HO}
+\mathrm{ {\overset{-3}{C}}H_3 \mathord- {\overset{+3}{C}}OOH}
+~~~
+
+Bei verschiedenen Kohlenwasserstoffen werden die unterschiedlichen Oxidationszustände der C-Atome deutlich.
+
+~~~
+\mathrm{ {\overset{-4}{C}}H_4 }
+\mathrm{ {\overset{-3}{C}}H_3 \mathord- {\overset{-3}{C}}H_3 }
+\mathrm{ {\overset{-3}{C}}H_3 \mathord- {\overset{-2}{C}}H_2 \mathord- {\overset{-3}{C}}H_3 }
+\mathrm{ {\overset{-3}{C}}H_3 \mathord- {\overset{-1}{C}}H \mathord= {\overset{-2}{C}}H_2 }
+~~~
+
+# Besondere Oxidationszahlen
+
+Oxidationszahlen können auch gebrochene Werte annehmen. So haben z. B. im Hyperoxid KO2 (Kaliumhyperoxid) beide Sauerstoffatome die Oxidationszahl -0,5. Ihr Oxidationszustand unterscheidet sich vom Oxidationszustand der Sauerstoffatome in normalen Peroxiden, die das Peroxidanion O2^2- bzw. die Peroxygruppe - O - O - enthalten, mit Sauerstoff im Oxidationszustand -1.
+
+Im Fe3O4 (Eisen(II,III)-oxid) hat Eisen eine durchschnittliche Oxidationszahl von +^8/3. Die im Namen in römischen Zahlen aufgeführten Oxidationsstufen deuten darauf hin, dass Eisenatome in dieser Verbindung in den Oxidationszuständen +2 und +3 vorliegen. Fe^IIFe2^IIIO4 hat eine inverse Spinellstruktur (Vereinfacht: FeO{·}Fe2O3) und formale Fe^2+- und Fe^3+-Ionen können lokalisiert werden.
+
+Aus der Summenformel des Thiosulfat-Anions (S2O3^2-) berechnet sich eine durchschnittliche Oxidationszahl von + 2 für Schwefel. Jedoch zeigt die Struktur des Anions, dass es sich um zwei Schwefelatome in völlig unterschiedlichen Bindungsverhältnissen handelt, mit den unterschiedlichen Oxidationszuständen +5 und -1, wie es sich aus der Struktur ableiten lässt. Für stöchiometrische Berechnungen und zur Formulierung von Redoxreaktionen eignen sich die mittlere und die beiden diskreten Oxidationsstufen. Das Thiosulfat-Anion darf nicht mit dem Disulfat-Anion verwechselt werden, in dem die S-Atome wie im normalen Sulfat-Anion im höchstmöglichen Oxidationszustand +6 vorliegen.
+
+~~~
+\mathrm{ {\overset{+1}{K_2}} {\overset{-1}{O_2}} }
+\mathrm{ {\overset{+1}{K}} {\overset{-0,5}{O_2}} }
+\mathrm{ {\overset{+2}{Fe}}(II) {\overset{+3}{Fe_2}}(III) {\overset{-2}{O_4}} }
+\mathrm{ {\overset{+\frac{8}{3} }{Fe_3}} {\overset{-2}{O_4}} }
+\mathrm{ {\overset{+2}{S_2}} {\overset{-2}{O_3^{2-}}} }
+\mathrm{ ( {\overset{-2}{O_3}} {\overset{+5}{S}} \mathord- {\overset{-1}{S})^{2-} } }
+~~~
+
+Die niedrigste bekannte Oxidationsstufe eines Atoms in einem Molekül ist -4 (bei Elementen der Kohlenstoffgruppe), die höchste +9 (in [IrO4]^+ bei Iridium).
+
+# Ermittlung von Oxidationszahlen
+
+## Hauptregeln
+
+Oxidationszahlen in Elementen, anorganischen und organischen, neutralen oder ionischen Verbindungen lassen sich mit Hilfe folgender Regeln ermitteln bzw. nach der Ermittlung überprüfen:
+
+## Ermittlung durch Aufteilung anhand der Elektronegativität
+
+Zur Bestimmung der Oxidationszahlen in einer Verbindung werden bindende Elektronenpaare gedanklich dem elektronegativeren Bindungspartner zugewiesen (formale heterolytische Spaltung). Bindende Elektronenpaare zwischen gleichen Atomen werden geteilt (formale homolytische Spaltung). Die Atome in Modifikationen der Elemente haben damit die Oxidationszahl null.
+
+Wenn eine Lewis-Formel des Moleküls vorliegt, lassen sich Oxidationszahlen in organischen Verbindungen anhand der Elektronegativitäten der an den Bindungen beteiligten Elemente bestimmen. Dabei gilt für die an einer Bindung beteiligten Atome die Regel: dem Atom mit der größeren Elektronegativität werden die Bindungselektronen zugeordnet. Bei gleicher Elektronegativität erfolgt Aufteilung.
+
+Die Grafik rechts zeigt beispielhaft das Vorgehen beim Ermitteln der Oxidationszahlen der Atome des 5-Hydroxycytosin-Moleküls. Als Beispiel wird die Vorgehensweise am Kohlenstoff-Atom mit der Oxidationszahl {±}0 erläutert. Dieses Kohlenstoffatom bildet drei Bindungen zu Nachbaratomen aus, zu Stickstoff und Wasserstoff jeweils Einfachbindungen und zum benachbarten Kohlenstoffatom eine Doppelbindung. Der Vergleich der Elektronegativitäten der an den Bindungen beteiligten Elemente ergibt:
+
+Im Vergleich dazu bekommt das unterste Stickstoffatom sechs Bindungselektronen bei der imaginären Zuordnung (je zwei von den beiden C-Atomen und zwei von dem Wasserstoffatom). Stickstoff als Element besitzt aber nur drei Bindungselektronen. Da Elektronen negativ geladen sind, besäße das Stickstoffatom daher nach der imaginären Zuordnung die Ladung -3 und dies ist auch seine Oxidationszahl.
+
+Zur Überprüfung müssen alle auf diese Weise ermittelten Oxidationszahlen addiert werden. Ihre Summe muss Null ergeben, wenn das Gesamtmolekül ungeladen ist bzw. muss mit der Ladung übereinstimmen, wenn das Gesamtmolekül ein geladenes Ion ist.

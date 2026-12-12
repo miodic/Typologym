@@ -1,0 +1,101 @@
+title: Chloroplast
+qid: Q47263
+lang: de
+topic: biology
+revision: 272730174
+url: https://de.wikipedia.org/wiki/Chloroplast
+license: CC BY-SA 4.0
+
+Die Chloroplasten (von altgriechisch {χλωρός} chloros "grün" und {πλαστός} plastos "geformt") sind Organelle der Zellen von Grünalgen und Landpflanzen, die Photosynthese betreiben. Bei höheren Pflanzen können aus den photosynthetisch aktiven Chloroplasten durch Differenzierung Chromoplasten, Leukoplasten (Amyloplasten, Elaioplasten), Etioplasten und Gerontoplasten entstehen (zusammengefasst als Plastiden).
+
+# Aufbau der Chloroplasten
+
+Die Chloroplasten der Landpflanzen haben Durchmesser von etwa 4 bis 8 {µ}m. Die Anzahl der Chloroplasten pro Zelle kann je nach Gewebe schwanken, meist enthalten Zellen um 50 Chloroplasten. Bei vielen Algen mit nur einem einzigen Chloroplasten pro Zelle kann dieser jedoch einen großen Teil der Zelle einnehmen.
+
+Der strukturelle Aufbau der Chloroplasten gleicht dem der Cyanobakterien (Blaugrünbakterien, früher Blaualgen genannt). Chloroplasten besitzen (fast immer) eine eigene, plastidäre, DNA (Chloroplasten-DNA, abgekürzt cpDNA oder ctDNA) zusammen mit eigenen Ribosomen (plastidären Ribosomen oder Plastoribosomen) und ähneln darin Mitochondrien. Das Genom der Chloroplasten und der anderen Plastiden wird auch als Plastom bezeichnet.
+
+Chloroplasten sind umhüllt von zwei Biomembranen. Mit der äußeren Membran umschließt die Wirtszelle das Plastid, dem die innere Membran gehört. Im Inneren befindet sich das Stroma als plasmatische Phase. Das Stroma wird von Thylakoidmembranen durchzogen; sie sind Abkömmlinge der Innenmembran. Mit Ausnahme vieler phototropher Protisten sind in den Chloroplasten der höheren Phototrophen an etlichen Stellen flache, runde Ausstülpungen dieser Membranen "geldrollenartig" übereinandergelagert - einen solchen Thylakoidstapel nennt man Granum (pl. Grana). In den Membranen der Thylakoide sind verschiedene Pigmente eingelagert, vor allem der grüne Farbstoff Chlorophyll. Besonders viel davon findet sich in den Membranen der Grana, weshalb diese intensiv grün gefärbt erscheinen.
+
+Die Pigmente können Licht bestimmter Wellenlängen absorbieren und die aufgenommene Energie wird zur Produktion von ATP aus ADP und Phosphat genutzt (siehe Phototrophie). ATP dient als Energieüberträger zum Aufbau von Glucose bzw. Stärke aus CO2 und Wasser.
+
+## Aufbau eines chemiosmotischen Membranpotenzials
+
+Die Biogenese dieser drei Membransysteme erklärt die Tatsache, dass das Membranpotenzial durch einen Protonengradienten bei Chloroplasten über die Thylakoidmembran aufgebaut wird (das Thylakoid-Innere weist ein saures Milieu auf), während bei Mitochondrien der Intermembranraum (Bereich zwischen Innen- und Außenmembran) chemiosmotisch mit H^+-Ionen beladen wird. Analog ist die ATP-Synthase (alias FoF1-ATPase) bei Chloroplasten ein in die Thylakoidmembran eingebettetes Enzym (CF1-Teil ragt ins Stroma), bei Mitochondrien ein Bestandteil der Innenmembran (F1-Teil der Matrix zugewandt). Bei beiden Systemen wird ATP also an die Matrix/das Stroma abgegeben. Im Gegentausch zu ADP kann es in das Cytosol der Zelle gelangen.
+
+## Plastoskelett
+
+Heute weiß man, dass auch Bakterien ein Zytoskelett besitzen, dessen Proteine evolutionäre Verwandtschaft zu denen des eukaryotischen Zytoskeletts zeigen. Aus Versuchen am Laubmoos Physcomitrella patens (unter anderem mit Knockout-Moosen) ist bekannt, dass die FtsZ-Proteine, die Tubulin-Homologen, nicht nur die Teilung der Chloroplasten bewirken, sondern auch ein komplexes Netzwerk in den Chloroplasten ausbilden können. Da diese Netzwerke stark an das Zytoskelett erinnern, prägte Ralf Reski 2000 den Begriff "Plastoskelett" für diese komplexen Strukturen und postulierte, dass sie in den Plastiden ähnliche Funktionen erfüllen wie das Zytoskelett für die gesamte Zelle.
+
+# Chloroplasten-DNA
+
+Im Jahr 1962 wurde erstmals Chloroplasten-DNA nachgewiesen, 1986 wurde erstmals ein Plastom sequenziert. Seitdem wurden Hunderte von Chloroplasten-DNAs aus verschiedenen Spezies sequenziert. Meist handelt es sich dabei jedoch um Chloroplastida, d. h. Landpflanzen oder Grünalgen. Glaucophyten (Glaucophyta), Rotalgen (Rhodophyta syn. Rhodophyceae) und andere Algengruppen sind stark unterrepräsentiert. Die DNA der Chloroplasten ist - zumindest bei den Chloroplastida (Grünalgen und Landpflanzen) - gewöhnlich wie bei den meisten Bakterien ringförmig strukturiert. Das Chloroplasten-Genom (Plastom) weist Abschnitte auf, die als gegenläufige Kopien (englisch inverted repeats) vorliegen, ähnlich wie im Genom von Cyanobakterien. Bei Mitochondrien und Plastiden wie Chloroplasten ist die DNA wie bei Bakterien normalerweise in Nucleoiden (Kernäquivalenten) verdichtet. Dafür sorgen so genannte histonähnliche Proteine (HLPs, nach englisch histone like proteins). Diese sind untereinander homolog, zu den echten Histonen im Zellkern der eukaryotischen Zellen (Euzyten) aber nur funktionell ähnlich (analog). Die Protein-codierenden Gene werden in Messenger-RNA transkribiert, die als Vorlage für die Proteinsynthese (Translation) an den eigenen Ribosomen (Plastoribosomen) dient. Diese plastidären Ribosomen ähneln in Aufbau und Struktur denen der Bakterien und Mitochondrien, sind aber signifikant kleiner und einfacher aufgebaut als die der sie umgebenden Euzyte.
+
+# Herkunft der Chloroplasten - Endosymbiontentheorie
+
+Der deutsche Botaniker Andreas Franz Wilhelm Schimper hatte bereits 1883 festgestellt, dass Chloroplasten den Cyanobakterien sehr ähnlich sind und damit bereits eine symbiotische Entstehung der Chloroplasten angedeutet, so dass er als Wegbereiter der später formulierten Endosymbiontentheorie gelten darf. Ähnliche Ideen vertraten zu dieser Zeit Sachs und Altmann. Diese Idee hatte der russische Biologe Konstantin Sergejewitsch Mereschkowski 1905 und Ivan Wallin 1922 aufgegriffen und weiter konkretisiert.
+
+Lange Zeit war unbekannt, wie Chloroplasten sich teilen und ihre Form verändern. Da es nicht gelang, isolierte Chloroplasten in vitro (im Labor auf Nährmedien) zu kultivieren, konnte sich die Theorie daher erst Anfang der 1970er Jahre etablieren (Lynn Margulis), als in beiden Organelltypen DNA nachgewiesen wurde. Die eigenständige "Vermehrung" der Chloroplasten ähnlich wie bei Bakterien, ohne eine strukturelle Koppelung an die Zellteilung der umgebenden Eukaryotenzelle, gilt als ein weiteres Argument für die Endosymbiontentheorie.
+
+# Primäre Endosymbiose
+
+Die genaue Untersuchung der Chloroplasten und ihrer "Wirtszellen" hat ergeben, dass dieser Vorgang mehrstufig (verschachtelt) abgelaufen ist (Übersicht siehe unten). Am Beginn trat vor etwa 600 Millionen bis 2 Milliarden Jahren ein frei lebendes photosynthetisierenden Cyanobakterium in eine frühe eukaryotische Zelle (Euzyte) ein, entweder als Nahrung (Phagocytose) oder als innerer Parasit (Endoparasit). Es konnte jedoch der phagozytischen (phagosomalen) Vakuole, in der es zunächst war, entkommen, ohne von der Euzyte aufgelöst zu werden, und wurde zu einem permanenten Bewohner dieser "Wirtszelle".
+
+## Endosymbiotischer Gentransfer
+
+Im Zuge der Evolution und Eingliederung des Endosymbionten kam es zu diversen Anpassungen. Hierzu zählt unter anderem die Anpassung des Chloroplastengenoms. Die Größe des Genoms sank von ca. 3,5 Mio. Basen auf 120-160 Tausend. Das entspricht einer Reduktion von oft mehr als 1500 Genen bei Cyanobakterien auf etwa 60-100 Gene in Chloroplasten. Die Verkleinerung des Genoms ging mit dem Verlust genetischer Informationen und Transfers in den Zellkern einher, ein Vorgang, der als 'endosymbiotischer Gentransfer' (EGT) bezeichnet wird. Diese Art des Gentransfers kann auch heute noch beobachtet werden.
+
+## Import von Proteinen in den Chloroplasten
+
+Gleichzeitig entwickelte sich eine komplexe Maschinerie zum Import von Proteinen aus dem Zytosol in den Chloroplasten. So findet man ca. 2000 Proteine im Chloroplasten trotz der nur knapp 100 verbliebenen Gene. Diese übrig gebliebenen Protein-codierenden Gene lassen sich grob in zwei Kategorien einteilen: Aufrechterhaltung des genetischen Apparats (DNA-Polymerase, tRNAs und rRNAs) und Aufrechterhaltung der photosynthetischen Kapazität (Photosystemkomponenten und weitere Proteine). Bisher ist nicht vollständig geklärt, wie die Synchronisation der Expression zwischen Kern und Chloroplasten erfolgt. Dies ist notwendig, da in allen Proteinkomplexen im Chloroplasten plastidär und nukleär codierte Produkte zusammengesetzt werden.
+
+## DNA-lose Chloroplasten
+
+Im Jahr 2014 wurde sogar in der nicht photosynthetisch aktiven Grünalge Polytomella (Chlamydomonadales, syn. Volvocales) ein Plastid ohne Genom gefunden. Dies zeigt, dass Chloroplasten durch endosymbiotischen Gentransfer ihr gesamtes Genom verlieren können. Der Sachverhalt ist damit analog zu dem bei Mitochondrien, wo mit einem Verlust der ursprünglichen Funktion ebenfalls eine starke Reduktion bzw. der komplette Verlust des Genoms einhergeht (siehe Hydrogenosom und Mitosom).
+
+Eine Genomanalyse von Sapria himalayana (einer parasitischen Pflanze aus der Familie der Rafflesiengewächse) ergab 2021, dass die Pflanze nicht nur ihre Fähigkeit zur Chlorophyllbildung verloren hat, sondern offenbar das komplette Chloroplasten-Genom (Plastom), einschließlich der Gene im Zellkern, die das Plastom regulieren. Im Unterschied zu Polytomella sind die Plastiden-Gene hier nicht auf den Zellkern übergegangen.
+
+## Die erste primäre Endosymbiose (Hauptlinie)
+
+Es wurde lange diskutiert, ob so entstandene primäre Chloroplasten aus einem einzigen endosymbiotischen Ereignis oder aus mehreren unabhängigen Ereignissen in verschiedenen eukaryotischen Abstammungslinien stamme. Es wird heute allgemein angenommen, dass praktisch alle Organismen mit primären Chloroplasten einen einzigen gemeinsamen Vorfahren haben. Das damals aufgenommene Cyanobakterium stand offenbar nahe der heutigen Spezies Gloeomargarita lithophora, diese befindet sich basal im Stammbaum der Cyanobakterien nahe der Gattung Synechococcus. Die Alge Cyanophora, ein Glaucophyt, gilt als einer der ursprünglichsten Organismen, die einen Chloroplasten enthalten.
+
+## Eine weitere primäre Endosymbiose (Paulinella)
+
+Die Ausnahme ist die erwähnte amöboide Paulinella chromatophora (Euglyphida, s. u.). Diese stammt offenbar von einem Vorfahren ab, der unabhängig davon und viel später - vor etwa 90 bis 500 Millionen Jahren - ein Cyanobakterium der Gattung Prochlorococcus (oder Synechococcus) aufgenommen hatte.
+
+## Abstammungslinien und Grundtypen der Chloroplasten
+
+Insgesamt gehören alle primären Chloroplasten zu einer der folgenden vier Linien (die ersten drei mit gemeinsamem Ursprung):
+
+# Sekundäre und weitere Endosymbiosen
+
+Auch wenn von der einen Ausnahme abgesehen wahrscheinlich alle Chloroplasten auf ein einziges derartiges primäres Endosymbiose-Ereignis zurückgeführt werden können, finden sich Chloroplasten heute dennoch in einer extrem breiten Reihe von Organismen, von denen einige nicht einmal direkt miteinander verwandt sind. Dies wird als eine Folge vieler sekundärer und sogar tertiärer endosymbiotischer Ereignisse erklärt, bei denen anstelle von Cyanobakterien photosynthetisch aktive Algen (inklusive ihres oder ihrer Chloroplasten) aufgenommen wurden. Diese ursprünglich eukaryotischen komplexen Plastiden bzw. Chloroplasten werden als sekundäre Plastiden (Chloroplasten) bezeichnet.
+
+## Anzahl der Membranen und Nucleomorph
+
+Während primäre Chloroplasten lediglich eine Doppelmembran haben, die von ihrem cyanobakteriellen Vorfahren abstammt, finden sich bei sekundären Chloroplasten zusätzliche Membranen außerhalb dieser beiden ursprünglichen. Dies wird als eine Folge des sekundären endosymbiotischen Ereignisse gedeutet. Infolge des meist sehr weit gehenden Abbaus der einverleibten Alge blieben oft nur ihr (primärer) Chloroplast und manchmal ihre Zellmembran und/oder gar ein Rest ihres Zellkerns, Nucleomorph genannt, übrig. Die so entstandenen komplexen (sekundären) Chloroplasten können daher drei oder vier Membranen aufweisen: die beiden Cyanobakterienmembranen, manchmal die Zellmembran der inkorporierten Algen und die Phagosomenvakuole aus der Zellmembran des Wirts.
+
+Die komplexen (sekundären und tertiären) Chloroplasten wurden oft sehr vielgestaltig umgewandelt. Auch in anderen Fällen - wie etwa bei den Apicomplexa (s. u.) - machen derartige weitere Funktionen selbst photosynthetisch nicht mehr aktive Plastiden für die Zelle weiterhin unverzichtbar.
+
+## Apicomplexa
+
+Die Apicomplexa sind eine Untergruppe der Alveolata. Zu den Apicomplexa gehört der Malariaparasit Plasmodium. Viele Apicomplexa haben einen von Rotalgen abstammenden Chloroplasten, Apicoplast genannt, den sie von ihren Vorfahren geerbt haben. Die Apicoplasten haben alle photosynthetischen Funktionen verloren und enthalten keine photosynthetischen Pigmente oder echte Thylakoide.
+
+Die Tatsache, dass Apicomplexa ihren nicht photosynthetischen Chloroplasten immer noch behalten haben, bezeugt, dass die Chloroplasten neben der Photosynthese wie bereits oben erwähnt weitere wichtige Funktionen ausüben - pflanzliche Chloroplasten versorgen Pflanzenzellen neben Zucker mit vielen wichtigen Stoffen und Apicoplasten unterscheiden sich darin nicht - sie synthetisieren Fettsäuren, Isopentenylpyrophosphat und Eisen-Schwefel-Cluster. Außerdem und führen sie einen Teil der Häm-Synthese (englisch heme pathway) aus.
+
+## Dinoflagellaten
+
+In einigen Fällen wurden vorhandene Chloroplasten durch neue (komplexe) ersetzt, in anderen Fällen kamen zu bestehenden Plastiden neue hinzu, wenn sich die Aufgaben sehr stark unterschieden. Bei den Dinoflagellaten stammen die Chloroplasten meistens von Rotalgen ab und sind vom Peridinin-Typ, charakterisiert durch das Carotinoid-Pigment Peridinin zusammen mit Chlorophyll a und Chlorophyll c2. Peridinin kommt in keiner anderen Gruppe von Chloroplasten vor und haben drei (gelegentlich nur zwei) Membranen, d. h. sie haben die ursprüngliche Zellmembran des Rotalgen-Endosymbionten verloren.
+
+Einige Dinoflagellaten wie Kryptoperidinium und Durinskia (beide Kryptoperidiniaceae, auch englisch dinotoms) haben jedoch einen von Kieselalgen (syn. Diatomeen) abstammenden tertiären Chloroplasten. Diese Chloroplasten sind von bis zu fünf Membranen umgeben, je nachdem, ob man den gesamten Diatomeen-Endosymbionten als den Chloroplasten ansieht oder nur die darin enthaltene Rotalge als Chloroplast zählt. Der Diatomeenendosymbiont ist relativ wenig reduziert - er beinhaltet immer noch seine ursprünglichen Mitochondrien und verfügt über Endoplasmatisches Retikulum, eukaryotische Ribosomen, einen Zellkern und natürlich den von Rotalgen abstammenden sekundären Chloroplasten - praktisch eine vollständige Zelle - alles im Innern des Wirts. Der ursprüngliche Drei-Membran-Peridinin-Chloroplast ging entweder verloren oder wurde zu einem Augenfleck umgebildet, wie vermutlich bei Durinskia.
+
+^a Es hat sich mittlerweile herausgestellt, dass die Chromalveolata paraphyletisch sind in Bezug auf die Rhizaria.
+
+Eine andere Darstellung über diese komplexe Evolution findet man bei Sven B. Gould et al. (2008).
+
+# Kleptoplastidie
+
+Trotz Reduktion des Endosymbionten-Genoms durch Gentransfer auf den Wirt, einschließlich Reduktion von Nucleomorph (bis hin zum Verschwinden) und von Membranhüllen bei komplexen Plastiden, liegt immer noch eine Symbiose vor, solange der Endosymbiont vermehrungsfähig bleibt (was allerdings im Extremfall - dem kompletten Verlust des Organell-Genoms - in völliger Assimilation enden kann). Im Gegensatz dazu bezeichnet Kleptoplastidie den "Raub" von Chloroplasten, d. h. das Entfernen von Hülle und Kern der aufgenommenen Phototrophen ("grünen" Euzyten), so dass nur die Chloroplasten übrig bleiben, aber nicht mehr vermehrungsfähig sind. Diese so genannten Kleptoplasten müssen dann durch Neuaufnahme immer wieder ersetzt werden. Es kommt sogar vor, dass solche Räuber selbst wieder zum Opfer werden. Kleptoplastidie wird bei bestimmten Dinoflagellaten, Wimpertierchen und einigen Meeresschnecken beobachtet, allerdings werden bei Vertretern der Gattung Elysia einige der Gene aus den Zellkernen der Nahrung auf die Schnecken übertragen, weshalb die Chloroplasten mit für sie lebenswichtigen Proteinen versorgt werden können. Dies erlaubt es einigen Arten von Elysia, sich selbst zu enthaupten und aus dem Kopfteil wieder einen vollständigen Körper zu regenerieren (beobachtet 2021 bei Elysia cf. marginata und E. atroviridis und 2025 bei E. crispata). Bei der Grünen Hydra wird aber eher Endosymbiose oder eine Zwischenform angenommen.
+
+# Chloroplastenbewegungen
+
+Sie können durch Licht, verschiedene chemische Substanzen und Plasmaströmung zu Lage-, Orts- und Gestaltsveränderungen der Chloroplasten führen. Dadurch können die Pflanzenzellen am besten das verfügbare Licht nutzen und sich bei Bedarf vor photooxidativen Schäden schützen. Bei geringer Beleuchtungsstärke verteilen sich die Chloroplasten in einem Blatt, maximieren damit ihre Oberfläche und absorbieren damit mehr Licht. Unter hoher Beleuchtungsstärke richten sie sich in vertikalen Säulen entlang der Zellwand der Pflanzenzelle aus oder drehen sich seitlich und absorbieren damit weniger Licht. Diese Fähigkeit, Chloroplasten zu verteilen, damit sie hintereinander Schutz suchen oder sich ausbreiten können, könnte der Grund sein, warum sich Landpflanzen entwickelt haben und sie viele kleine Chloroplasten anstelle von ein paar großen haben.

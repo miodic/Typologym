@@ -1,0 +1,118 @@
+title: Polygon
+qid: Q37555
+lang: de
+topic: mathematics
+revision: 272756293
+url: https://de.wikipedia.org/wiki/Polygon
+license: CC BY-SA 4.0
+
+Ein Polygon (von altgriechisch {πολυγώνιον} polyg{ṓ}nion 'Vieleck'; aus {πολύς} polys 'viel' und {γωνία} gonia 'Winkel') oder auch Vieleck ist in der elementaren Geometrie eine ebene (planare) geometrische Figur, die durch einen geschlossenen Streckenzug gebildet wird.
+
+Ein Polygon ist ein zweidimensionales Polytop.
+
+Ein Polygon erhält man, indem in einer Zeichenebene mindestens drei verschiedene (nicht kollineare) Punkte durch Strecken miteinander verbunden werden. Dabei entsteht ein geschlossener Streckenzug (Polygonzug) mit ebenso vielen Ecken, beispielsweise ein Dreieck (3 Punkte, 3 Strecken) oder ein Viereck (4 Punkte, 4 Strecken).
+
+Die umschlossene Fläche wird oft auch als Polygon bezeichnet, so in der Planimetrie.
+
+# Definition und Bezeichnungen
+
+Ein Polygon ist eine Figur, die durch ein Tupel $P := \left( P_1, P_2, \dotsc, P_n \right), P_i \in \mathbb{R}^2, 1 \le i \le n$ von $n$ verschiedenen Punkten definiert ist.
+
+Manchmal werden noch weitere Bedingungen für die Definition eines Polygons vorausgesetzt, die aber formal nicht notwendig sind:
+
+# Klassifikation
+
+## Nach Anzahl der Ecken
+
+Polygone werden typischerweise nach der Zahl der Ecken (Wertigkeit des Polygons) benannt.
+
+## Regelmäßiges Polygon
+
+Hat ein Polygon gleiche Seiten und gleiche Innenwinkel, dann wird es als regelmäßiges Polygon oder reguläres Polygon bezeichnet. Viele regelmäßige Polygone lassen sich mit Zirkel und Lineal konstruieren (Konstruierbares Polygon).
+
+## Weitere Typen
+
+Polygone können gleichseitig oder gleichwinklig sein:
+
+# Eigenschaften
+
+## Winkel
+
+In einem nicht überschlagenen, ebenen $n$-Eck ist die Summe der Innenwinkel
+
+~~~
+\alpha_1+\dotsb+\alpha_n = (n - 2) \cdot 180^\circ
+~~~
+
+Für die Summe der Außenwinkel gilt dann unabhängig von der Zahl der Ecken
+
+~~~
+\alpha_1'+\dotsb+\alpha_n' = 360^\circ
+~~~
+
+Sind darüber hinaus alle Innen- und Außenwinkel gleich groß, so haben diese den Wert
+
+~~~
+\alpha = \frac{(n - 2)}{n} \cdot 180^\circ
+\alpha' = \frac {1}{n} \cdot 360^\circ
+~~~
+
+## Diagonalen
+
+Für nicht überschlagene Polygone gilt zur Berechnung der Anzahl der Diagonalen folgende Überlegung:
+
+Also hat ein nicht überschlagenes $n$-Eck genau $\tfrac{n \cdot (n-1)}{2} - n = \tfrac{n \cdot (n-3)}{2}$ Diagonalen. Bei einem nichtkonvexen Polygon gibt es (im Bereich eines überstumpfen Innenwinkels) Diagonalen außerhalb des Polygons.
+
+## Umfang
+
+Wenn die Eckpunkte eines ebenen einfachen Polygons durch kartesische Koordinaten $(x_i, y_i)$ gegeben sind, kann der Umfang des Polygons durch Addition der mit dem Satz des Pythagoras berechneten Seitenlängen bestimmt werden:
+
+~~~
+\mathrm U\ =\ \sqrt{(x_{1} - x_{n})^2 + (y_{1} - y_{n})^2} \ + \ \sum_{i=1}^{n-1} \sqrt{(x_{i+1} - x_{i})^2 + (y_{i+1} - y_{i})^2}
+~~~
+
+## Fläche
+
+Wenn die Eckpunkte eines ebenen einfachen positiv orientierten Polygons durch kartesische Koordinaten $(x_i, y_i)$ gegeben sind, kann die Fläche des Polygons nach der gaußschen Trapezformel und deren Variationen berechnet werden:
+
+In den Formeln gilt: $P_0=P_n, P_{n+1}=P_1$.
+
+Der Flächeninhalt von Gitterpolygonen, deren Ecken alle auf einem Gitter liegen, kann mit dem Satz von Pick berechnet werden.
+
+# Algorithmen
+
+## Flächeninhalt
+
+Insbesondere für die Programmierung ist die folgende Darstellung der gaußschen Trapezformel besonders geeignet, da sich zum Speichern der Koordinaten Arrays anbieten, die Indizierung von Arrays bei vielen Programmiersprachen ohnehin bei null beginnt und die Modulo-Funktion somit besonders elegant zum Einsatz kommen kann. Die Modulo-Funktion ist hier nötig, um sogenannte Off-by-one-Fehler bei der Array-Indizierung auszuschließen. Dabei sind $(x_i, y_i)$, $i = 0 \dotsc n-1$, $n \in \N$, die Koordinaten der $n \geq 3$ Eckpunkte des Polygons.
+
+~~~
+A = \frac{1}{2} \left| \sum_{i=0}^{n-1} (y_i + y_{i+1 \bmod n})(x_i - x_{i+1 \bmod n}) \right|
+~~~
+
+## Konvexe Hülle
+
+Algorithmen für die Ermittlung der konvexen Hülle von $n$ Punkten in der Ebene haben als untere Schranke eine asymptotische Laufzeit von $\Omega(n \log n)$. Der Beweis erfolgt durch Reduktion auf das Sortieren von $n$ Zahlen (siehe Sortierverfahren). Liegen nur $k$ der $n$ Punkte auf dem Rand der konvexen Hülle, ist die Schranke bei $\Omega(n \log k)$.
+
+Es gibt mehrere Algorithmen zur Bestimmung der konvexen Hülle:
+
+## Punkt im Polygon
+
+Es gibt einen einfachen Algorithmus, mit dem geprüft werden kann, ob sich ein Punkt innerhalb eines Polygons in der Ebene befindet:
+
+Es wird ein horizontaler Strahl durch den untersuchten Punkt gelegt und untersucht, wie oft sich der Strahl mit den Kanten des Polygons schneidet. Der Punkt befindet sich innerhalb des Polygons, wenn die Anzahl der Schnittpunkte rechts vom Punkt ungerade ist. Wenn die Anzahl gerade ist, befindet sich der Punkt außerhalb.
+
+# Verwendung
+
+In der Informatik sind wichtige Approximationen komplexer Polygone die konvexe Hülle und das minimal umgebende Rechteck. In Algorithmen wird oft erst anhand der Approximation auf einen möglichen nichtleeren Schnitt mit einem anderen geometrischen Objekt getestet (oder dieser ausgeschlossen), erst anschließend das ganze Polygon in den Speicher geladen und ein exakter Schnitt berechnet.
+
+In der 3D-Computergrafik werden neben anderen Verfahren der geometrischen Modellierung beliebige (auch gekrümmte) Oberflächen als Polygonnetz modelliert. Dreiecksnetze eignen sich besonders gut zur schnellen Darstellung von Oberflächen, können allerdings nicht so gut durch Subdivision Surfaces interpoliert werden. Zur Speicherung von polygonalen Netzen gibt es eine Reihe bekannter Datenstrukturen.
+
+In der Architektur werden regelmäßige Polygone oft als Grundriss verwendet. Bekannte Beispiele:
+
+# Beispiele für Polygone im Maschinenbau
+
+Weiterhin wird der Begriff Polygon auch analog für die Verwendung als formschlüssige polygonale Welle-Nabe-Verbindung im Maschinenbau genutzt. Hierbei sind beliebige Polygonprofile denkbar.
+
+# Beispiele für Polygone in der Geographie
+
+Karten, die die Grenzen der US-Bundesstaaten Colorado und Wyoming in Mercator-Projektion zeigen, lassen diese jeweils als ein Rechteck und damit als ein konvexes Polygon erscheinen. Die Staaten New Mexico und Utah erscheinen dabei in der Form eines konkaven Polygons.

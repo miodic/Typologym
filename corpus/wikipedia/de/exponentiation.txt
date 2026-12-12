@@ -1,0 +1,376 @@
+title: Potenz (Mathematik)
+qid: Q33456
+lang: de
+topic: mathematics
+revision: 270288732
+url: https://de.wikipedia.org/wiki/Potenz_(Mathematik)
+license: CC BY-SA 4.0
+
+Eine Potenz (von lateinisch potentia 'Vermögen, Macht') ist das Ergebnis des Potenzierens (der Exponentiation), das wie das Multiplizieren seinem Ursprung nach eine abkürzende Schreibweise für eine wiederholte mathematische Rechenoperation ist. Wie beim Multiplizieren ein Summand wiederholt addiert wird, so wird beim Potenzieren ein Faktor wiederholt multipliziert. Dabei heißt die Zahl, die zu multiplizieren ist, Basis. Wie oft diese Basis als Faktor auftritt, wird durch den Exponenten angegeben. Man schreibt $\text{Potenzwert} = \text{Basis}^\text{Exponent}.$
+
+# Definition
+
+Man spricht $a^n$ als "$a$ hoch $n$", "$n$-te Potenz von $a$", "$a$ zur $n$-ten Potenz" oder kurz "$a$ zur $n$-ten" aus. Im Fall $n=2$ ist auch "$a$ (zum) Quadrat" üblich.
+
+$a$ heißt Basis (oder Grundzahl), $n$ heißt Exponent (oder Hochzahl) der Potenz $a^n$. Das Ergebnis heißt Potenz oder Wert der Potenz.
+
+Die Definitionsmengen sowohl auf Seiten der Exponenten wie auf Seiten der Basen werden im Folgenden Schritt für Schritt erweitert.
+
+## Natürliche Exponenten
+
+Die Potenz $a^n$ wird für reelle oder komplexe Zahlen $a$ (allgemeiner Elemente eines beliebigen multiplikativen Monoids) und natürliche Zahlen $n$ durch
+
+~~~
+a^n := \underbrace{a \cdot a \cdot a \dotsm a}_{n \text{ Faktoren}}
+~~~
+
+definiert. Diese Definition gilt nur für $n=1,2,3,\dotsc$ Damit die aus ihr (ebenfalls nur für $n=1,2,3,\dotsc$) folgende Identität $a\cdot a^n = a^{n+1}$ auch noch für $n=0$ gilt, wird $a^0:=1$ festgelegt. (Anmerkungen zum Fall $a = 0$ siehe unten.)
+
+Die folgende Modifikation erleichtert die Behandlung des Sonderfalles $n = 0$:
+
+Die Potenzschreibweise bedeutet "Multipliziere die Zahl 1 mit der Grundzahl so oft, wie es der Exponent angibt", also
+
+~~~
+a^n = 1 \cdot \underbrace{{a \cdot a \cdot a \dotsm a}}_{{n \text{ Faktoren}}}
+~~~
+
+Der Exponent 0 sagt aus, dass die Zahl 1 keinmal mit der Grundzahl multipliziert wird und allein stehen bleibt, sodass man das Ergebnis 1 erhält.
+
+~~~
+\begin{align} a^2 & = 1 \cdot a \cdot a \\ a^1 & = 1 \cdot a \\ a^0 & = 1 \end{align}
+~~~
+
+Bei negativer Basis und geradzahligem Exponenten ist die Potenz positiv:
+
+~~~
+(-|a|)^{2n} = |a|^{2n}
+~~~
+
+Bei negativer Basis und ungeradzahligem Exponenten ist die Potenz negativ:
+
+~~~
+(-|a|)^{2n+1} = -|a|^{2n+1}
+~~~
+
+## Ganze negative Exponenten
+
+Negative Exponenten bedeuten, dass man die zur Multiplikation inverse Operation (Division) durchführen soll. Also "Dividiere die Zahl 1 durch die Grundzahl so oft, wie es der Betrag des Exponenten angibt".
+
+~~~
+a^{-n} = 1 : \underbrace{{a : a : a : \dotsb : a}}_{{n \text{ Divisoren}}} = (\dotsb((1 : a) : a) : a : \dotsb ) : a
+~~~
+
+Für eine reelle Zahl $a$ und eine natürliche Zahl $n$ definiert man also:
+
+~~~
+a^{-n}:= \frac{1}{a^n},\quad a \neq 0
+~~~
+
+Die analoge Definition wird auch in allgemeinerem Kontext angewandt, wann immer eine Multiplikation und inverse Elemente zur Verfügung stehen, beispielsweise bei invertierbaren Matrizen.
+
+## Rationale Exponenten
+
+Sei $q$ eine rationale Zahl mit der Bruchdarstellung $q = \tfrac m n$ mit $m\in \mathbb {Z},\ n\in \mathbb {N}$. Für beliebige positive reelle $a$ definiert man:
+
+~~~
+a^q = a^{\tfrac m n} := \sqrt [n] {a^m}
+\qquad
+\; a^{\tfrac m n} := \Big(\sqrt [n] a\Big)^m
+~~~
+
+Zum Beispiel gilt:
+
+~~~
+2^{3{,}1} = 2^{\frac{31}{10}} = \sqrt [10] {2^{31}}= \big(\sqrt [10] 2\big)^{31}
+~~~
+
+Der Wert der Potenz hängt nicht davon ab, welche Bruchdarstellung man gewählt hat.
+
+Dieselbe Definition gilt auch für $a = 0$. Daraus folgt, dass $0^q = 0$ für $q > 0$ gilt und dass $0^q$ für $q < 0$ nicht existiert.
+
+Wenn man Wurzeln aus negativen Zahlen mit ungeraden Wurzelexponenten zulässt, dann kann man diese Definition auf negative Basen und solche rationale Exponenten erweitern, deren gekürzte Bruchdarstellungen ungerade Nenner haben. Dazu gehören auch Potenzen mit negativen Basen und ganzen Exponenten, weil die Nenner in diesem Fall gleich $1$ sind.
+
+Für den Fall $a<0$ kann man bei Berechnungen von $a^q$ alle Bruchdarstellungen $q = \tfrac m n$ mit ungeraden $n$ benutzen. Aber bei Benutzung von Bruchdarstellungen mit geraden $n$ können Fehler entstehen. Zum Beispiel gilt:
+
+~~~
+-2 = (-8)^{1\!/3} = \sqrt [3\,] {-8} = \sqrt [9\,] {(-8)^3} \;\ne\; \sqrt [6\,]{(-8)^2} = 2
+~~~
+
+## Reelle Exponenten
+
+Ist $a > 0$, $r$ eine beliebige reelle Zahl und $(q_n)$ eine Folge rationaler Zahlen, die gegen $r$ konvergiert, so definiert man:
+
+~~~
+a^r:=\lim_{n\to\infty} a^{q_n}
+~~~
+
+Diese Definition ist korrekt, d. h., der Grenzwert existiert immer und hängt nicht von der Auswahl der Folge $(q_n)$ ab.
+
+Zum Beispiel ist $2^{\pi}$ gleich dem Grenzwert der Folge $2^3, \, 2^{3{,}1}, \, 2^{3{,}14}, \, \dotsc.$
+
+Die Definition lässt sich nicht auf den Fall $a < 0$ erweitern, da in diesem Fall der Grenzwert nicht zu existieren braucht bzw. für verschiedene Wahlen der Folge $(q_n)$ sich verschiedene Grenzwerte ergeben.
+
+Eine andere Definition ist über die natürliche Exponentialfunktion und den natürlichen Logarithmus möglich:
+
+~~~
+a^r := \operatorname{exp} (r \ln a)
+~~~
+
+Dazu kann die Exponentialfunktion über ihre Reihenentwicklung definiert werden:
+
+~~~
+\operatorname{exp}(x) = \sum_{n=0}^\infty \frac{x^n}{n!}
+~~~
+
+Insgesamt sind somit die Potenzen mit nichtnegativen Basen für alle reellen Exponenten definiert. Im Unterschied dazu sind die Potenzen mit negativen Basen nur für solche rationalen Exponenten definiert, deren gekürzte Bruchdarstellungen ungerade Nenner haben. Alle Potenzen mit negativen Basen und ganzen Exponenten gehören dazu. Potenzen negativer Zahlen mit anderen reellen Exponenten lassen sich im Bereich der komplexen Zahlen definieren, sind allerdings nicht reellwertig.
+
+# Potenzgesetze
+
+Um die nachfolgende Tabelle nicht zu überladen, betrachten wir nur Potenzen mit reellen Basen, die ungleich $0$ sind. Betrachtet man aber eines der unten aufgeführten Gesetze mit nur positiven Exponenten, dann ist es auch für Potenzen zur Basis $0$ gültig. Wenn von rationalen Zahlen mit geraden oder ungeraden Nennern gesprochen wird, dann sind stets die Nenner ihrer gekürzten Bruchdarstellungen gemeint.
+
+Ist mindestens einer der Exponenten $r, s$ irrational oder sind beide rational, aber hat mindestens eine der Zahlen $r$ oder $r\cdot s$ einen geraden Nenner, dann ist einer der Ausdrücke $(a^r)^s$ oder $a^{r\cdot s}$ für $a<0$ undefiniert. Ansonsten sind beide definiert und stimmen entweder überein oder unterscheiden sich nur um ihr Vorzeichen. Für beliebige $r, s$, falls $a>0$ ist, und für ganze $r, s$, falls $a\ne 0$ ist, stimmen sie immer überein. Für $a<0$ und nicht ganzzahlige, aber rationale $r, s$ sind diese beiden Fälle möglich. Welcher Fall eintritt, hängt von der Anzahl der Zweien in der Primzahlzerlegung des Zählers von $r$ und des Nenners von $s$ ab. Um das richtige Vorzeichen auf der rechten Seite der Formel $(a^r)^s =\pm a^{r\cdot s}$ zu erkennen, ist es hinreichend, in diese Formel $a = -1$ einzusetzen. Das Vorzeichen, mit dem sie dann bei $a = -1$ gültig ist, bleibt richtig für alle $a<0$ und gegebenem $r, s$. Gilt $(a^r)^s =- a^{r\cdot s}$ für $a<0$, dann gilt $(a^r)^s = |a|^{r\cdot s}$ für alle $a \ne 0$ (und auch für $a=0$, falls alle Exponenten positiv sind).
+
+Zum Beispiel gilt $((-1)^2)^{\frac {1} {2}}=1$ und $(-1)^{2\cdot {\frac {1} {2}}}= -1$. Darum ist $\sqrt {a^2}=(a^2)^{\frac {1}{2}}= -a^{2\cdot {\frac {1}{2}}}= -a$ für alle $a<0$ und somit $\sqrt {a^2} =|a|$ für alle reellen $a$ gültig.
+
+Das Potenzieren ist weder kommutativ, denn beispielsweise gilt $2^3 = 8 \not= 9 = 3^2$, noch assoziativ, denn beispielsweise gilt $\left(3^1\right)^3=27\neq 3 = 3^{\left(1^3\right)}$.
+
+Die Schreibweise $a^{b^c}$ ohne Klammern bedeutet $a^{(b^c)}$, das Potenzieren ist demnach rechtsassoziativ, vgl. Operatorrangfolge.
+
+# Vertauschung von Basis und Exponent
+
+Wie schon erwähnt, ist das Potenzieren nicht kommutativ, was die nachfolgende Ungleichung bestätigt.
+
+Es seien $a,b \in \R$ und $\mathrm e$ sei die Eulersche Zahl. Dann gilt:
+
+~~~
+\mathrm e\leq a<b \Rightarrow a^b>b^a
+~~~
+
+Aus der abgebildeten Figur ergibt sich folgende Implikationskette:
+
+~~~
+\mathrm e\leq a<b \Rightarrow m_a>m_b \Rightarrow \frac{\ln(a)}{a}>\frac{\ln(b)}{b} \Rightarrow b\cdot \ln(a)>a\cdot \ln(b) \Rightarrow \ln(a^b)>\ln(b^a) \Rightarrow a^b>b^a
+~~~
+
+Analog lässt sich zeigen:
+
+~~~
+a<b \leq \mathrm e \Rightarrow a^b<b^a
+~~~
+
+# Potenzen komplexer Zahlen
+
+Für ganzzahlige Exponenten kann man Potenzen mit komplexen Basen wie im reellen Fall definieren. Für beliebige reelle oder komplexe Exponenten muss man jedoch anders vorgehen.
+
+Der erste Schritt zur Definition von Potenzen mit komplexen Basen und Exponenten besteht in der stetigen Fortsetzung der Funktion $\mathrm e^x$ auf die Menge $\mathbb C$ der komplexen Zahlen. Dafür gibt es unterschiedliche Möglichkeiten. Zum Beispiel kann man die Reihe
+
+~~~
+\mathrm e^z=\sum^{\infty}_{n=0} {\frac {z^n} {n!}} = \operatorname{exp}(z)
+~~~
+
+benutzen, die für alle $z\in \mathbb C$ konvergiert und für alle $z=x\in \mathbb R$ die Funktion $\mathrm e^x$ angibt. Mithilfe von Operationen mit Reihen beweist man danach, dass
+
+~~~
+\mathrm e^{z_1+z_2}=\mathrm e^{z_1}\mathrm e^{z_2}
+~~~
+
+für beliebige $z_1,z_2\in \mathbb C$ und die eulersche Formel
+
+~~~
+\mathrm e^{\mathrm i \, y}= \cos y + \mathrm i \, \sin y
+~~~
+
+für beliebige $y\in\mathbb R$ gelten. Daraus folgt die Formel
+
+~~~
+\mathrm e^{x+\mathrm i \, y}=\mathrm e^x \, (\cos {y}+\mathrm i \, \sin {y})
+~~~
+
+die man auch für die Definition von $\mathrm e^z$ benutzen kann. Diese Formel zeigt, dass die Wertemenge von $\mathrm e^z$ gleich $\mathbb C\setminus \{0\}$ ist und dass diese Funktion periodisch ist mit Perioden $2k\pi \mathrm i$, $k\in \mathbb Z$.
+
+Darum ist ihre Umkehrfunktion $\operatorname{Ln} (z)$ mehrdeutig und für alle $z\ne 0$ definiert. Sie kann mithilfe der Formel $\operatorname{Ln} (z)=\ln |z|+\mathrm i\operatorname{Arg} (z)$ angegeben werden, wobei $|z|$ der Betrag, $\operatorname{Arg} (z)$ die Wertemenge des Arguments von $z$ und $\ln |z|$ der übliche reelle Logarithmus ist. Der Hauptwert $\ln (z)$ dieser Funktion ergibt sich, wenn man den Hauptwert $\operatorname{arg} (z)$ anstatt $\operatorname{Arg}(z)$ benutzt. Für reelle $z=x>0$ ist nach der üblichen Definition $\operatorname{arg} (x) = 0$, deshalb stimmt diese Funktion $\ln$ auf der Menge $\mathbb R^+$ mit dem üblichen reellen Logarithmus überein.
+
+Für beliebige $a, z \in \mathbb C$ mit $a\ne 0$ definiert man dann:
+
+~~~
+a^z =\mathrm e^{z \, \operatorname{Ln} \, a}
+~~~
+
+Das ist auch eine mehrdeutige Funktion, deren Hauptwert sich beim Einsatz von $\ln$ anstatt $\operatorname{Ln}$ ergibt.
+
+Aber für $z=n\in \mathbb Z$ verschwindet diese Mehrdeutigkeit und es entstehen übliche Potenzen mit ganzen Exponenten, die im ersten Abschnitt definiert wurden. Seien $a\ne 0$ und $\varphi \in \operatorname{Arg}(a)$, dann zieht die exponentielle Darstellung
+
+~~~
+a=|a| \, \mathrm e^{\mathrm i\varphi}
+~~~
+
+nach sich, dass
+
+~~~
+a^n=|a|^n \, \mathrm e^{\mathrm in\varphi}
+~~~
+
+gilt.
+
+Für einen rationalen Exponenten $q$ mit der gekürzten Bruchdarstellung $q=\tfrac m n$, mit $m\in \mathbb Z, n\in \mathbb N$, hat die Potenz $a^q$ genau $n$ unterschiedliche Werte. Dies gilt insbesondere für $\sqrt [n] a=a^{\frac 1 n}$. Ist $n$ ungerade und $a\in \mathbb R$, dann gibt es unter ihnen genau eine reelle Zahl, und das ist gerade die Zahl $a^q$ aus dem Abschnitt 1.3. Ist $n$ gerade und $a<0$, dann nimmt $a^q$ keine reellen Werte an. Wenn aber $n$ gerade und $a>0$ ist, dann nimmt die Potenz $a^q$ genau zwei reelle Werte an, die unterschiedliche Vorzeichen haben. Der positive davon ist in diesem Fall gerade gleich der Zahl $a^q$ aus dem Abschnitt 1.3.
+
+Als ein Beispiel betrachten wir die Potenz $\mathrm i$ hoch $\mathrm i$.
+
+Aus $|\mathrm i|=1$ und
+
+~~~
+\operatorname{Arg}(\mathrm i) = {\frac {\pi} 2}+2{\pi} k
+k\in \mathbb Z
+~~~
+
+folgt
+
+~~~
+\operatorname{Ln}(\mathrm i) = \mathrm i\left({\frac {\pi} 2}+2{\pi} k\right).
+~~~
+
+Daraus ergibt sich
+
+~~~
+\mathrm i^\mathrm i=\mathrm e^{\mathrm i\cdot \mathrm i({\frac {\pi} 2}+2\pi k)}=\mathrm e^{-{\frac {\pi} 2}-2\pi k}
+k\in \mathbb Z
+~~~
+
+Der Hauptwert entspricht $k=0$ und ist gleich $\mathrm e^{-{\frac {\pi} 2}}.$
+
+# Spezielle Potenzen
+
+## Zehnerpotenzen
+
+Ganzzahlige Potenzen von 10 bilden die Grundlage unseres Zahlensystems, des Dezimalsystems. Als Potenz geschrieben, z. B. 10^-9 für 0,000000001 oder 10^11 für 100 Milliarden, werden sie in den Naturwissenschaften zur Darstellung sehr großer oder sehr kleiner positiver Zahlen verwendet.
+
+## Potenzen von e
+
+In der Mathematik und Technik besonders wichtig sind weiterhin Potenzen mit der Basis $\mathrm e \approx 2{,}71828$, der Eulerschen Zahl.
+
+## Zweierpotenzen
+
+Zweierpotenzen ergeben sich durch wiederholte Verdoppelung. Das überraschend schnelle Anwachsen der Zahlen macht Zweierpotenzen für Praxisbeispiele beliebt:
+
+Zur digitalen Verarbeitung von Daten am Computer wird das Dualsystem mit der Basis 2 verwendet. Die Größeneinheiten digitaler Speichersysteme sind daher die Zweierpotenzen, also die Potenzen zur Basis 2 (das sind 1, 2, 4, 8, 16, ...). Ein Kibibyte (abgekürzt KiB) entspricht $2^{10} = 1024$ Bytes.
+
+## Null hoch null
+
+0^0 wird oft als 1 definiert, auch wenn dies keine stetige Fortsetzung von $x^y$ ist, denn diese gibt es nicht. Manche Autoren lassen den Ausdruck $0^0$ undefiniert.
+
+# Umkehrfunktionen
+
+Da das Kommutativgesetz beim Potenzieren nicht gilt, gibt es zwei Umkehrrechenarten:
+
+# Verallgemeinerungen
+
+## Allgemeinere Basen
+
+Allgemein gibt es Potenzen mit positiven, ganzzahligen Exponenten in jeder Halbgruppe. Hat diese ein neutrales Element und wird dadurch zum Monoid $M$, so ist auch Exponent 0 sinnvoll, $a^0$ ist dann immer das neutrale Element. Es gelten für alle $a,b\in M; m,n\in\N_0$ die Potenzgesetze
+
+Ist $a$ ein invertierbares Element, so kann man mittels
+
+~~~
+\!\ a^{-n}=(a^{-1})^n
+n\in\N
+~~~
+
+Potenzen mit beliebigen ganzzahligen Exponenten definieren. Die Rechenregeln gelten analog. Im Fall abelscher Gruppen besagen sie, dass durch die Potenzierung die Struktur eines $\mathbb Z$-Moduls induziert wird.
+
+## Allgemeinere Exponenten
+
+Allgemeinere Exponenten wie Matrizen werden meist nur im Zusammenhang mit der Basis $\mathrm e$, also als Werte der verallgemeinerten Exponentialfunktion betrachtet.
+
+Darüber hinaus wird die Potenzschreibweise gelegentlich auch für andere natürliche Fortsetzungen verwendet. So werden beispielsweise in der algebraischen Zahlentheorie gelegentlich Potenzen von Elementen von (topologischen) Galoisgruppen mit Exponenten in Vervollständigungen von $\mathbb Z$ betrachtet; es handelt sich dann um die jeweils eindeutig bestimmte stetige Fortsetzung der Abbildung
+
+~~~
+\mathbb Z\to G,\quad n\mapsto g^n.
+~~~
+
+Für beliebige Kardinalzahlen $|X|$ und $|Y|$ lässt sich die Potenz durch $|Y|^{|X|} := |Y^X|$ definieren, wobei $Y^X$ die Menge aller Funktionen mit Definitionsbereich $X$ und Bild $Y$ bezeichnet, diese Verallgemeinerung setzt das Potenzmengenaxiom voraus, wobei zur Handhabung der Kardinalzahlen in der Regel auch das Auswahlaxiom angenommen wird.
+
+# Mehrdeutigkeit der Exponentenschreibweise
+
+Die Exponentenschreibweise kann insbesondere bei Funktionen verschiedene Bedeutungen haben, je nachdem, ob die Schreibweise die Iteration der Verkettung oder der punktweisen Multiplikation wiedergeben soll. Darüber hinaus könnte auch ein oberer Index gemeint sein. In der Regel geht aus dem Kontext hervor, was gerade gemeint ist.
+
+## Verkettung
+
+Die Potenzschreibweise wird oft als abkürzende Schreibweise für die Verkettung von Funktionen, deren Werte wieder im Definitionsbereich liegen, verwendet, zum Beispiel für Iterationen in dynamischen Systemen.
+
+Man definiert, wobei id die Identität auf dem Definitionsbereich bezeichnet, rekursiv:
+
+~~~
+f^0 := \mathrm{id};\quad f^n := f \circ f^{n-1}
+~~~
+
+für $n \geq 1$, also
+
+~~~
+f^1 := f;\quad f^2 := f \circ f,
+~~~
+
+und so weiter.
+
+Für die Funktionswerte bedeutet dies
+
+~~~
+f^0(x) = \mathrm{id}(x) = x;\quad f^1(x) = f(x);\quad f^2(x) = (f \circ f)(x) = f(f(x))
+~~~
+
+und allgemein
+
+~~~
+f^n(x) = (f \circ f^{n-1})(x) = f\left( f^{n-1}(x) \right).
+~~~
+
+Als Erweiterung dieser Definition definiert man üblicherweise noch $f^{-1}$ als die Umkehrfunktion von $f$. Insbesondere findet sich diese Schreibweise auch auf vielen Taschenrechnern, beispielsweise wird dort und auch sonst die Arkusfunktion $\arcsin$ mit $\sin^{-1}$ bezeichnet. Oft bezeichnet $f^{-1}$ auch die Urbildfunktion.
+
+## Multiplikation
+
+Als abkürzende Schreibweise für die Multiplikation mehrerer Funktionswerte trigonometrischer Funktionen mit gleichen Argumenten, wie sie beispielsweise bei den Additionstheoremen für Winkelfunktionen häufig auftreten, hat sich ebenfalls die Potenzschreibweise eingebürgert, das heißt, man schreibt
+
+~~~
+\sin^2\!x := (\sin x)^2 = \sin(x)\cdot\sin(x) = \sin x\cdot\sin x
+~~~
+
+Dies ist nicht mit der oben vorgestellten Schreibweise für die Verkettung von Funktionen verträglich. Gleiches gilt für Polynome. Mit $x^n$ meint man immer das $n$-fache Produkt der Unbestimmten $x$ mit sich selbst. Da die Unbestimmte als Polynomfunktion die identische Abbildung ist, wäre die Potenzschreibweise als Iteration von Funktionen hier nicht sinnvoll.
+
+## Oberer Index
+
+Für indizierte Größen schreibt man den Index manchmal hochgestellt, sodass in den Formeln der Eindruck einer Potenzierung entstehen könnte. Das kommt besonders in der Tensorrechnung vor, etwa bei der Bezeichnung von Vektorfeldern in Koordinatenschreibweise, oder bei der Indizierung von Größen, die ihrerseits bereits indiziert sind, etwa Folgen von Folgen.
+
+## Ableitung
+
+Wird der Exponent in Klammern geschrieben, so ist meist die entsprechende Ableitung gemeint, $f^{(n)}$ bezeichnet dann die $n$-te Ableitung der Funktion $f$.
+
+# Potenzwert mit Zirkel und Lineal
+
+Der Wert einer Potenz kann auch - so wie die Quadratwurzel, die Multiplikation und die Division - als Konstruktion mit Zirkel und Lineal mithilfe des Strahlensatzes dargestellt werden. Die Bedingung dabei ist: Die Basis $a$ ist eine reelle Zahl und der Exponent eine positive ganze Zahl.
+
+Es ist zu unterscheiden, ob die Basis $a$ größer oder kleiner als die Zahl $1$ ist. Im Folgenden werden beide Möglichkeiten für einen Potenzwert gleich $a^4$ beschrieben. Dabei wird auch die Vorgehensweise für Potenzwerte $a^2$, $a^3$ und $a^n$ erkennbar.
+
+## Konstruktion für a > 1
+
+Zunächst zieht man durch den vorher bestimmten Punkt $0$ den ersten Strahl und bestimmt darauf die Länge gleich $1$. Es folgt der Halbkreis mit dem Radius $a$ um den Punkt $0,$ die Schnittpunkte sind $A$ und $B.$ Nun wird eine Senkrechte zu $\overline{AB}$ in $1$ errichtet, bis sie den Halbkreis in $B'$ schneidet. Das Einzeichnen des zweiten Strahls durch den Punkt $B'$ schließt sich an.
+
+Weiter geht es mit dem Errichten einer Senkrechten auf dem zweiten Strahl im Punkt $B'$, bis sie den ersten Strahl in $D$ schneidet. Die Strecke $\overline{0D}$ entspricht dem Potenzwert $a^2.$ Jetzt wird eine Senkrechte auf dem ersten Strahl im Punkt $D$ errichtet, bis sie den zweiten Strahl in $F$ schneidet. Schließlich liefert eine letzte Senkrechte auf dem zweiten Strahl im Punkt $F$ den Potenzwert $a^4$ als Strecke $\overline{0G}$.
+
+## Konstruktion für a < 1
+
+Zuerst werden z. B. auf einer Zahlengeraden die Längen $a$ und $1$ als Strecken $\overline{AB}$ bzw. $\overline{BD}$ aufgetragen. Anschließend wird der Halbkreis über $\overline{AC}$ eingezeichnet. Es folgen die Halbierung der Strecke $\overline{BD}$ in $E$ und das Ziehen des Kreisbogens mit Radius $\overline{ED}$ um $E$, bis er den Halbkreis in $F$ schneidet. Nun wird das Lot ab $F$ auf die Zahlengerade mit Fußpunkt $G$ gefällt. Die Strecke $\overline{BG}$ entspricht dem Potenzwert $a^2.$ Nach den Verbindungen der Punkte $B$ mit $F$ sowie $D$ mit $F$ ergibt sich am Scheitel $F$ ein rechter Winkel.
+
+Weiter geht es mit dem Ziehen einer Parallelen zur Strecke $\overline{DF}$ ab $G$, bis sie $\overline{BF}$ in $H$ schneidet. Der nun folgende Kreisbogen mit Radius $\overline{BH}$ um $B$ schneidet den Zahlenstrahl in $I.$ Die Strecke $\overline{BI}$ entspricht dem Potenzwert $a^3.$ Eine Parallele zur Strecke $\overline{GH}$ ab $I$ schneidet $\overline{BF}$ in $J$. Abschließend wird der Kreisbogen mit Radius $\overline{BJ}$ um $B$ gezogen, bis er den Zahlenstrahl in $K$ schneidet. Die Strecke $\overline{BK}$ ist der gesuchte Potenzwert $a^4.$
+
+# Technische Schreibweise
+
+## Darstellung
+
+Die Schreibweise $x^y$ mit hochgestelltem Exponenten ist praktisch und gut lesbar in handgeschriebenen Formeln und im Schriftsatz, aber unpraktisch bei Schreibmaschinen und Terminals, bei denen die Zeichen einer Zeile alle auf einer Höhe stehen. Wenn hochgestelltes Schreiben nicht möglich ist, verwendet man in Anlehnung an gängige Programmiersprachen oft die Schreibweise a^b oder auch a**b
+
+Zehnerpotenzen werden in der elektronischen Datenverarbeitung oder in der Anzeige auf Taschenrechnern häufig mit e oder E dargestellt. Häufig anzutreffende Darstellung für z. B. -299792458 = -2,99792458{·}10^8
+
+## In Programmiersprachen
+
+Programmiersprachen verwenden unterschiedliche Wege, um eine Potenz darzustellen:
+
+In vielen Programmiersprachen gibt es statt eines Potenzoperators eine entsprechende Bibliotheksfunktion, beispielsweise

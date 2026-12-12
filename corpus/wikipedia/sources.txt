@@ -27,6 +27,31 @@ biology: Mitochondria
 biology: Cellular respiration
 biology: Biodiversity
 biology: Ribosome
+biology: Archaea
+biology: Eukaryote
+biology: Cell nucleus
+biology: Chloroplast
+biology: Genetics
+biology: Allele
+biology: Genome
+biology: Genetic code
+biology: Transcription (biology)
+biology: Translation (biology)
+biology: Lipid
+biology: Carbohydrate
+biology: Amino acid
+biology: Taxonomy (biology)
+biology: Ecology
+biology: Biome
+biology: Symbiosis
+biology: Insect
+biology: Mammal
+biology: Vertebrate
+biology: Flower
+biology: Seed
+biology: Adenosine triphosphate
+biology: Homeostasis
+biology: Algae
 physics: Black hole
 physics: Entropy
 physics: Atom
@@ -52,6 +77,31 @@ physics: Sun
 physics: Star
 physics: Galaxy
 physics: Big Bang
+physics: Proton
+physics: Neutron
+physics: Atomic nucleus
+physics: Quark
+physics: Neutrino
+physics: Standard Model
+physics: Velocity
+physics: Speed of light
+physics: Pressure
+physics: Heat
+physics: Friction
+physics: Supernova
+physics: Electric current
+physics: Voltage
+physics: Radioactive decay
+physics: Nuclear fission
+physics: Nuclear fusion
+physics: Frequency
+physics: Optics
+physics: Refraction
+physics: Planet
+physics: Solar System
+physics: Moon
+physics: Universe
+physics: Dark matter
 chemistry: Periodic table
 chemistry: Chemical element
 chemistry: Molecule
@@ -76,6 +126,31 @@ chemistry: Organic chemistry
 chemistry: Mole (unit)
 chemistry: Polymer
 chemistry: Solution (chemistry)
+chemistry: Ionic bonding
+chemistry: Hydrogen bond
+chemistry: Electronegativity
+chemistry: Ammonia
+chemistry: Chemical equilibrium
+chemistry: Mixture
+chemistry: Stoichiometry
+chemistry: Oxidation state
+chemistry: Electrolysis
+chemistry: Inorganic chemistry
+chemistry: Hydrocarbon
+chemistry: Alcohol (chemistry)
+chemistry: Benzene
+chemistry: Nitrogen
+chemistry: Iron
+chemistry: Noble gas
+chemistry: Halogen
+chemistry: Alkali metal
+chemistry: Atomic orbital
+chemistry: State of matter
+chemistry: Crystal
+chemistry: Combustion
+chemistry: Distillation
+chemistry: Carbon dioxide
+chemistry: Chemical formula
 earth-science: Plate tectonics
 earth-science: Earth
 earth-science: Atmosphere of Earth
@@ -100,6 +175,31 @@ earth-science: Cloud
 earth-science: Wind
 earth-science: Fossil
 earth-science: Ice age
+earth-science: Geology
+earth-science: Geologic time scale
+earth-science: Metamorphic rock
+earth-science: Rock cycle
+earth-science: Magma
+earth-science: Weathering
+earth-science: Fault (geology)
+earth-science: Pangaea
+earth-science: Tsunami
+earth-science: Cave
+earth-science: Valley
+earth-science: Island
+earth-science: Lake
+earth-science: Groundwater
+earth-science: Tide
+earth-science: Ocean current
+earth-science: Meteorology
+earth-science: Precipitation
+earth-science: Thunderstorm
+earth-science: Tornado
+earth-science: Tropical cyclone
+earth-science: Ozone layer
+earth-science: Greenhouse effect
+earth-science: Carbon cycle
+earth-science: Climate change
 mathematics: Pythagorean theorem
 mathematics: Prime number
 mathematics: Set (mathematics)
@@ -125,6 +225,31 @@ mathematics: Group (mathematics)
 mathematics: Equation
 mathematics: Vector space
 mathematics: Graph theory
+mathematics: Natural number
+mathematics: Fraction
+mathematics: Arithmetic
+mathematics: Addition
+mathematics: Multiplication
+mathematics: Exponentiation
+mathematics: Square root
+mathematics: 0
+mathematics: Infinity
+mathematics: Sequence
+mathematics: E (mathematical constant)
+mathematics: Differential equation
+mathematics: Linear algebra
+mathematics: Number theory
+mathematics: Combinatorics
+mathematics: Topology
+mathematics: Fractal
+mathematics: Statistics
+mathematics: Normal distribution
+mathematics: Angle
+mathematics: Polygon
+mathematics: Sphere
+mathematics: Cartesian coordinate system
+mathematics: Axiom
+mathematics: Mathematical logic
 computer-science: Turing machine
 computer-science: Compiler
 computer-science: Quicksort
@@ -151,3 +276,28 @@ computer-science: Binary search
 computer-science: Linked list
 computer-science: Computational complexity theory
 computer-science: Source code
+computer-science: Computer science
+computer-science: Computer programming
+computer-science: Logic gate
+computer-science: Integrated circuit
+computer-science: Random-access memory
+computer-science: File system
+computer-science: Graphical user interface
+computer-science: Assembly language
+computer-science: Object-oriented programming
+computer-science: Functional programming
+computer-science: Array (data structure)
+computer-science: Stack (abstract data type)
+computer-science: Queue (abstract data type)
+computer-science: Regular expression
+computer-science: Big O notation
+computer-science: Lambda calculus
+computer-science: Formal language
+computer-science: Finite-state machine
+computer-science: Information theory
+computer-science: Neural network (machine learning)
+computer-science: Public-key cryptography
+computer-science: Internet protocol suite
+computer-science: Computer security
+computer-science: Computer graphics
+computer-science: Unicode

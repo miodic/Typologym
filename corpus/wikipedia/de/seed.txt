@@ -1,0 +1,15 @@
+title: Same (Pflanze)
+qid: Q40763
+lang: de
+topic: biology
+revision: 271473524
+url: https://de.wikipedia.org/wiki/Same_(Pflanze)
+license: CC BY-SA 4.0
+
+Ein Same oder Samen (mittelhochdeutsch same 'Same, samenähnliche Frucht'; wie lateinisch semen 'Samen', 'Setzling', "das Fallengelassene", aus indogermanischer Wurzel sei 'entsenden', 'werfen' und verwandt mit säen), im Plural auch Sämereien, ist eine der Ausbreitung dienende Gewebestruktur der Samenpflanzen (Spermatophyta), die aus einer Samenschale (Testa), dem Embryo und häufig noch einem Nährgewebe (Endosperm oder Perisperm) besteht. Der Same bzw. das Samenkorn bietet dem Pflanzenembryo die Voraussetzungen, um unter günstigen Keimungsbedingungen zu einem Sämling und dann zu einer ausgewachsenen Pflanze heranzuwachsen.
+
+Samen entstehen, nachdem eine in den Samenanlagen sitzende Eizelle durch eine generative Zelle eines Pollenkorns befruchtet wurde. Aus der befruchteten Eizelle (Zygote) entsteht durch mitotische Zellteilungen ein pflanzlicher Embryo, der aber nicht weiterwächst, sondern durch teilweise Austrocknung in einer Art vorläufiger Wartestellung gehalten wird.
+
+Dabei gibt es bedeutende Detailunterschiede zwischen
+
+Gärtner und Landwirte sprechen statt von Samen häufig von Saat oder Saatgut. Pflanzensamen enthalten von Natur aus endophytische Mikroorganismen, die verschiedene Funktionen erfüllen können, darunter der Schutz vor Krankheiten.

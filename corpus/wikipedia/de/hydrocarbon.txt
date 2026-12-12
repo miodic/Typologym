@@ -1,0 +1,63 @@
+title: Kohlenwasserstoffe
+qid: Q43648
+lang: de
+topic: chemistry
+revision: 269520178
+url: https://de.wikipedia.org/wiki/Kohlenwasserstoffe
+license: CC BY-SA 4.0
+
+Die Kohlenwasserstoffe sind eine Stoffgruppe chemischer Verbindungen, die nur aus Kohlenstoff und Wasserstoff bestehen. Diese Stoffgruppe ist vielfältig, da Kohlenwasserstoffe Kohlenstoffketten, -ringe oder Kombinationen daraus enthalten können. Es gibt mehrere Untergruppen wie Alkane, Alkene, Alkine und Aromaten (Arene). Die Kohlenwasserstoffe haben vor allem durch ihre Verwendung als fossile Brennstoffe und in der organischen Synthese eine große technische Bedeutung erlangt.
+
+Kohlenwasserstoffe sind in der Regel farblos, hydrophob und entflammbar.
+
+# Vorkommen
+
+Kohlenwasserstoffe sind in der Natur insbesondere in Erdöl und Erdgas in sehr großer Menge enthalten, weshalb diese beiden Bodenschätze auch unter dem Überbegriff fossile Kohlenwasserstoffe zusammengefasst werden. Sie sind zudem verbreitet in vielen Pflanzen z. B. als Terpene, Carotinoide und Kautschuk, und so kommen sie fossil auch in Kohle vor. Einfache Kohlenwasserstoffe, insbesondere Methan, sind Stoffwechselprodukte einiger Mikroorganismen. Im Weltall sind Kohlenwasserstoffe meist in Form von Methan und Ethan, auf Kometen, Planeten und Monden sowie in interstellarer Materie nachgewiesen.
+
+Einige wenige (wie zum Beispiel Idrialin und Kratochvilit) treten in der Natur auch als Mineral auf.
+
+# Systematik
+
+Kohlenwasserstoffe lassen sich unterteilen in die aromatischen und die aliphatischen Kohlenwasserstoffe, bei denen wieder ungesättigte und gesättigte Verbindungen unterschieden werden.
+
+## Gesättigte Kohlenwasserstoffe
+
+Bei gesättigten Kohlenwasserstoffen handelt es sich um chemische Verbindungen, die ausschließlich C-C-Einfachbindungen enthalten. Alle anderen möglichen Bindungen sind bereits mit Wasserstoffatomen besetzt und es lässt sich kein Wasserstoff anlagern, eine weitere Hydrierung ist nicht möglich. Sie werden in unverzweigte, verzweigte und ringförmige Verbindungen unterteilt. Gesättigte Kohlenwasserstoffe reagieren träger als die ungesättigten Kohlenwasserstoffe mit gleicher Anzahl von Kohlenstoffatomen. Die einfachsten Alkane sind Methan (CH4), Ethan (C2H6), und Propan (C3H8).
+
+Bei mehr als drei Kohlenstoffatomen, also ab den Butanen (C4 H10), kann das Molekül unverzweigt oder verzweigt sein. Es handelt sich dann um Konstitutionsisomere. Verzweigte Moleküle entstehen, wenn mindestens ein Kohlenstoffatom mit drei oder mehr anderen Kohlenstoffatomen verbunden ist. Bei kettenförmigen Verbindungen hat jedes Atom maximal zwei Bindungen mit anderen Kohlenstoffatomen. Kohlenwasserstoffe mit gleicher Summenformel können somit verschiedene Strukturformeln (Verknüpfungen der C-Atome) aufweisen. Unverzweigte und verzweigte Kohlenwasserstoffe werden systematisch als Alkane bezeichnet. Allgemein lautet die Summenformel für die homologe Reihe der kettenförmigen und verzweigten Alkane CnH2n+2. Unverzweigte und verzweigte Alkane mit derselben Anzahl von Kohlenstoff- und Wasserstoffatomen haben leicht unterschiedliche physikalische und chemische Eigenschaften, ebenso ist ihre biologische Abbaubarkeit unterschiedlich.
+
+## Ungesättigte Kohlenwasserstoffe
+
+Ungesättigte Kohlenwasserstoffe lassen sich hydrieren. Sie sind allgemein reaktiver als gesättigte Kohlenwasserstoffe mit der gleichen Anzahl Kohlenstoffatome. Sie lassen sich nach der Art der Bindungen in Alkene und Alkine einteilen. Auch ungesättigte Kohlenwasserstoffe können verzweigt oder unverzweigt sein.
+
+## Aromatische Kohlenwasserstoffe
+
+Die dritte wichtige Gruppe sind die aromatischen Kohlenwasserstoffe. Dabei handelt es sich um Kohlenwasserstoffe, die Aromatizität aufweisen und meist C6-Ringe besitzen (Arene). Der bekannteste Vertreter ist das Benzol (C6H6). Eine Untergruppe der Aromaten sind die polyzyklischen aromatischen Kohlenwasserstoffe. Bei ihnen handelt es sich um Verbindungen, die aus mehreren aneinander hängenden Benzolringen bestehen. Ein bekannter Vertreter ist das Naphthalin (C10H8).
+
+Kohlenwasserstoffe, die vom Aufbau her Platonischen Körpern entsprechen, bezeichnet man als Platonische Kohlenwasserstoffe. Hierzu gehören Tetrahedran, Cuban und Dodecahedran.
+
+# Gewinnung und Darstellung
+
+Es sind eine Reihe von Syntheseverfahren für Kohlenwasserstoffe bekannt. Für Alkane sind die Wurtz-Synthese und die Kolbe-Synthese allgemeine Darstellungsverfahren, um gezielt Kohlenwasserstoffe bestimmter Kettenlänge zu erhalten. Bedeutend ist auch die Fischer-Tropsch-Synthese zur Herstellung von Gemischen von Alkanen und Alkenen. Bei den aromatischen Kohlenwasserstoffen sind die Dehydrocyclisierung und Crackaromatisierung bekannte Syntheseverfahren.
+
+# Eigenschaften
+
+In Wasser weisen viele unpolare Kohlenwasserstoffe eine sehr geringe Löslichkeit auf; in den meisten organischen Lösungsmitteln sind sie jedoch gut löslich. Das heißt, Kohlenwasserstoffe sind hydrophob, also auch lipophil.
+
+Gasförmige Kohlenwasserstoffe brennen sehr schnell und mit heißer Flamme; die dabei frei werdende Energie ist groß. Flüssige Kohlenwasserstoffe mit niedrigem Siedepunkt verdampfen leicht; infolge ihres auch niedrigen Flammpunktes sind Brände leicht zu entfachen. Bei der optimalen (vollständigen) Verbrennung von Kohlenwasserstoffen entsteht Wasser und Kohlenstoffdioxid, bei unzureichender (unvollständiger) Verbrennung können auch Kohlenstoffmonoxid oder Kohlenstoff (Ruß) entstehen. Die Reaktivität der Alkane ist abhängig von ihrer Kettenlänge. Langkettige Alkane sind relativ inert (wenig reaktiv). Verbrennt Kohlenwasserstoff mit rußender Flamme, kann dies auch ein Anzeichen für einen höheren Kohlenstoffanteil in der Verbindung (größere Kettenlänge) sein.
+
+Alkane gehen aber - neben Redoxreaktionen bei ihrer Verbrennung - Substitutionsreaktionen ein, wobei Wasserstoffatome gegen andere Atome und Atomgruppen, aber hauptsächlich Halogene ausgetauscht werden können. Alkene und Alkine hingegen sind recht reaktionsfreudig und reagieren mit vielen Verbindungen unter Anlagerung an die C - C-Mehrfachbindung (Additionsreaktion).
+
+Die vergleichsweise hohe Neigung der Kohlenstoffatome zur Ausbildung von Ketten C-C-C-... (Verkettung oder Katenisierung, englisch catenation, von lateinisch catena 'Kette') ist für die Vielfalt der Kohlenwasserstoffe entscheidend und beruht auf der höheren Bindungsenergie der kovalenten C - C-Bindungen (356 kJ/mol) im Vergleich zu höheren Homologen der 14. Gruppe (z. B. Si - Si (226 kJ/mol), Ge - Ge (186 kJ/mol)). Weiterhin ist die C - H-Bindung ebenfalls thermodynamisch stabiler als die Si - H-, Ge - H- oder Sn - H-Bindung. So kann erklärt werden, warum es eine höhere Vielfalt an Kohlenwasserstoffen als an Silicium- oder Germaniumwasserstoffen gibt.
+
+# Verwendung
+
+Alkane werden häufig als fossiler Energieträger in Gemischen wie Biogas, Flüssiggas, Benzin, Dieselkraftstoff, Heizöl, Kerosin, Petroleum verwendet. Die bedeutendsten Alkane sind die niedermolekularen Alkane Methan, Ethan und Propan. Alkane wie Butan, Isopentan, verschiedene Hexane und das Cycloalkan Cyclohexan sind Bestandteile in Motorenbenzin.
+
+Die Kohlenwasserstoffe dienen als Ausgangsstoff für eine Vielzahl von industriell bedeutenden chemischen Synthesevorgängen. Von technischer Bedeutung sind Alkene wie Ethen und Cyclohexen, Alkine wie Ethin und Polyene wie 1,3-Butadien, Isopren und Cyclopentadien. Viele Arene besitzen technische Bedeutung, darunter Benzol, Toluol, Xylol und Styrol.
+
+Wichtig sind die Polymerisationsprodukte der Kohlenwasserstoffe wie zum Beispiel Polystyrol, Polyethylen, Polypropylen, Polyethin, viele Copolymere sowie die halogenierten Kohlenwasserstoffpolymere wie Polyvinylchlorid und Polytetrafluorethylen. Darüber hinaus dienen Kohlenwasserstoffe als lipophile Lösemittel. Die Waschbenzin-Sorte 70/100 hat den Siedebereich 70-100 {°}C.
+
+# Umweltbelastung
+
+Kohlenwasserstoffe machen - nach Definition der Weltgesundheitsorganisation WHO - den Hauptteil der flüchtigen organischen Verbindungen (abgekürzt auch VOC) aus; diese gelten bei Emission als umweltschädigend. Zwecks Emissionsreduktion wird z. B. in der Schweiz auf diese Emissionen eine Lenkungsabgabe (VOC-Abgabe) erhoben. Außerdem hat Methangas einen fördernden Einfluss auf den Treibhauseffekt.
