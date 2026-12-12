@@ -1,4 +1,5 @@
 use core::error::Error as _;
+use core::num::NonZeroU64;
 use core::time::Duration;
 use std::collections::HashSet;
 use std::fs;
@@ -8,15 +9,16 @@ use std::time::UNIX_EPOCH;
 
 use corpus::{Domain, Lang, Qid};
 use fetch::{
-    Client, Error, Options, Source, geography, parse_domain, parse_sources, run, verify, vital,
+    Client, Error, IpFamily, Options, Source, geography, parse_domain, parse_sources, run, verify,
+    vital,
 };
 
 const USAGE: &str = "usage:
   corpus-fetch [--domain-dir DIR] [--sources FILE] [--force] [--persistent] [--skip-done]
-               [--spacing SECONDS] [--deadline UNIX_SECONDS]
+               [--spacing SECONDS] [--deadline UNIX_SECONDS] [--ipv4]
   corpus-fetch --verify [--delete] [--domain-dir DIR] [--sources FILE]
-  corpus-fetch geography-index [--domain-dir DIR] [--spacing SECONDS]
-  corpus-fetch vital-index [--domain-dir DIR] [--exclude-titles FILE]... [--out FILE] [--spacing SECONDS]
+  corpus-fetch geography-index [--domain-dir DIR] [--spacing SECONDS] [--ipv4]
+  corpus-fetch vital-index [--domain-dir DIR] [--exclude-titles FILE]... [--out FILE] [--spacing SECONDS] [--ipv4]
 
 Reads DIR/domain.toml and the source list, and writes DIR/<lang>/<slug>.txt for each source.
 A file whose header names the current revision is skipped.
@@ -24,10 +26,11 @@ A file whose header names the current revision is skipped.
   --domain-dir DIR      the domain directory, `corpus/wikipedia` by default, `corpus/geography` for geography-index
   --sources FILE        the source list, DIR/sources.txt by default
   --force               fetch and rewrite every file
-  --persistent          keep retrying an article that fails for a transient reason until it succeeds
+  --persistent          retry an article that fails for a transient reason, up to 50 attempts
   --skip-done           take an article whose file checks out on disk as done, without looking up its revision
-  --spacing SECONDS     the pause between two requests, 1 by default
+  --spacing SECONDS     the pause between two requests, at least 1, and 1 by default
   --deadline SECONDS    stop before a request that would start after this Unix time
+  --ipv4                connect over IPv4 only, for a network where IPv6 is unreachable
   --verify              check every file of the source list against its header and DIR/.manifest, without the network
   --delete              with --verify, delete the corrupt files so the next run fetches them again
   --exclude-titles FILE for vital-index, a further list of `topic: Title` lines to leave out
@@ -51,8 +54,15 @@ struct Args {
     command: Command,
     domain_dir: Option<PathBuf>,
     sources: Option<PathBuf>,
-    spacing: Duration,
+    spacing: NonZeroU64,
+    ip_family: IpFamily,
     options: Options,
+}
+
+impl Args {
+    const fn spacing(&self) -> Duration {
+        Duration::from_secs(self.spacing.get())
+    }
 }
 
 fn parse_args(mut args: impl Iterator<Item = String>) -> Result<Option<Args>, String> {
@@ -60,7 +70,8 @@ fn parse_args(mut args: impl Iterator<Item = String>) -> Result<Option<Args>, St
         command: Command::Fetch,
         domain_dir: None,
         sources: None,
-        spacing: Duration::from_secs(1),
+        spacing: NonZeroU64::MIN,
+        ip_family: IpFamily::Any,
         options: Options::default(),
     };
     let mut delete = false;
@@ -83,16 +94,16 @@ fn parse_args(mut args: impl Iterator<Item = String>) -> Result<Option<Args>, St
             "--force" => parsed.options.force = true,
             "--persistent" => parsed.options.persistent = true,
             "--skip-done" => parsed.options.skip_done = true,
+            "--ipv4" => parsed.ip_family = IpFamily::Ipv4Only,
             "--domain-dir" => parsed.domain_dir = Some(PathBuf::from(value(&mut args, &arg)?)),
             "--sources" => parsed.sources = Some(PathBuf::from(value(&mut args, &arg)?)),
             "--exclude-titles" => exclude.push(PathBuf::from(value(&mut args, &arg)?)),
             "--out" => out = Some(PathBuf::from(value(&mut args, &arg)?)),
             "--spacing" => {
                 let text = value(&mut args, &arg)?;
-                let secs = text
-                    .parse::<u64>()
-                    .map_err(|_| format!("`--spacing {text}` is not a whole number of seconds"))?;
-                parsed.spacing = Duration::from_secs(secs);
+                parsed.spacing = text.parse::<NonZeroU64>().map_err(|_| {
+                    format!("`--spacing {text}` is not a whole number of seconds from 1 up")
+                })?;
             }
             "--deadline" => {
                 let text = value(&mut args, &arg)?;
@@ -192,7 +203,7 @@ fn domain_dir(args: &Args, default: &str) -> PathBuf {
 fn fetch(args: &Args) -> Result<ExitCode, Error> {
     let dir = domain_dir(args, "corpus/wikipedia");
     let sources = load_sources(&dir, args.sources.as_deref())?;
-    let mut client = Client::new(args.spacing);
+    let mut client = Client::new(args.spacing(), args.ip_family);
     let summary = run(&mut client, &dir, &sources, args.options)?;
     for (name, error) in &summary.given_up {
         eprintln!("given-up article={name} error=\"{error}\"");
@@ -223,7 +234,7 @@ fn verify_command(args: &Args, delete: bool) -> Result<ExitCode, Error> {
     let verified = verify(&dir, &sources, delete)?;
     eprintln!(
         "verified files={} good={} missing={} corrupt={} deleted={} unlisted={} manifest={}",
-        sources.len() * 2,
+        sources.len() * Lang::ALL.len(),
         verified.good,
         verified.missing.len(),
         verified.corrupt.len(),
@@ -240,7 +251,7 @@ fn verify_command(args: &Args, delete: bool) -> Result<ExitCode, Error> {
 
 fn geography_index(args: &Args) -> Result<ExitCode, Error> {
     let dir = domain_dir(args, "corpus/geography");
-    let mut client = Client::new(args.spacing);
+    let mut client = Client::new(args.spacing(), args.ip_family);
     let (entries, dropped) = geography::index(&mut client, &dir)?;
     for (topic, count) in geography::counts(&entries) {
         println!("topic={topic} count={count}");
@@ -248,13 +259,27 @@ fn geography_index(args: &Args) -> Result<ExitCode, Error> {
     for line in &dropped.no_continent {
         eprintln!("warn dropped reason=no-continent item=\"{line}\"");
     }
+    for line in &dropped.no_continent_members {
+        eprintln!("warn dropped reason=country-without-continent item=\"{line}\"");
+    }
     for line in &dropped.same_file {
         eprintln!("warn dropped reason=same-file item=\"{line}\"");
     }
+    let mut renamed = 0;
+    for entry in &entries {
+        if let Some(file) = &entry.file {
+            eprintln!(
+                "warn renamed reason=same-file item=\"{} | {}\" file={file}",
+                entry.title, entry.qid
+            );
+            renamed += 1;
+        }
+    }
     println!(
-        "total={} dropped_no_continent={} dropped_duplicate={} dropped_same_file={} dir={}",
+        "total={} renamed={renamed} dropped_no_continent={} dropped_no_continent_members={} dropped_duplicate={} dropped_same_file={} dir={}",
         entries.len(),
         dropped.no_continent.len(),
+        dropped.no_continent_members.len(),
         dropped.duplicate,
         dropped.same_file.len(),
         dir.display()
@@ -276,7 +301,7 @@ fn vital_index(args: &Args, exclude: &[PathBuf], out: Option<&Path>) -> Result<E
     known.dedup();
     let items = header_items(&dir)?;
     let out = out.map_or_else(|| dir.join("sources-remote.txt"), Path::to_path_buf);
-    let mut client = Client::new(args.spacing);
+    let mut client = Client::new(args.spacing(), args.ip_family);
     let (entries, dropped) = vital::index(&mut client, &domain, &known, &items, &out)?;
     for topic in &domain.topics {
         let count = entries
@@ -353,7 +378,7 @@ mod tests {
         .unwrap();
         assert!(matches!(args.command, Command::Fetch));
         assert!(args.options.persistent && args.options.skip_done && !args.options.force);
-        assert_eq!(args.spacing, Duration::from_secs(60));
+        assert_eq!(args.spacing(), Duration::from_secs(60));
         assert_eq!(
             args.options.deadline,
             Some(UNIX_EPOCH + Duration::from_secs(1_800_000_000))
@@ -376,6 +401,7 @@ mod tests {
         );
         for bad in [
             &["--spacing", "1.5"][..],
+            &["--spacing", "0"],
             &["--spacing"],
             &["--deadline", "soon"],
             &["--delete"],
@@ -384,5 +410,24 @@ mod tests {
             assert!(parse(bad).is_err(), "{bad:?}");
         }
         assert!(parse(&["--help"]).unwrap().is_none());
+    }
+
+    #[test]
+    fn ipv4_restricts_the_ip_family() {
+        let any = parse(&["--persistent"]).unwrap().unwrap();
+        assert_eq!(any.ip_family, IpFamily::Any);
+        for args in [
+            &["--ipv4"][..],
+            &["geography-index", "--ipv4"],
+            &["--verify", "--ipv4"],
+        ] {
+            let parsed = parse(args).unwrap().unwrap();
+            assert_eq!(parsed.ip_family, IpFamily::Ipv4Only, "{args:?}");
+        }
+    }
+
+    #[test]
+    fn usage_names_the_retry_limit_of_a_persistent_run() {
+        assert!(USAGE.contains(&format!("up to {} attempts", fetch::PERSISTENT_ATTEMPTS)));
     }
 }

@@ -3,7 +3,7 @@ set -u
 
 usage() {
     cat <<'EOF'
-usage: scripts/geography-scrape.sh CHECKOUT [--deadline-days DAYS] [--spacing SECONDS] [--bin PATH]
+usage: scripts/geography-scrape.sh CHECKOUT [--deadline-days DAYS] [--spacing SECONDS] [--bin PATH] [--ipv4]
 
 Fetches the long-run corpus into the checkout at CHECKOUT, one request per SECONDS (60 by default),
 in three stages, so an early stop cuts the least important part:
@@ -21,6 +21,8 @@ The runner stops at the deadline, DAYS after its first start (14 by default), an
 that fails `--verify`, so the corpus holds only complete, verified files.
 The deadline is kept in CHECKOUT/corpus/.scrape/deadline, so a restarted runner keeps the first one;
 delete that file to start a new deadline.
+
+--ipv4 makes the fetcher connect over IPv4 only, for a machine whose IPv6 route is unreachable.
 
 The binary is CHECKOUT/corpus-fetch unless --bin names another. Build it as a static binary on a
 machine with Rust, so the remote machine needs no toolchain:
@@ -53,11 +55,13 @@ shift
 deadline_days=14
 spacing=60
 bin="$checkout/corpus-fetch"
+family=()
 while [[ $# -gt 0 ]]; do
     case $1 in
         --deadline-days) deadline_days=$2; shift 2 ;;
         --spacing) spacing=$2; shift 2 ;;
         --bin) bin=$(realpath "$2"); shift 2 ;;
+        --ipv4) family=(--ipv4); shift ;;
         *) echo "error: \`$1\` is not an argument of geography-scrape.sh" >&2; usage >&2; exit 2 ;;
     esac
 done
@@ -116,6 +120,13 @@ fetcher() {
     return $code
 }
 
+pause() {
+    sleep "$1" &
+    child=$!
+    wait "$child"
+    child=0
+}
+
 stage_dir() {
     case $1 in
         2) echo "$wikipedia" ;;
@@ -138,7 +149,7 @@ run_stage() {
             return 3
         fi
         fetcher --domain-dir "$dir" --sources "$sources" --persistent --skip-done \
-            --spacing "$spacing" --deadline "$deadline"
+            --spacing "$spacing" --deadline "$deadline" "${family[@]}"
         local code=$?
         say "event=fetcher-exit stage=$stage code=$code"
         case $code in
@@ -156,7 +167,7 @@ run_stage() {
                     return 0
                 fi
                 say "event=refetch stage=$stage reason=verify-deleted-files"
-                sleep "$spacing"
+                pause "$spacing"
                 ;;
             2)
                 say "event=stop reason=setup-error stage=$stage hint=\"tail $log\""
@@ -167,7 +178,7 @@ run_stage() {
                 ;;
             *)
                 say "event=restart stage=$stage reason=crash code=$code pause_s=$restart_pause"
-                sleep "$restart_pause"
+                pause "$restart_pause"
                 ;;
         esac
     done
@@ -191,7 +202,7 @@ Status:  grep -E 'runner|^done|^verified' $log | tail
 Stop:    kill $$   (or Ctrl-c in this screen window); the files stay complete, and a restart continues.
 EOF
 
-say "event=start pid=$$ deadline=$deadline spacing_s=$spacing bin=$bin"
+say "event=start pid=$$ deadline=$deadline spacing_s=$spacing bin=$bin ipv4_only=${#family[@]}"
 for stage in 1 2 3; do
     run_stage "$stage"
     case $? in

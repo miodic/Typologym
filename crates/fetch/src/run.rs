@@ -80,18 +80,11 @@ pub fn run(
         options.skip_done
     );
 
+    client.set_deadline(options.deadline);
     let mut queue = Queue::new(jobs, options.persistent);
     let mut found: HashMap<usize, Result<Found>> = HashMap::new();
     let mut last_error: HashMap<Job, String> = HashMap::new();
     while let Some(next) = queue.take() {
-        if let Some(deadline) = options.deadline
-            && SystemTime::now() + client.next_wait() >= deadline
-        {
-            summary.deadline_reached = true;
-            summary.left = queue.remaining() + 1;
-            eprintln!("run stop reason=deadline left={}", summary.left);
-            return Ok(summary);
-        }
         let job = next.job;
         let source = &sources[job.source];
         let result = match found.remove(&job.source) {
@@ -116,6 +109,12 @@ pub fn run(
             synced
         });
         match result {
+            Err(Error::Deadline) => {
+                summary.deadline_reached = true;
+                summary.left = queue.remaining() + 1;
+                eprintln!("run stop reason=deadline left={}", summary.left);
+                break;
+            }
             Ok(synced) => {
                 summary.done += 1;
                 match synced {
@@ -164,9 +163,10 @@ fn lookup_batch(
             batch.push(job.source);
         }
     }
-    let asked: Vec<&Source> = batch.iter().map(|&idx| &sources[idx]).collect();
-    let results = lookup(client, &asked)?;
-    eprintln!("lookup sources={}", batch.len());
+    let sources_asked: Vec<&Source> = batch.iter().map(|&idx| &sources[idx]).collect();
+    let results = lookup(client, &sources_asked)?;
+    let (asked, answered) = (batch.len(), results.len());
+    eprintln!("lookup sources={asked}");
     let mut current_result = None;
     for (idx, result) in batch.into_iter().zip(results) {
         if idx == current {
@@ -175,9 +175,7 @@ fn lookup_batch(
             found.insert(idx, result);
         }
     }
-    current_result.ok_or_else(|| Error::Index {
-        problem: "a lookup returned fewer results than it was asked for".to_string(),
-    })
+    current_result.ok_or(Error::ShortLookup { asked, answered })
 }
 
 fn sync(
@@ -189,7 +187,7 @@ fn sync(
     manifest: &mut Manifest,
     force: bool,
 ) -> Result<Synced> {
-    let rel = store::rel_path(lang, &source.slug());
+    let rel = store::rel_path(lang, source.slug());
     let remote = found.remote(lang);
     if !force {
         let expect = Expect {
@@ -237,7 +235,7 @@ fn is_done(
     lang: Lang,
     manifest: &mut Manifest,
 ) -> Result<bool> {
-    let rel = store::rel_path(lang, &source.slug());
+    let rel = store::rel_path(lang, source.slug());
     let expect = Expect {
         lang,
         topic: source.topic,
@@ -274,6 +272,11 @@ fn fail(queue: &mut Queue<Job>, next: Next<Job>, err: &Error, name: &str, messag
         "queue move={to} article={name} attempts={attempts} failure={failure_name} failed_queue={} error=\"{message}\"",
         queue.failed_len()
     );
+    if matches!(moved, Moved::GivenUp { .. }) && failure == crate::Failure::Transient {
+        eprintln!(
+            "warn queue give-up reason=attempt-limit article={name} attempts={attempts} error=\"{message}\""
+        );
+    }
 }
 
 fn progress(summary: &Summary, queue: &Queue<Job>, client: &Client) {
@@ -307,7 +310,7 @@ fn format_eta(eta: Duration) -> String {
 }
 
 fn job_name(source: &Source, lang: Lang) -> String {
-    store::rel_path(lang, &source.slug())
+    store::rel_path(lang, source.slug())
 }
 
 #[must_use]
@@ -351,7 +354,7 @@ pub fn verify(domain_dir: &Path, sources: &[Source], delete: bool) -> Result<Ver
     let mut listed = HashSet::new();
     for source in sources {
         for lang in Lang::ALL {
-            let rel = store::rel_path(lang, &source.slug());
+            let rel = store::rel_path(lang, source.slug());
             let expect = Expect {
                 lang,
                 topic: source.topic,

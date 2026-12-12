@@ -9,19 +9,19 @@ use sha2::{Digest, Sha256};
 
 use crate::{Error, Result};
 
-pub const MANIFEST: &str = ".manifest";
+pub(crate) const MANIFEST: &str = ".manifest";
 
 const TEMP_SUFFIX: &str = ".tmp";
 
 #[derive(Debug)]
-pub struct Manifest {
+pub(crate) struct Manifest {
     path: PathBuf,
     entries: BTreeMap<String, String>,
     exists: bool,
 }
 
 impl Manifest {
-    pub fn load(domain_dir: &Path) -> Result<Self> {
+    pub(crate) fn load(domain_dir: &Path) -> Result<Self> {
         let path = domain_dir.join(MANIFEST);
         let (entries, exists) = match fs::read_to_string(&path) {
             Ok(text) => {
@@ -45,16 +45,16 @@ impl Manifest {
     }
 
     #[must_use]
-    pub const fn exists(&self) -> bool {
+    pub(crate) const fn exists(&self) -> bool {
         self.exists
     }
 
     #[must_use]
-    pub fn get(&self, rel: &str) -> Option<&str> {
+    pub(crate) fn get(&self, rel: &str) -> Option<&str> {
         self.entries.get(rel).map(String::as_str)
     }
 
-    pub fn set(&mut self, rel: &str, hash: String) -> Result<()> {
+    pub(crate) fn set(&mut self, rel: &str, hash: String) -> Result<()> {
         if self.entries.get(rel) == Some(&hash) {
             return Ok(());
         }
@@ -62,7 +62,7 @@ impl Manifest {
         self.save()
     }
 
-    pub fn remove(&mut self, rel: &str) -> Result<()> {
+    pub(crate) fn remove(&mut self, rel: &str) -> Result<()> {
         if self.entries.remove(rel).is_some() {
             self.save()?;
         }
@@ -155,18 +155,25 @@ pub(crate) fn write_article(
     manifest: &mut Manifest,
 ) -> Result<()> {
     let path = domain_dir.join(rel);
+    if let Err(problem) = check_written(text, expected) {
+        return Err(Error::Rendered { path, problem });
+    }
     if let Some(dir) = path.parent() {
         fs::create_dir_all(dir).map_err(|source| io_error(dir, source))?;
     }
     let temp = temp_path(&path);
     write_synced(&temp, text.as_bytes())?;
     let back = fs::read(&temp).map_err(|source| io_error(&temp, source))?;
-    let checked = core::str::from_utf8(&back)
-        .map_err(|err| err.to_string())
-        .and_then(|back| check_written(back, expected));
-    if let Err(problem) = checked {
+    if back != text.as_bytes() {
         let _ = fs::remove_file(&temp);
-        return Err(Error::Corrupt { path, problem });
+        return Err(Error::Corrupt {
+            path,
+            problem: format!(
+                "read back {} bytes that differ from the {} bytes written",
+                back.len(),
+                text.len()
+            ),
+        });
     }
     // Why: the manifest takes the checksum before the rename so a crash between them forces a refetch.
     manifest.set(rel, sha256_hex(&back))?;
@@ -426,8 +433,15 @@ mod tests {
             revision: Revision::from(7),
             ..header.clone()
         };
-        let result = write_article(&dir, &rel, &text(&wrong), &header, &mut manifest);
-        assert!(matches!(result, Err(Error::Corrupt { .. })), "{result:?}");
+        for unusable in [text(&wrong), "garbage".to_string()] {
+            let result = write_article(&dir, &rel, &unusable, &header, &mut manifest);
+            assert!(matches!(result, Err(Error::Rendered { .. })), "{result:?}");
+            assert_eq!(
+                result.unwrap_err().failure(),
+                crate::Failure::Permanent,
+                "a rendering that fails its check fails again on a retry"
+            );
+        }
         assert_eq!(fs::read(dir.join(&rel)).unwrap(), written);
         assert_eq!(Manifest::load(&dir).unwrap().get(&rel), reloaded.get(&rel));
         assert!(!dir.join("en/.andorra.txt.tmp").exists());

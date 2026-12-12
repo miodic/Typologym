@@ -1,9 +1,11 @@
 use alloc::collections::VecDeque;
 
-pub const ATTEMPTS: u32 = 3;
+pub(crate) const ATTEMPTS: u32 = 3;
+
+pub const PERSISTENT_ATTEMPTS: u32 = 50;
 
 #[derive(Debug)]
-pub struct Queue<J> {
+pub(crate) struct Queue<J> {
     pending: VecDeque<J>,
     failed: VecDeque<Failed<J>>,
     given_up: Vec<Failed<J>>,
@@ -11,31 +13,31 @@ pub struct Queue<J> {
 }
 
 #[derive(Debug, Clone, PartialEq, Eq)]
-pub struct Failed<J> {
+pub(crate) struct Failed<J> {
     pub job: J,
     pub attempts: u32,
 }
 
 #[derive(Debug, Clone, PartialEq, Eq)]
-pub struct Next<J> {
+pub(crate) struct Next<J> {
     pub job: J,
     pub failed_attempts: u32,
 }
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
-pub enum Failure {
+pub(crate) enum Failure {
     Transient,
     Permanent,
 }
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
-pub enum Moved {
+pub(crate) enum Moved {
     Requeued { attempts: u32 },
     GivenUp { attempts: u32 },
 }
 
 impl<J> Queue<J> {
-    pub fn new(pending: impl IntoIterator<Item = J>, persistent: bool) -> Self {
+    pub(crate) fn new(pending: impl IntoIterator<Item = J>, persistent: bool) -> Self {
         Self {
             pending: pending.into_iter().collect(),
             failed: VecDeque::new(),
@@ -44,7 +46,7 @@ impl<J> Queue<J> {
         }
     }
 
-    pub fn take(&mut self) -> Option<Next<J>> {
+    pub(crate) fn take(&mut self) -> Option<Next<J>> {
         if let Some(job) = self.pending.pop_front() {
             return Some(Next {
                 job,
@@ -57,9 +59,14 @@ impl<J> Queue<J> {
         })
     }
 
-    pub fn fail(&mut self, next: Next<J>, failure: Failure) -> Moved {
+    pub(crate) fn fail(&mut self, next: Next<J>, failure: Failure) -> Moved {
         let attempts = next.failed_attempts + 1;
-        let keep = attempts < ATTEMPTS || (self.persistent && failure == Failure::Transient);
+        let limit = if self.persistent && failure == Failure::Transient {
+            PERSISTENT_ATTEMPTS
+        } else {
+            ATTEMPTS
+        };
+        let keep = attempts < limit;
         let failed = Failed {
             job: next.job,
             attempts,
@@ -73,24 +80,24 @@ impl<J> Queue<J> {
         }
     }
 
-    pub fn upcoming(&self) -> impl Iterator<Item = &J> {
+    pub(crate) fn upcoming(&self) -> impl Iterator<Item = &J> {
         self.pending
             .iter()
             .chain(self.failed.iter().map(|failed| &failed.job))
     }
 
     #[must_use]
-    pub fn remaining(&self) -> usize {
+    pub(crate) fn remaining(&self) -> usize {
         self.pending.len() + self.failed.len()
     }
 
     #[must_use]
-    pub fn failed_len(&self) -> usize {
+    pub(crate) fn failed_len(&self) -> usize {
         self.failed.len()
     }
 
     #[must_use]
-    pub fn given_up(&self) -> &[Failed<J>] {
+    pub(crate) fn given_up(&self) -> &[Failed<J>] {
         &self.given_up
     }
 }
@@ -128,11 +135,22 @@ mod tests {
     }
 
     #[test]
-    fn a_persistent_run_retries_a_transient_failure_without_end() {
+    fn a_persistent_run_retries_a_transient_failure_up_to_the_cap() {
         let mut queue = Queue::new(['a'], true);
         let order = drain(&mut queue, &[('a', 20, Failure::Transient)]);
         assert_eq!(order.len(), 21);
         assert!(queue.given_up().is_empty());
+
+        let mut queue = Queue::new(['a', 'b'], true);
+        let order = drain(&mut queue, &[('a', u32::MAX, Failure::Transient)]);
+        assert_eq!(order.len(), 1 + PERSISTENT_ATTEMPTS as usize);
+        assert_eq!(
+            queue.given_up(),
+            [Failed {
+                job: 'a',
+                attempts: PERSISTENT_ATTEMPTS
+            }]
+        );
     }
 
     #[test]
