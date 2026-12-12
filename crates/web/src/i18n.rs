@@ -58,6 +58,7 @@ messages! {
     Best => "Bestwert", "Best";
     StartHint => "Tippe einfach los. Absätze enden mit Enter.", "Just start typing. Paragraphs end with Enter.";
     EscLeaves => "Esc beendet ohne Wertung", "Esc leaves without a record";
+    EscStops => "Esc stoppt und speichert", "Esc stops and saves";
     Saving => "Wird gespeichert …", "Saving …";
     AdaptedFrom => "Bearbeitet nach dem Wikipedia-Artikel ", "Adapted from the Wikipedia article ";
     PersonalBest => "Persönliche Bestleistung", "Personal best";
@@ -67,6 +68,11 @@ messages! {
     NoEntries => "Noch keine Einträge.", "No entries yet.";
     Again => "Nochmal", "Again";
     Stopped => "Gestoppt", "Stopped";
+    Completed => "Abgeschlossen", "Completed";
+    Paragraphs => "Absätze", "Paragraphs";
+    ParagraphOf => "von", "of";
+    FromStart => "Von vorn", "From the start";
+    ContinueFrom => "Weiter ab Absatz", "Continue from paragraph";
     WpmOverTime => "WPM im Verlauf", "WPM over time";
     BestsByLength => "Bestwerte nach Länge", "Bests by length";
     BestsByPassage => "Bestwerte nach Text", "Bests by passage";

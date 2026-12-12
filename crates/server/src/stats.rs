@@ -1,6 +1,6 @@
-use alloc::collections::BTreeMap;
+use alloc::collections::{BTreeMap, BTreeSet};
 
-use api::{Attempt, Best, Category, Collected, Lang, PassageId, Player, Qid, Stats};
+use api::{Attempt, Best, Category, Collected, Lang, PassageId, Player, Qid, Resume, Stats};
 
 use crate::CorpusIndex;
 use crate::store::StoredAttempt;
@@ -76,4 +76,27 @@ pub(crate) fn build(player: &Player, attempts: &[StoredAttempt], corpus: &Corpus
         category_bests: category_bests.into_iter().collect(),
         collection,
     }
+}
+
+pub(crate) fn resume(attempts: &[StoredAttempt], lang: Lang, corpus: &CorpusIndex) -> Vec<Resume> {
+    let mut seen = BTreeSet::new();
+    attempts
+        .iter()
+        .filter(|attempt| {
+            attempt.passage.category == Category::Marathon && attempt.passage.lang == lang
+        })
+        .filter_map(|attempt| {
+            let qid = attempt.passage.qid;
+            let entry = corpus.get(qid, lang)?;
+            if entry.header().revision != attempt.revision || !seen.insert(qid) {
+                return None;
+            }
+            (!attempt.completed).then_some(Resume {
+                qid,
+                lang,
+                from: attempt.end_paragraph,
+                total: entry.paragraphs(),
+            })
+        })
+        .collect()
 }

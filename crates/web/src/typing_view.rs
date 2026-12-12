@@ -23,6 +23,7 @@ use crate::runs::{Tail, paragraph_runs};
 pub(crate) enum End {
     /// The last typable token was typed.
     Completed(Summary),
+    Stopped(Summary),
     /// Escape, with no record.
     Left,
 }
@@ -85,6 +86,7 @@ struct Live {
 
 pub(crate) fn typing_view(
     passage: Passage,
+    marathon: bool,
     lang: Signal<Lang>,
     on_end: Callback<End>,
     footer: impl IntoView + 'static,
@@ -204,7 +206,10 @@ pub(crate) fn typing_view(
             }
             "Escape" => {
                 ev.prevent_default();
-                finish(End::Left);
+                let stopped = marathon
+                    .then(|| session.with_value(|s| s.clone().stop(now())))
+                    .filter(|summary| summary.counts.keystrokes() > 0);
+                finish(stopped.map_or(End::Left, End::Stopped));
             }
             "Tab" => ev.prevent_default(),
             _ => {}
@@ -298,7 +303,7 @@ pub(crate) fn typing_view(
                     }),
                     None => Either::Right(view! { <span class="stat start">{t(Msg::StartHint)}</span> }),
                 }}
-                <span class="hint">{move || t(Msg::EscLeaves)}</span>
+                <span class="hint">{move || t(if marathon { Msg::EscStops } else { Msg::EscLeaves })}</span>
             </div>
             <article class="passage" id="passage">{blocks}</article>
             <footer class="attribution">{footer}</footer>

@@ -1,9 +1,11 @@
 //! The result of one session: its numbers, a calm personal-best mark, the leaderboard of the passage, and the ways on.
 
 use alloc::string::String;
+use alloc::vec::Vec;
 
 use api::AttemptResult;
-use leptos::either::EitherOf3;
+use corpus::Category;
+use leptos::either::{Either, EitherOf3};
 use leptos::prelude::*;
 
 use crate::app::{Ctx, Screen, category_name};
@@ -19,7 +21,14 @@ pub(crate) fn screen(ctx: Ctx, result: AttemptResult) -> impl IntoView {
         previous_best_wpm,
     } = result;
     let id = attempt.passage;
-    let board = LocalResource::new(move || client::leaderboard(id));
+    let marathon = id.category == Category::Marathon;
+    let board = LocalResource::new(move || async move {
+        if marathon {
+            Ok(Vec::new())
+        } else {
+            client::leaderboard(id).await
+        }
+    });
     let me = ctx
         .player
         .with_untracked(|p| p.as_ref().map(|p| String::from(p.name.as_str())));
@@ -34,9 +43,30 @@ pub(crate) fn screen(ctx: Ctx, result: AttemptResult) -> impl IntoView {
     let elapsed = attempt.counts.elapsed;
     let wpm = attempt.wpm;
 
+    let completed = attempt.completed;
+    let (first, last) = (attempt.start_paragraph, attempt.end_paragraph);
+    let continue_from = (marathon && !completed).then_some(last);
+
     let best_line = move || {
         let wpm_unit = ctx.t(Msg::Wpm);
-        match (personal_best, previous_best_wpm) {
+        if marathon {
+            let state = ctx.t(if completed {
+                Msg::Completed
+            } else {
+                Msg::Stopped
+            });
+            let covered = alloc::format!(
+                "{} {}–{}",
+                ctx.t(Msg::Paragraphs),
+                first.get().saturating_add(1),
+                last.get().saturating_add(1)
+            );
+            return Either::Left(view! {
+                <p class="marathon-state">{state}</p>
+                <p class="muted">{covered}</p>
+            });
+        }
+        Either::Right(match (personal_best, previous_best_wpm) {
             (true, Some(prev)) => EitherOf3::A(view! {
                 <p class="pb">{ctx.t(Msg::PersonalBest)}</p>
                 <p class="muted">{alloc::format!("{} {} {wpm_unit}", ctx.t(Msg::PreviousBest), figures::wpm(prev))}</p>
@@ -48,7 +78,7 @@ pub(crate) fn screen(ctx: Ctx, result: AttemptResult) -> impl IntoView {
             (false, prev) => EitherOf3::C(prev.map(|prev| view! {
                 <p class="muted">{alloc::format!("{} {} {wpm_unit}", ctx.t(Msg::Best), figures::wpm(prev))}</p>
             })),
-        }
+        })
     };
 
     let leaderboard = move || match board.get() {
@@ -97,13 +127,18 @@ pub(crate) fn screen(ctx: Ctx, result: AttemptResult) -> impl IntoView {
                 </div>
             </div>
             <div class="best-line">{best_line}</div>
-            <section class="board-section">
-                <h2>{move || ctx.t(Msg::Leaderboard)}</h2>
-                {leaderboard}
-            </section>
+            {(!marathon).then(|| view! {
+                <section class="board-section">
+                    <h2>{move || ctx.t(Msg::Leaderboard)}</h2>
+                    {leaderboard}
+                </section>
+            })}
             <div class="actions">
-                <button class="button primary" node_ref=again on:click=move |_| ctx.go(Screen::Typing(id))>
-                    {move || ctx.t(Msg::Again)}
+                <button class="button primary" node_ref=again on:click=move |_| ctx.go(Screen::Typing { id, from: continue_from })>
+                    {move || match continue_from {
+                        Some(from) => alloc::format!("{} {}", ctx.t(Msg::ContinueFrom), from.get().saturating_add(1)),
+                        None => String::from(ctx.t(Msg::Again)),
+                    }}
                 </button>
                 <button class="button" on:click=move |_| ctx.go(Screen::Library)>{move || ctx.t(Msg::Library)}</button>
                 <button class="button" on:click=move |_| ctx.go(Screen::Profile)>{move || ctx.t(Msg::Profile)}</button>

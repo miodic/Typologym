@@ -3,7 +3,7 @@
 use alloc::string::String;
 use alloc::vec::Vec;
 
-use api::{ArticleSummary, PassageId, Stats};
+use api::{ArticleSummary, PassageId, Resume, Stats};
 use corpus::{Category, Topic};
 use leptos::either::EitherOf3;
 use leptos::prelude::*;
@@ -47,14 +47,26 @@ pub(crate) fn screen(ctx: Ctx) -> impl IntoView {
         }
     });
 
+    let resume = LocalResource::new(move || {
+        let id = player.get();
+        let lang = ctx.lang.get();
+        async move {
+            match id {
+                Some(id) => client::resume(id, lang).await.unwrap_or_default(),
+                None => Vec::new(),
+            }
+        }
+    });
+
     let content = move || {
         let stats: Option<Stats> = stats.get().flatten();
+        let resume = resume.get().unwrap_or_default();
         match articles.get() {
             None => EitherOf3::A(muted(ctx, Msg::Loading)),
             Some(Err(f)) => {
                 EitherOf3::B(view! { <p class="error">{move || ctx.failure_text(f)}</p> })
             }
-            Some(Ok(list)) => EitherOf3::C(topics(ctx, &list, stats.as_ref())),
+            Some(Ok(list)) => EitherOf3::C(topics(ctx, &list, stats.as_ref(), &resume)),
         }
     };
 
@@ -66,7 +78,12 @@ pub(crate) fn screen(ctx: Ctx) -> impl IntoView {
     }
 }
 
-fn topics(ctx: Ctx, list: &[ArticleSummary], stats: Option<&Stats>) -> impl IntoView + use<> {
+fn topics(
+    ctx: Ctx,
+    list: &[ArticleSummary],
+    stats: Option<&Stats>,
+    resume: &[Resume],
+) -> impl IntoView + use<> {
     let wpm = estimate_wpm(stats.map_or(&[], |s| s.category_bests.as_slice()));
     let best_of =
         |id: PassageId| stats.and_then(|s| s.bests.iter().find(|b| b.passage == id).map(|b| b.wpm));
@@ -80,7 +97,6 @@ fn topics(ctx: Ctx, list: &[ArticleSummary], stats: Option<&Stats>) -> impl Into
                     let offers: Vec<Offer> = a
                         .categories
                         .iter()
-                        .filter(|(category, _)| *category != Category::Marathon)
                         .map(|&(category, chars)| {
                             let id = PassageId {
                                 qid: a.qid,
@@ -94,7 +110,11 @@ fn topics(ctx: Ctx, list: &[ArticleSummary], stats: Option<&Stats>) -> impl Into
                             }
                         })
                         .collect();
-                    article_row(ctx, a.title.clone(), offers, wpm)
+                    let resume = resume
+                        .iter()
+                        .find(|r| r.qid == a.qid && r.lang == a.lang)
+                        .copied();
+                    article_row(ctx, a.title.clone(), offers, resume, wpm)
                 })
                 .collect();
             (!rows.is_empty()).then(|| {
@@ -109,14 +129,21 @@ fn topics(ctx: Ctx, list: &[ArticleSummary], stats: Option<&Stats>) -> impl Into
         .collect_view()
 }
 
-fn article_row(ctx: Ctx, title: String, offers: Vec<Offer>, wpm: f64) -> impl IntoView {
+fn article_row(
+    ctx: Ctx,
+    title: String,
+    offers: Vec<Offer>,
+    resume: Option<Resume>,
+    wpm: f64,
+) -> impl IntoView {
     let buttons = offers
         .into_iter()
         .map(|offer| {
+            let restart = resume.is_some() && offer.id.category == Category::Marathon;
             let Offer { id, chars, best } = offer;
             let minutes = figures::minutes_estimate(chars, wpm);
             view! {
-                <button class="offer" on:click=move |_| ctx.go(Screen::Typing(id))>
+                <button class="offer" on:click=move |_| ctx.go(Screen::Typing { id, from: None })>
                     <span class="offer-name">{move || category_name(ctx, id.category)}</span>
                     <span class="offer-meta">
                         {move || {
@@ -129,6 +156,7 @@ fn article_row(ctx: Ctx, title: String, offers: Vec<Offer>, wpm: f64) -> impl In
                             )
                         }}
                     </span>
+                    {restart.then(|| view! { <span class="offer-note">{move || ctx.t(Msg::FromStart)}</span> })}
                     {best.map(|wpm| view! {
                         <span class="offer-best">{move || alloc::format!("{} {}", ctx.t(Msg::Best), figures::wpm(wpm))}" "{move || ctx.t(Msg::Wpm)}</span>
                     })}
@@ -136,10 +164,26 @@ fn article_row(ctx: Ctx, title: String, offers: Vec<Offer>, wpm: f64) -> impl In
             }
         })
         .collect_view();
+    let resume_button = resume.map(|resume| {
+        let id = PassageId {
+            qid: resume.qid,
+            lang: resume.lang,
+            category: Category::Marathon,
+        };
+        let from = resume.from;
+        let shown = from.get().saturating_add(1);
+        let total = resume.total;
+        view! {
+            <button class="offer resume" on:click=move |_| ctx.go(Screen::Typing { id, from: Some(from) })>
+                <span class="offer-name">{move || alloc::format!("{} {shown}", ctx.t(Msg::ContinueFrom))}</span>
+                <span class="offer-meta">{move || alloc::format!("{} {total}", ctx.t(Msg::ParagraphOf))}</span>
+            </button>
+        }
+    });
     view! {
         <li class="article">
             <h3 class="article-title">{title}</h3>
-            <div class="offers">{buttons}</div>
+            <div class="offers">{buttons}{resume_button}</div>
         </li>
     }
 }

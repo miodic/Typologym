@@ -49,7 +49,7 @@ pub fn App() -> impl IntoView {
             untrack(move || match screen {
                 Screen::Players => EitherOf5::A(players::screen(ctx, auto_pick)),
                 Screen::Library => EitherOf5::B(library::screen(ctx)),
-                Screen::Typing(id) => EitherOf5::C(app::typing_screen(ctx, id)),
+                Screen::Typing { id, from } => EitherOf5::C(app::typing_screen(ctx, id, from)),
                 Screen::Result(result) => EitherOf5::D(result::screen(ctx, result)),
                 Screen::Profile => EitherOf5::E(profile::screen(ctx)),
             })

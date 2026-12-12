@@ -4,7 +4,8 @@ use std::path::{Path, PathBuf};
 
 use api::{
     ArticleSummary, AttemptResult, Category, Counts, Error, ErrorCode, LeaderboardEntry,
-    NewAttempt, ParagraphIdx, PassageId, PassageResponse, Player, PlayerId, Revision, Stats,
+    NewAttempt, ParagraphIdx, PassageId, PassageResponse, Player, PlayerId, Resume, Revision,
+    Stats,
 };
 use axum::Router;
 use axum::body::Body;
@@ -657,6 +658,135 @@ async fn leaderboard_current_revision() {
     assert!(leaderboard(&updated, "Q11982/de/short").await.is_empty());
     let missing = get(&updated, "/api/leaderboard/Q48235/en/short").await;
     assert_eq!(missing.status, StatusCode::NOT_FOUND);
+}
+
+async fn resume_of(router: &Router, player: PlayerId, lang: &str) -> Vec<Resume> {
+    let response = get(router, &format!("/api/players/{player}/resume?lang={lang}")).await;
+    assert_eq!(
+        response.status,
+        StatusCode::OK,
+        "{}",
+        String::from_utf8_lossy(&response.body)
+    );
+    response.json()
+}
+
+async fn marathon_run(
+    router: &Router,
+    player: PlayerId,
+    from: u32,
+    end: Option<u32>,
+) -> NewAttempt {
+    let response = get(
+        router,
+        &format!("/api/passages/Q11982/en/marathon?from={from}"),
+    )
+    .await;
+    assert_eq!(response.status, StatusCode::OK, "from {from}");
+    let passage: PassageResponse = response.json();
+    let paragraphs = u32::try_from(passage.passage.paragraph_starts().len())
+        .expect("a fixture passage fits u32");
+    let typable = u32::try_from(passage.passage.typable_len()).expect("a fixture passage fits u32");
+    NewAttempt {
+        player,
+        passage: passage.id,
+        revision: passage.revision,
+        counts: Counts {
+            typed: if end.is_some() { 10 } else { typable },
+            errors: 1,
+            elapsed: Duration::from_secs(30),
+        },
+        completed: end.is_none(),
+        start_paragraph: ParagraphIdx::from(from),
+        end_paragraph: ParagraphIdx::from(end.unwrap_or(from + paragraphs - 1)),
+    }
+}
+
+#[tokio::test]
+async fn resume_point() {
+    let (store, router) = fresh();
+    let player = new_player(&router, "User").await.id;
+    let other = new_player(&router, "Ada").await.id;
+    assert!(resume_of(&router, player, "en").await.is_empty());
+
+    record(&router, &marathon_run(&router, player, 0, Some(1)).await).await;
+    let qid = "Q11982".parse().unwrap();
+    let at = |from: u32| Resume {
+        qid,
+        lang: api::Lang::En,
+        from: ParagraphIdx::from(from),
+        total: 4,
+    };
+    assert_eq!(resume_of(&router, player, "en").await, [at(1)]);
+    assert!(resume_of(&router, player, "de").await.is_empty());
+    assert!(resume_of(&router, other, "en").await.is_empty());
+
+    record(&router, &marathon_run(&router, player, 1, Some(2)).await).await;
+    assert_eq!(
+        resume_of(&router, player, "en").await,
+        [at(2)],
+        "the newest stopped attempt decides"
+    );
+
+    record(&router, &marathon_run(&router, player, 2, None).await).await;
+    assert!(
+        resume_of(&router, player, "en").await.is_empty(),
+        "a newer completed marathon leaves no resume point"
+    );
+
+    record(&router, &marathon_run(&router, other, 0, Some(3)).await).await;
+    assert_eq!(resume_of(&router, other, "en").await, [at(3)]);
+    let updated = app(&store, &updated_corpus("resume_point"));
+    assert!(
+        resume_of(&updated, other, "en").await.is_empty(),
+        "an attempt on an older revision gives none"
+    );
+
+    let unknown = get(&router, "/api/players/999/resume?lang=en").await;
+    assert_eq!(unknown.status, StatusCode::NOT_FOUND);
+    let bad_lang = get(&router, &format!("/api/players/{player}/resume?lang=fr")).await;
+    assert_eq!(bad_lang.status, StatusCode::NOT_FOUND);
+}
+
+#[tokio::test]
+async fn marathon_from_paragraph() {
+    let (_, router) = fresh();
+    let full = passage(&router, "Q11982/en/marathon").await.passage;
+    let starts = full.paragraph_starts().to_vec();
+    assert_eq!(starts.len(), 4);
+    for from in 0..4_u32 {
+        let response = get(
+            &router,
+            &format!("/api/passages/Q11982/en/marathon?from={from}"),
+        )
+        .await;
+        assert_eq!(response.status, StatusCode::OK, "from {from}");
+        let tail: PassageResponse = response.json();
+        assert_eq!(tail.id.to_string(), "Q11982/en/marathon");
+        assert_eq!(tail.passage.first_paragraph(), ParagraphIdx::from(from));
+        let skipped = from as usize;
+        assert_eq!(tail.passage.paragraph_starts().len(), 4 - skipped);
+        assert!(
+            full.tokens().ends_with(tail.passage.tokens()),
+            "from {from}"
+        );
+        assert_eq!(
+            tail.passage.tokens().len(),
+            full.tokens().len() - starts[skipped],
+            "from {from} starts at the start of paragraph {from}"
+        );
+    }
+    for missing in [
+        "Q11982/en/marathon?from=4",
+        "Q11982/en/marathon?from=-1",
+        "Q11982/en/marathon?from=x",
+        "Q11982/en/short?from=0",
+        "Q11982/en/short?from=1",
+    ] {
+        let response = get(&router, &format!("/api/passages/{missing}")).await;
+        assert_eq!(response.status, StatusCode::NOT_FOUND, "{missing}");
+        assert_eq!(response.error(), ErrorCode::NotFound, "{missing}");
+    }
 }
 
 #[tokio::test]

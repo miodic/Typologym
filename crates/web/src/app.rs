@@ -3,7 +3,7 @@
 use alloc::string::{String, ToString};
 
 use api::{AttemptResult, NewAttempt, PassageId, PassageResponse, Player};
-use corpus::{Category, Lang, Revision};
+use corpus::{Category, Lang, ParagraphIdx, Revision};
 use leptos::either::{Either, EitherOf3};
 use leptos::prelude::*;
 use leptos::task::spawn_local;
@@ -17,7 +17,10 @@ use crate::typing_view::{End, typing_view};
 pub(crate) enum Screen {
     Players,
     Library,
-    Typing(PassageId),
+    Typing {
+        id: PassageId,
+        from: Option<ParagraphIdx>,
+    },
     Result(AttemptResult),
     Profile,
 }
@@ -169,8 +172,8 @@ enum Saving {
     Failed(Failure),
 }
 
-pub(crate) fn typing_screen(ctx: Ctx, id: PassageId) -> impl IntoView {
-    let loaded = LocalResource::new(move || client::passage(id));
+pub(crate) fn typing_screen(ctx: Ctx, id: PassageId, from: Option<ParagraphIdx>) -> impl IntoView {
+    let loaded = LocalResource::new(move || client::passage(id, from));
     let saving = RwSignal::new(Saving::Idle);
     let pending = StoredValue::new(None::<NewAttempt>);
 
@@ -199,7 +202,7 @@ pub(crate) fn typing_screen(ctx: Ctx, id: PassageId) -> impl IntoView {
         let start_paragraph = passage.first_paragraph();
         let player = ctx.player.with_untracked(|p| p.as_ref().map(|p| p.id));
         let on_end = Callback::new(move |end: End| match (end, player) {
-            (End::Completed(summary), Some(player)) => {
+            (End::Completed(summary) | End::Stopped(summary), Some(player)) => {
                 pending.set_value(Some(NewAttempt {
                     player,
                     passage: id,
@@ -211,7 +214,7 @@ pub(crate) fn typing_screen(ctx: Ctx, id: PassageId) -> impl IntoView {
                 }));
                 send();
             }
-            (End::Completed(_), None) => ctx.go(Screen::Players),
+            (End::Completed(_) | End::Stopped(_), None) => ctx.go(Screen::Players),
             (End::Left, _) => ctx.go(Screen::Library),
         });
         let lang = Signal::derive(move || ctx.lang.get());
@@ -227,7 +230,8 @@ pub(crate) fn typing_screen(ctx: Ctx, id: PassageId) -> impl IntoView {
                     }
                 }
         };
-        typing_view(passage, lang, on_end, footer)
+        let marathon = id.category == Category::Marathon;
+        typing_view(passage, marathon, lang, on_end, footer)
     };
 
     view! {

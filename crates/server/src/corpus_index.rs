@@ -18,6 +18,7 @@ pub(crate) struct Entry {
     header: Header,
     path: PathBuf,
     categories: Box<[(Category, u32)]>,
+    paragraphs: u32,
 }
 
 impl Entry {
@@ -29,6 +30,10 @@ impl Entry {
         self.categories
             .iter()
             .any(|&(offered, _)| offered == category)
+    }
+
+    pub(crate) const fn paragraphs(&self) -> u32 {
+        self.paragraphs
     }
 
     pub(crate) fn read(&self) -> Result<Article, Error> {
@@ -78,6 +83,7 @@ impl CorpusIndex {
                         Some((category, u32::try_from(len).unwrap_or(u32::MAX)))
                     })
                     .collect();
+                let paragraphs = article.paragraph_count();
                 let header = article.header;
                 articles.insert(
                     key,
@@ -85,6 +91,7 @@ impl CorpusIndex {
                         header,
                         path,
                         categories,
+                        paragraphs,
                     },
                 );
             }
