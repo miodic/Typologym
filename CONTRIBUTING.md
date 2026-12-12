@@ -78,15 +78,15 @@ The texts keep their own license, separate from the MIT/Apache license of the co
 
 Acceptable:
 
-- Public domain texts, for example works whose authors died more than 70 years ago. Check the rule of the country, because the term differs between countries.
+- Public domain texts: works whose authors died more than 70 years ago.
 - Texts under CC0, CC BY, or CC BY-SA, such as Wikipedia articles (CC BY-SA 4.0).
 - Texts you wrote yourself, contributed under CC0 or CC BY 4.0.
 
 Not acceptable:
 
 - Copyrighted texts without such a license: books, news articles, song lyrics, and text copied from other websites.
-- Licenses with NC (non-commercial only) or ND (no derivatives). The corpus adapts every text, for example dashes and quotes become typable characters, and that is a derivative.
-- Translations of a text you may not use yourself, because a translation is a derivative too.
+- Licenses with NC (non-commercial only) or ND (no derivatives). The corpus adapts every text, for example dashes and quotes become typable characters, which is a derivative.
+- Translations of copyrighted texts, because a translation is a derivative too.
 
 Each file's header names the source in `url` and the license in `license`, which also gives the attribution that CC BY and CC BY-SA require.
 A domain with a license other than CC BY-SA 4.0 adds the license text as `corpus/<domain>/LICENSE`.
@@ -103,7 +103,7 @@ When in doubt, open an issue before you add the texts.
 
 ## Checking a contribution
 
-The server refuses to start when a file or a manifest is invalid, and names the file and the line:
+The server refuses to start when a file or a manifest is invalid, and prints the file and the line:
 
     cd crates/web && trunk build --release && cd ../..
     cargo run -p server -- --corpus-dir corpus --problems-dir problems --site-dir crates/web/dist --data-dir /tmp/typologym-check
