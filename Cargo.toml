@@ -1,6 +1,7 @@
 [workspace]
 resolver = "3"
 members = [
+    "crates/achievements",
     "crates/api",
     "crates/coding",
     "crates/corpus",
@@ -21,6 +22,7 @@ publish = false
 # workspace appears here, with its version. A member claims one with
 # `DEP.workspace = true`.
 [workspace.dependencies]
+achievements = { path = "crates/achievements" }
 api = { path = "crates/api" }
 axum = { version = "0.8", default-features = false, features = ["http1", "json", "query", "tokio"] }
 coding = { path = "crates/coding" }
