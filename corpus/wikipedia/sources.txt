@@ -225,6 +225,31 @@ mathematics: Group (mathematics)
 mathematics: Equation
 mathematics: Vector space
 mathematics: Graph theory
+mathematics: Natural number
+mathematics: Fraction
+mathematics: Arithmetic
+mathematics: Addition
+mathematics: Multiplication
+mathematics: Exponentiation
+mathematics: Square root
+mathematics: 0
+mathematics: Infinity
+mathematics: Sequence
+mathematics: E (mathematical constant)
+mathematics: Differential equation
+mathematics: Linear algebra
+mathematics: Number theory
+mathematics: Combinatorics
+mathematics: Topology
+mathematics: Fractal
+mathematics: Statistics
+mathematics: Normal distribution
+mathematics: Angle
+mathematics: Polygon
+mathematics: Sphere
+mathematics: Cartesian coordinate system
+mathematics: Axiom
+mathematics: Mathematical logic
 computer-science: Turing machine
 computer-science: Compiler
 computer-science: Quicksort

@@ -1,0 +1,269 @@
+title: Bruchrechnung
+qid: Q66055
+lang: de
+topic: mathematics
+revision: 267967458
+url: https://de.wikipedia.org/wiki/Bruchrechnung
+license: CC BY-SA 4.0
+
+Im engeren Sinn bezeichnet Bruchrechnung das Rechnen mit gemeinen Brüchen (manchmal auch gewöhnlichen Brüchen) in der "Zähler-Bruchstrich-Nenner-Schreibweise" (siehe unten). Bruchrechnung gehört damit zur Arithmetik, einem Teilgebiet der Mathematik.
+
+In einem weiteren Sinn wird das Wort auch für das Rechnen mit rationalen Zahlen gebraucht, gleichgültig, in welcher Schreibweise sie vorliegen.
+
+Eine wichtigere Erweiterung besteht in der Zulassung von Bruchtermen, das sind Ausdrücke, die formal wie gemeine Brüche gebildet werden, bei denen aber Zähler und Nenner Terme sein können, die Variablen enthalten. Für diese Bruchterme gelten die Bruchrechenregeln sinngemäß. Das Rechnen mit Bruchtermen gehört aber zur Algebra.
+
+Die Regeln der Bruchrechnung beziehen sich auf die Grundrechenarten, also auf Addition, Subtraktion, Multiplikation, Division, sowie auf die Kehrwertbildung. Insbesondere bei Bruchtermen kommen auch Regeln für Potenzen und Wurzeln hinzu.
+
+Außerdem gibt es eine Kürzungs- und Erweiterungsregel, die eine Besonderheit der Bruchrechnung sind. Sie beruht auf dem Unterschied zwischen Bruch und Bruchzahl, der im folgenden Abschnitt genauer dargestellt wird.
+
+Die Bruchschreibweise, also die Schreibweise mit Bruchstrich, geht auf Leonardo von Pisa zurück, der sie 1228 einführte. Sie wird ganz allgemein in verschiedenen Bereichen der Mathematik, besonders in der Algebra, immer dann verwendet, wenn in der untersuchten Struktur die elementaren Bruchrechenregeln, insbesondere die Kürzungs- und Erweiterungsregel, gelten. Auch hier spricht man immer dann von "Bruchrechnung", wenn diese Regeln angewendet werden.
+
+# Bruch und Bruchzahl
+
+Die Bruchrechnung beruht darauf, dass sich das Ganze (die Eins aus dem Rechnen mit natürlichen Zahlen) unterteilen lässt. Einen Kuchen kann man zum Beispiel in vier Teile teilen. Wenn diese Teile gleich groß sind, so ist jedes Teil ein Viertel des Kuchens. Wenn, wie im Bild, eines der Viertel schon fehlt, so sind drei Viertel Kuchen dargestellt.
+
+Geschrieben wird dies gewöhnlich in der "Zähler-Bruchstrich-Nenner-Schreibweise": Die Zahl unter dem Bruchstrich - der sogenannte Nenner oder auch Teiler - gibt an, in wie viele Teile das Ganze geteilt wurde; die Zahl über dem Bruchstrich - der Zähler - gibt an, wie viele Teile davon in diesem Falle gemeint sind. So erhält man einen Bruch. Man kann diesen auch so deuten: Der Zähler gibt an, wie viele Ganze gemeinsam in so viele gleich große Teile zu teilen sind, wie der Nenner angibt. (Man legt drei Kuchen übereinander und teilt den Stapel in vier gleiche Teilstapel.)
+
+Wird das Ganze (die Torte) stattdessen in acht Teile geteilt und werden davon sechs genommen, so ist das ein anderer Bruch: $\frac {6}{8}$ statt $\frac {3}{4}$. Aber diese beiden Brüche stehen offenbar für die gleiche Menge Kuchen: Sie stehen für dieselbe Bruchzahl.
+
+# Gleichwertige Brüche
+
+Für jede Bruchzahl gibt es viele (unendlich viele) verschiedene Darstellungen, verschiedene Brüche, die alle denselben Wert (dieselbe Größe) verkörpern, aber auf unterschiedliche Weise. Von einem Bruch zum anderen gelangt man durch Erweitern und Kürzen. Dadurch ändert sich der Wert einer Bruchzahl nicht, man erhält aber für diese Zahl verschiedene Darstellungsweisen: verschiedene Brüche. Diese werden als gleichwertige (oder auch äquivalente) Brüche bezeichnet und beschreiben denselben Anteil am Ganzen.
+
+Demnach sind Brüche genau dann gleichwertig, wenn sie alternativ eine der folgenden Bedingungen erfüllen.
+
+# Definition und Bezeichnungen
+
+Brüche lassen sich zunächst in gemeine Brüche (auch gewöhnliche Brüche genannt) und Dezimalbrüche (= Dezimalzahl, umgangssprachlich: "Kommazahl") einteilen, daneben gibt es noch die Darstellung als gemischter Bruch. Wenn man von einem Bruch spricht, meint man in der Regel einen gemeinen Bruch, das Rechnen mit Dezimalbrüchen wird meistens nicht als Bruchrechnung bezeichnet.
+
+In der nachfolgenden Tabelle sind gebräuchliche Bezeichnungen für Brüche zusammengefasst, die in diesem Abschnitt erklärt werden. Die in der Tabelle weiter unten stehenden Begriffe fallen jeweils unter die darüberstehenden Oberbegriffe, zum Beispiel ist jeder Scheinbruch ein gemeiner Bruch, nebeneinanderstehende Begriffe müssen sich nicht ausschließen. Dabei ist zu beachten, dass es sich um Bezeichnungen für Zahlschreibweisen und nicht für die dargestellten Zahlen handelt. Eine bestimmte Zahl kann verschiedene Darstellungen haben, die jeweils mit unterschiedlichen Begriffen aus der Tabelle bezeichnet werden. So kann man zum Beispiel jeden unechten Bruch auch als gemischten Bruch schreiben.
+
+Weitere Formen, in denen Bruchzahlen dargestellt werden können (Kettenbruch, Prozent- und Promilleschreibweise, Binärbrüche usw.), werden in je eigenen Artikeln behandelt und in dieser Tabelle nicht aufgeführt.
+
+## Gemeine Brüche
+
+Gemeine Brüche werden im Allgemeinen durch eine Übereinanderstellung von Zähler und Nenner, getrennt durch einen waagerechten Strich, dargestellt:
+
+~~~
+\frac{Z}{N}
+~~~
+
+Zähler und Nenner eines Bruches sind ganze Zahlen. Dabei darf der Nenner $N$ nicht null sein, da eine Division durch Null nicht definiert ist.
+
+Jeder Bruch kann nämlich auch als Divisionsaufgabe verstanden werden. Dabei ist der Zähler $Z$ der Dividend, der Nenner $N$ der Divisor:
+
+~~~
+Z:N=\frac{Z}{N}
+~~~
+
+Das Entscheidende bei der Bruchrechnung ist, dass hier jede Division (außer durch null) möglich ist und ein einfach darstellbares Ergebnis hat, während ja im Bereich der ganzen Zahlen die Teilbarkeitsregeln gelten.
+
+Üblicherweise werden für Zähler und Nenner natürliche Zahlen verwendet und ein eventuell vorhandenes negatives Vorzeichen wird vor den Bruch gesetzt, also beispielsweise $-\tfrac{3}{4}$ statt $\tfrac{-3}{4}$ oder $\tfrac{3}{-4}$. Sind Zähler und Nenner negativ, so bezeichnet das nach den Regeln der Division von ganzen Zahlen den positiven Bruch: $\tfrac{-3}{-4}=\tfrac{3}{4}$
+
+Bei einer Variante dieser Schreibweise, die oft verwendet wird, wenn gemeine Brüche in Texten vorkommen, werden Zähler, Bruchstrich und Nenner hintereinandergeschrieben und als Bruchstrich ein Schrägstrich verwendet, zum Beispiel 1/2, 3/8. Bei der Schreibweise mit Schrägstrich an Stelle des waagrechten Bruchstrichs werden (vor allem) einstellige Zähler und Nenner manchmal verkleinert über bzw. unter den Schrägstrich geschrieben: ^6/7. Zu diesem Zweck existieren in vielen Druckzeichensätzen Sonderzeichen, wie zum Beispiel {¾} oder {½}.
+
+Wenn bei einem Bruch der Betrag des Zählers kleiner als der Betrag des Nenners ist, spricht man von einem echten oder eigentlichen Bruch (z. B. $\tfrac{6}{7}$ oder $\tfrac{2}{5}$), andernfalls von einem unechten oder uneigentlichen Bruch (z. B. $\tfrac{7}{7}$ oder $\tfrac{11}{3}$).
+
+Echte Brüche sind also die, deren Betrag kleiner ist als ein Ganzes.
+
+Ist der Zähler in einem gemeinen Bruch gleich 1 (z. B. $\tfrac{1}{2}$ oder $\tfrac{1}{9}$), spricht man von einem Stammbruch, ansonsten von einem abgeleiteten Bruch oder Zweigbruch.
+
+Unechte Brüche, bei denen der Zähler ein ganzzahliges Vielfaches des Nenners ist (z. B. $\tfrac{12}{3}$), bezeichnet man als Scheinbrüche, da sie sich durch Kürzen in ganze Zahlen umwandeln lassen (im Beispiel in die Zahl 4). Insbesondere lässt sich jede ganze Zahl $n$ als Scheinbruch $\tfrac{n}{1}$ schreiben.
+
+## Gemischte Brüche
+
+Unechte Brüche, die keine Scheinbrüche sind, lassen sich immer als gemischte Brüche (auch: als gemischte Zahlen, in gemischter Schreibweise) darstellen.
+
+Dabei wird zunächst der ganzzahlige Anteil, d. h. die zur Null hin gerundete Zahl, geschrieben und anschließend direkt danach der verbleibende Anteil als echter Bruch. Zum Beispiel $1 \tfrac{1}{3}$ statt $\tfrac{4}{3}$ oder $-3 \tfrac{3}{5}$ statt $-\tfrac{18}{5}$.
+
+Ein Problem der gemischten Schreibweise ist, dass sie als Produkt missverstanden werden kann:
+
+So steht $2\tfrac{1}{3}$ meist für $2 + \tfrac{1}{3} = \tfrac{7}{3}$ und nicht für $2 \cdot \tfrac{1}{3} = \tfrac{2}{3}$.
+
+Schreibt man dagegen $a\tfrac{b}{c}$, so handelt es sich nicht um einen Bruch in gemischter Schreibweise, sondern (wegen der Variablen) um einen Term. Hier muss das weggelassene Rechenzeichen ein Malpunkt sein (andere Rechenzeichen dürfen in Termen nicht weggelassen werden). $a\tfrac{b}{c}$ muss also als $a \cdot \tfrac{b}{c}$ verstanden werden und niemals als $a + \tfrac{b}{c}$.
+
+# Rechenregeln
+
+## Praktisches Rechnen mit Brüchen
+
+Beim Rechnen mit Brüchen in den vier Grundrechenarten Addition, Subtraktion, Multiplikation und Division werden jeweils zwei Brüche verknüpft, sodass eine dritte Zahl entsteht. Dies darf nicht verwechselt werden mit dem Umformen von Brüchen, wobei ein einziger Bruch eine neue Form erhält, ohne dass sein Wert sich ändert.
+
+Das Umformen (die Formänderung) ist oft die Voraussetzung dafür, dass mit Brüchen gerechnet werden kann. Deshalb wird es hier zuerst behandelt.
+
+Um einen Bruch in eine Kommazahl umzuwandeln, dividiert man einfach den Zähler durch den Nenner. $\tfrac{3}{4}$ ergibt 0,75 beziehungsweise 75 % vom Ganzen.
+
+Der Wert der durch einen Bruch dargestellten Bruchzahl ändert sich nicht, wenn man Zähler und Nenner des Bruches mit derselben Zahl (ungleich 0) multipliziert (den Bruch erweitert) oder durch einen gemeinsamen Teiler von Zähler und Nenner teilt (den Bruch kürzt).
+
+Beispiel: $\tfrac{2}{3}=\tfrac{2\cdot 5}{3\cdot 5}=\tfrac{10}{15}$. Von links nach rechts gelesen wurde der Bruch erweitert, von rechts nach links gekürzt.
+
+Der Wert einer in gemischter Schreibweise dargestellten Bruchzahl ändert sich nicht, wenn man den ganzzahligen Anteil als Scheinbruch mit dem Nenner des Bruchteils schreibt und die verbliebenen Bruchanteile hinzuzählt. Umgekehrt kann man bei einem unechten Bruch die Bruchteile, die Ganze ergeben, abspalten und die verbleibenden als Bruch anfügen.
+
+Beispiel: $\tfrac{8}{3} = \tfrac{6}{3} + \tfrac{2}{3}=2+\tfrac{2}{3}=2\tfrac{2}{3}$. Von links nach rechts gelesen wurden Ganze abgespalten, von rechts nach links wurde die gemischte Zahl eingerichtet.
+
+Gemeine Brüche, die den gleichen Nenner haben, heißen gleichnamig; sind die Nenner voneinander verschieden, so heißen sie ungleichnamig. Werden ungleichnamige Brüche so erweitert, dass sie danach die gleichen Nenner haben, so nennt man das gleichnamig machen. Beim praktischen Rechnen sollte dazu der Hauptnenner der Brüche bestimmt werden, das ist das kleinste gemeinsame Vielfache (kgV) der Nenner.
+
+Beispiel: Die Brüche $\tfrac{2}{7};\tfrac{1}{6};\tfrac{9}{14}$ sollen gleichnamig gemacht werden. Das kgV der Nenner ist $2\cdot 3\cdot 7=42$, also werden alle drei Brüche so erweitert, dass ihr Nenner jeweils 42 lautet:
+
+~~~
+\frac{2}{7}=\frac{2\cdot 6}{42}=\frac{12}{42};\quad\frac{1}{6}=\frac{1\cdot 7}{42}=\frac{7}{42};\quad\frac{9}{14}=\frac{9\cdot 3}{42}=\frac{27}{42}
+~~~
+
+Die gleichnamigen Darstellungen lassen sich nun beispielsweise verwenden, um die dargestellten Bruchzahlen der Größe nach zu ordnen, indem man ihre Zähler vergleicht:
+
+~~~
+\frac{7}{42}<\frac{12}{42}<\frac{27}{42}\;
+\; \frac{1}{6}<\frac{2}{7}<\frac{9}{14}\;
+~~~
+
+Die Brüche, die addiert oder subtrahiert werden sollen, werden zunächst gleichnamig gemacht, anschließend werden ihre Zähler addiert bzw. subtrahiert.
+
+Beispiele:
+
+Brüche werden multipliziert, indem man jeweils ihre Zähler und Nenner miteinander multipliziert. Das Produkt der Zähler ist dann der Zähler des Ergebnisses, das Produkt der Nenner ist dann der Nenner des Ergebnisses.
+
+Beispiel:
+
+~~~
+\tfrac{2}{3} \cdot \tfrac{4}{5} = \tfrac{2 \cdot 4}{3 \cdot 5} = \tfrac{8}{15}
+~~~
+
+In Figur 4 hat die gesamte braune Fläche einen Anteil von $\tfrac{2}{3}$ an der Gesamtfläche und die hellbraune Fläche einen Anteil von $\tfrac{4}{5}$ an der gesamten braunen Fläche.
+
+Durch einen Bruch wird dividiert, indem man mit seinem Kehrwert multipliziert.
+
+Beispiel: $\frac{2}{15} : \frac{14}{27} = \frac{2}{15} \cdot \frac{27}{14} = \frac{2 \cdot 27}{15 \cdot 14} = \frac{2 \cdot 3 \cdot 9}{3 \cdot 5 \cdot 2 \cdot 7} = \frac{9}{5 \cdot 7} = \frac{9}{35}$.
+
+Dabei dürfen, wie im Beispiel dargestellt, Zwischenergebnisse gekürzt werden (hier beispielsweise die 3 und die 2 im vorletzten Schritt).
+
+Beim Multiplizieren oder Dividieren von gemischten Brüchen ist es meist nötig, diese zunächst in gewöhnliche Brüche umzuwandeln. (Außer bei ganz einfachen Aufgaben, wie etwa $6\tfrac{1}{3} : 2 = 3 \tfrac{1}{6}$.)
+
+Beim Addieren und Subtrahieren dagegen ist es günstiger, die Ganzen für sich zu betrachten und Bruchrechnung nur bei den verbleibenden echten Brüchen anzuwenden. Beim Addieren kann hier ein zusätzliches Ganzes auftreten, beim Subtrahieren mögen die Bruchteile nicht ausreichen, sodass eines der Ganzen zu einem Scheinbruch aufgeteilt werden muss:
+
+~~~
+13 \tfrac{3}{4} + 27 \tfrac{1}{2} = 40 + \left(\tfrac{3}{4} + \tfrac{1}{2}\right) = 40 + 1 \tfrac{1}{4} = 41 \tfrac{1}{4}
+~~~
+
+~~~
+16 \tfrac{1}{3} - 9 \tfrac{1}{2} = 7 + \left(\tfrac{1}{3} - \tfrac{1}{2}\right) = 7 + \left(\tfrac{2}{6} - \tfrac{3}{6}\right) = 6 + \left(\tfrac{6}{6} + \tfrac{2}{6} - \tfrac{3}{6}\right) = 6 \tfrac {5}{6}
+~~~
+
+## Abstrakte Rechenregeln
+
+Die folgenden Regeln gelten sowohl beim Bruchrechnen im engeren Sinn als auch beim Rechnen mit Bruchtermen. Beim Rechnen mit Brüchen stehen die Variablen $a,\;b,\;c,\;d,\;n\;$ in den Regeln für bestimmte ganze Zahlen. Setzt man stattdessen für diese Variablen andere Ausdrücke, z. B. selbst wieder echte Brüche, Dezimalbrüche oder Terme ein, dann erhält man Regeln für das Rechnen mit Bruchtermen, das Bruchrechnen im weiteren Sinn.
+
+Beim Rechnen mit Brüchen liefern die abstrakten Rechenregeln stets korrekte Ergebnisse, häufig ist die Rechnung mit den "praktischen Rechenregeln" weniger aufwändig.
+
+Hilfreiche Eselsbrücken hierzu sind:
+
+Aus der Äquivalenz $\frac a b = \frac{a\cdot c}{b\cdot c}$ für beliebige natürliche Zahlen $c>0$ folgt, dass jede rationale Zahl durch unendlich viele verschiedene Brüche dargestellt werden kann, denn es gilt $\frac{a}{b}=\frac{2a}{2b}=\frac{3a}{3b}=\frac{4a}{4b}=\dotsb$.
+
+~~~
+\frac{a}{b} \; + \; \frac{c}{d} \; = \; \frac{a \cdot d + c \cdot b}{b \cdot d}
+~~~
+
+~~~
+\frac{a}{b} - \frac{c}{d} \; = \; \frac{a \cdot d - c \cdot b}{b \cdot d}
+~~~
+
+~~~
+\frac{a}{b} \; \cdot \; \frac{c}{d} \; = \; \frac{a \cdot c}{b \cdot d}
+~~~
+
+~~~
+\frac{a}{b} \; \cdot \; n \; = \; \frac{a \cdot n}{b}
+~~~
+
+~~~
+\frac{a}{b} : \frac{c}{d} \; = \; \frac{a}{b} \; \cdot \; \frac{d}{c} \; = \; \frac{a \cdot d}{b \cdot c}
+~~~
+
+Man dividiert also durch einen Bruch, indem man mit dem Kehrwert des Bruches, der als Divisor fungiert, multipliziert. Die Division wird also auf die Multiplikation zurückgeführt.
+
+~~~
+\frac{a}{b} : n \; = \; \frac{a}{b \cdot n}\quad \text{und}\quad n : \frac{a}{b} \; = \; \frac{n\cdot b}{a}
+~~~
+
+## Rechnen mit Bruchtermen
+
+Bruchterme, also Rechenausdrücke in der Form von gemeinen Brüchen, spielen in der elementaren Algebra eine wichtige Rolle. Im Allgemeinen enthalten Bruchterme neben Zahlen auch Variablen. Die Rechenregeln für Brüche können auch auf Bruchterme angewendet werden.
+
+Da der Nenner eines Bruchterms nicht den Wert null annehmen darf, ist der Definitionsbereich entsprechend einzuschränken. Beispielsweise wäre der von $x$ abhängige Bruchterm $\tfrac{1}{6-2x}$ beim Einsetzen von $x=3$ nicht definiert. Der Definitionsbereich ist also $D = \mathbb{R}\setminus\{3\}$, wenn als Grundmenge die Menge der reellen Zahlen vorausgesetzt wird. In komplizierteren Fällen sollte der Nenner in Faktoren zerlegt werden, damit der Definitionsbereich erkennbar wird.
+
+Beispiel: $\tfrac{x}{x^2-9} = \tfrac{x}{(x+3)(x-3)}$ hat den Definitionsbereich $D = \mathbb{R} \setminus \{-3; +3\}$.
+
+Kürzen bedeutet, dass man Zähler und Nenner durch denselben Rechenausdruck dividiert. Wichtig dabei ist, dass nur Faktoren von Produkten herausgekürzt werden können. Summen und Differenzen im Zähler und im Nenner müssen gegebenenfalls zuerst in Produkte zerlegt werden (Faktorisierung).
+
+Beispiele:
+
+Beim Kürzen eines Bruchterms kann sich der Definitionsbereich ändern. So ist im ersten Beispiel der ungekürzte, links stehende Term nur definiert, wenn $a,b,c\neq 0$ gilt, der rechtsstehende bereits, wenn nur $a\neq 0$ gilt. Im zweiten Beispiel ist der ungekürzte Term nur definiert, wenn $x \neq 3y$ gilt, der gekürzte ist ohne Einschränkungen definiert.
+
+Die Änderung des Definitionsbereiches eines Bruchterms beim Kürzen ist eine der Techniken, mit denen Funktionsterme stetig fortgesetzt werden können.
+
+Wie bei Zahlen ist es nötig, die gegebenen Bruchterme gleichnamig zu machen, d. h. auf den gleichen Nenner zu bringen. Man bestimmt einen möglichst einfachen gemeinsamen Nenner (Hauptnenner), der durch alle gegebenen Nenner teilbar ist.
+
+Beispiel:
+
+~~~
+\frac{3}{2a^2} - \frac{4ab-1}{2ab} + 2
+~~~
+
+Als Hauptnenner ergibt sich $2a^2b$. Die Erweiterungsfaktoren der drei gegebenen Bruchterme erhält man dadurch, dass man jeweils den gefundenen Hauptnenner durch den bisherigen Nenner dividiert. Die Erweiterungsfaktoren sind also $b$, $a$ und $2a^2b$.
+
+~~~
+\frac{3}{2a^2} - \frac{4ab-1}{2ab} + 2
+= \frac{3 \cdot b - (4ab-1) \cdot a + 2 \cdot 2a^2b}{2a^2b}
+= \frac{3b-4a^2b+a+4a^2b}{2a^2b} = \frac{3b+a}{2a^2b}
+~~~
+
+Häufig lässt sich der Hauptnenner nur erkennen, wenn man die Nenner in Faktoren zerlegt (Faktorisierung). Dabei greift man oft auf die Methode des Ausklammerns zurück oder verwendet binomische Formeln.
+
+Beispiel:
+
+~~~
+\frac{x}{x^2-xy} - \frac{y}{x^2+xy} - \frac{x}{x^2-y^2}
+= \frac{x}{x(x-y)} - \frac{y}{x(x+y)} - \frac{x}{(x+y)(x-y)}
+= \frac{x \cdot (x+y) - y \cdot (x-y) - x \cdot x}{x(x+y)(x-y)}
+= \frac{x^2 + xy - xy + y^2 - x^2}{x(x+y)(x-y)} = \frac{y^2}{x(x+y)(x-y)}
+~~~
+
+Beim Multiplizieren von Bruchtermen müssen sowohl die Zähler als auch die Nenner multipliziert werden. Gemeinsame Faktoren von Zähler und Nenner sollten herausgekürzt werden.
+
+Beispiel: $\frac{4xy}{z^2} \cdot \frac{xz}{6y} = \frac{4x^2yz}{6yz^2} = \frac{2x^2}{3z}$
+
+In komplizierteren Aufgaben sollte man Zähler und Nenner in Faktoren zerlegen, um sie bereits vor der eigentlichen Multiplikation herauskürzen zu können.
+
+Beispiel: $\frac{a-2b}{4a+1} \cdot \frac{16a^2-1}{a^2-4ab+4b^2} = \frac{a-2b}{4a+1} \cdot \frac{(4a+1)(4a-1)}{(a-2b)^2} = \frac{4a-1}{a-2b}$
+
+Die Division von Bruchtermen lässt sich auf die Multiplikation zurückführen. Man dividiert durch einen Bruchterm, indem man mit seinem Kehrwert multipliziert.
+
+Beispiel: $\frac{2x-3}{5x} : \frac{4x^2-9}{10x^2} = \frac{2x-3}{5x} \cdot \frac{10x^2}{(2x+3)(2x-3)} = \frac{2x}{2x+3}$
+
+# Weitere Darstellungsformen
+
+## Ägyptische Brüche
+
+Brüche lassen sich auch als Zerlegungen in Stammbrüche darstellen, z. B.
+
+~~~
+\frac{3}{7} = \frac{1}{3} + \frac{1}{11} + \frac{1}{231}
+~~~
+
+~~~
+\frac{25}{31} = \frac{1}{2} + \frac{1}{4} + \frac{1}{18} + \frac{1}{1116}
+~~~
+
+Die alten Ägypter kannten nur solche Darstellungen von Brüchen, weshalb sie Ägyptische Brüche genannt werden.
+
+## Pythagoreische Brüche
+
+Das Zahlentripel $(\tfrac{1}{5},\tfrac{24}{35}, \tfrac{5}{7})$ ist ein Beispiel eines pythagoreischen Bruchs (siehe auch pythagoreisches Tripel), denn
+
+~~~
+\left(\frac{1}{5}\right)^2 + \left(\frac{24}{35}\right)^2 = \left(\frac{5}{7}\right)^2
+~~~
+
+Ein pythagoreischer Bruch kann demnach aus einem pythagoreischen Tripel erzeugt werden, indem dieses durch eine geeignete natürliche Zahl dividiert wird. Der obige pythogareische Bruch lässt sich aus dem pythagoreischen Tripel (7,24,25) mittels Division durch 35 erzeugen.
+
+## Rationaler Zähler oder Nenner
+
+Siehe Rationalisierung (Bruchrechnung).

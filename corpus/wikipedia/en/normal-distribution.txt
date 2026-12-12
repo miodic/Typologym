@@ -1,0 +1,771 @@
+title: Normal distribution
+qid: Q133871
+lang: en
+topic: mathematics
+revision: 1390759372
+url: https://en.wikipedia.org/wiki/Normal_distribution
+license: CC BY-SA 4.0
+
+In probability theory and statistics, a normal distribution or Gaussian distribution is a type of continuous probability distribution for a real-valued random variable. The general form of its probability density function is
+
+~~~
+f(x) = \frac{1}{\sqrt{2\pi\sigma^2}} \exp{\left(-\frac{(x-\mu)^2}{2\sigma^2}\right)}\,.
+~~~
+
+The parameter $\mu$ is the mean or expectation of the distribution (and also its median and mode), while the parameter $\sigma^2$ is the variance. The standard deviation of the distribution is the positive value $\sigma$ (sigma). A random variable with a Gaussian distribution is said to be normally distributed and is called a normal deviate.
+
+Normal distributions are important in statistics and are often used in the natural and social sciences to represent real-valued random variables whose distributions are not known. Their importance is partly due to the central limit theorem. It states that the average of many statistically independent samples (observations) of a random variable with finite mean and variance is itself a random variable - whose distribution converges to a normal distribution as the number of samples increases. Therefore, physical quantities that are expected to be the sum of many independent processes, such as measurement errors, often have distributions that are nearly normal.
+
+Moreover, Gaussian distributions have some unique properties that are valuable in analytic studies. For instance, any linear combination of a fixed collection of independent normal deviates is a normal deviate. Many results and methods, such as propagation of uncertainty and least squares parameter fitting, can be derived analytically in explicit form when the relevant variables are normally distributed.
+
+However, normal distributions are frequently misused in contexts where the assumption that the data are normally distributed is not met, and for which normal distribution is therefore a poor model.
+
+A normal distribution is sometimes informally called a bell curve; however, there exist other bell-shaped distributions, such as the Cauchy, Student's t, and logistic distributions (also see {§} Naming, below).
+
+The univariate probability distribution is generalized for vectors in the multivariate normal distribution and for matrices in the matrix normal distribution.
+
+# Definitions
+
+## Standard normal distribution
+
+The simplest case of a normal distribution is known as the standard normal distribution or unit normal distribution. This is a special case when $\mu=0$ and $\sigma^2 =1$, and it is described by this probability density function (or density):
+
+~~~
+\varphi(z) = \frac{e^{-z^2/2}}{\sqrt{2\pi}}\,.
+~~~
+
+The variable $z$ has a mean of 0 and a variance and standard deviation of 1. The density $\varphi(z)$ has its peak value $\frac{1}{\sqrt{2\pi}}$ at $z=0$ and inflection points at $z=+1$ and $z=-1$.
+
+Although the density above is most commonly known as the standard normal, a few authors have used that term to describe other versions of the normal distribution. Carl Friedrich Gauss, for example, once defined the standard normal as $\varphi(z) = \frac{1}{\sqrt\pi} e^{-z^2},$ which has a variance of $\tfrac12$, and Stephen Stigler once defined the standard normal as $\varphi(z) = e^{-\pi z^2},$ which has a simple functional form and a variance of $\sigma^2 = \frac{1}{2\pi}.$
+
+## General normal distribution
+
+If $Z$ is a standard normal deviate, then $X=\sigma Z + \mu$ will have a normal distribution with expected value $\mu$ and standard deviation $\sigma$. This is equivalent to saying that the standard normal distribution $Z$ can be scaled/stretched by a factor of $\sigma$ and shifted by $\mu$ to yield a different normal distribution, called $X$.
+
+Conversely, if $X$ is a normal deviate with parameters $\mu$ and $\sigma^2$, then this $X$ distribution can be re-scaled and shifted via the formula $Z=(X-\mu)/\sigma$ to convert it to the standard normal distribution. This variate is also called the standardized form of $X$.
+
+In particular, the probability density function for $X$ can be written in terms of the standard normal distribution $\varphi$ (with zero mean and unit variance):
+
+~~~
+f(x \mid \mu, \sigma^2) =\frac 1 \sigma \varphi\left(\frac{x-\mu} \sigma \right)\,.
+~~~
+
+The probability density must be scaled by $1/\sigma$ so that the integral is still 1.
+
+## Notation
+
+The probability density function of the standard normal distribution is commonly denoted by the Greek letter phi, $\phi$. The variant form $\varphi$ is also used.
+
+The cumulative distribution function of the standard normal distribution is commonly denoted by the capital Greek letter phi, $\Phi$.
+
+The normal distribution is often referred to as $N(\mu,\sigma^2)$ or $\mathcal{N}(\mu,\sigma^2)$. When a random variable $X$ is normally distributed with mean $\mu$ and standard deviation $\sigma$, one may write
+
+~~~
+X \sim \mathcal{N}(\mu,\sigma^2).
+~~~
+
+## Alternative parameterizations
+
+Some authors advocate using the precision $\tau$ as the parameter defining the width of the distribution, instead of the standard deviation $\sigma$ or the variance $\sigma^2$. The precision is normally defined as the reciprocal of the variance, $1/\sigma^2$. The formula for the distribution then becomes
+
+~~~
+f(x) = \sqrt{\frac\tau{2\pi}} e^{-\tau(x-\mu)^2/2}.
+~~~
+
+This choice is claimed to have advantages in numerical computations when $\sigma$ is very close to zero, and simplifies formulas in some contexts, such as in the Bayesian inference of variables with multivariate normal distribution.
+
+Alternatively, the reciprocal of the standard deviation $\tau'=1/\sigma$ might be defined as the precision, in which case the expression of the normal distribution becomes
+
+~~~
+f(x) = \frac{\tau'}{\sqrt{2\pi}} e^{-(\tau')^2(x-\mu)^2/2}.
+~~~
+
+According to Stigler, this formulation is advantageous because of a much simpler and easier-to-remember formula, and simple approximate formulas for the quantiles of the distribution.
+
+Normal distributions form an exponential family with natural parameters $\textstyle\theta_1=\frac{\mu}{\sigma^2}$ and $\textstyle\theta_2=-\frac{1}{2\sigma^2}$, and natural statistics x and x^2. The dual expectation parameters for normal distribution are {η}1 = {μ} and {η}2 = {μ}^2 + {σ}^2.
+
+## Cumulative distribution function
+
+The cumulative distribution function (CDF) of the standard normal distribution, usually denoted with the capital Greek letter $\Phi$, is the integral
+
+~~~
+\Phi(x) = \frac 1 {\sqrt{2\pi}} \int_{-\infty}^x e^{-t^2/2} \, dt\,.
+~~~
+
+The related error function $\operatorname{erf}(x)$ gives the probability of a random variable, with normal distribution of mean 0 and variance 1/2, falling in the range $[-x, x]$. That is:
+
+~~~
+\operatorname{erf}(x) = \frac 1 {\sqrt\pi} \int_{-x}^x e^{-t^2} \, dt = \frac 2 {\sqrt\pi} \int_0^x e^{-t^2} \, dt\,.
+~~~
+
+These integrals cannot be expressed in terms of elementary functions, and are often said to be special functions. However, many numerical approximations are known; see below for more.
+
+The two functions are closely related, namely
+
+~~~
+\Phi(x) = \frac{1}{2} \left[1 + \operatorname{erf}\left( \frac x {\sqrt 2} \right) \right].
+~~~
+
+For a generic normal distribution with density $f$, mean $\mu$ and variance $\sigma^2$, the cumulative distribution function is
+
+~~~
+F(x) = \Phi{\left(\frac{x-\mu} \sigma \right)} = \frac{1}{2} \left[1 + \operatorname{erf}\left(\frac{x-\mu}{\sigma \sqrt 2 }\right)\right].
+~~~
+
+The probability that x lies between a and b with a < b is therefore
+
+~~~
+\operatorname{P}(a < x \le b) = \frac12 \left[ \operatorname{erf}\left(\frac{b-\mu}{\sigma \sqrt{2}}\right) - \operatorname{erf}\left(\frac{a-\mu}{\sigma \sqrt{2}}\right) \right]
+~~~
+
+The complement of the standard normal cumulative distribution function, $Q(x) = 1 - \Phi(x)$, is often called the Q-function, especially in engineering texts. It gives the probability that the value of a standard normal random variable $X$ will exceed $x$: $P(X>x)$. Other definitions of the $Q$-function, all of which are simple transformations of $\Phi$, are also used occasionally.
+
+The graph of the standard normal cumulative distribution function $\Phi$ has 2-fold rotational symmetry around the point (0,1/2); that is, $\Phi(-x) = 1 - \Phi(x)$. Its antiderivative (indefinite integral) can be expressed as follows:
+
+~~~
+\int \Phi(x)\, dx = x\Phi(x) + \varphi(x) + C.
+~~~
+
+An asymptotic expansion of the cumulative distribution function for large x can be derived using integration by parts:
+
+~~~
+\Phi(x)=\frac{1}{2} + \frac{1}{\sqrt{2\pi}} e^{-x^2/2} \sum_{n=0}^{\infty} \frac{1}{(2n+1)!!}x^{2n+1} \,.
+~~~
+
+where $!!$ denotes the double factorial. For more, see Error function {§} Asymptotic expansion.
+
+The Taylor series for the normal distribution $\varphi$ can be derived by substituting $-\tfrac12x^2$ into the Taylor series for the exponential function:
+
+~~~
+\varphi(x) = \frac{1}{\sqrt{2\pi}} \sum_{n=0}^\infty \frac{(-1)^n}{n!\,2^n} x^{2n}
+~~~
+
+This series can be integrated term by term to obtain the Taylor series for the cumulative distribution function:
+
+~~~
+\Phi(x) = \frac{1}{2} + \frac{1}{\sqrt{2\pi}} \sum_{n=0}^{\infty} \frac{(-1)^n}{n!\, 2^n (2n+1)} x^{2n+1} .
+~~~
+
+However, this series is ineffective for calculation due to slow convergence, except when $x$ is small.
+
+Both of these series describe entire functions, which converge for all real and complex values of $x$.
+
+The recurrence relation for Hermite polynomials Hen(x) may be used to efficiently construct the Taylor series expansion about any point x0:
+
+~~~
+\Phi(x) = \sum_{n=0}^\infty \frac{\Phi^{(n)}(x_0)}{n!}(x-x_0)^n\,,
+~~~
+
+where:
+
+~~~
+\begin{align} \Phi^{(0)}(x_0) &= \frac{1}{\sqrt{2\pi}}\int_{-\infty}^{x_0}e^{-t^2/2}\,dt \\ \Phi^{(1)}(x_0) &= \frac{1}{\sqrt{2\pi}}e^{-x_0^2/2} \\ \Phi^{(n)}(x_0) &= -\left(x_0\Phi^{(n-1)}(x_0)+(n-2)\Phi^{(n-2)}(x_0)\right), & n \geq 2\,. \end{align}
+~~~
+
+About 68% of values drawn from a normal distribution are within one standard deviation {σ} from the mean; about 95% of the values lie within two standard deviations; and about 99.7% are within three standard deviations. This is known as the 68-95-99.7 (empirical) rule, or the 3-sigma rule.
+
+More precisely, the probability that a normal deviate lies in the range between $\mu-n\sigma$ and $\mu+n\sigma$ is given by
+
+~~~
+F(\mu+n\sigma) - F(\mu-n\sigma) = \Phi(n)-\Phi(-n) = \operatorname{erf} \left(\frac{n}{\sqrt{2}}\right).
+~~~
+
+To 12 significant digits, the values for $n=1,2,\ldots , 6$ are:
+
+For large $n$, one can use the approximation
+
+~~~
+1 - p \approx \frac{\sqrt{2}}{n\sqrt{\pi e^{n^2}}}
+~~~
+
+The quantile function of a distribution is the inverse of the cumulative distribution function. The quantile function of the standard normal distribution is called the probit function, and can be expressed in terms of the inverse error function:
+
+~~~
+\Phi^{-1}(p) = \sqrt2\operatorname{erf}^{-1}(2p - 1), \quad p\in(0,1).
+~~~
+
+For a normal random variable with mean $\mu$ and variance $\sigma^2$, the quantile function is
+
+~~~
+F^{-1}(p) = \mu + \sigma\Phi^{-1}(p) = \mu + \sigma\sqrt 2 \operatorname{erf}^{-1}(2p - 1), \quad p\in(0,1).
+~~~
+
+The quantile $\Phi^{-1}(p)$ of the standard normal distribution is commonly denoted as $z_p$. These values are used in hypothesis testing, construction of confidence intervals and Q - Q plots. A normal random variable $X$ will exceed $\mu + z_p\sigma$ with probability $1-p$, and will lie outside the interval $\mu \pm z_p\sigma$ with probability $2(1-p)$. In particular, the quantile $z_{0.975}$ is 1.96; therefore a normal random variable will lie outside the interval $\mu \pm 1.96\sigma$ in only 5% of cases.
+
+The following table gives the quantile $z_p$ such that $X$ will lie in the range $\mu \pm z_p\sigma$ with a specified probability $p$. These values are useful to determine tolerance interval for sample averages and other statistical estimators with normal (or asymptotically normal) distributions. The following table shows $\sqrt 2 \operatorname{erf}^{-1}(p)=\Phi^{-1}\left(\frac{p+1}{2}\right)$, not $\Phi^{-1}(p)$ as defined above.
+
+For small $p$, the quantile function has the useful asymptotic expansion $\Phi^{-1}(p)=-\sqrt{\ln\frac{1}{p^2}-\ln\ln\frac{1}{p^2}-\ln(2\pi)}+\mathcal{o}(1).$
+
+Any of the described approaches for computing the cumulative distribution function $\Phi(x)$ can be used with Newton's method (or another root-finding algorithm such as Halley's method) to find the value of $x$ for which $\Phi(x) = q$ for some desired quantile $q$. For example, starting with an initial, approximately correct guess $x_0$, increasingly better approximations $x_1$, $x_2$, ... can be calculated iteratively using Newton's method with
+
+~~~
+x_n = x_{n-1} - \frac{\Phi(x_{n-1}) - q}{\varphi(x_{n-1})}\,.
+~~~
+
+# Properties
+
+The normal distribution is the only distribution whose cumulants beyond the first two (i.e., other than the mean and variance) are zero. It is also the continuous distribution with the maximum entropy for a specified mean and variance. Geary has shown, assuming that the mean and variance are finite, that the normal distribution is the only distribution where the mean and variance calculated from a set of independent draws are independent of each other.
+
+The normal distribution is a subclass of the elliptical distributions. The normal distribution is symmetric about its mean, and is non-zero over the entire real line. As such it may not be a suitable model for variables that are inherently positive or strongly skewed, such as the weight of a person or the price of a share of stock. Such variables may be better described by other distributions, such as the log-normal distribution or the Pareto distribution.
+
+The value of the normal density is practically zero when the value $x$ lies more than a few standard deviations away from the mean (e.g., a spread of three standard deviations covers all but 0.27% of the total distribution). Therefore, it may not be an appropriate model when one expects a significant fraction of outliers - values that lie many standard deviations away from the mean - and least squares and other statistical inference methods that are optimal for normally distributed variables often become highly unreliable when applied to such data. In those cases, a more heavy-tailed distribution should be assumed and appropriate robust statistical inference methods applied.
+
+The Gaussian distribution belongs to the family of stable distributions which are the attractors of sums of independent, identically distributed distributions whether or not the mean or variance is finite. Except for the Gaussian which is a limiting case, all stable distributions have heavy tails and infinite variance. It is one of the few distributions that are stable and that have probability density functions that can be expressed analytically, the others being the Cauchy distribution and the Levy distribution.
+
+## Symmetries and derivatives
+
+The normal distribution with density $f(x)$ (mean $\mu$ and variance $\sigma^2 > 0$) has the following properties:
+
+Furthermore, the density $\varphi$ of the standard normal distribution (i.e. $\mu=0$ and $\sigma=1$) also has the following properties:
+
+## Moments
+
+The plain and absolute moments of a variable $X$ are the expected values of $X^p$ and $|X|^p$, respectively. If the expected value $\mu$ of $X$ is zero, these parameters are called central moments; otherwise, these parameters are called non-central moments. Usually we are interested only in moments with integer order $p$.
+
+If $X$ has a normal distribution, the non-central moments exist and are finite for any $p$ whose real part is greater than -1. For any non-negative integer $p$, the plain central moments are:
+
+~~~
+\operatorname{E}\left[(X-\mu)^p\right] = \begin{cases} 0 & \text{if }p\text{ is odd,} \\ \sigma^p (p-1)!! & \text{if }p\text{ is even.} \end{cases}
+~~~
+
+Here $n!!$ denotes the double factorial, that is, the product of all numbers from $n$ to 1 that have the same parity as $n.$
+
+The central absolute moments coincide with plain moments for all even orders, but are nonzero for odd orders. For any non-negative integer $p,$
+
+~~~
+\begin{align} \operatorname{E}\left[|X - \mu|^p\right] &= \sigma^p (p-1)!! \cdot \begin{cases} \sqrt{\frac{2}{\pi}} & \text{if }p\text{ is odd} \\ 1 & \text{if }p\text{ is even} \end{cases} \\[8pt] &= \sigma^p \cdot \frac{2^{p/2}\Gamma\left(\frac{p+1} 2 \right)}{\sqrt\pi}. \end{align}
+~~~
+
+The last formula is valid also for any non-integer $p>-1.$ When the mean $\mu \ne 0,$ the plain and absolute moments can be expressed in terms of confluent hypergeometric functions ${}_1F_1$ and $U.$
+
+~~~
+\begin{align} \operatorname{E}\left[X^p\right] &= \sigma^p\cdot {\left(-i\sqrt 2\right)}^p \, U{\left(-\frac{p}{2}, \frac{1}{2}, -\frac{\mu^2}{2\sigma^2}\right)}, \\ \operatorname{E}\left[|X|^p \right] &= \sigma^p \cdot 2^{p/2} \frac {\Gamma{\left(\frac{1+p} 2\right)}}{\sqrt\pi} \, {}_1F_1{\left( -\frac{p}{2}, \frac{1}{2}, -\frac{\mu^2}{2\sigma^2} \right)}. \end{align}
+~~~
+
+These expressions remain valid even when $p > -1$ is not an integer. See also generalized Hermite polynomials.
+
+The expectation of $X$ conditioned on the event that $X$ lies in an interval $[a,b]$ is given by
+
+~~~
+\operatorname{E}\left[X \mid a<X<b \right] = \mu - \sigma^2\frac{f(b)-f(a)}{F(b)-F(a)}\,,
+~~~
+
+where $f$ and $F$ respectively are the density and the cumulative distribution function of $X$. For $b=\infty$ this is known as the inverse Mills ratio. Note that above, density $f$ of $X$ is used instead of standard normal density as in inverse Mills ratio, so here we have $\sigma^2$ instead of $\sigma$.
+
+## Fourier transform and characteristic function
+
+The Fourier transform of a normal density $f$ with mean $\mu$ and variance $\sigma^2$ is
+
+~~~
+\hat f(t) = \int_{-\infty}^\infty f(x)e^{-itx} \, dx = e^{-i\mu t} e^{- \frac12 \sigma^2 t^2}\,,
+~~~
+
+where $i$ is the imaginary unit. If the mean $\mu=0$, the first factor is 1, and the Fourier transform is, apart from a constant factor, a normal density on the frequency domain, with mean 0 and variance $1/\sigma^2$. In particular, the standard normal distribution $\varphi$ is an eigenfunction of the Fourier transform.
+
+In probability theory, the Fourier transform of the probability distribution of a real-valued random variable $X$ is closely connected to the characteristic function $\varphi_X(t)$ of that variable, which is defined as the expected value of $e^{itX}$, as a function of the real variable $t$ (the frequency parameter of the Fourier transform). This definition can be analytically extended to a complex-value variable $t$. The relation between both is:
+
+~~~
+\varphi_X(t) = \hat f(-t)\,.
+~~~
+
+The real and imaginary parts of $\hat f(t) = \operatorname{E}[e^{-itx}] = e^{-i\mu t} e^{- \frac12 \sigma^2 t^2}$ give:
+
+~~~
+\operatorname{E}[\cos(tx)] = \cos(\mu t) e^{- \frac12 \sigma^2 t^2}
+~~~
+
+and
+
+~~~
+\operatorname{E}[\sin(tx)] = \sin(\mu t) e^{- \frac12 \sigma^2 t^2}.
+~~~
+
+Similarly,
+
+~~~
+\operatorname{E}[\cosh(tx)] = \cosh(\mu t) e^{\frac12 \sigma^2 t^2}
+~~~
+
+and
+
+~~~
+\operatorname{E}[\sinh(tx)] = \sinh(\mu t) e^{\frac12 \sigma^2 t^2}.
+~~~
+
+These formulas evaluated at $t=1$ give the expected value of these basic trigonometric and hyperbolic functions over a Gaussian random variable $X \sim N(\mu,\sigma^2)$, which also could be seen as consequences of the Isserlis's theorem.
+
+## Moment- and cumulant-generating functions
+
+The moment generating function of a real random variable $X$ is the expected value of $e^{tX}$, as a function of the real parameter $t$. For a normal distribution with density $f$, mean $\mu$ and variance $\sigma^2$, the moment generating function exists and is equal to
+
+~~~
+M(t) = \operatorname{E}\left[e^{tX}\right] = \hat f(it) = e^{\mu t} e^{\sigma^2 t^2/2}\,.
+~~~
+
+For any $k$, the coefficient of $t^k / k!$ in the moment generating function (expressed as an exponential power series in $t$) is the normal distribution's expected value $\operatorname{E}[X^k]$.
+
+The cumulant generating function is the logarithm of the moment generating function, namely
+
+~~~
+g(t) = \ln M(t) = \mu t + \tfrac 12 \sigma^2 t^2\,.
+~~~
+
+The coefficients of this exponential power series define the cumulants, but because this is a quadratic polynomial in $t$, only the first two cumulants are nonzero, namely the mean $\mu$ and the variance $\sigma^2$.
+
+Some authors prefer to instead work with the characteristic function E[e^itX] = e^i{μ}t - {σ}^2t^2/2 and ln E[e^itX] = i{μ}t - 1/2{σ}^2t^2.
+
+## Stein operator and class
+
+Within Stein's method the Stein operator and class of a random variable $X \sim \mathcal{N}(\mu, \sigma^2)$ are $\mathcal{A}f(x) = \sigma^2 f'(x) - (x-\mu)f(x)$ and $\mathcal{F}$ the class of all absolutely continuous functions $\textstyle f : \R \to \R$ such that $\operatorname{E}[\vert f'(X)\vert] < \infty$.
+
+## Zero-variance limit
+
+In the limit when $\sigma^2$ approaches zero, the probability density $f$ approaches zero everywhere except at $\mu$, where it approaches $\infty$, while its integral remains equal to 1. An extension of the normal distribution to the case with zero variance can be defined using the Dirac delta measure $\delta_\mu$, although the resulting random variables are not absolutely continuous and thus do not have probability density functions. The cumulative distribution function of such a random variable is then the Heaviside step function translated by the mean $\mu$, namely
+
+~~~
+F(x) = \begin{cases} 0 & \text{if }x < \mu \\ 1 & \text{if }x \geq \mu. \end{cases}
+~~~
+
+## Maximum entropy
+
+Of all probability distributions over the reals with a specified finite mean $\mu$ and finite variance $\sigma^2$, the normal distribution $N(\mu,\sigma^2)$ is the one with maximum entropy. To see this, let $X$ be a continuous random variable with probability density $f(x)$. The entropy of $X$ is defined as
+
+~~~
+H(X) = - \int_{-\infty}^\infty f(x)\ln f(x)\, dx\,,
+~~~
+
+where $f(x)\log f(x)$ is understood to be zero whenever $f(x)=0$. This functional can be maximized, subject to the constraints that the distribution is properly normalized and has a specified mean and variance, by using variational calculus. A function with three Lagrange multipliers is defined:
+
+~~~
+L=-\int_{-\infty}^\infty f(x)\ln f(x)\,dx-\lambda_0\left(1-\int_{-\infty}^\infty f(x)\,dx\right)-\lambda_1\left(\mu-\int_{-\infty}^\infty f(x)x\,dx\right)-\lambda_2\left(\sigma^2-\int_{-\infty}^\infty f(x)(x-\mu)^2\,dx\right)\,.
+~~~
+
+At maximum entropy, a small variation $\delta f(x)$ about $f(x)$ will produce a variation $\delta L$ about $L$ which is equal to 0:
+
+~~~
+0=\delta L=\int_{-\infty}^\infty \delta f(x)\left(-\ln f(x) -1+\lambda_0+\lambda_1 x+\lambda_2(x-\mu)^2\right)\,dx\,.
+~~~
+
+Since this must hold for any small $\delta f(x)$, the factor multiplying $\delta f(x)$ must be zero, and solving for $f(x)$ yields:
+
+~~~
+f(x)=\exp\left(-1+\lambda_0+\lambda_1 x+\lambda_2(x-\mu)^2\right)\,.
+~~~
+
+The Lagrange constraints that $f(x)$ is properly normalized and has the specified mean and variance are satisfied if and only if $\lambda_0$, $\lambda_1$, and $\lambda_2$ are chosen so that
+
+~~~
+f(x)=\frac{1}{\sqrt{2\pi\sigma^2}}e^{-\frac{(x-\mu)^2}{2\sigma^2}}\,.
+~~~
+
+The entropy of a normal distribution $X \sim N(\mu,\sigma^2)$ is equal to
+
+~~~
+H(X)=\tfrac{1}{2}(1+\ln 2\sigma^2\pi)\,,
+~~~
+
+which is independent of the mean $\mu$.
+
+# Related distributions
+
+## Central limit theorem
+
+The central limit theorem states that under certain (fairly common) conditions, the sum of many random variables will have an approximately normal distribution. More specifically, where $X_1,\ldots ,X_n$ are independent and identically distributed random variables with the same arbitrary distribution, zero mean, and variance $\sigma^2$ and $Z$ is their mean scaled by $\sqrt{n}$
+
+~~~
+Z = \sqrt{n}\biggl(\frac{1}{n}\sum_{i=1}^n X_i\biggr)
+~~~
+
+Then, as $n$ increases, the probability distribution of $Z$ will tend to the normal distribution with zero mean and variance $\sigma^2$.
+
+The theorem can be extended to variables $(X_i)$ that are not independent and/or not identically distributed if certain constraints are placed on the degree of dependence and the moments of the distributions.
+
+Many test statistics, scores, and estimators encountered in practice contain sums of certain random variables in them, and even more estimators can be represented as sums of random variables through the use of influence functions. The central limit theorem implies that those statistical parameters will have asymptotically normal distributions.
+
+The central limit theorem also implies that certain distributions can be approximated by the normal distribution, for example:
+
+Whether these approximations are sufficiently accurate depends on the purpose for which they are needed, and the rate of convergence to the normal distribution. It is typically the case that such approximations are less accurate in the tails of the distribution.
+
+A general upper bound for the approximation error in the central limit theorem is given by the Berry - Esseen theorem, improvements of the approximation are given by the Edgeworth expansions.
+
+This theorem can also be used to justify modeling the sum of many uniform noise sources as Gaussian noise. See AWGN.
+
+## Operations and functions of normal variables
+
+If $X$ is distributed normally with mean $\mu$ and variance $\sigma^2$, then
+
+If $X_1$ and $X_2$ are two independent standard normal random variables with mean 0 and variance 1, then
+
+## Operations on the density function
+
+The split normal distribution is most directly defined in terms of joining scaled sections of the density functions of different normal distributions and rescaling the density to integrate to one. The truncated normal distribution results from rescaling a section of a single density function.
+
+## Infinite divisibility and Cramer's theorem
+
+For any positive integer n, any normal distribution with mean $\mu$ and variance $\sigma^2$ is the distribution of the sum of n independent normal deviates, each with mean $\frac{\mu}{n}$ and variance $\frac{\sigma^2}{n}$. This property is called infinite divisibility.
+
+Conversely, if $X_1$ and $X_2$ are independent random variables and their sum $X_1+X_2$ has a normal distribution, then both $X_1$ and $X_2$ must be normal deviates.
+
+This result is known as Cramer's decomposition theorem, and is equivalent to saying that the convolution of two distributions is normal if and only if both are normal. Cramer's theorem implies that a linear combination of independent non-Gaussian variables will never have an exactly normal distribution, although it may approach it arbitrarily closely.
+
+## The Kac - Bernstein theorem
+
+The Kac - Bernstein theorem states that if $X$ and $Y$ are independent and $X + Y$ and $X - Y$ are also independent, then both X and Y must necessarily have normal distributions.
+
+More generally, if $X_1, \ldots, X_n$ are independent random variables, then two distinct linear combinations $\sum{a_kX_k}$ and $\sum{b_kX_k}$will be independent if and only if all $X_k$ are normal and $\sum{a_kb_k\sigma_k^2=0}$, where $\sigma_k^2$ denotes the variance of $X_k$.
+
+## Extensions
+
+The notion of normal distribution, being one of the most important distributions in probability theory, has been extended far beyond the standard framework of the univariate (that is one-dimensional) case (Case 1). All these extensions are also called normal or Gaussian laws, so a certain ambiguity in names exists.
+
+A random variable X has a two-piece normal distribution if it has a distribution
+
+~~~
+f_X( x ) = \begin{cases} N( \mu, \sigma_1^2 ),& \text{ if } x \le \mu \\ N( \mu, \sigma_2^2 ),& \text{ if } x \ge \mu \end{cases}
+~~~
+
+where {μ} is the mean and {σ}21 and {σ}22 are the variances of the distribution to the left and right of the mean respectively.
+
+The mean E(X), variance V(X), and third central moment T(X) of this distribution have been determined
+
+~~~
+\begin{align} \operatorname{E}( X ) &= \mu + \sqrt{\frac 2 \pi } ( \sigma_2 - \sigma_1 ), \\ \operatorname{V}( X ) &= \left( 1 - \frac 2 \pi\right)( \sigma_2 - \sigma_1 )^2 + \sigma_1 \sigma_2, \\ \operatorname{T}( X ) &= \sqrt{ \frac 2 \pi}( \sigma_2 - \sigma_1 ) \left[ \left( \frac 4 \pi - 1 \right) ( \sigma_2 - \sigma_1)^2 + \sigma_1 \sigma_2 \right]. \end{align}
+~~~
+
+One of the main practical uses of the Gaussian law is to model the empirical distributions of many different random variables encountered in practice. In such case a possible extension would be a richer family of distributions, having more than two parameters and therefore being able to fit the empirical distribution more accurately. The examples of such extensions are:
+
+# Statistical inference
+
+## Estimation of parameters
+
+It is often the case that we do not know the parameters of the normal distribution, but instead want to estimate them. That is, having a sample $(x_1, \ldots, x_n)$ from a normal $\mathcal{N}(\mu, \sigma^2)$ population we would like to learn the approximate values of parameters $\mu$ and $\sigma^2$. The standard approach to this problem is the maximum likelihood method, which requires maximization of the log-likelihood function:
+
+~~~
+\begin{align} \ln\mathcal{L}(\mu,\sigma^2) &= \sum_{i=1}^n \ln f(x_i\mid\mu,\sigma^2) \\ &= -\frac{n}{2}\ln(2\pi) - \frac{n}{2}\ln\sigma^2 - \frac{1}{2\sigma^2}\sum_{i=1}^n (x_i-\mu)^2. \end{align}
+~~~
+
+Taking derivatives with respect to $\mu$ and $\sigma^2$ and solving the resulting system of first order conditions yields the maximum likelihood estimates:
+
+~~~
+\hat{\mu} = \overline{x} \equiv \frac{1}{n}\sum_{i=1}^n x_i, \qquad \hat{\sigma}^2 = \frac{1}{n} \sum_{i=1}^n (x_i - \overline{x})^2.
+~~~
+
+Then $\ln\mathcal{L}(\hat{\mu},\hat{\sigma}^2)$ is as follows:
+
+~~~
+\ln\mathcal{L}(\hat{\mu},\hat{\sigma}^2) = -\frac{n}{2} [\ln\left(2 \pi \hat{\sigma}^2\right) + 1]
+~~~
+
+Estimator $\textstyle\hat\mu$ is called the sample mean, since it is the arithmetic mean of all observations. The statistic $\textstyle\overline{x}$ is complete and sufficient for $\mu$, and therefore by the Lehmann - Scheffe theorem, $\textstyle\hat\mu$ is the uniformly minimum variance unbiased (UMVU) estimator. In finite samples it is distributed normally:
+
+~~~
+\hat\mu \sim \mathcal{N}(\mu,\sigma^2/n).
+~~~
+
+The variance of this estimator is equal to the {μμ}-element of the inverse Fisher information matrix $\textstyle\mathcal{I}^{-1}$. This implies that the estimator is finite-sample efficient. Of practical importance is the standard error of $\textstyle\hat\mu$ being proportional to $\textstyle1/\sqrt{n}$, that is, if one wishes to decrease the standard error by a factor of 10, one must increase the number of points in the sample by a factor of 100. This fact is widely used in determining sample sizes for opinion polls and the number of trials in Monte Carlo simulations.
+
+From the standpoint of the asymptotic theory, $\textstyle\hat\mu$ is consistent, that is, it converges in probability to $\mu$ as $n\rightarrow\infty$. The estimator is also asymptotically normal, which is a simple corollary of it being normal in finite samples:
+
+~~~
+\sqrt{n}(\hat\mu-\mu) \,\xrightarrow{d}\, \mathcal{N}(0,\sigma^2).
+~~~
+
+The estimator $\textstyle\hat\sigma^2$ is called the sample variance, since it is the variance of the sample ($(x_1, \ldots, x_n)$). In practice, another estimator is often used instead of the $\textstyle\hat\sigma^2$. This other estimator is denoted $s^2$, and is also called the sample variance, which represents a certain ambiguity in terminology; its square root $s$ is called the sample standard deviation. The estimator $s^2$ differs from $\textstyle\hat\sigma^2$ by having (n - 1) instead of n in the denominator (the so-called Bessel's correction):
+
+~~~
+s^2 = \frac{n}{n-1} \hat\sigma^2 = \frac{1}{n-1} \sum_{i=1}^n (x_i - \overline{x})^2.
+~~~
+
+The difference between $s^2$ and $\textstyle\hat\sigma^2$ becomes negligibly small for large n's. In finite samples however, the motivation behind the use of $s^2$ is that it is an unbiased estimator of the underlying parameter $\sigma^2$, whereas $\textstyle\hat\sigma^2$ is biased. Also, by the Lehmann - Scheffe theorem the estimator $s^2$ is uniformly minimum variance unbiased (UMVU), which makes it the "best" estimator among all unbiased ones. However it can be shown that the biased estimator $\textstyle\hat\sigma^2$ is better than the $s^2$ in terms of the mean squared error (MSE) criterion. In finite samples both $s^2$ and $\textstyle\hat\sigma^2$ have scaled chi-squared distribution with (n - 1) degrees of freedom:
+
+~~~
+s^2 \sim \frac{\sigma^2}{n-1} \cdot \chi^2_{n-1}, \qquad \hat\sigma^2 \sim \frac{\sigma^2}{n} \cdot \chi^2_{n-1}.
+~~~
+
+The first of these expressions shows that the variance of $s^2$ is equal to $2\sigma^4/(n-1)$, which is slightly greater than the {σσ}-element of the inverse Fisher information matrix $\textstyle\mathcal{I}^{-1}$, which is $2\sigma^4/n$. Thus, $s^2$ is not an efficient estimator for $\sigma^2$, and moreover, since $s^2$ is UMVU, we can conclude that the finite-sample efficient estimator for $\sigma^2$ does not exist.
+
+Applying the asymptotic theory, both estimators $s^2$ and $\textstyle\hat\sigma^2$ are consistent, that is they converge in probability to $\sigma^2$ as the sample size $n\rightarrow\infty$. The two estimators are also both asymptotically normal:
+
+~~~
+\sqrt{n}(\hat\sigma^2 - \sigma^2) \simeq \sqrt{n}(s^2-\sigma^2) \,\xrightarrow{d}\, \mathcal{N}(0,2\sigma^4).
+~~~
+
+In particular, both estimators are asymptotically efficient for $\sigma^2$.
+
+## Confidence intervals
+
+By Cochran's theorem, for normal distributions the sample mean $\textstyle\hat\mu$ and the sample variance s^2 are independent, which means there can be no gain in considering their joint distribution. There is also a converse theorem: if in a sample the sample mean and sample variance are independent, then the sample must have come from the normal distribution. The independence between $\textstyle\hat\mu$ and s can be employed to construct the so-called t-statistic:
+
+~~~
+t = \frac{\hat\mu-\mu}{s/\sqrt{n}} = \frac{\overline{x}-\mu}{\sqrt{\frac{1}{n(n-1)}\sum(x_i-\overline{x})^2}} \sim t_{n-1}
+~~~
+
+This quantity t has the Student's t-distribution with (n - 1) degrees of freedom, and it is an ancillary statistic (independent of the value of the parameters). Inverting the distribution of this t-statistics will allow us to construct the confidence interval for {μ}; similarly, inverting the {χ}^2 distribution of the statistic s^2 will give us the confidence interval for {σ}^2:
+
+~~~
+\mu \in \left[ \hat\mu - t_{n-1,1-\alpha/2} \frac{s}{\sqrt{n}},\, \hat\mu + t_{n-1,1-\alpha/2} \frac{s}{\sqrt{n}} \right]
+~~~
+
+~~~
+\sigma^2 \in \left[ \frac{n-1}{\chi^2_{n-1,1-\alpha/2}}s^2,\, \frac{n-1}{\chi^2_{n-1,\alpha/2}}s^2\right]
+~~~
+
+where tk,p and {χ} 2k,p are the pth quantiles of the t- and {χ}^2-distributions respectively. These confidence intervals are of the confidence level 1 - {α}, meaning that the true values {μ} and {σ}^2 fall outside of these intervals with probability (or significance level) {α}. In practice people usually take {α} = 5%, resulting in the 95% confidence intervals. The confidence interval for {σ} can be found by taking the square root of the interval bounds for {σ}^2.
+
+Approximate formulas can be derived from the asymptotic distributions of $\textstyle\hat\mu$ and s^2:
+
+~~~
+\mu \in \left[ \hat\mu - \frac{|z_{\alpha/2}|}{\sqrt n}s,\, \hat\mu + \frac{|z_{\alpha/2}|}{\sqrt n}s \right]
+~~~
+
+~~~
+\sigma^2 \in \left[ s^2 - \sqrt{2}\frac{|z_{\alpha/2}|}{\sqrt{n}} s^2 ,\, s^2 + \sqrt{2}\frac{|z_{\alpha/2}|}{\sqrt{n}} s^2 \right]
+~~~
+
+The approximate formulas become valid for large values of n, and are more convenient for the manual calculation since the standard normal quantiles z{α}/2 do not depend on n. In particular, the most popular value of {α} = 5%, results in |z0.025| = 1.96.
+
+## Normality tests
+
+Normality tests assess the likelihood that the given data set \{x1, ..., xn\} comes from a normal distribution. Typically the null hypothesis H0 is that the observations are distributed normally with unspecified mean {μ} and variance {σ}^2, versus the alternative Ha that the distribution is arbitrary. Many tests (over 40) have been devised for this problem. The more prominent of them are outlined below:
+
+Diagnostic plots are more intuitively appealing but subjective at the same time, as they rely on informal human judgement to accept or reject the null hypothesis.
+
+Goodness-of-fit tests:
+
+Moment-based tests:
+
+Tests based on the empirical distribution function:
+
+## Bayesian analysis of the normal distribution
+
+Bayesian analysis of normally distributed data is complicated by the many different possibilities that may be considered:
+
+The formulas for the non-linear-regression cases are summarized in the conjugate prior article.
+
+The following auxiliary formula is useful for simplifying the posterior update equations, which otherwise become fairly tedious.
+
+~~~
+a(x-y)^2 + b(x-z)^2 = (a + b)\left(x - \frac{ay+bz}{a+b}\right)^2 + \frac{ab}{a+b}(y-z)^2
+~~~
+
+This equation rewrites the sum of two quadratics in x by expanding the squares, grouping the terms in x, and completing the square. Note the following about the complex constant factors attached to some of the terms:
+
+A similar formula can be written for the sum of two vector quadratics: If x, y, z are vectors of length k, and A and B are symmetric, invertible matrices of size $k\times k$, then
+
+~~~
+\begin{align} & (\mathbf{y}-\mathbf{x})'\mathbf{A}(\mathbf{y}-\mathbf{x}) + (\mathbf{x}-\mathbf{z})' \mathbf{B}(\mathbf{x}-\mathbf{z}) \\ = {} & (\mathbf{x} - \mathbf{c})'(\mathbf{A}+\mathbf{B})(\mathbf{x} - \mathbf{c}) + (\mathbf{y} - \mathbf{z})'(\mathbf{A}^{-1} + \mathbf{B}^{-1})^{-1}(\mathbf{y} - \mathbf{z}) \end{align}
+~~~
+
+where
+
+~~~
+\mathbf{c} = (\mathbf{A} + \mathbf{B})^{-1}(\mathbf{A}\mathbf{y} + \mathbf{B} \mathbf{z})
+~~~
+
+The form x' A x is called a quadratic form and is a scalar:
+
+~~~
+\mathbf{x}'\mathbf{A}\mathbf{x} = \sum_{i,j}a_{ij} x_i x_j
+~~~
+
+In other words, it sums up all possible combinations of products of pairs of elements from x, with a separate coefficient for each. In addition, since $x_i x_j = x_j x_i$, only the sum $a_{ij} + a_{ji}$ matters for any off-diagonal elements of A, and there is no loss of generality in assuming that A is symmetric. Furthermore, if A is symmetric, then the form $\mathbf{x}'\mathbf{A}\mathbf{y} = \mathbf{y}'\mathbf{A}\mathbf{x}.$
+
+Another useful formula is as follows:
+
+~~~
+\sum_{i=1}^n (x_i-\mu)^2 = \sum_{i=1}^n (x_i-\bar{x})^2 + n(\bar{x} -\mu)^2
+~~~
+
+where $\bar{x} = \frac{1}{n} \sum_{i=1}^n x_i.$
+
+## With known variance
+
+For a set of i.i.d. normally distributed data points X of size n where each individual point x follows $x \sim \mathcal{N}(\mu, \sigma^2)$ with known variance {σ}^2, the conjugate prior distribution is also normally distributed.
+
+This can be shown more easily by rewriting the variance as the precision, i.e. using {τ} = 1/{σ}^2. Then if $x \sim \mathcal{N}(\mu, 1/\tau)$ and $\mu \sim \mathcal{N}(\mu_0, 1/\tau_0),$ we proceed as follows.
+
+First, the likelihood function is (using the formula above for the sum of differences from the mean):
+
+~~~
+\begin{align} p(\mathbf{X}\mid\mu,\tau) &= \prod_{i=1}^n \sqrt{\frac{\tau}{2\pi}} \exp\left(-\frac{1}{2} \tau(x_i-\mu)^2\right) \\ &= \left(\frac{\tau}{2\pi}\right)^{n/2} \exp\left(-\frac{1}{2}\tau \sum_{i=1}^n (x_i-\mu)^2\right) \\ &= \left(\frac{\tau}{2\pi}\right)^{n/2} \exp\left[-\frac{1}{2}\tau \left(\sum_{i=1}^n(x_i-\bar{x})^2 + n(\bar{x} -\mu)^2\right)\right]. \end{align}
+~~~
+
+Then, we proceed as follows:
+
+~~~
+\begin{align} p(\mu\mid\mathbf{X}) &\propto p(\mathbf{X}\mid\mu) p(\mu) \\ & = \left(\frac{\tau}{2\pi}\right)^{n/2} \exp\left[-\frac{1}{2}\tau \left(\sum_{i=1}^n(x_i-\bar{x})^2 + n(\bar{x} -\mu)^2\right)\right] \sqrt{\frac{\tau_0}{2\pi}} \exp\left(-\frac{1}{2}\tau_0(\mu-\mu_0)^2\right) \\ &\propto \exp\left(-\frac{1}{2}\left(\tau\left(\sum_{i=1}^n(x_i-\bar{x})^2 + n(\bar{x} -\mu)^2\right) + \tau_0(\mu-\mu_0)^2\right)\right) \\ &\propto \exp\left(-\frac{1}{2} \left(n\tau(\bar{x}-\mu)^2 + \tau_0(\mu-\mu_0)^2 \right)\right) \\ &= \exp\left(-\frac{1}{2}(n\tau + \tau_0)\left(\mu - \dfrac{n\tau \bar{x} + \tau_0\mu_0}{n\tau + \tau_0}\right)^2 + \frac{n\tau\tau_0}{n\tau+\tau_0}(\bar{x} - \mu_0)^2\right) \\ &\propto \exp\left(-\frac{1}{2}(n\tau + \tau_0)\left(\mu - \dfrac{n\tau \bar{x} + \tau_0\mu_0}{n\tau + \tau_0}\right)^2\right) \end{align}
+~~~
+
+In the above derivation, we used the formula above for the sum of two quadratics and eliminated all constant factors not involving {μ}. The result is the kernel of a normal distribution, with mean $\frac{n\tau \bar{x} + \tau_0\mu_0}{n\tau + \tau_0}$ and precision $n\tau + \tau_0$, i.e.
+
+~~~
+p(\mu\mid\mathbf{X}) \sim \mathcal{N}\left(\frac{n\tau \bar{x} + \tau_0\mu_0}{n\tau + \tau_0}, \frac{1}{n\tau + \tau_0}\right)
+~~~
+
+This can be written as a set of Bayesian update equations for the posterior parameters in terms of the prior parameters:
+
+~~~
+\begin{align} \tau_0' &= \tau_0 + n\tau \\[5pt] \mu_0' &= \frac{n\tau \bar{x} + \tau_0\mu_0}{n\tau + \tau_0} \\[5pt] \bar{x} &= \frac{1}{n}\sum_{i=1}^n x_i \end{align}
+~~~
+
+That is, to combine n data points with total precision of n{τ} (or equivalently, total variance of n/{σ}^2) and mean of values $\bar{x}$, derive a new total precision simply by adding the total precision of the data to the prior total precision, and form a new mean through a precision-weighted average, i.e. a weighted average of the data mean and the prior mean, each weighted by the associated total precision. This makes logical sense if the precision is thought of as indicating the certainty of the observations: In the distribution of the posterior mean, each of the input components is weighted by its certainty, and the certainty of this distribution is the sum of the individual certainties. (For the intuition of this, compare the expression "the whole is (or is not) greater than the sum of its parts". In addition, consider that the knowledge of the posterior comes from a combination of the knowledge of the prior and likelihood, so it makes sense that we are more certain of it than of either of its components.)
+
+The above formula reveals why it is more convenient to do Bayesian analysis of conjugate priors for the normal distribution in terms of the precision. The posterior precision is simply the sum of the prior and likelihood precisions, and the posterior mean is computed through a precision-weighted average, as described above. The same formulas can be written in terms of variance by reciprocating all the precisions, yielding the more ugly formulas
+
+~~~
+\begin{align} {\sigma^2_0}' &= \frac{1}{\frac{n}{\sigma^2} + \frac{1}{\sigma_0^2}} \\[5pt] \mu_0' &= \frac{\frac{n\bar{x}}{\sigma^2} + \frac{\mu_0}{\sigma_0^2}}{\frac{n}{\sigma^2} + \frac{1}{\sigma_0^2}} \\[5pt] \bar{x} &= \frac{1}{n}\sum_{i=1}^n x_i \end{align}
+~~~
+
+For a set of i.i.d. normally distributed data points X of size n where each individual point x follows $x \sim \mathcal{N}(\mu, \sigma^2)$ with known mean {μ}, the conjugate prior of the variance has an inverse gamma distribution or a scaled inverse chi-squared distribution. The two are equivalent except for having different parameterizations. Although the inverse gamma is more commonly used, we use the scaled inverse chi-squared for the sake of convenience. The prior for {σ}^2 is as follows:
+
+~~~
+p(\sigma^2\mid\nu_0,\sigma_0^2) = \frac{(\sigma_0^2\frac{\nu_0}{2})^{\nu_0/2}}{\Gamma\left(\frac{\nu_0}{2} \right)}~\frac{\exp\left[ \frac{-\nu_0 \sigma_0^2}{2 \sigma^2}\right]}{(\sigma^2)^{1+\frac{\nu_0}{2}}} \propto \frac{\exp\left[ \frac{-\nu_0 \sigma_0^2}{2 \sigma^2}\right]}{(\sigma^2)^{1+\frac{\nu_0}{2}}}
+~~~
+
+The likelihood function from above, written in terms of the variance, is:
+
+~~~
+\begin{align} p(\mathbf{X}\mid\mu,\sigma^2) &= \left(\frac{1}{2\pi\sigma^2}\right)^{n/2} \exp\left[-\frac{1}{2\sigma^2} \sum_{i=1}^n (x_i-\mu)^2\right] \\ &= \left(\frac{1}{2\pi\sigma^2}\right)^{n/2} \exp\left[-\frac{S}{2\sigma^2}\right] \end{align}
+~~~
+
+where
+
+~~~
+S = \sum_{i=1}^n (x_i-\mu)^2.
+~~~
+
+Then:
+
+~~~
+\begin{align} p(\sigma^2\mid\mathbf{X}) &\propto p(\mathbf{X}\mid\sigma^2) p(\sigma^2) \\ &= \left(\frac{1}{2\pi\sigma^2}\right)^{n/2} \exp\left[-\frac{S}{2\sigma^2}\right] \frac{(\sigma_0^2\frac{\nu_0}{2})^{\frac{\nu_0}{2}}}{\Gamma\left(\frac{\nu_0}{2} \right)}~\frac{\exp\left[ \frac{-\nu_0 \sigma_0^2}{2 \sigma^2}\right]}{(\sigma^2)^{1+\frac{\nu_0}{2}}} \\ &\propto \left(\frac{1}{\sigma^2}\right)^{n/2} \frac{1}{(\sigma^2)^{1+\frac{\nu_0}{2}}} \exp\left[-\frac{S}{2\sigma^2} + \frac{-\nu_0 \sigma_0^2}{2 \sigma^2}\right] \\ &= \frac{1}{(\sigma^2)^{1+\frac{\nu_0+n}{2}}} \exp\left[-\frac{\nu_0 \sigma_0^2 + S}{2\sigma^2}\right] \end{align}
+~~~
+
+The above is also a scaled inverse chi-squared distribution where
+
+~~~
+\begin{align} \nu_0' &= \nu_0 + n \\ \nu_0'{\sigma_0^2}' &= \nu_0 \sigma_0^2 + \sum_{i=1}^n (x_i-\mu)^2 \end{align}
+~~~
+
+or equivalently
+
+~~~
+\begin{align} \nu_0' &= \nu_0 + n \\ {\sigma_0^2}' &= \frac{\nu_0 \sigma_0^2 + \sum_{i=1}^n (x_i-\mu)^2}{\nu_0+n} \end{align}
+~~~
+
+Reparameterizing in terms of an inverse gamma distribution, the result is:
+
+~~~
+\begin{align} \alpha' &= \alpha + \frac{n}{2} \\ \beta' &= \beta + \frac{\sum_{i=1}^n (x_i-\mu)^2}{2} \end{align}
+~~~
+
+For a set of i.i.d. normally distributed data points X of size n where each individual point x follows $x \sim \mathcal{N}(\mu, \sigma^2)$ with unknown mean {μ} and unknown variance {σ}^2, a combined (multivariate) conjugate prior is placed over the mean and variance, consisting of a normal-inverse-gamma distribution. Logically, this originates as follows:
+
+The priors are normally defined as follows:
+
+~~~
+\begin{align} p(\mu\mid\sigma^2; \mu_0, n_0) &\sim \mathcal{N}(\mu_0,\sigma^2/n_0) \\ p(\sigma^2; \nu_0,\sigma_0^2) &\sim I\chi^2(\nu_0,\sigma_0^2) = IG(\nu_0/2, \nu_0\sigma_0^2/2) \end{align}
+~~~
+
+The update equations can be derived, and look as follows:
+
+~~~
+\begin{align} \bar{x} &= \frac 1 n \sum_{i=1}^n x_i \\ \mu_0' &= \frac{n_0\mu_0 + n\bar{x}}{n_0 + n} \\ n_0' &= n_0 + n \\ \nu_0' &= \nu_0 + n \\ \nu_0'{\sigma_0^2}' &= \nu_0 \sigma_0^2 + \sum_{i=1}^n (x_i-\bar{x})^2 + \frac{n_0 n}{n_0 + n}(\mu_0 - \bar{x})^2 \end{align}
+~~~
+
+The respective numbers of pseudo-observations add the number of actual observations to them. The new mean hyperparameter is once again a weighted average, this time weighted by the relative numbers of observations. Finally, the update for $\nu_0'{\sigma_0^2}'$ is similar to the case with known mean, but in this case the sum of squared deviations is taken with respect to the observed data mean rather than the true mean, and as a result a new interaction term needs to be added to take care of the additional error source stemming from the deviation between prior and data mean.
+
+# Occurrence and applications
+
+The occurrence of normal distribution in practical problems can be loosely classified into four categories:
+
+## Exact normality
+
+A normal distribution occurs in some physical theories:
+
+## Approximate normality
+
+Approximately normal distributions occur in many situations, as explained by the central limit theorem. When the outcome is produced by many small effects acting additively and independently, its distribution will be close to normal. The normal approximation will not be valid if the effects act multiplicatively (instead of additively), or if there is a single external influence that has a considerably larger magnitude than the rest of the effects.
+
+## Assumed normality
+
+There are statistical methods to empirically test that assumption; see the above Normality tests section.
+
+## Methodological problems and peer review
+
+John Ioannidis argued that using normally distributed standard deviations as standards for validating research findings leave falsifiable predictions about phenomena that are not normally distributed untested. This includes, for example, phenomena that only appear when all necessary conditions are present and one cannot be a substitute for another in an addition-like way and phenomena that are not randomly distributed. Ioannidis argues that standard deviation-centered validation gives a false appearance of validity to hypotheses and theories where some but not all falsifiable predictions are normally distributed since the portion of falsifiable predictions that there is evidence against may and in some cases are in the non-normally distributed parts of the range of falsifiable predictions, as well as baselessly dismissing hypotheses for which none of the falsifiable predictions are normally distributed as if they were unfalsifiable when in fact they do make falsifiable predictions. It is argued by Ioannidis that many cases of mutually exclusive theories being accepted as validated by research journals are caused by failure of the journals to take in empirical falsifications of non-normally distributed predictions, and not because mutually exclusive theories are true, which they cannot be, although two mutually exclusive theories can both be wrong and a third one correct.
+
+# Computational methods
+
+## Generating values from normal distribution
+
+In computer simulations, especially in applications of the Monte-Carlo method, it is often desirable to generate values that are normally distributed. The algorithms listed below all generate the standard normal deviates, since a N({μ}, {σ}^2) can be generated as X = {μ} + {σ}Z, where Z is standard normal. All these algorithms rely on the availability of a random number generator U capable of producing uniform random variates.
+
+## Numerical approximations for the normal cumulative distribution function and normal quantile function
+
+The standard normal cumulative distribution function is widely used in scientific and statistical computing.
+
+The values {Φ}(x) may be approximated very accurately by a variety of methods, such as numerical integration, Taylor series, asymptotic series and continued fractions. Different approximations are used depending on the desired level of accuracy.
+
+~~~
+1-\Phi\left(x\right) = 1-\left(1-\Phi\left(-x\right)\right)
+~~~
+
+Shore (1982) introduced simple approximations that may be incorporated in stochastic optimization models of engineering and operations research, like reliability engineering and inventory analysis. Denoting p = {Φ}(z), the simplest approximation for the quantile function is:
+
+~~~
+z = \Phi^{-1}(p)=5.5556\left[1- \left( \frac{1-p} p \right)^{0.1186}\right],\qquad p\ge 1/2
+~~~
+
+This approximation delivers for z a maximum absolute error of 0.026 (for 0.5 {≤} p {≤} 0.9999, corresponding to 0 {≤} z {≤} 3.719). For p < 1/2 replace p by 1 - p and change sign. Another approximation, somewhat less accurate, is the single-parameter approximation:
+
+~~~
+z=-0.4115\left\{ \frac{1-p} p + \log \left[ \frac{1-p} p \right] - 1 \right\}, \qquad p\ge 1/2
+~~~
+
+The latter had served to derive a simple approximation for the loss integral of the normal distribution, defined by
+
+~~~
+\begin{align} L(z) & =\int_z^\infty (u-z)\varphi(u) \, du=\int_z^\infty [1-\Phi (u)] \, du \\[5pt] L(z) & \approx \begin{cases} 0.4115\left(\dfrac p {1-p} \right) - z, & p<1/2, \\ \\ 0.4115\left( \dfrac {1-p} p \right), & p\ge 1/2. \end{cases} \\[5pt] \text{or, equivalently,} \\ L(z) & \approx \begin{cases} 0.4115\left\{ 1-\log \left[ \frac p {1-p} \right] \right\}, & p < 1/2, \\ \\ 0.4115 \dfrac{1-p} p, & p\ge 1/2. \end{cases} \end{align}
+~~~
+
+This approximation is particularly accurate for the right far-tail (maximum error of 10^-3 for z {≥} 1.4). Highly accurate approximations for the cumulative distribution function, based on Response Modeling Methodology (RMM, Shore, 2011, 2012), are shown in Shore (2005).
+
+Some more approximations can be found at: Error function#Approximation with elementary functions. In particular, small relative error on the whole domain for the cumulative distribution function $\Phi$ and the quantile function $\Phi^{-1}$ as well, is achieved via an explicitly invertible formula by Sergei Winitzki in 2008.
+
+# History
+
+## Development
+
+Some authors attribute the discovery of the normal distribution to de Moivre, who in 1738 published in the second edition of his The Doctrine of Chances the study of the coefficients in the binomial expansion of (a + b)^n. De Moivre proved that the middle term in this expansion has the approximate magnitude of $2^n/\sqrt{2\pi n}$, and that "If m or 1/2n be a Quantity infinitely great, then the Logarithm of the Ratio, which a Term distant from the middle by the Interval {ℓ}, has to the middle Term, is $-\frac{2\ell\ell}{n}$." Although this theorem can be interpreted as the first obscure expression for the normal probability law, Stigler points out that de Moivre himself did not interpret his results as anything more than the approximate rule for the binomial coefficients, and in particular de Moivre lacked the concept of the probability density function.
+
+In 1823 Gauss published his monograph Theoria combinationis observationum erroribus minimis obnoxiae (transl. Theory of the Combination of Observations Least Subject to Errors) where among other things he introduces several important statistical concepts, such as the method of least squares, the method of maximum likelihood, and the normal distribution. Gauss used M, M', M", ... to denote the measurements of some unknown quantity V, and sought the most probable estimator of that quantity: the one that maximizes the probability {φ}(M - V) {·} {φ}(M' - V) {·} {φ}(M" - V) {·} ... of obtaining the observed experimental results. In his notation {φΔ} is the probability density function of the measurement errors of magnitude {Δ}. Not knowing what the function {φ} is, Gauss requires that his method should reduce to the well-known answer: the arithmetic mean of the measured values. Starting from these principles, Gauss demonstrates that the only law that rationalizes the choice of arithmetic mean as an estimator of the location parameter, is the normal law of errors:
+
+~~~
+\varphi\mathit{\Delta} = \frac h {\surd\pi} \, e^{-\mathrm{hh}\Delta\Delta},
+~~~
+
+where h is "the measure of the precision of the observations". Using this normal law as a generic model for errors in the experiments, Gauss formulates what is now known as the non-linear weighted least squares method.
+
+Although Gauss was the first to suggest the normal distribution law, Laplace made significant contributions. It was Laplace who first posed the problem of aggregating several observations in 1774, although his own solution led to the Laplacian distribution. It was Laplace who first calculated the value of the integral {∫} e^-t^2 dt = {√π} in 1782, providing the normalization constant for the normal distribution. For this accomplishment, Gauss acknowledged the priority of Laplace. Finally, it was Laplace who in 1810 proved and presented to the academy the fundamental central limit theorem, which emphasized the theoretical importance of the normal distribution.
+
+It is of interest to note that in 1809 an Irish-American mathematician Robert Adrain published two insightful but flawed derivations of the normal probability law, simultaneously and independently from Gauss. His works remained largely unnoticed by the scientific community, until in 1871 they were exhumed by Abbe.
+
+In the middle of the 19th century Maxwell demonstrated that the normal distribution is not just a convenient mathematical tool, but may also occur in natural phenomena: The number of particles whose velocity, resolved in a certain direction, lies between x and x + dx is
+
+~~~
+\operatorname{N} \frac{1}{\alpha\;\sqrt\pi}\; e^{-\frac{x^2}{\alpha^2}} \, dx
+~~~
+
+## Naming
+
+Today, the concept is usually known in English as the normal distribution or Gaussian distribution. Other less common names include Gauss distribution, Laplace - Gauss distribution, the law of error, the law of facility of errors, Laplace's second law, and Gaussian law.
+
+Gauss himself apparently coined the term with reference to the "normal equations" involved in its applications, with normal having its technical meaning of orthogonal rather than usual. However, by the end of the 19th century some authors had started using the name normal distribution, where the word "normal" was used as an adjective - the term now being seen as a reflection of this distribution being seen as typical, common - and thus normal. Peirce (one of those authors) once defined "normal" thus: "... the 'normal' is not the average (or any other kind of mean) of what actually occurs, but of what would, in the long run, occur under certain circumstances." Around the turn of the 20th century Pearson popularized the term normal as a designation for this distribution.
+
+Also, it was Pearson who first wrote the distribution in terms of the standard deviation {σ} as in modern notation. Soon after this, in year 1915, Fisher added the location parameter to the formula for normal distribution, expressing it in the way it is written nowadays:
+
+~~~
+df = \frac{1}{\sqrt{2\sigma^2\pi}} e^{-(x - m)^2/(2\sigma^2)} \, dx.
+~~~
+
+The term standard normal distribution, which denotes the normal distribution with zero mean and unit variance came into general use around the 1950s, appearing in the popular textbooks by P. G. Hoel (1947) Introduction to Mathematical Statistics and Alexander M. Mood (1950) Introduction to the Theory of Statistics.

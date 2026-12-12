@@ -1,0 +1,107 @@
+title: Fraktal
+qid: Q81392
+lang: de
+topic: mathematics
+revision: 267340298
+url: https://de.wikipedia.org/wiki/Fraktal
+license: CC BY-SA 4.0
+
+Fraktal ist ein vom Mathematiker Benoit Mandelbrot 1975 geprägter Begriff (lateinisch fractus 'gebrochen', von lateinisch frangere' (in Stücke zer-)'brechen'), der bestimmte natürliche oder künstliche Gebilde oder geometrische Muster bezeichnet.
+
+Diese Gebilde oder Muster besitzen im Allgemeinen keine ganzzahlige Hausdorff-Dimension, sondern eine gebrochene - daher der Name - und weisen zudem einen hohen Grad von Skaleninvarianz bzw. Selbstähnlichkeit auf. Das ist beispielsweise der Fall, wenn ein Objekt aus mehreren verkleinerten Kopien seiner selbst besteht. Geometrische Objekte dieser Art unterscheiden sich in wesentlichen Aspekten von gewöhnlichen glatten Figuren.
+
+# Begriff und Umfeld
+
+Der Begriff Fraktal kann sowohl substantivisch als auch adjektivisch verwendet werden. Das Gebiet der Mathematik, in dem Fraktale und ihre Gesetzmäßigkeiten untersucht werden, heißt fraktale Geometrie und ragt in mehrere andere Bereiche hinein, wie Funktionentheorie, Berechenbarkeitstheorie und dynamische Systeme. Wie der Name schon andeutet, wird der klassische Begriff der euklidischen Geometrie erweitert, was sich auch in den gebrochenen und nicht natürlichen Dimensionen vieler Fraktale widerspiegelt. Neben Mandelbrot gehören Waclaw Sierpinski und Gaston Maurice Julia zu den namensgebenden Mathematikern.
+
+# Beispiele
+
+Die bekanntesten Fraktale sind in der gewöhnlichen zweidimensionalen euklidischen Ebene oder im dreidimensionalen euklidischen Raum definiert. Zu den bekanntesten Fraktalen gehören:
+
+Die einfachsten Beispiele für selbstähnliche Objekte sind Strecken, Parallelogramme (zum Beispiel Quadrate) und Würfel, denn sie können durch zu ihren Seiten parallele Schnitte in verkleinerte Kopien ihrer selbst zerlegt werden. Diese sind jedoch keine Fraktale, weil ihre Ähnlichkeits-Dimension und ihre Lebesgue'sche Überdeckungsdimension übereinstimmen.
+
+Die Selbstähnlichkeit muss nicht perfekt sein, wie die erfolgreiche Anwendung der Methoden der fraktalen Geometrie auf natürliche Gebilde wie Bäume, Wolken, Küstenlinien usw. zeigt. Die genannten Objekte sind in mehr oder weniger starkem Maß selbstähnlich strukturiert, denn ein Baumzweig sieht ungefähr so aus wie ein verkleinerter Baum, die Ähnlichkeit ist jedoch nicht streng, sondern stochastisch. Im Gegensatz zu Formen der euklidischen Geometrie, die bei einer Vergrößerung oft flacher und damit einfacher werden, z. B. ein Kreis, können bei Fraktalen immer komplexere und neue Details auftauchen.
+
+Fraktale Muster werden oft durch rekursive Operationen erzeugt. Auch einfache Erzeugungsregeln ergeben nach wenigen Rekursionsschritten schon komplexe Muster.
+
+Dies ist zum Beispiel am Pythagoras-Baum zu sehen. Ein solcher Baum ist ein Fraktal, welches aus Quadraten aufgebaut ist, die so angeordnet sind wie im Satz des Pythagoras definiert.
+
+Ein weiteres Fraktal ist das Newton-Fraktal, erzeugt über das zur Nullstellenberechnung verwendete Newton-Verfahren.
+
+Beispiele für Fraktale im dreidimensionalen Raum sind der Menger-Schwamm und die Sierpinski-Pyramide auf Basis des Tetraeders (so wie das Sierpinski-Dreieck auf dem gleichseitigen Dreieck basiert). Entsprechend lassen sich auch in höheren Dimensionen Fraktale nach Sierpinski bilden - bspw. basierend auf dem 5-Zell im vierdimensionalen Raum.
+
+# Fraktale Dimension und Selbstähnlichkeit
+
+In der Mathematik ist die fraktale Dimension einer Menge eine Verallgemeinerung des Dimensionsbegriffs von geometrischen Objekten wie Kurven (eindimensional) und Flächen (zweidimensional), insbesondere bei Fraktalen. Das Besondere ist, dass die fraktale Dimension keine ganze Zahl sein muss. Es gibt unterschiedliche Möglichkeiten, eine fraktale Dimension zu definieren.
+
+In der traditionellen Geometrie ist eine Linie eindimensional, eine Fläche zweidimensional und ein räumliches Gebilde dreidimensional. Für die fraktalen Mengen lässt sich die Dimensionalität nicht unmittelbar angeben: Führt man beispielsweise eine Rechenoperation für ein fraktales Linienmuster tausende von Malen fort, so füllt sich mit der Zeit die gesamte Zeichenfläche (etwa der Bildschirm des Computers) mit Linien, und das eindimensionale Gebilde nähert sich einem zweidimensionalen.
+
+Mandelbrot benutzte den Begriff der verallgemeinerten Dimension nach Hausdorff und stellte fest, dass fraktale Gebilde meist eine nicht-ganzzahlige Dimension aufweisen. Sie wird auch als fraktale Dimension bezeichnet. Daher führte er folgende Definition ein:
+
+Jede Menge mit nicht-ganzzahliger Dimension ist also ein Fraktal. Die Umkehrung gilt nicht, Fraktale können auch ganzzahlige Dimension besitzen, beispielsweise das Sierpinski-Tetraeder.
+
+Besteht ein Fraktal aus einer bestimmten Anzahl von verkleinerten Kopien seiner selbst und ist dieser Verkleinerungsfaktor für alle Kopien derselbe, so verwendet man die Ähnlichkeits-Dimension $D$, die in solchen einfachen Fällen mit der Hausdorff-Dimension übereinstimmt.
+
+~~~
+D = \frac{\log(\text{Anzahl selbstähnlicher Teile})} {\log(\text{Verkleinerungsfaktor})}
+~~~
+
+Die Selbstähnlichkeit kann aber auch nur im statistischen Sinn bestehen. Man spricht dann von Zufallsfraktalen.
+
+Selbstähnlichkeit, eventuell im statistischen Sinn, und zugehörige fraktale Dimensionen charakterisieren also ein fraktales System bzw. bei Wachstumsprozessen sogenanntes fraktales Wachstum, z. B. diffusionsbegrenztes Wachstum.
+
+Ein Beispiel für ein selbstähnliches Fraktal ist das Sierpinski-Dreieck, welches aus drei auf die halbe Seitenlänge verkleinerten Kopien seiner selbst aufgebaut ist. Es hat somit die Ähnlichkeits-Dimension $\tfrac{\log 3}{\log 2}\approx 1{,}585$, während die Lebesgue'sche Überdeckungsdimension gleich 1 ist. Die Ähnlichkeits-Dimension ist ein Beispiel für die Definition einer fraktalen Dimension.
+
+# Anwendungen
+
+Durch ihren Formenreichtum und den damit verbundenen ästhetischen Reiz spielen sie in der digitalen Kunst eine Rolle und haben dort das Genre der Fraktalkunst hervorgebracht. Ferner werden sie bei der computergestützten Simulation formenreicher Strukturen, beispielsweise realitätsnaher Landschaften, eingesetzt. Um in der Funktechnik verschiedene Frequenzbereiche zu empfangen, werden Fraktalantennen genutzt.
+
+# Fraktale in der Natur
+
+Fraktale Erscheinungsformen findet man auch in der Natur. Dabei ist jedoch die Anzahl der Stufen von selbstähnlichen Strukturen begrenzt und beträgt oft nur drei bis fünf. Typische Beispiele aus der Biologie sind die fraktalen Strukturen bei der grünen Blumenkohlzüchtung Romanesco und bei den Farnen. Auch der Blumenkohl hat einen fraktalen Aufbau, wobei man es diesem Kohl auf den ersten Blick häufig gar nicht ansieht. Es gibt aber immer wieder einige Blumenkohlköpfe, die dem Romanesco im fraktalen Aufbau sehr ähnlich sehen.
+
+Weit verbreitet sind fraktale Strukturen ohne strenge, aber mit statistischer Selbstähnlichkeit. Dazu zählen beispielsweise Radiolarien, Bäume, Blutgefäße, Flusssysteme und Küstenlinien. Im Fall der Küstenlinie ergibt sich als Konsequenz die Unmöglichkeit einer exakten Bestimmung der Küstenlänge: Je genauer man die Feinheiten des Küstenverlaufes misst, umso größer ist die Länge, die man erhält. Im Falle eines mathematischen Fraktals, wie beispielsweise der Kochkurve, wäre sie unbegrenzt.
+
+Fraktale finden sich auch als Erklärungsmodelle für chemische Reaktionen. Systeme wie die Oszillatoren (Standardbeispiel Belousov-Zhabotinsky-Reaktion) lassen sich einerseits als Prinzipbild verwenden, andererseits aber auch als Fraktale erklären. Ebenso findet man fraktale Strukturen auch im Kristallwachstum und bei der Entstehung von Mischungen, z. B. wenn man einen Tropfen Farblösung in ein Glas Wasser gibt. Die Lichtenberg-Figur zeigt ebenfalls fraktale Struktur.
+
+Das Auffasern von Bast lässt sich über die fraktale Geometrie von Naturfaserfibrillen erklären. Insbesondere ist die Flachsfaser eine fraktale Faser.
+
+# Verfahren zur Erzeugung von Fraktalen
+
+Fraktale können auf viele verschiedene Arten erzeugt werden, doch alle Verfahren enthalten ein rekursives Vorgehen:
+
+Es gibt fertige Programme, sogenannte Fraktalgeneratoren, mit denen Computeranwender auch ohne Kenntnis der mathematischen Grundlagen und Verfahren Fraktale darstellen lassen können.
+
+# Einfache und regelmäßige Fraktale mit Abbildungen
+
+Das optionale, also nicht notwendige F wird im Allgemeinen als Strecke benutzt, die durch eine Anweisungsfolge ersetzt wird. Wie das F stehen auch andere groß geschriebene Buchstaben wie R und L für einen Streckenabschnitt, der ersetzt wird. + und - stehen für einen bestimmten Winkel, der im Uhrzeigersinn oder gegen den Uhrzeigersinn läuft. Das Symbol | bezeichnet eine Kehrtwendung des Zeichenstiftes, also eine Drehung um 180{°}. Gegebenenfalls setzt man dafür ein entsprechendes Vielfaches des Drehwinkels ein.
+
+~~~
+F → R
+R → +R--L+
+L → -R++L-
+~~~
+
+F ist eine einfache Strecke zwischen zwei Punkten. F {→} R heißt, dass die Strecke F durch R ersetzt wird. Dieser Schritt ist notwendig, da es zwei rekursive Ersetzungen R und L besitzt, die sich gegenseitig enthalten. Im Weiteren wird wie folgt ersetzt:
+
+~~~
+R
++R--L+
++(+R--L+)--(-R++L-)+
++(+(+R--L+)--(-R++L-)+)--(-(+R--L+)++(-R++L-)-)+
+.
+.
+.
+~~~
+
+Ab einem bestimmten Abschnitt muss dieser Ersetzungsprozess abgebrochen werden, um eine Grafik zu bekommen:
+
+~~~
++(+(+r--l+)--(-r++l-)+)--(-(+r--l+)++(-r++l-)-)+
+~~~
+
+Dabei stellen r und l jeweils eine fest vorgegebene Strecke dar.
+
+# Zufallsfraktale
+
+Daneben spielen in der Natur auch "Zufallsfraktale" eine große Rolle. Diese werden nach probabilistischen Regeln erzeugt. Dies kann etwa durch Wachstumsprozesse geschehen, wobei man beispielsweise diffusionsbegrenztes Wachstum (Witten und Sander) und "Tumorwachstum" unterscheidet. Im ersten Fall entstehen baumartige Strukturen, im letzten Fall Strukturen mit runder Form, je nachdem, in welcher Weise man die neu hinzukommenden Teilchen an die schon vorhandenen Aggregate anlagert. Wenn die fraktalen Exponenten nicht konstant sind, sondern z. B. von der Entfernung von einem zentralen Punkt des Aggregats abhängen, spricht man von sog. Multifraktalen.
