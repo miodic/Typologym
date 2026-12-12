@@ -16,7 +16,6 @@ use crate::client::{self, Failure};
 use crate::i18n::{self, Msg, text};
 use crate::typing_view::{End, focus_input, typing_view};
 
-/// What the page shows; one signal holds it, and no URL routing exists.
 #[derive(Debug, Clone, PartialEq)]
 pub(crate) enum Screen {
     Players,
@@ -35,12 +34,10 @@ pub(crate) enum Screen {
 }
 
 impl Screen {
-    /// Whether the screen belongs to the code section.
     const fn is_code(&self) -> bool {
         matches!(self, Self::Code | Self::CodeProblem { .. })
     }
 
-    /// Whether the screen belongs to the typing section.
     const fn is_typing(&self) -> bool {
         matches!(self, Self::Library | Self::Typing { .. } | Self::Result(_))
     }
@@ -52,7 +49,7 @@ pub(crate) enum Exit {
     SwitchPlayer,
 }
 
-/// The state every screen reads: all signals, so the struct is `Copy`.
+/// The state every screen reads: signals and one stored value, all arena handles, so the struct is `Copy`.
 #[derive(Debug, Clone, Copy)]
 pub(crate) struct Ctx {
     pub(crate) lang: RwSignal<Lang>,
@@ -247,7 +244,6 @@ pub(crate) fn revision_url(url: &str, revision: Revision) -> String {
     }
 }
 
-/// The state of a finished session on its way to the server.
 #[derive(Debug, Clone, Copy, PartialEq)]
 enum Saving {
     Idle,
@@ -370,7 +366,6 @@ pub(crate) fn typing_screen(ctx: Ctx, id: PassageId, from: Option<ParagraphIdx>)
     }
 }
 
-/// The name of a length category in the current language.
 pub(crate) fn category_name(ctx: Ctx, category: Category) -> &'static str {
     ctx.text(i18n::category(category))
 }

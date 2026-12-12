@@ -1,6 +1,7 @@
 //! One async function per endpoint of the server's JSON API, over gloo-net.
 //!
-//! An answer outside 2xx carries an `api::Error`, and every other failure, a dropped connection or a body that does not parse, is `Failure::Network`.
+//! An answer outside 2xx carries an `api::Error`, and one whose body is no `api::Error` is `Failure::Network`, as is a dropped connection.
+//! A 2xx answer whose body does not parse is `Failure::Unexpected`.
 
 use alloc::string::String;
 use alloc::vec::Vec;

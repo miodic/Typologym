@@ -76,7 +76,7 @@ An example, with two of its five tests:
 
 ## What a solution can use
 
-A solution can import `math`, `string`, `collections`, `itertools`, `functools`, `heapq`, and `bisect`, and no other module.
+A solution can import `math`, `collections`, `itertools`, `functools`, `heapq`, and `bisect`, and no other module.
 It cannot use `exec`, `eval`, `compile`, `__import__`, `open`, `globals`, `locals`, `vars`, `getattr`, `setattr`, or any name that starts with `_`.
 The judge runs it under CPython 3.13 in a sandbox that denies every operation on the system, such as files, processes, and the network.
 A task therefore never needs more than the arguments and these modules.

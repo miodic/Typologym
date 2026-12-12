@@ -32,7 +32,6 @@ pub(crate) fn estimate_wpm(wpms: impl IntoIterator<Item = f64>) -> f64 {
         .unwrap_or(DEFAULT_WPM)
 }
 
-/// The order of the article rows.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub(crate) enum Sort {
     Alphabetical,

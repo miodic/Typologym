@@ -73,11 +73,12 @@ messages! {
     CodeMemoryLimit => "Speicherlimit überschritten: Die Lösung brauchte mehr als 256 MB.", "Memory limit exceeded: the solution needed more than 256 MB.";
     CodeJudgeError => "Der Prüfer konnte die Lösung nicht prüfen.", "The judge could not check the solution.";
     CodeClockRuns => "Die Uhr läuft weiter.", "The clock keeps running.";
+    CodeExpired => "Dieser Durchgang ist abgelaufen", "This run has expired";
+    CodeExpiredHint => "Ein Durchgang dauert höchstens 24 Stunden. Starte einen neuen Durchgang.", "A run lasts at most 24 hours. Start a new run.";
     CodeNewAchievements => "Neue Erfolge", "New achievements";
     CodeProgress => "Fortschritt", "Progress";
     CodeEfficient => "effizient", "efficient";
     CodeAchievements => "Code-Erfolge", "Code achievements";
-    CodeEarnedOn => "erreicht am", "earned";
     CodeNotSolved => "noch nicht gelöst", "not solved yet";
     CodePreviousBest => "Bisherige Bestleistung", "Previous best";
     Short => "Kurz", "Short";

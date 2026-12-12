@@ -173,7 +173,7 @@ fn apply(field: &HtmlTextAreaElement, text: &str, change: &Edit) -> bool {
     fired
 }
 
-/// Replaces the selection of the focused field with `text` through `document.execCommand`.
+/// Replaces the selection of the focused field with `text` through `document.execCommand`, and returns whether the command ran.
 fn insert_text(text: &str) -> bool {
     let document = document();
     // Why: `execCommand` is the only edit that keeps the browser's undo stack and `web-sys` binds it only behind a feature this crate lacks.

@@ -1,8 +1,9 @@
-//! The corpus fetcher, which fills `corpus/` from Wikipedia.
+//! The corpus fetcher, which fills a domain directory under `corpus/` from Wikipedia.
 //!
-//! `sources` reads the source list, `client` talks to Wikimedia one request at a time, `extract` turns Parsoid HTML into corpus blocks, and `update` ties them together for one source.
-//! Every request goes through one `Client`, so the spacing between requests and the retry on a rate limit hold for the whole run.
-//! `extract` and `render` touch no network and no file, so the tests and a run over cached HTML share them with the fetcher.
+//! `sources` reads the source list, `client` talks to Wikimedia one request at a time, `extract` turns Parsoid HTML into corpus blocks, `update` looks up and renders one source, and `run` drives every source through a failure queue.
+//! Every request goes through one `Client`, so its cadence holds for the whole run; the client never retries, and a rate limit only widens the spacing before the next request.
+//! `store` writes an article to a temporary file, records its checksum in the domain's manifest, and only then renames it into place.
+//! `extract` and `render` touch no network and no file, so the tests share them with the fetcher.
 
 extern crate alloc;
 

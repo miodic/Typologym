@@ -1,7 +1,7 @@
 //! The blocks of a passage as the typing view renders them.
 //!
 //! A `Passage` is one flat token list, so this module cuts it back into headings, skip blocks, and paragraphs.
-//! A paragraph runs from its start in `Passage::paragraph_starts` through its break token, and the last paragraph through its last typable token.
+//! A paragraph runs from its start in `Passage::paragraph_starts` through its break token, and the last paragraph through its last typable token or its last inline shown span, whichever comes later.
 //! Every token belongs to exactly one block, and the paragraphs appear in token order.
 
 use alloc::boxed::Box;

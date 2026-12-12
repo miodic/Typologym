@@ -86,7 +86,10 @@ pub(crate) fn screen(ctx: Ctx) -> impl IntoView {
             };
             EitherOf3::C(view! {
                 {blocks}
-                {achievement_list(ctx, achievements)}
+                <section class="card">
+                    <h2>{move || ctx.text(Msg::Achievements)}</h2>
+                    {achievement_grid(ctx.lang.into(), achievements)}
+                </section>
             })
         }
     };
@@ -219,8 +222,11 @@ fn local_ms(ms: i64) -> i64 {
     ms.saturating_sub(offset_ms)
 }
 
-/// Every text achievement: the earned ones first with their date, then the open ones with their condition.
-fn achievement_list(ctx: Ctx, mut all: Vec<AchievementState>) -> impl IntoView + use<> {
+/// The achievements as a card grid: the earned ones first with their date, then the open ones with their condition.
+pub(crate) fn achievement_grid(
+    lang: Signal<Lang>,
+    mut all: Vec<AchievementState>,
+) -> impl IntoView + use<> {
     all.sort_by_key(|state| state.earned_ms.is_none());
     let items = all
         .into_iter()
@@ -237,7 +243,7 @@ fn achievement_list(ctx: Ctx, mut all: Vec<AchievementState>) -> impl IntoView +
                     Either::Left(view! {
                         <span class="ach-date">
                             {move || {
-                                let lang = ctx.lang.get();
+                                let lang = lang.get();
                                 alloc::format!("{} {}", i18n::text(lang, Msg::Earned), figures::date(local, lang))
                             }}
                         </span>
@@ -247,19 +253,14 @@ fn achievement_list(ctx: Ctx, mut all: Vec<AchievementState>) -> impl IntoView +
             };
             view! {
                 <li class="ach" class:got=earned_ms.is_some()>
-                    <span class="ach-title">{move || String::from(i18n::localized(ctx.lang.get(), &title))}</span>
-                    <span class="ach-condition">{move || String::from(i18n::localized(ctx.lang.get(), &condition))}</span>
+                    <span class="ach-title">{move || String::from(i18n::localized(lang.get(), &title))}</span>
+                    <span class="ach-condition">{move || String::from(i18n::localized(lang.get(), &condition))}</span>
                     {detail}
                 </li>
             }
         })
         .collect_view();
-    view! {
-        <section class="card achievements-card">
-            <h2>{move || ctx.text(Msg::Achievements)}</h2>
-            <ul class="ach-list">{items}</ul>
-        </section>
-    }
+    view! { <ul class="ach-list">{items}</ul> }
 }
 
 fn domain_block(ctx: Ctx, stats: Stats, domain: Option<&Domain>) -> impl IntoView + use<> {
@@ -306,21 +307,30 @@ fn sections(ctx: Ctx, stats: Stats, domains: &[Domain]) -> impl IntoView + use<>
         })
         .collect_view();
 
-    let passage_rows = bests
-        .into_iter()
-        .map(|best| {
-            let permille = figures::ratio_permille(best.accuracy);
-            let category = best.passage.category;
-            view! {
-                <tr>
-                    <td>{best.title}</td>
-                    <td class="muted">{move || category_name(ctx, category)}</td>
-                    <td class="num">{figures::wpm(best.wpm)}" "{move || ctx.text(Msg::Wpm)}</td>
-                    <td class="num muted">{move || figures::percent(permille, ctx.lang.get())}</td>
-                </tr>
-            }
-        })
-        .collect_view();
+    let passage_rows = move || {
+        let lang = ctx.lang.get();
+        let rows: Vec<_> = bests
+            .iter()
+            .filter(|best| best.passage.lang == lang)
+            .map(|best| {
+                let permille = figures::ratio_permille(best.accuracy);
+                let category = best.passage.category;
+                view! {
+                    <tr>
+                        <td>{best.title.clone()}</td>
+                        <td class="muted">{move || category_name(ctx, category)}</td>
+                        <td class="num">{figures::wpm(best.wpm)}" "{move || ctx.text(Msg::Wpm)}</td>
+                        <td class="num muted">{move || figures::percent(permille, lang)}</td>
+                    </tr>
+                }
+            })
+            .collect();
+        if rows.is_empty() {
+            Either::Left(muted(ctx, Msg::NoEntries))
+        } else {
+            Either::Right(view! { <table class="table">{rows}</table> })
+        }
+    };
 
     let recent_rows = recent
         .into_iter()
@@ -388,7 +398,7 @@ fn sections(ctx: Ctx, stats: Stats, domains: &[Domain]) -> impl IntoView + use<>
         </section>
         <section class="card">
             <h2>{move || ctx.text(Msg::BestsByPassage)}</h2>
-            <table class="table">{passage_rows}</table>
+            {passage_rows}
         </section>
         <section class="card">
             <h2>{move || ctx.text(Msg::Collection)}</h2>

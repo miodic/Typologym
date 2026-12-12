@@ -374,6 +374,9 @@ pub struct ProblemView {
     pub tests: u32,
 }
 
+/// The longest run a submission may report; the server rejects a larger `Submission::elapsed_ms`.
+pub const MAX_ELAPSED_MS: u64 = 24 * 60 * 60 * 1000;
+
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct Submission {
     pub player: PlayerId,

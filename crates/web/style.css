@@ -297,6 +297,7 @@ h1, h2, h3 { line-height: 1.25; }
 .clock { font-variant-numeric: tabular-nums; font-size: 1.4rem; font-weight: 600; color: var(--muted); min-width: 4.5rem; }
 .clock.running { color: var(--text); }
 .clock.solved { color: var(--accent); }
+.clock.expired { color: var(--muted); text-decoration: line-through; }
 
 /* The editor: the textarea draws the caret and the selection, and the <pre> under it draws the text.
    The highlight changes colours only, because a bold or italic glyph can differ in width. */
@@ -357,13 +358,8 @@ h1, h2, h3 { line-height: 1.25; }
 
 /* Code: profile */
 .code-profile h3 { font-size: 0.95rem; font-weight: 600; margin: 1rem 0 0.5rem; }
-.code-progress-list, .achievements { list-style: none; padding: 0; margin: 0; }
+.code-progress-list { list-style: none; padding: 0; margin: 0; }
 .code-progress-row { display: grid; grid-template-columns: 9rem 8rem 1fr; gap: 1rem; align-items: center; padding: 0.3rem 0; font-variant-numeric: tabular-nums; }
-.achievement { display: flex; justify-content: space-between; gap: 1rem; padding: 0.4rem 0; border-bottom: 1px solid var(--line); color: var(--muted); }
-.achievement:last-child { border-bottom: 0; }
-.achievement.earned { color: var(--text); }
-.achievement.earned .achievement-title::before { content: "◆ "; color: var(--accent); font-size: 0.8em; }
-.achievement-note { font-size: 0.9rem; text-align: right; }
 
 
 @media (max-width: 900px) {
@@ -380,8 +376,6 @@ h1, h2, h3 { line-height: 1.25; }
   .key-hint { display: none; }
   .code-progress-row { grid-template-columns: 1fr auto; }
   .code-progress-row .muted { grid-column: 1 / -1; }
-  .achievement { flex-direction: column; gap: 0.1rem; }
-  .achievement-note { text-align: left; }
 }
 /* Library */
 .page.library, .page.profile { max-width: var(--wide); }

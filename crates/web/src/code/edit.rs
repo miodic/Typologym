@@ -5,7 +5,6 @@
 use alloc::string::String;
 use core::ops::Range;
 
-/// The indentation one Tab inserts and one Shift+Tab removes.
 pub(crate) const INDENT: &str = "    ";
 
 /// One replacement of the source, and the selection after it.
@@ -150,7 +149,6 @@ pub(crate) fn utf16_to_byte(text: &str, at: u32) -> usize {
     text.len()
 }
 
-/// The UTF-16 offset of the byte offset `at`.
 pub(crate) fn byte_to_utf16(text: &str, at: usize) -> u32 {
     text.get(..at)
         .map_or(0, |head| head.chars().map(|c| c.len_utf16() as u32).sum())
