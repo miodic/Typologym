@@ -14,6 +14,19 @@ biology: Bacteria
 biology: Species
 biology: Natural selection
 biology: Ecosystem
+biology: Cell membrane
+biology: RNA
+biology: Mutation
+biology: Meiosis
+biology: Fungus
+biology: Plant
+biology: Animal
+biology: Neuron
+biology: Metabolism
+biology: Mitochondria
+biology: Cellular respiration
+biology: Biodiversity
+biology: Ribosome
 physics: Black hole
 physics: Entropy
 physics: Atom
@@ -26,6 +39,19 @@ physics: Electromagnetism
 physics: Thermodynamics
 physics: Quantum mechanics
 physics: Theory of relativity
+physics: Mass
+physics: Momentum
+physics: Acceleration
+physics: Newton's laws of motion
+physics: Wave
+physics: Sound
+physics: Temperature
+physics: Electric charge
+physics: Photon
+physics: Sun
+physics: Star
+physics: Galaxy
+physics: Big Bang
 chemistry: Periodic table
 chemistry: Chemical element
 chemistry: Molecule
@@ -37,6 +63,19 @@ chemistry: Chemical reaction
 chemistry: Acid
 chemistry: Redox
 chemistry: Catalysis
+chemistry: Isotope
+chemistry: Water
+chemistry: Oxygen
+chemistry: Carbon
+chemistry: Hydrogen
+chemistry: Metal
+chemistry: Salt (chemistry)
+chemistry: Base (chemistry)
+chemistry: PH
+chemistry: Organic chemistry
+chemistry: Mole (unit)
+chemistry: Polymer
+chemistry: Solution (chemistry)
 earth-science: Plate tectonics
 earth-science: Earth
 earth-science: Atmosphere of Earth
@@ -48,6 +87,19 @@ earth-science: Rock (geology)
 earth-science: Erosion
 earth-science: Volcano
 earth-science: Earthquake
+earth-science: Mountain
+earth-science: River
+earth-science: Glacier
+earth-science: Soil
+earth-science: Water cycle
+earth-science: Sedimentary rock
+earth-science: Igneous rock
+earth-science: Continent
+earth-science: Desert
+earth-science: Cloud
+earth-science: Wind
+earth-science: Fossil
+earth-science: Ice age
 mathematics: Pythagorean theorem
 mathematics: Prime number
 mathematics: Set (mathematics)
@@ -60,6 +112,19 @@ mathematics: Probability
 mathematics: Algebra
 mathematics: Derivative
 mathematics: Integral
+mathematics: Integer
+mathematics: Rational number
+mathematics: Complex number
+mathematics: Polynomial
+mathematics: Triangle
+mathematics: Circle
+mathematics: Pi
+mathematics: Trigonometry
+mathematics: Mathematical proof
+mathematics: Group (mathematics)
+mathematics: Equation
+mathematics: Vector space
+mathematics: Graph theory
 computer-science: Turing machine
 computer-science: Compiler
 computer-science: Quicksort
@@ -73,3 +138,16 @@ computer-science: Sorting algorithm
 computer-science: Database
 computer-science: Computer network
 computer-science: Cryptography
+computer-science: Internet
+computer-science: World Wide Web
+computer-science: Software
+computer-science: Bit
+computer-science: Boolean algebra
+computer-science: Artificial intelligence
+computer-science: Machine learning
+computer-science: Recursion (computer science)
+computer-science: Hash function
+computer-science: Binary search
+computer-science: Linked list
+computer-science: Computational complexity theory
+computer-science: Source code

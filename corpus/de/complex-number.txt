@@ -1,0 +1,511 @@
+title: Komplexe Zahl
+qid: Q11567
+lang: de
+topic: mathematics
+revision: 272680009
+url: https://de.wikipedia.org/wiki/Komplexe_Zahl
+license: CC BY-SA 4.0
+
+Die komplexen Zahlen stellen eine Erweiterung der reellen Zahlen dar. Ziel der Erweiterung ist es, algebraische Gleichungen wie $x^2 + 1 = 0$ bzw. $x^2 = -1$ lösbar zu machen. Im Gegensatz zu den Erweiterungen $\N \subset \Z \subset \Q \subset \R$ reicht es hier nicht mehr aus, die Zahlen "linksseitig" zu erweitern (ganze Zahlen) oder "dichter zu stopfen" (rationale und reelle Zahlen), sondern man wechselt von einer Zahlengeraden zu einer Zahlenebene.
+
+Da die Quadrate aller reellen Zahlen größer oder gleich 0 sind, kann die Lösung der Gleichung $x^2 = -1$ keine reelle Zahl sein. Man braucht eine ganz neue Zahl, die man üblicherweise $\mathrm{i}$ nennt, mit der Eigenschaft $\mathrm{i}^2 = -1.$ Diese Zahl $\mathrm{i}$ wird als imaginäre Einheit bezeichnet.
+
+Damit lassen sich die komplexen Zahlen als Zahlen der Form $a+\mathrm{i} \cdot b$ definieren, wobei $a$ und $b$ reelle Zahlen sind, die als Realteil und Imaginärteil bezeichnet werden. Diese Struktur der komplexen Zahlen ist der Grund dafür, dass diese Zahlen "komplex" (zusammengesetzt) genannt werden. Auf die so definierten komplexen Zahlen lassen sich die üblichen Rechenregeln für reelle Zahlen anwenden, wobei $\mathrm{i}$ wie eine Konstante verwendet wird und $\mathrm{i}^2$ durch $-1$ ersetzt werden kann. Für die Menge der komplexen Zahlen wird das Symbol $\mathbb C$ (Buchstabe mit Doppelstrich {ℂ}, Unicode-Zeichen U+2102) verwendet.
+
+Der so konstruierte Zahlenbereich der komplexen Zahlen bildet einen Erweiterungskörper der reellen Zahlen und hat eine Reihe vorteilhafter Eigenschaften, die sich in vielen Bereichen der Natur- und Ingenieurwissenschaften als äußerst nützlich erwiesen haben. Einer der Gründe für diese nützlichen Eigenschaften ist die algebraische Abgeschlossenheit der komplexen Zahlen. Dies bedeutet, dass jede algebraische Gleichung positiven Grades über den komplexen Zahlen eine Lösung besitzt, was für reelle Zahlen nicht gilt. Diese Eigenschaft ist der Inhalt des Fundamentalsatzes der Algebra. Ein weiterer Grund ist ein Zusammenhang zwischen trigonometrischen Funktionen und der Exponentialfunktion (Eulerformel), der über die komplexen Zahlen hergestellt werden kann. Ferner ist jede auf einer offenen Menge einmal komplex differenzierbare Funktion dort auch beliebig oft differenzierbar - anders als in der Analysis der reellen Zahlen. Die Eigenschaften von Funktionen mit komplexen Argumenten sind Gegenstand der Funktionentheorie, auch komplexe Analysis genannt.
+
+In der Elektrotechnik wird statt $\mathrm i$ der Buchstabe $\mathrm j$ verwendet, um einer Verwechslung mit einer (durch $i$ oder $i(t)$ bezeichneten) von der Zeit $t$ abhängigen Stromstärke vorzubeugen; allerdings erhöht dies die Verwechslungsgefahr mit der Stromdichte $\vec\jmath$ in der Elektrodynamik.
+
+# Definition
+
+Die komplexen Zahlen lassen sich als Zahlbereich im Sinne einer Menge von Zahlen, für die die Grundrechenarten Addition, Multiplikation, Subtraktion und Division erklärt sind, mit den folgenden Eigenschaften definieren:
+
+Die letzte Forderung ist gleichbedeutend damit, dass sich jede komplexe Zahl in der Form $a+b\cdot\mathrm{i}$ (bzw. in verkürzter Notation $a+b\,\mathrm{i}$ oder auch $a+\mathrm{i}\,b$) mit reellen Zahlen $a$ und $b$ darstellen lässt. Die imaginäre Einheit $\mathrm{i}$ ist dabei keine reelle Zahl. Die Existenz eines solchen Zahlbereichs wird im Abschnitt zur Konstruktion der komplexen Zahlen nachgewiesen.
+
+Unter Verwendung der Begriffe Körper und Isomorphie lässt sich das so formulieren: Es gibt minimale Körper, die den Körper der reellen Zahlen und ein Element $\mathrm{i}$ mit der Eigenschaft $\mathrm{i}^2=-1$ enthalten. In einem solchen Körper hat jedes Element $z$ eine und nur eine Darstellung als $z=a+b\,\mathrm{i}$ mit reellen $a, b.$ Die komplexen Zahlen sind isomorph zu jedem solchen Körper.
+
+Für den Real- und Imaginärteil einer komplexen Zahl $a + b\,\mathrm{i}$ haben sich zwei typografische Schreibweisen etabliert:
+
+In der Elektrotechnik wird das kleine i schon für zeitlich veränderliche Ströme verwendet (siehe Wechselstrom) und kann zu Verwechslungen mit der imaginären Einheit $\mathrm{i}$ führen. Daher wird in der Elektrotechnik üblicherweise für die imaginäre Einheit die Bezeichnung $\mathrm{j}$ gewählt, wie dies auch in der Norm DIN 1302 festgelegt ist.
+
+In der Physik wird zwischen $i$ für die Stromstärke bei Wechselstrom und $\mathrm{i}$ durch die Art der Darstellung des Buchstabens für die imaginäre Einheit unterschieden. Dies führt durch die Trennung beim aufmerksamen Leser nicht zu Verwechslungen und wird in dieser Form weitgehend sowohl in der physikalisch-experimentellen als auch in der physikalisch-theoretischen Literatur angewandt; handschriftlich ist diese Feinheit allerdings nicht zu halten, weshalb häufig das $\mathrm j$ als Symbol für die imaginäre Einheit verwendet wird. Siehe auch: Komplexe Wechselstromrechnung
+
+Komplexe Zahlen können gemäß DIN 1304-1 und DIN 5483-3 unterstrichen dargestellt werden, um sie von reellen Zahlen zu unterscheiden. Siehe auch: Phasor.
+
+# Grundlegende Eigenschaften
+
+## Darstellung von komplexen Zahlen in der komplexen Zahlenebene
+
+Während sich die Menge $\R$ der reellen Zahlen als Punkte auf einer Zahlengeraden darstellen lässt, lässt sich die Menge $\C$ der komplexen Zahlen als Punkte auf einer Ebene (komplexe Ebene, gaußsche Zahlenebene) darstellen. Da die komplexen Zahlen einen zweidimensionalen reellen Vektorraum definieren, kann die komplexe Ebene mit einem kartesischen Koordinatensystem versehen werden, das von den beiden orthogonalen Vektoren $1$ und $\mathrm{i}$ aufgespannt wird. Es ist üblich, innerhalb dessen die reellen Zahlen $\mathbb{R}$ über eine waagerechte und die imaginären Zahlen $\R\mathrm{i}$ über eine senkrechte Achse darzustellen. Eine komplexe Zahl $z = a+b\,\mathrm{i}$ mit $a,b \in \R$ besitzt dann die "horizontale Koordinate" $a$ und die "vertikale Koordinate" $b$, wird also mit dem Zahlenpaar $(a,b) \in \mathbb{R}^2$ identifiziert. Entsprechend bildet $\{1,\mathrm{i}\}$ eine Basis des $\R$-Vektorraumes $\C$.
+
+Gemäß Definition entspricht die Addition komplexer Zahlen einer Vektoraddition, wobei man die Punkte in der Zahlenebene mit ihren Ortsvektoren identifiziert. Die Subtraktion komplexer Zahlen entspricht einer Vektorsubtraktion. Die Multiplikation entspricht in der gaußschen Ebene einer Drehstreckung; diese Eigenschaft kommt insbesondere in der Polarform zum Ausdruck (siehe unten).
+
+Es gibt mehrere Möglichkeiten der Darstellung von komplexen Zahlen:
+
+~~~
+z = a + b\,\mathrm{i}
+z = a + \mathrm{i}\,b\ 
+~~~
+
+Hierbei wird der Faktor $\mathrm{e}^{\mathrm{i}\varphi}$ als Phasenfaktor und der Winkel $\varphi$ auch als Argument $\varphi = \arg(z)$ der komplexen Zahl (in Polardarstellung) bezeichnet. Hintergrund dieser Darstellung ist die Eulersche Formel, die über die komplexen Zahlen einen fundamentalen Zusammenhang zwischen der natürlichen Exponentialfunktion und den trigonometrischen Funktionen herstellt. Alle oberen Schreibweisen stellen demnach exakt die gleiche komplexe Zahl dar. Es ist zu beachten, dass die komplexe Zahl $z=0$ kein Argument besitzt, weshalb hier keine Darstellung in Polarkoordinaten im oberen Sinne möglich ist.
+
+Eine Umwandlung von kartesischer Form in Polarform ist mittels $0 \not= z = a + b\,\mathrm{i} = |z|{\mathrm{e}}^{\mathrm{i}\varphi}$ und
+
+~~~
+\varphi = \arg (a+b\,\mathrm{i}) = \operatorname{arctan2}(a,\,b) = \begin{cases} 2 \arctan \dfrac{b}{\sqrt{a^2 \!+\! b^2} + a} &\text{falls } b \neq 0 \text{ oder } a > 0, \\ \pi &\text{falls } b = 0 \text{ und } a < 0 \end{cases}
+~~~
+
+möglich. Setzt man $\ \varphi = \arg z$, ergo $\ \sin\varphi \!=\! \tfrac{b}{\sqrt{a^2+b^2}}\ $ und $\ \cos\varphi \!=\! \tfrac{a}{\sqrt{a^2+b^2}}$, so ist die Gleichheit zur arctan2-Funktion eine Konsequenz aus der Halbwinkelformel
+
+~~~
+\tan \frac{\varphi}{2} = \frac{\sin\varphi}{1 + \cos\varphi} = \frac{\tfrac{b}{\sqrt{a^2+b^2}}}{1+\tfrac{a}{\sqrt{a^2+b^2}}}= \frac{b}{\sqrt{a^2+b^2} + a} \qquad ( \text{falls } b \neq 0 \text{ oder } a > 0).
+~~~
+
+Die linke Seite lässt sich im "vollen Winkelbereich des Hauptarguments" $-\pi < \varphi < \pi$ unter Anwendung des Arkustangens zu $\tfrac{\varphi}{2}$ umformen. Ist hingegen $- \tfrac{\pi}{2} < \varphi < \tfrac{\pi}{2}$, also $z$ auf der rechten Halbebene, so kann die Gleichung $\tan \varphi = \tfrac{b}{a}$ vereinfachend auch zu $\,\varphi = \arg z = \arctan \tfrac{b}{a}$ aufgelöst werden.
+
+## Komplexe Konjugation
+
+Ändert man das Vorzeichen des Imaginärteils $b$ einer komplexen Zahl $z = a+b\,\mathrm{i},$ so erhält man die zu $z$ konjugiert komplexe Zahl $\bar z=a-b\,\mathrm{i}$ (manchmal auch $z^*$ geschrieben).
+
+Die Konjugation $\Complex \to \C,\,z\mapsto \bar z$ ist ein (involutorischer) Körperautomorphismus, da sie mit Addition und Multiplikation verträglich ist, d. h. für alle $y,z \in \C$ gilt
+
+~~~
+\overline{y+z}=\bar y+\bar z,\quad \overline{y\cdot z}=\bar y\cdot \bar z.
+~~~
+
+In der Polardarstellung hat die konjugiert komplexe Zahl $\bar z$ bei unverändertem Betrag gerade den negativen Winkel von $z.$ Man kann die Konjugation in der komplexen Zahlenebene also als die Spiegelung an der reellen Achse interpretieren. Insbesondere werden unter der Konjugation genau die reellen Zahlen auf sich selbst abgebildet.
+
+Das Produkt aus einer komplexen Zahl $z=a+b\,\mathrm{i}$ und ihrer komplex Konjugierten $\bar z$ ergibt das Quadrat ihres Betrages:
+
+~~~
+z\cdot\bar z = (a+b\,\mathrm{i}) (a-b\,\mathrm{i}) = a^2 + b^2=|z|^2
+~~~
+
+Die komplexen Zahlen bilden damit ein triviales Beispiel einer C*-Algebra.
+
+Die Summe aus einer komplexen Zahl $z=a+b\,\mathrm{i}$ und ihrer komplex Konjugierten $\bar z$ ergibt das 2-Fache ihres Realteils:
+
+~~~
+z + \bar z = (a+b\,\mathrm{i}) + (a-b\,\mathrm{i}) = 2a = 2\,\operatorname{Re}{\!(z)}
+~~~
+
+Die Differenz aus einer komplexen Zahl $z=a+b\,\mathrm{i}$ und ihrer komplex Konjugierten $\bar z$ ergibt das $\mathrm {2i}$-Fache ihres Imaginärteils:
+
+~~~
+z - \bar z = (a+b\,\mathrm{i}) - (a-b\,\mathrm{i}) = 2b\,\mathrm{i}= 2\,\mathrm{i}\,\operatorname{Im}{\!(z)}
+~~~
+
+## Als normierter, metrischer und topologischer Raum
+
+Die durch die Abstandsfunktion $d_{\C}(z_1,z_2):=|z_1-z_2|$ induzierte Metrik versieht den komplexen Vektorraum $\C$ mit seiner Standardtopologie. Sie stimmt mit der Produkttopologie von $\R \times \R$ überein, so wie auch die Einschränkung $d_{\R}$ von $d_{\C}$ auf $\R$ mit der Standardmetrik auf $\R$ übereinstimmt. Der Betrag einer komplexen Zahl $z = a + b\mathrm{i}$ berechnet sich durch $|z| := \sqrt{a^2 + b^2}$, wobei der nichtnegative Wert der Quadratwurzel gewählt wird. Zum Beispiel gilt
+
+~~~
+|12 + 5\mathrm{i}| = \sqrt{12^2+5^2} = \sqrt{144+25} = \sqrt{169} = 13.
+~~~
+
+Beide Räume, $\C$ sowie $\R$, sind vollständig unter diesen Metriken. Auf beiden Räumen lässt sich der topologische Begriff der Stetigkeit zu analytischen Begriffen wie Differentiation und Integration erweitern.
+
+## Ordnung
+
+$\Complex$ ist im Gegensatz zu $\R$ kein geordneter Körper, d. h., es gibt keine mit der Körperstruktur verträgliche lineare Ordnungsrelation auf $\Complex$. Von zwei unterschiedlichen komplexen Zahlen kann man daher im Allgemeinen nicht sinnvoll (bezogen auf die Addition und Multiplikation in $\Complex$) festlegen, welche von beiden die "größere" bzw. die "kleinere" Zahl ist.
+
+# Rechenregeln
+
+## Addition
+
+Für zwei komplexe Zahlen $z = a + b\mathrm{i}$ und $w = c + d\mathrm{i}$ gilt
+
+~~~
+z + w = (a+c) + (b+d)\,\mathrm{i}\ 
+~~~
+
+Addition und Subtraktion sind in Polardarstellung nicht ohne Weiteres möglich. Es ist vorher eine Umrechnung in die kartesische Form und ggf. danach eine Rückrechnung in die Polarform empfehlenswert. Für $z_1 = r_1 e^{\mathrm{i}\varphi_1}$ und $z_2 = r_2e^{\mathrm{i}\varphi_2}$ erhält man
+
+~~~
+z_1 \pm z_2 = r \cdot \mathrm{e}^{\mathrm{i}\varphi}
+~~~
+
+mit
+
+~~~
+r\ := \sqrt{r_1^2 + r_2^2 \pm 2 r_1 r_2 \cos (\varphi_1 - \varphi_2)}\quad
+~~~
+
+~~~
+\varphi := \operatorname{arctan2}\;\left( r_1 \sin \varphi_1 \pm r_2 \sin \varphi_2,\ r_1 \cos \varphi_1 \pm r_2 \cos \varphi_2 \right)\ 
+~~~
+
+## Multiplikation
+
+Für zwei komplexen Zahlen $z = a + b\mathrm{i}$ und $w = c + d\mathrm{i}$ folgt durch direktes Ausmultiplizieren
+
+~~~
+\begin{align} z \cdot w & = (a+b\mathrm{i}) \cdot (c+d\mathrm{i}) = (a c-b d) + (a d+b c)\mathrm{i} \end{align}
+~~~
+
+wobei im letzten Schritt $\mathrm{i}^2 = -1$ zu beachten ist.
+
+Für die Multiplikation zweier komplexer Zahlen $z_1 = r_1 e^{\mathrm{i}\varphi_1}$ und $z_2 = r_2 e^{\mathrm{i}\varphi_2}$ in Polarform gilt
+
+~~~
+z_1 \cdot z_2 = r_1 r_2 \cdot \mathrm{e}^{\mathrm{i}(\varphi_1 + \varphi_2)}\ 
+~~~
+
+## Division
+
+Für die Division einer komplexen Zahl $z$ durch eine komplexe Zahl $w\neq 0$ erweitert man den Bruch mit der zum Nenner $w$ konjugiert komplexen Zahl $\bar{w} = c-d\,\mathrm{i}$. Der Nenner wird dadurch reell (und ist das Quadrat des Betrages von $c+d\,\mathrm{i}$) und die Division lässt sich auf den vorherigen Fall zurückführen:
+
+~~~
+\frac zw = \frac{z \cdot \bar w}{\underbrace{w \cdot \bar w}_{\text{reell}}} = \frac{(a+b\,\mathrm i)(c-d\,\mathrm i)}{(c+d\,\mathrm i)(c-d\,\mathrm i)} = \frac{ac+bd}{c^2+d^2}+\frac{bc-ad}{c^2+d^2}\,\mathrm i\ .
+~~~
+
+Alternativ gilt entsprechend zur Multiplikation bei $r_2\neq 0$
+
+~~~
+\frac{z_1}{z_2} = \frac{r_1}{r_2} \cdot \mathrm e^{\mathrm i(\varphi_1 - \varphi_2)}\ .
+~~~
+
+## Rechenbeispiele
+
+Addition:
+
+~~~
+(5+3\mathrm{i}) + (4+2\mathrm{i}) = (5+4) + (3+2)\mathrm{i}= 9 + 5\mathrm{i}
+~~~
+
+Subtraktion:
+
+~~~
+(5+3\mathrm{i}) - (4+2\mathrm{i}) = (5-4) + (3-2)\mathrm{i}= 1 + 1\mathrm{i}= 1 + \mathrm{i}
+~~~
+
+Multiplikation:
+
+~~~
+(5+3\mathrm{i}) \cdot (4+2\mathrm{i}) = (5\cdot 4 - 3\cdot 2)+(5\cdot 2 + 3\cdot 4)\mathrm{i}= 14 + 22\mathrm{i}
+~~~
+
+Division:
+
+~~~
+\frac{(5+3\mathrm{i})}{(4+2\mathrm{i})} = \frac {(5+3\mathrm{i})} {(4+2\mathrm{i})} \cdot \frac {(4-2\mathrm{i})} {(4-2\mathrm{i})} = \frac{(20 + 6) + (12\mathrm{i}- 10\mathrm{i})} {4^2 + 2^2} = \frac{26 + 2 \mathrm{i}}{20} = \frac{26}{20} + \frac{2}{20}\mathrm{i}= \frac{13}{10} + \frac{\mathrm{i}}{10}
+~~~
+
+## Potenzen, Wurzeln und Logarithmen
+
+Zu den Rechenoperationen der dritten Stufe gehören Potenzieren, Wurzelziehen (Radizieren) und Logarithmieren.
+
+Der komplexe natürliche Logarithmus ist (anders als der reelle auf $\R^+$) nicht eindeutig. Durch Hinzufügen von Bedingungen kann allerdings wieder eine Eindeutigkeit erreicht werden. Man spricht dann vom sog. Hauptzweig des Logarithmus. Eine Eigenschaft dieses Hauptzweiges ist, dass seine Einschränkung auf $\R^+$ wieder dem reellen natürlichen Logarithmus entspricht.
+
+Eine komplexe Zahl $w$ heißt Logarithmus der komplexen Zahl $z$, wenn
+
+~~~
+\mathrm{e}^w=z.
+~~~
+
+Mit $w$ ist auch jede Zahl $w + 2 \pi \mathrm{i}k$ mit beliebigem $k\in \Z$ ein Logarithmus von $z$. Man arbeitet daher mit Hauptwerten, d. h. mit Werten eines bestimmten Streifens der komplexen Ebene.
+
+Der Hauptwert des natürlichen Logarithmus der komplexen Zahl
+
+~~~
+z = r \mathrm{e}^{\mathrm{i}\varphi} \in \Complex^\times
+~~~
+
+ist
+
+~~~
+\mathrm{Log}(z) = \ln r + \mathrm{i}\varphi
+~~~
+
+mit $r>0$ und $-\pi <\varphi \leq \pi$. Anders formuliert: Der Hauptwert des natürlichen Logarithmus der komplexen Zahl $z \in \Complex^\times$ ist
+
+~~~
+\mathrm{Log}(z) = \ln |z| + \mathrm{i}\, \arg(z),
+~~~
+
+wobei $\arg(z)$ der Hauptwert des Arguments von $z$ ist.
+
+Für allgemeine $z, w \in \C^\times$ gilt
+
+~~~
+\mathrm{Log}(zw) = \mathrm{Log}(z) + \mathrm{Log}(w) + 2\pi\mathrm{i}h(z,w)
+~~~
+
+wobei
+
+~~~
+h(z,w) = \begin{cases} 0, & \qquad - \pi < \mathrm{Arg}(z) + \mathrm{Arg}(w) \leq \pi, \\ 1, & \qquad -2\pi < \mathrm{Arg}(z) + \mathrm{Arg}(w) \leq -\pi, \\ -1, & \qquad \pi < \mathrm{Arg}(z) + \mathrm{Arg}(w) \leq 2\pi. \end{cases}
+~~~
+
+Insbesondere ist die aus der reellen Analysis bekannte Regel $\ln(xy) = \ln(x) + \ln(y)$ für $x,y > 0$ nicht allgemein für den Hauptzweig des Logarithmus gültig.
+
+Für natürliche Zahlen $n$ berechnet sich die $n$-te Potenz in der polaren Form $z=r \mathrm{e}^{\mathrm{i}\varphi}$ zu
+
+~~~
+z^n = r^n \cdot \mathrm{e}^{\mathrm{i}n\varphi} = r^n \cdot (\cos n\varphi + \mathrm{i}\cdot \sin n \varphi)
+~~~
+
+(siehe den Satz von de Moivre) oder für die algebraische Form $z=a+b\,\mathrm{i}$ mit Hilfe des binomischen Satzes zu
+
+~~~
+z^n=\sum_{k=0, \atop k\text{ gerade}}^n \binom nk (-1)^{\frac k2} a^{n-k}b^k + \mathrm{i}\sum_{k=1, \atop k\text{ ungerade}}^n \binom nk (-1)^{\frac{k-1}2} a^{n-k}b^k.
+~~~
+
+Zum Beispiel gilt
+
+~~~
+(1 + \mathrm{i})^8 = (2 \mathrm{i})^4 = (-4)^2 = 16
+~~~
+
+oder
+
+~~~
+\textstyle (1 + \mathrm{i})^8 = \Big(\binom{8}{0} 1^0 \! 1^8 \!-\binom{8}{2} 1^2 \! 1^6 \!+\binom{8}{4} 1^4 \! 1^4 \!-\binom{8}{6} 1^6 \! 1^2 \!+\binom{8}{8} 1^8 \! 1^0 \Big) \; + \; \Big(\binom{8}{1} 1^1 \! 1^7 \!-\binom{8}{3} 1^3 \! 1^5 \!+\binom{8}{5} 1^5 \! 1^3 \!-\binom{8}{7} 1^7 \! 1^1 \Big) \mathrm{i}
+\textstyle \qquad\quad\ = \Big( \binom{8}{0} \!-\!\binom{8}{2} \!+\!\binom{8}{4} \!-\!\binom{8}{6} \!+\!\binom{8}{8} \Big) \; + \; \Big( \binom{8}{1} \!-\!\binom{8}{3} \!+\!\binom{8}{5} \!-\!\binom{8}{7} \Big) \mathrm{i}
+\qquad\quad\ = (1 - 28 + 70 - 28 + 1) + (8 - 56 + 56 - 8) \mathrm{i}= 16.
+~~~
+
+Anwendung findet diese Formel zudem beim Beweis diverser trigonometrischer Identitäten. So erhält man, durch Vergleiche von Real- und Imaginärteil mit $r=1$ im Satz von de Moivre, die Ausdrücke
+
+~~~
+\cos(n \varphi) = \sum_{j=0}^{\left\lfloor\frac{n}{2}\right\rfloor} (-1)^{j} {n \choose 2j} \sin^{2j}(\varphi) \; \cos^{n - 2j}(\varphi)
+~~~
+
+und
+
+~~~
+\sin(n \varphi) = \sum_{j=0}^{\left\lfloor\frac{n-1}{2}\right\rfloor} (-1)^{j} {n \choose 2j + 1} \sin^{2j+1}(\varphi) \; \cos^{n - 2j - 1}(\varphi)
+~~~
+
+Allgemein kann für $z\neq 0$ mit komplexen Exponenten $\omega$
+
+~~~
+z^\omega := \mathrm{e}^{ \omega \cdot \mathrm{Log}(z)}.
+~~~
+
+definiert werden. Dabei steht $\mathrm{Log}$ für den Hauptzweig des komplexen Logarithmus. Diese Definition ist jedoch willkürlich, denn sie hängt von der Wahl des Zweiges des Logarithmus ab. In oberem Fall spricht man entsprechend vom Hauptwert von $z^\omega$. Jede Zahl aus der Menge
+
+~~~
+\left\{ \mathrm{e}^{\omega(\ln(|z|) + \mathrm{i}\,\mathrm{arg}(z))}\mathrm{e}^{2\pi \mathrm{i}\;\! \omega k},\; k \in \Z\right\}
+~~~
+
+kann allerdings als eine $\omega$-te Potenz von $z$ aufgefasst werden, und die Wahl des Logarithmus wird bei der entsprechenden Definition der Größe $z^\omega$ mit genannt. Im Fall $\omega \in \Z$ stimmen jedoch alle möglichen Ergebnisse mit dem Hauptwert überein, und die Funktion $z \mapsto z^\omega$ wird eindeutig, d. h. unabhängig von der getroffenen Logarithmuswahl.
+
+Ein Beispiel dieser allgemeinen Regel ist das Potenzieren imaginärer Zahlen mit komplexen Exponenten. So ist der Hauptwert von $\mathrm{i}^{a + b\mathrm{i}}$ wegen $\mathrm{Log}(\mathrm{i}) = \tfrac{\pi}{2}\mathrm{i}$ durch
+
+~~~
+\mathrm{i}^{a + b\mathrm{i}} = \mathrm{e}^{(a + b\mathrm{i})\mathrm{Log}(\mathrm{i})} = \mathrm{e}^{- \frac{b \pi}{2} + \frac{\pi a}{2}\mathrm{i}}.
+~~~
+
+gegeben. Zum Beispiel gilt dann $\mathrm{i}^{\mathrm{i}} = \mathrm{e}^{-\frac{\pi}{2}}$. Allgemein sind alle möglichen Werte des Terms $\mathrm{i}^{\mathrm{i}}$ durch die Elemente der Menge $\{\mathrm{e}^{-\tfrac{4k+1}2\pi}, k \in \Z\}$ gegeben.
+
+Beim Rechnen mit beliebigen komplexen Potenzen ist, wegen der vielen verschiedenen Zweige des Logarithmus, große Vorsicht geboten. So ist etwa das aus den reellen Zahlen bekannte Potenzgesetz
+
+~~~
+(x_1x_2)^{b} = x_1^{b} x_2^{b}, \qquad (x_1, x_2 > 0, b \in \R)
+~~~
+
+im komplexen im Allgemeinen nicht mehr gültig. Zum Beispiel gilt bei Benutzung des Hauptzweigs
+
+~~~
+-1 = \mathrm{i} \cdot \mathrm{i} = (-1)^{\frac{1}{2}} \cdot (-1)^{\frac{1}{2}} \not= ((-1) \cdot (-1))^{\frac{1}{2}} = 1^{\frac12} = 1.
+~~~
+
+# Untergruppen
+
+Genau die Zahlen $\mathrm{e}^{\mathrm{i}\varphi}$ bilden den Einheitskreis der komplexen Zahlen mit dem Betrag $1$, diese Zahlen werden auch unimodular genannt und bilden die Kreisgruppe.
+
+Dass die Multiplikation von komplexen Zahlen (außer der Null) Drehstreckungen entspricht, lässt sich mathematisch wie folgt ausdrücken: Die multiplikative Gruppe $\Complex^\times$ der komplexen Zahlen ohne die Null lässt sich als direktes Produkt der Gruppe der Drehungen - isomorph zur Kreisgruppe - und der Streckungen um einen Faktor ungleich Null - isomorph zur multiplikativen Gruppe $\R^+$ - auffassen. Erstere Gruppe lässt sich durch das Argument $\varphi$ parametrisieren, zweitere entspricht gerade den Beträgen.
+
+Alle Elemente einer endlichen Untergruppe der multiplikativen Einheitengruppe $\Complex^\times = \Complex \setminus \{0\}$ sind Einheitswurzeln. Unter allen Ordnungen von Elementen einer gegebenen endlichen Untergruppe gibt es eine maximale, sie heiße $n\in \N$. Da $\Complex$ kommutativ ist, erzeugt ein Element mit dieser maximalen Ordnung dann auch die Gruppe, so dass die Gruppe zyklisch ist und genau aus den Elementen
+
+~~~
+\mathrm{e}^{2\pi\mathrm{i}\frac{k}{n}}
+k \in \{0,1,\dotsc, n-1\}
+~~~
+
+besteht. Alle diese Elemente liegen auf dem Einheitskreis.
+
+Die Vereinigung aller endlichen Untergruppen ist eine Gruppe, die zur Torsionsgruppe $\Q/\Z$ isomorph ist. Sie liegt dicht in ihrer Vervollständigung, der schon erwähnten Kreisgruppe, die auch als 1-Sphäre aufgefasst werden kann und zu $\R/\Z$ isomorph ist.
+
+# Konstruktion
+
+In diesem Abschnitt wird nachgewiesen, dass tatsächlich ein Körper $\mathbb C$ der komplexen Zahlen existiert, der den in der obigen Definition geforderten Eigenschaften genügt. Es sind dabei verschiedene Konstruktionen möglich, die jedoch bis auf Isomorphie zum selben Körper führen.
+
+## Paare reeller Zahlen
+
+Die Konstruktion nimmt zunächst keinerlei Bezug auf die imaginäre Einheit $\mathrm{i}$: Im 2-dimensionalen reellen Vektorraum $\R^2$ der geordneten reellen Zahlenpaare $z=(a,b)$ wird neben der Addition
+
+~~~
+(a, b) + (c, d) := (a + c,\ b + d)
+~~~
+
+(das ist die gewöhnliche Vektoraddition) eine Multiplikation durch
+
+~~~
+(a, b) \cdot (c, d) := (a \cdot c - b \cdot d,\ a \cdot d + b \cdot c)
+~~~
+
+definiert.
+
+Nach dieser Festlegung schreibt man $\Complex=\R^2$, und $(\Complex, +, \cdot)$ wird zu einem Körper, dem Körper der komplexen Zahlen. Die imaginäre Einheit wird dann durch $\mathrm{i}:= (0, 1)$ definiert.
+
+Da $\{(1,0),(0,1)\}=\{1,\mathrm{i}\}$ eine Basis des $\R^2$ bilden, lässt sich $z$ damit als Linearkombination
+
+~~~
+z=1 \cdot (a, 0) + \mathrm{i}\cdot (b, 0) = a + \mathrm{i}b
+~~~
+
+darstellen.
+
+Bezüglich der Addition ist:
+
+Bezüglich der Multiplikation ist:
+
+Durch $\mathrm{i}:=(0,1)$ wird die imaginäre Einheit festgelegt; für diese gilt $\mathrm{i}^2=(0,1)^2=(-1,0)$, was nach obiger Einbettung gleich $-1\in\R$ entspricht.
+
+Jede komplexe Zahl $z=(a,b)\in\Complex$ besitzt die eindeutige Darstellung der Form
+
+~~~
+z = (a,b) = (a,0)+(0,b)=a\cdot(1,0)+b\cdot(0,1) = a + b\,\mathrm{i}
+~~~
+
+mit $a,b\in\R$; dies ist die übliche Schreibweise für die komplexen Zahlen.
+
+## Polynome: Adjunktion
+
+Eine weitere Konstruktion der komplexen Zahlen ist der Faktorring
+
+~~~
+\R[X]/(X^2+1)
+~~~
+
+des Polynomringes in einer Unbestimmten über den reellen Zahlen. Hintergrund ist der surjektive Einsetzungshomomorphismus $\R[X] \to \C$ mit $X \mapsto \mathrm{i}$, der als Kern das maximale Ideal $(X^2 + 1)$ hat. Mit dem Homomorphiesatz ergibt sich dann die behauptete Isomorphie.
+
+Dieses Konstruktionsprinzip ist auch in anderem Kontext anwendbar, man spricht von Adjunktion.
+
+## Matrizen
+
+Die Menge der $2\times2$-Matrizen der Form
+
+~~~
+Z = \begin{pmatrix}a&-b\\b&a\end{pmatrix} = a \begin{pmatrix}1&0\\0&1\end{pmatrix} + b \begin{pmatrix}0&-1\\1&0\end{pmatrix} = a \cdot E + b \cdot I
+a,b\in\R
+~~~
+
+bildet ebenfalls ein Modell der komplexen Zahlen. Dabei werden die reelle Einheit $1$ bzw. die imaginäre Einheit $\mathrm{i}$ durch die Einheitsmatrix $E$ bzw. die Matrix $I$ dargestellt. Daher gilt:
+
+~~~
+\operatorname{Re}(Z) = a = \frac12\operatorname{tr}(Z)
+\operatorname{Im}(Z) = b
+I^2 = -E
+\operatorname{abs}(Z) = \sqrt{a^2 + b^2} = \sqrt{\det Z}
+\overline{Z} = \begin{pmatrix}a&b\\-b&a\end{pmatrix} = Z^\top
+~~~
+
+Diese Menge ist ein Unterraum des Vektorraums der reellen $2\times2$-Matrizen. Diese Darstellung spielt eine entscheidende Rolle bei Holomorphen Funktion im Zusammenhang der Cauchy-Riemannschen partiellen Differentialgleichungen.
+
+Reelle Zahlen entsprechen Diagonalmatrizen $\begin{pmatrix}a&0\\0&a\end{pmatrix}.$
+
+Die zu den Matrizen gehörenden linearen Abbildungen sind, sofern $a$ und $b$ nicht beide null sind, Drehstreckungen im Raum $\R^2$. Es handelt sich um genau dieselben Drehstreckungen wie bei der Interpretation der Multiplikation mit einer komplexen Zahl $a+b\mathrm{i}$ in der gaußschen Zahlenebene.
+
+# Geschichte
+
+Der Begriff "komplexe Zahlen" wurde von Carl Friedrich Gauß (Theoria residuorum biquadraticorum, 1831) eingeführt, der Ursprung der Theorie der komplexen Zahlen geht auf die Mathematiker Gerolamo Cardano (Ars magna, Nürnberg 1545) und Rafael Bombelli (L'Algebra, Bologna 1572; wahrscheinlich zwischen 1557 und 1560 geschrieben) zurück.
+
+Die Unmöglichkeit eines naiven Radizierens der Art $x^2=-1 \Rightarrow x=\pm\sqrt{-1}$ ist bei der Behandlung quadratischer Gleichungen schon sehr früh bemerkt und hervorgehoben worden, z. B. schon in der um 820 n. Chr. verfassten Algebra des Muhammed ibn Musa Alchwarizmi. Aber bei dem nächstliegenden und scheinbar unanfechtbaren Schluss, dass diese Art von Gleichung nicht lösbar sei, blieb die mathematische Forschung nicht stehen.
+
+In gewissem Sinne ist bereits Gerolamo Cardano (1501-1576) in seinem 1545 erschienenen Buch Artis magnae sive de regulis algebraicis liber unus darüber hinausgegangen. Er behandelt dort die Aufgabe, zwei Zahlen zu finden, deren Produkt 40 und deren Summe 10 ist. Er hebt hervor, dass die dafür anzusetzende Gleichung
+
+~~~
+x(10-x)=40
+x^2-10x+40=0
+~~~
+
+keine Lösung hat, fügt aber einige Bemerkungen hinzu, indem er in die Lösung
+
+~~~
+x_{1,2} = -\frac{p}{2}\pm\sqrt{ \frac{p^2}{4} - q }
+~~~
+
+der allgemeinen normierten quadratischen Gleichung
+
+~~~
+x^2 + px + q = 0
+~~~
+
+für $p$ und $q$ die Werte -10 bzw. 40 einsetzt. Wenn es also möglich wäre, dem sich ergebenden Ausdruck
+
+~~~
+\sqrt{25-40} = \sqrt{-15}
+~~~
+
+einen Sinn zu geben, und zwar so, dass man mit diesem Zeichen nach denselben Regeln rechnen dürfte wie mit einer reellen Zahl, so würden die Ausdrücke
+
+~~~
+5 + \sqrt{-15}
+5 - \sqrt{-15}
+~~~
+
+in der Tat je eine Lösung darstellen.
+
+Für die Quadratwurzel aus negativen Zahlen und allgemeiner für alle aus einer beliebigen reellen Zahl $\alpha$ und einer positiven reellen Zahl $\beta$ zusammengesetzten Zahlen
+
+~~~
+\alpha +\! \sqrt{-\beta\,}
+\alpha -\! \sqrt{-\beta\,}
+~~~
+
+hat sich seit der Mitte des 17. Jahrhunderts die Bezeichnung imaginäre Zahl eingebürgert, die ursprünglich von Rene Descartes stammt, der in seiner La Geometrie (1637) damit die Schwierigkeit des Verständnisses komplexer Zahlen als nichtreeller Lösungen algebraischer Gleichungen ausdrückte. John Wallis erzielte im 17. Jahrhundert erste Fortschritte in Hinblick auf eine geometrische Interpretation komplexer Zahlen. Gottfried Wilhelm Leibniz nannte sie 1702 eine "feine und wunderbare Zuflucht des menschlichen Geistes, beinahe ein Zwitterwesen zwischen Sein und Nichtsein". Die Einführung der imaginären Einheit $\mathrm{i}$ als neuer Zahl wird Leonhard Euler zugeschrieben. Er erzielte durch Rechnen mit imaginären Zahlen wertvolle neue Erkenntnisse, zum Beispiel veröffentlichte er die Eulersche Formel 1748 in seiner Einführung in die Analysis und veröffentlichte erstmals explizit die Formel von Abraham de Moivre (Ende des 17. Jahrhunderts, dieser wiederum hatte sie von Isaac Newton), aber auch Euler hatte noch große Schwierigkeiten beim Verständnis und der Einordnung komplexer Zahlen, obwohl er routinemäßig damit rechnete.
+
+Die geometrische Interpretation wurde zuerst vom Landvermesser Caspar Wessel (1799 veröffentlicht in den Abhandlungen der Königlich Dänischen Akademie der Wissenschaften, aber erst rund hundert Jahre später weiteren Kreisen bekannt), von Jean-Robert Argand (in einem obskuren Privatdruck 1806, den aber Legendre zur Kenntnis kam und der 1813 breiteren Kreisen bekannt wurde) und Gauß (unveröffentlicht) entdeckt. Gauß erwähnt die Darstellung explizit in einem Brief an Friedrich Bessel vom 18. Dezember 1811. Nach Argand wird die geometrische Darstellung in der Zahlenebene manchmal auch Arganddiagramm genannt.
+
+Als Begründer der komplexen Analysis gilt Augustin-Louis Cauchy in einer 1814 bei der französischen Akademie eingereichten Arbeit über Integration im Komplexen, die aber erst 1825 veröffentlicht wurde. 1821 definierte er in seinem Lehrbuch Cours d'analyse eine Funktion einer komplexen Variablen in die komplexe Zahlenebene und bewies viele grundlegende Sätze der Funktionentheorie.
+
+William Rowan Hamilton strebte aufgrund seiner Interpretation der Philosophie Immanuel Kants einen "Aufbau der Algebra als Wissenschaft der reinen Zeit an" und fand in dem Kontext 1833 eine logisch einwandfreie Begründung der komplexen Zahlen als geordnetes Paar reeller Zahlen. Er deutete die komplexe Zahl $a+b\cdot\mathrm{i}$ als Zahlenpaar $(a,b)$ und definierte Addition beziehungsweise die Multiplikation durch
+
+~~~
+\begin{align} (a_1,b_1)+(a_2,b_2) & = (a_1 + a_2,\ b_1 + b_2) \\ (a_1,b_1)\;\cdot\,(a_2,b_2) & = (a_1a_2 - b_1b_2,\ a_1b_2 + a_2b_1). \end{align}
+~~~
+
+Heute wird die Berechtigung komplexer Zahlen nicht mehr in Frage gestellt: Durch die Einfachheit der Definition, durch die bereits erläuterten Bedeutung und durch Anwendungen in vielen Wissenschaftsgebieten stehen die komplexen Zahlen den reellen Zahlen in nichts nach. Der Begriff der "imaginären" Zahlen wurde zwar beibehalten, hat aber im Laufe der Jahrhunderte seine ursprünglich pejorative Bedeutung - im Sinne von eingebildeten, unwirklichen, sinnlosen oder nutzlosen Zahlen - abgelegt. Um es mit Carl Friedrich Gauß zu sagen: "Bei allem dem sind die imaginären Grössen, so lange ihre Grundlage immer nur in einer Fiction bestand, in der Mathematik nicht sowohl wie eingebürgert, als viel mehr nur wie geduldet betrachtet, und weit davon entfernt geblieben, mit den reellen Grössen auf gleiche Linie gestellt zu werden. Zu einer solchen Zurücksetzung ist aber jetzt kein Grund mehr [...]"
+
+# Bedeutung
+
+## Komplexe Zahlen in der Physik
+
+Komplexe Zahlen spielen in der Grundlagenphysik eine zentrale Rolle. In der Quantenmechanik wird der Zustand eines physikalischen Systems als Element eines (projektiven) Hilbertraums über den komplexen Zahlen aufgefasst. Komplexe Zahlen finden Verwendung bei der Definition von Differentialoperatoren in der Schrödinger-Gleichung und der Klein-Gordon-Gleichung. Für die Dirac-Gleichung benötigt man eine Zahlbereichserweiterung der komplexen Zahlen, die Quaternionen. Alternativ ist eine Formulierung mit Pauli-Matrizen möglich, die aber die gleiche algebraische Struktur wie die Quaternionen aufweisen.
+
+Komplexe Zahlen haben in der Physik und Technik eine wichtige Rolle als Rechenhilfe. So lässt sich insbesondere die Behandlung von Differentialgleichungen zu Schwingungsvorgängen vereinfachen, da sich damit die komplizierten Beziehungen in Zusammenhang mit Produkten von Sinus- bzw. Kosinusfunktionen durch Produkte von Exponentialfunktionen ersetzen lassen, wobei lediglich die Exponenten addiert werden müssen. So fügt man dazu beispielsweise in der komplexen Wechselstromrechnung geeignete Imaginärteile in die reellen Ausgangsgleichungen ein, die man bei der Auswertung der Rechenergebnisse dann wieder ignoriert. Dadurch werden in der Zwischenrechnung harmonische Schwingungen (reell) zu Kreisbewegungen in der komplexen Ebene ergänzt, die mehr Symmetrie aufweisen und deswegen einfacher zu behandeln sind.
+
+In der Optik werden die brechenden und absorbierenden Effekte einer Substanz in einer komplexen, wellenlängenabhängigen Permittivität (Dielektrizitätskonstante) oder dem komplexen Brechungsindex zusammengefasst, die wiederum auf die elektrische Suszeptibilität zurückgeführt wird.
+
+In der Fluiddynamik werden komplexe Zahlen eingesetzt, um ebene Potentialströmungen zu erklären und zu verstehen. Jede beliebige komplexe Funktion eines komplexen Arguments stellt immer eine ebene Potentialströmung dar - der geometrische Ort entspricht dem komplexen Argument in der gaußschen Zahlenebene, das Strömungspotenzial dem Realteil der Funktion, und die Stromlinien den Isolinien des Imaginärteils der Funktion mit umgekehrtem Vorzeichen. Das Vektorfeld der Strömungsgeschwindigkeit entspricht der konjugiert komplexen ersten Ableitung der Funktion. Durch das Experimentieren mit verschiedenen Überlagerungen von Parallelströmung, Quellen, Senken, Dipolen und Wirbeln kann man die Umströmung unterschiedlicher Konturen darstellen. Verzerren lassen sich diese Strömungsbilder durch konforme Abbildung - das komplexe Argument wird durch eine Funktion des komplexen Arguments ersetzt. Beispielsweise lässt sich die Umströmung eines Kreiszylinders (Parallelströmung + Dipol) in die Umströmung eines tragflügel-ähnlichen Profils (Joukowski-Profil) verzerren und die Rolle des tragenden Wirbels an einer Flugzeug-Tragfläche studieren. So nützlich diese Methode zum Lernen und Verstehen ist, zur genauen Berechnung reicht sie im Allgemeinen nicht aus.
+
+## Komplexe Zahlen in der Elektrotechnik
+
+In der Elektrotechnik besitzt die Darstellung elektrischer Größen mit Hilfe komplexer Zahlen weite Verbreitung. Sie wird bei der Berechnung von zeitlich sinusförmig veränderlichen Größen wie elektrischen und magnetischen Feldern verwendet. Bei der Darstellung einer sinusförmigen Wechselspannung als komplexe Größe und entsprechenden Darstellungen für Widerstände, Kondensatoren und Spulen vereinfachen sich die Berechnungen des elektrischen Stromes, der Wirk- und der Blindleistung in einer Schaltung. Um eine Verwechslung der imaginären Einheit $\text{i}$ mit dem Strom $i$ zu vermeiden, wird in der Elektrotechnik international $\text{j}$ für die imaginäre Einheit verwendet. Die durch Differentialquotienten oder Integrale gegebene Verkopplung geht über in eine Verkopplung durch trigonometrische Funktionen; die Berechnung der Zusammenhänge lässt sich damit wesentlich erleichtern. Auch das Zusammenwirken mehrerer verschiedener sinusförmiger Spannungen und Ströme, die zu unterschiedlichen Zeitpunkten ihre Nulldurchgänge haben können, lässt sich in komplexer Rechnung leicht darstellen. Genaueres über dieses Thema steht im Artikel über die komplexe Wechselstromrechnung.
+
+In den letzten Jahren hat die digitale Signalverarbeitung außerordentlich an Bedeutung gewonnen, deren Fundament die Rechnung mit komplexen Zahlen bildet.
+
+## Körpertheorie und algebraische Geometrie
+
+Der Körper der komplexen Zahlen ist der algebraische Abschluss des Körpers der reellen Zahlen.
+
+Je zwei algebraisch abgeschlossene Körper mit derselben Charakteristik und demselben Transzendenzgrad über ihrem Primkörper (der durch die Charakteristik festgelegt ist) sind (ringtheoretisch) isomorph. Bei einem Körper von Charakteristik 0 mit überabzählbarem Transzendenzgrad ist dieser gleich der Kardinalität des Körpers. Körpertheoretisch bilden die komplexen Zahlen also den einzigen algebraisch abgeschlossenen Körper mit Charakteristik 0 und der Kardinalität $\aleph$ des Kontinuums. Eine Konstruktion des Körpers der komplexen Zahlen ist mithilfe dieser Feststellung auch rein algebraisch etwa als Erweiterung des algebraischen Abschlusses der rationalen Zahlen um $\aleph$ viele transzendente Elemente möglich. Eine weitere Konstruktion liefert ein Ultraprodukt: Hierzu bilde man zu jedem endlichen Körper seinen algebraischen Abschluss und bilde von ihnen das Ultraprodukt bezüglich eines beliebigen freien Ultrafilters. Aus dem Satz von Los folgt, dass dieses Ultraprodukt ein algebraisch abgeschlossener Körper mit Charakteristik 0 ist, die Kardinalität des Kontinuums folgt aus mengentheoretischen Überlegungen.
+
+Unter dem Schlagwort Lefschetz-Prinzip werden verschiedene Sätze zusammengefasst, die es erlauben, Ergebnisse der algebraischen Geometrie, die über den komplexen Zahlen bewiesen werden, auf andere algebraisch abgeschlossene Körper mit Charakteristik 0 zu übertragen (was maßgeblich auf der Vollständigkeit der Theorie der algebraisch abgeschlossenen Körper mit Charakteristik 0 aufbaut). Die Betrachtung des komplexen Falls bietet den Vorteil, dass dort topologische und analytische Methoden eingesetzt werden können, um algebraische Ergebnisse zu erhalten. Obige Ultraproduktkonstruktion erlaubt die Übertragung von Ergebnissen im Fall einer Charakteristik ungleich 0 auf die komplexen Zahlen.
+
+## Spektraltheorie und Funktionalanalysis
+
+Viele Ergebnisse der Spektraltheorie gelten für komplexe Vektorräume in größerem Umfang als für reelle. So treten z. B. komplexe Zahlen als Eigenwerte reeller Matrizen auf (dann jeweils zusammen mit dem konjugiert-komplexen Eigenwert). Das erklärt sich dadurch, dass das charakteristische Polynom der Matrix aufgrund der algebraischen Abgeschlossenheit von $\Complex$ über den komplexen Zahlen stets in Linearfaktoren zerfällt. Dagegen gibt es reelle Matrizen ohne reelle Eigenwerte, während das Spektrum eines beliebigen beschränkten Operators auf einem komplexen (mindestens eindimensionalen) Banachraum nie leer ist. In der Spektraltheorie auf Hilberträumen lassen sich Sätze, die im reellen Fall nur für selbstadjungierte Operatoren gelten, im komplexen Fall oft auf normale Operatoren übertragen.
+
+Auch in weiteren Teilen der Funktionalanalysis spielen die komplexen Zahlen eine besondere Rolle. So wird etwa die Theorie der C*-Algebren meist im Komplexen betrieben, die harmonische Analyse befasst sich mit Darstellungen von Gruppen auf komplexen Hilberträumen.
+
+## Funktionentheorie und komplexe Geometrie
+
+Das Studium differenzierbarer Funktionen auf Teilmengen der komplexen Zahlen ist Gegenstand der Funktionentheorie. Sie ist in vieler Hinsicht starrer als die reelle Analysis und lässt weniger Pathologien zu. Beispiele sind die Aussage, dass jede in einem Gebiet differenzierbare Funktion bereits beliebig oft differenzierbar ist, oder der Identitätssatz für holomorphe Funktionen.
+
+Die Funktionentheorie ermöglicht oft auch Rückschlüsse auf rein reelle Aussagen, beispielsweise lassen sich manche Integrale mit dem Residuensatz berechnen. Ein wichtiges Einsatzgebiet dieser Methoden ist die analytische Zahlentheorie, die Aussagen über ganze Zahlen auf Aussagen über komplexe Funktionen zurückführt, häufig in der Form von Dirichletreihen. Ein prominentes Beispiel ist die Verbindung zwischen Primzahlsatz und riemannscher {ζ}-Funktion. In diesem Zusammenhang spielt die riemannsche Vermutung eine zentrale Rolle.
+
+Die oben erwähnte Starrheit holomorpher Funktionen tritt noch stärker bei globalen Fragen in Erscheinung, d. h. beim Studium komplexer Mannigfaltigkeiten. So gibt es auf einer kompakten komplexen Mannigfaltigkeit keine nichtkonstanten globalen holomorphen Funktionen; Aussagen wie der Einbettungssatz von Whitney sind im Komplexen also falsch. Diese sogenannte "analytische Geometrie" (nicht mit der klassischen analytischen Geometrie von Rene Descartes zu verwechseln!) ist auch eng mit der algebraischen Geometrie verknüpft, viele Ergebnisse lassen sich übertragen. Die komplexen Zahlen sind auch in einem geeigneten Sinne ausreichend groß, um die Komplexität algebraischer Varietäten über beliebigen Körpern der Charakteristik 0 zu erfassen (Lefschetz-Prinzip).

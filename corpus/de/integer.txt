@@ -1,0 +1,125 @@
+title: Ganze Zahl
+qid: Q12503
+lang: de
+topic: mathematics
+revision: 254018946
+url: https://de.wikipedia.org/wiki/Ganze_Zahl
+license: CC BY-SA 4.0
+
+Die ganzen Zahlen (auch Ganzzahlen, lateinisch numeri integri) sind eine Erweiterung der natürlichen Zahlen.
+
+Die ganzen Zahlen umfassen alle Zahlen
+
+und enthalten damit alle natürlichen Zahlen $\N_0$ sowie deren additive Inverse. Die Menge der ganzen Zahlen wird meist mit dem Buchstaben mit Doppelstrich $\Z$ bezeichnet (das "Z" steht für das deutsche Wort "Zahlen"). Das alternative Symbol $\mathbf{Z}$ ist mittlerweile weniger verbreitet; ein Nachteil dieses Fettdruck-Symbols ist die schwierige handschriftliche Darstellbarkeit. Der Unicode des Zeichens lautet U+2124 und hat die Gestalt {ℤ}.
+
+Die obige Aufzählung der ganzen Zahlen gibt auch gleichzeitig in aufsteigender Folge deren natürliche Anordnung wieder. Die Zahlentheorie ist der Zweig der Mathematik, der sich mit Eigenschaften der ganzen Zahlen beschäftigt.
+
+Die Repräsentation ganzer Zahlen im Computer erfolgt üblicherweise durch den Datentyp Integer.
+
+Die ganzen Zahlen werden im Mathematikunterricht üblicherweise in der fünften bis siebten Klasse eingeführt.
+
+# Eigenschaften
+
+## Ring
+
+Die ganzen Zahlen bilden einen Ring bezüglich der Addition und der Multiplikation, d. h., sie können ohne Einschränkung addiert, subtrahiert und multipliziert werden. Dabei gelten Rechenregeln wie das Kommutativgesetz und das Assoziativgesetz für Addition und Multiplikation, außerdem gelten die Distributivgesetze.
+
+Durch die Existenz der Subtraktion können lineare Gleichungen der Form
+
+~~~
+a + x = b
+~~~
+
+mit natürlichen Zahlen $a$ und $b$ stets gelöst werden: $x = b - a$. Beschränkt man $x$ auf die Menge der natürlichen Zahlen, dann ist nicht jede solche Gleichung lösbar.
+
+Abstrakt ausgedrückt heißt das, die ganzen Zahlen bilden einen kommutativen unitären Ring. Das neutrale Element der Addition ist 0, das additiv inverse Element von $n$ ist $-n$, das neutrale Element der Multiplikation ist 1.
+
+## Anordnung
+
+Die Menge der ganzen Zahlen ist total geordnet, in der Reihenfolge
+
+~~~
+\cdots < -2 < -1 < 0 < 1 < 2 < \cdots
+~~~
+
+D. h., man kann je zwei ganze Zahlen vergleichen. Man spricht von
+
+ganzen Zahlen. Die Zahl 0 selbst ist weder positiv noch negativ. Diese Ordnung ist verträglich mit den Rechenoperationen, d. h.:
+
+~~~
+a < b
+c \leq d
+a + c < b + d
+~~~
+
+~~~
+a < b
+0 < c
+ac < bc
+~~~
+
+Mithilfe der Anordnung lassen sich die Vorzeichenfunktion
+
+~~~
+\sgn(x) := \begin{cases} -1 & \text{falls } \quad x < 0 \\ ~~\, 0 & \text{falls } \quad x = 0 \\ ~~\, 1 & \text{falls } \quad x > 0 \end{cases}
+~~~
+
+und die Betragsfunktion
+
+~~~
+|x| = \operatorname{abs}(x) := \begin{cases} ~~\, x & \text{falls } \quad x \ge 0\\ -x & \text{falls } \quad x < 0 \end{cases}
+~~~
+
+definieren. Sie hängen wie folgt
+
+~~~
+x = \sgn(x)\,|x|
+~~~
+
+zusammen.
+
+## Mächtigkeit
+
+Wie die Menge der natürlichen Zahlen ist auch die Menge der ganzen Zahlen abzählbar.
+
+Die ganzen Zahlen bilden keinen Körper, denn z. B. ist die Gleichung $2x = 1$ nicht in $\Z$ lösbar. Der kleinste Körper, der $\Z$ enthält, sind die rationalen Zahlen $\mathbb Q$.
+
+## Euklidischer Ring
+
+Eine wichtige Eigenschaft der ganzen Zahlen ist die Existenz einer Division mit Rest. Aufgrund dieser Eigenschaft gibt es für zwei ganze Zahlen stets einen größten gemeinsamen Teiler, den man mit dem Euklidischen Algorithmus bestimmen kann. In der Mathematik wird $\Z$ als euklidischer Ring bezeichnet. Hieraus folgt auch der Satz von der eindeutigen Primfaktorzerlegung in $\Z$.
+
+# Konstruktion aus den natürlichen Zahlen
+
+Ist die Menge der natürlichen Zahlen gegeben, dann lassen sich die ganzen Zahlen daraus als Zahlbereichserweiterung konstruieren:
+
+Auf der Menge $\N_0 \times \N_0$ aller Paare natürlicher Zahlen wird folgende Äquivalenzrelation definiert:
+
+~~~
+(a, b) \sim (c, d)
+a + d = c + b
+~~~
+
+Die Addition und Multiplikation auf $\N_0 \times \N_0$ wird definiert durch:
+
+~~~
+\begin{align} (a, b) + (c, d) &= (a + c, b + d)\\ (a, b) \cdot (c, d) &= (ac + bd, ad + bc) \end{align}
+~~~
+
+$\Z = \N_0 \times \N_0 \,/\! \sim$ ist nun die Menge aller Äquivalenzklassen.
+
+Die Addition und Multiplikation der Paare induzieren nun wohldefinierte Verknüpfungen auf $\Z$, mit denen $\Z$ zu einem Ring wird.
+
+Die übliche Ordnung der ganzen Zahlen ist definiert als
+
+~~~
+(a, b) < (c, d)
+a + d < c + b
+~~~
+
+Jede Äquivalenzklasse $(a, b)$ hat im Fall $a\geq b$ einen eindeutigen Repräsentanten der Form $(n,0)$, wobei $n=a-b$, und im Fall $a<b$ einen eindeutigen Repräsentanten der Form $(0,n)$, wobei $n=b-a$.
+
+Die natürlichen Zahlen lassen sich in den Ring der ganzen Zahlen einbetten, indem die natürliche Zahl $n$ auf die durch $(n,0)$ repräsentierte Äquivalenzklasse abgebildet wird. Üblicherweise werden die natürlichen Zahlen mit ihren Bildern $(n,0)$ identifiziert und die durch $(0,n)$ repräsentierte Äquivalenzklasse wird mit $-n$ bezeichnet.
+
+Ist $n$ eine von $0$ verschiedene natürliche Zahl, so wird die durch $(n,0)$ repräsentierte Äquivalenzklasse als positive ganze Zahl und die durch $(0,n)$ repräsentierte Äquivalenzklasse als negative ganze Zahl bezeichnet.
+
+Diese Konstruktion der ganzen Zahlen aus den natürlichen Zahlen funktioniert auch dann, wenn statt $\N_0$ die Menge $\N$, also ohne $0$, als Ausgangsmenge genommen wird. Dann ist die natürliche Zahl $n$ in der Äquivalenzklasse von $(n+1,\ 1)$ und die $0$ in der von $(1,\ 1)$.

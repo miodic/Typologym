@@ -1,0 +1,210 @@
+title: Beweis (Mathematik)
+qid: Q11538
+lang: de
+topic: mathematics
+revision: 271178615
+url: https://de.wikipedia.org/wiki/Beweis_(Mathematik)
+license: CC BY-SA 4.0
+
+Ein Beweis ist in der Mathematik die als fehlerfrei anerkannte Herleitung der Richtigkeit bzw. der Unrichtigkeit einer Aussage aus einer Menge von Axiomen, die als wahr vorausgesetzt werden, und anderen Aussagen, die bereits bewiesen sind. Man spricht daher auch von axiomatischen Beweisen.
+
+Umfangreichere Beweise von mathematischen Sätzen werden in der Regel in mehrere kleine Teilbeweise aufgeteilt, siehe dazu Satz und Hilfssatz.
+
+In der Beweistheorie, einem Teilgebiet der mathematischen Logik, werden Beweise formal als Ableitungen aufgefasst und selbst als mathematische Objekte betrachtet, um etwa die Beweisbarkeit oder Unbeweisbarkeit von Sätzen aus gegebenen Axiomen selbst zu beweisen.
+
+# Konstruktive und nicht-konstruktive Beweise
+
+## Existenzbeweise
+
+Bei einem konstruktiven Existenzbeweis wird entweder die Lösung selbst genannt, deren Existenz zu zeigen ist, oder ein Verfahren angegeben, das zur Lösung führt, das heißt, es wird eine Lösung konstruiert.
+
+Bei einem nicht-konstruktiven Beweis wird anhand von Eigenschaften auf die Existenz einer Lösung geschlossen. Manchmal wird sogar indirekt die Annahme, es gäbe keine Lösung, zum Widerspruch geführt, woraus folgt, dass es eine Lösung gibt. Aus solchen Beweisen geht nicht hervor, wie man die Lösung gewinnt.
+
+Ein einfaches Beispiel soll dies verdeutlichen.
+
+Behauptung: Die Funktion $f$ mit $f(x) = 2x - 1$ besitzt im Intervall $[0,1]$ mindestens eine Nullstelle $x_0$.
+
+Konstruktiver Beweis: Sei $x_0 = 0{,}5$. Dann gilt $f(x_0) = 2\cdot x_0 - 1 = 2\cdot 0{,}5 - 1 = 1 - 1 = 0$. Ferner liegt $x_0 = 0{,}5$ im Intervall $[0,1]$. Damit ist die Behauptung bewiesen. Die Nullstelle ist sogar mit $x_0 = 0{,}5$ angegeben.
+
+Nicht-konstruktiver Beweis: $f$ ist stetig. Ferner ist $f(0) = -1 < 0$ und $f(1) = 1 > 0$. Nach dem Zwischenwertsatz für stetige Funktionen folgt die Behauptung. Über den Wert der Nullstelle liefert dieser Beweis jedoch keine Information.
+
+## Mengenlehre
+
+In der auf dem Axiomensystem ZFC aufbauenden Mengenlehre nennt man Beweise nicht-konstruktiv, wenn sie das Auswahlaxiom verwenden. Denn alle anderen Axiome von ZFC beschreiben, welche Mengen es gibt bzw. was man mit Mengen machen kann, und geben die konstruierten Mengen an. Nur das Auswahlaxiom postuliert die Existenz einer gewissen Auswahlmöglichkeit, ohne anzugeben, wie diese Auswahl auszuführen wäre. In der Anfangszeit der Mengenlehre war das Auswahlaxiom wegen seines nicht-konstruktiven Charakters heftig umstritten (der mathematische Konstruktivismus vermeidet bewusst das Auswahlaxiom), daher rührt seine Sonderstellung nicht nur in der abstrakten Mengenlehre, sondern auch bei Beweisen in anderen Teilgebieten der Mathematik. In diesem Sinne gelten alle Beweise, die das Lemma von Zorn verwenden, als nicht-konstruktiv, denn dieses Lemma ist äquivalent zum Auswahlaxiom.
+
+Die gesamte Mathematik kann im Wesentlichen auf ZFC aufgebaut und im Rahmen von ZFC bewiesen werden. Über die Grundlagen der Mengenlehre legt der arbeitende Mathematiker in der Regel keine Rechenschaft ab, lediglich die Verwendung des Auswahlaxioms findet Erwähnung, in der Regel in der Form des Lemmas von Zorn. Darüber hinausgehende mengentheoretische Annahmen werden stets angegeben, zum Beispiel wenn man die Kontinuumshypothese oder ihre Negation verwendet.
+
+# Formale Beweise
+
+Formale Beweise reduzieren die Beweisschritte auf eine Reihe definierter Operationen auf Zeichenketten. Solche Beweise können in der Regel nur mit Maschinenunterstützung erstellt werden (siehe etwa Coq (Software)) und sind für Menschen kaum lesbar, schon allein die Übertragung der zu beweisenden Sätze in eine rein formale Sprache führt zu sehr langen, umständlichen und unverständlichen Zeichenketten. Eine Reihe bekannter Sätze wurde inzwischen formalisiert und deren formaler Beweis maschinell überprüft. In der Regel genügt den Mathematikern jedoch die Gewissheit, dass ihre Argumentationsketten prinzipiell in formale Beweise übertragbar wären, ohne dass dies tatsächlich ausgeführt wird, sie verwenden die im Folgenden vorgestellten Beweismethoden.
+
+# Beweismethoden
+
+Einige mathematische Sätze oder logische Schlussregeln lassen sich für eine Vielzahl von Beweisen einsetzen und beeinflussen die Struktur des Beweises besonders stark. Die systematische Vorgehensweise zur Anwendung dieser bezeichnet man dann als Beweismethode, Beweisverfahren, Beweistechnik oder Beweisprinzip. Die Gültigkeit einer Beweismethode bedarf selbst eines Beweises, im Rahmen der Axiome und der Logik gültig zu sein (etwa ist die Reductio ad absurdum [s. u.] in der Grundform nicht in intuitionistischer Logik, und eine transfinite Induktion über alle Kardinalzahlen nur unter Voraussetzung des Wohlordnungssatzes möglich). Hier eine Auswahl von Standard-Beweismethoden:
+
+## Direkter Beweis
+
+Für einen direkten Beweis (direkter Schluss) nimmt man einen bereits als richtig bewiesenen Satz (Prämisse) und leitet, durch logische Schlussfolgerungen, daraus den zu beweisenden Satz (Konklusion) ab. Als einfaches Beispiel diene Folgendes:
+
+Behauptung: Das Quadrat einer ungeraden natürlichen Zahl $n$ ist stets ungerade.
+
+Beweis: Es sei $n$ eine ungerade natürliche Zahl. Das heißt, $n$ lässt sich darstellen als $n = 2k + 1$, wobei $k$ eine natürliche Zahl oder Null ist. Daraus folgt mit Hilfe der ersten binomischen Formel
+
+~~~
+n^2 = (2k+1)^2 = 4k^2+4k+1 = 2 \cdot (2k^2+2k)+1
+~~~
+
+Aus der Möglichkeit, $n^2$ so darzustellen folgt, dass $n^2$ ungerade ist.
+
+## Indirekter Beweis
+
+Bei einem indirekten Beweis (Reductio ad absurdum, Widerspruchsbeweis) zeigt man, dass ein Widerspruch entsteht, wenn die zu beweisende Behauptung falsch wäre. Dazu nimmt man an, dass die Behauptung falsch ist, und wendet dann die gleichen Methoden wie beim direkten Beweis an. Wenn daraus ein Widerspruch entsteht, dann kann die Behauptung nicht falsch sein, also muss sie richtig sein (Satz vom ausgeschlossenen Dritten).
+
+Nun ein Beispiel für eine reductio ad absurdum:
+
+Behauptung: Ist die Wurzel aus einer geraden natürlichen Zahl $n$ eine natürliche Zahl, so ist diese gerade.
+
+Beweis: Angenommen, $\sqrt{n} = k$ wäre ungerade. Dann ist auch $k^2 = n$ ungerade (siehe obiges Beispiel zum direkten Beweis), und das ist ein Widerspruch zu der Voraussetzung, dass $n$ gerade ist. Also ist die getroffene Annahme falsch, das heißt, $\sqrt{n}$ ist gerade.
+
+Ein weiteres klassisches Beispiel:
+
+Behauptung: Die Zahl $\sqrt{2}$ ist irrational.
+
+Beweis: Angenommen, diese Zahl wäre rational. Dann kann man sie als Bruch $\sqrt{2} = \tfrac{l}{k}$ darstellen, wobei $l$ und $k$ natürliche Zahlen und ohne Beschränkung der Allgemeinheit teilerfremd sind (sonst kann man den Bruch soweit kürzen, bis das der Fall ist). Daraus folgt durch Quadrieren
+
+~~~
+2 = \frac{l^2}{k^2} \,
+\, l^2 = 2 k^2.
+~~~
+
+Folglich ist $l^2$ eine gerade Zahl. Da die Wurzel aus einer geraden Quadratzahl auch gerade ist (siehe vorangegangene Behauptung), ist $l$ selbst gerade, also ist $\tfrac{l}{2}$ eine natürliche Zahl. Durch Umformung der letzten Gleichung erhält man
+
+~~~
+k^2 = \frac{l^2}{2} = 2 \cdot \left(\frac{l}{2}\right)^2.
+~~~
+
+Das zeigt, dass $k^2$ und somit auch $k$ gerade natürliche Zahlen sind. Also sind $l$ und $k$ beide gerade und haben somit beide den Teiler 2. Damit sind $l$ und $k$ nicht teilerfremd - im Widerspruch zu der Annahme ihrer Teilerfremdheit. Also ist auch die ursprüngliche Annahme, $\sqrt{2}$ sei rational, falsch.
+
+Die vorangegangenen Beispiele sind nicht darauf angewiesen, dass das Prinzip vom ausgeschlossenen Dritten zur Verfügung steht, wenn man "x ist irrational" als "x ist nicht rational" definiert. Was die Form angeht, ist das zweite eher ein direkter Beweis einer Negation.
+
+Ein Beispiel, für das tatsächlich klassische Logik benötigt wird (und wir verwenden das Prinzip des indirekten Beweises ineffizienterweise zunächst ausschließlich ganz außen):
+
+Behauptung: (C): $\lnot (\alpha \to \beta) \to \alpha$.
+
+Beweis: Wir nehmen die Negation von (C), also (A): $\lnot(\lnot (\alpha \to \beta) \to \alpha)$, an und führen diese Annahme zu einem Widerspruch: Zunächst gilt (B): $\alpha \to \beta$, denn $\alpha$ angenommen, gilt natürlich auch $\lnot (\alpha \to \beta) \to \alpha$, was (A) widerspricht. Daher gilt aber auch (C), denn, $\lnot(\alpha \to \beta)$ angenommen, haben wir einen Widerspruch zu (B). (C) widerspricht nun offenbar der Annahme (A), wir haben also den gewünschten Widerspruch.
+
+Besserer Beweis: Wir nehmen $\lnot (\alpha \to \beta)$ an und zeigen unter dieser Annahme $\alpha$, indem wir $\lnot \alpha$ zu einem Widerspruch führen: Gilt nämlich $\lnot \alpha$, dann auch $\alpha \to \beta$, weil die Annahme von $\alpha$ zu einem Widerspruch führt. $\alpha \to \beta$ widerspricht dann aber der globalen Annahme.
+
+An diesem Beispiel sieht man einen Hinweis zur Pragmatik des Beweisfindens: In der Regel ist es von Vorteil, das Prinzip des indirekten Beweisens möglichst spät anzuwenden und so lange, wie es geht, Pfade zum Finden direkter Beweise zu verfolgen. Überdies zeigt die Beweistheorie, dass man durch Verfolgen der Strategie, das Prinzip des indirekten Beweisens möglichst spät anzuwenden, und dabei keine unmotivierten Wahlen zu treffen, nicht in einer Situation landen kann, in der man Unmögliches zu beweisen hat, ein früheres Abbiegen auf einen Pfad zu einem indirekten (Teil-)Beweis aber von Erfolg gekrönt gewesen wäre.
+
+## Vollständige Induktion
+
+Der Beweis durch vollständige Induktion ist ein oft angewendetes Verfahren zum Beweis von Sätzen der Form "Für jede natürliche Zahl $n$ gilt ...". Dazu zeigt man zuerst, dass die Aussage für $n = 0$ (oder auch einen anderen Anfangswert $n_0$) gilt, und danach, dass sie immer auch für $n+1$ gilt, wenn sie für ein $n$ gilt. Die vollständige Induktion lässt sich mit einem Domino-Effekt veranschaulichen. Man stellt die Steine so auf, dass, wenn einer umfällt, auch immer der nächste umfällt ($n$ {→} $n+1$), und stößt den ersten Stein um ($n = 0$).
+
+Ein einfaches Beispiel:
+
+Behauptung: Es gilt für alle natürlichen Zahlen $n$: $1 + 3 + \dotsb + (2n+1) = (n+1)^2$
+
+Beweis:
+
+~~~
+1 + 3 + \dotsb + (2n+1) + (2n+3)
+~~~
+
+~~~
+n
+~~~
+
+~~~
+\begin{align} 1 + 3 + \dotsb + (2n+1) + (2n+3) &= (n+1)^2 + (2n+3) \\ &= (n+1)^2 + 2(n+1) + 1 \\ &= ((n+1) + 1)^2 \end{align}
+~~~
+
+Also gilt die Behauptung auch für $n+1$, damit ist die Aussage nach dem Induktionsprinzip bewiesen.
+
+## Vollständige Fallunterscheidung
+
+Bei einem Beweis durch vollständige Fallunterscheidung (engl. proof by exhaustion "durch Ausschöpfung") wird jeder der möglichen Fälle einzeln betrachtet. Die Zahl der möglichen Fälle muss daher endlich sein.
+
+Behauptung: Jede Primzahl $p \ge 3$ hat die Form $p = 4 \cdot k \pm 1$ mit einer natürlichen Zahl $k$.
+
+Beweis: Man unterscheidet folgende vier Fälle für die Zahl $p$, von denen immer genau einer eintritt:
+
+Im ersten dieser Fälle ist $p$ durch 4 teilbar und damit keine Primzahl, im dritten Fall ist $p$ durch 2 teilbar und somit ebenfalls keine Primzahl. Also muss einer der Fälle zwei oder vier eintreten, das heißt, $p$ hat die Form $p = 4 \cdot k \pm 1$ mit einer natürlichen Zahl $k$.
+
+Es sei angemerkt, dass die Fallunterscheidung zwar vollständig sein muss, aber die untersuchten Fälle sich nicht gegenseitig ausschließen müssen.
+
+## Schubfachprinzip/Taubenschlagprinzip
+
+Das Schubfachprinzip geht auf den deutschen Mathematiker Dirichlet zurück und kann sehr anschaulich formuliert werden: Verteilt man $n+1$ Gegenstände auf $n$ Schubfächer, dann befinden sich in mindestens einem Schubfach mindestens zwei Gegenstände. Als Beispiel betrachten wir:
+
+Behauptung: Hat $A\subset \{1,2,\ldots,2n\}$ mindestens $n+1$ Elemente, so gibt es $a,b\in A$ mit $a|b$.
+
+Beweis: Alle Elemente aus $A$ haben die Gestalt $2^km$ mit einer ungeraden Zahl $m$. Von diesen gibt es aber nur $n$ verschiedene in $\{1,2,\ldots,2n\}$, so dass eine ungerade Zahl bei obiger Zerlegung der mindestens $n+1$ Zahlen aus $A$ zweimal vorkommen muss (das ist das Schubfachprinzip). Daher enthält $A$ zwei Zahlen $2^km$ und $2^lm$ mit derselben ungeraden Zahl $m$. Offenbar teilt die kleinere die größere.
+
+## Diagonalverfahren
+
+Die Diagonalverfahren wurden von Georg Cantor zum Beweis zweier spezieller Aussagen entwickelt. Sie haben sich seitdem als allgemeine Beweismethoden bewährt.
+
+Das erste Cantorsche Diagonalverfahren ist ein direkter Beweis für die Abzählbarkeit einer Menge. Es wird gezeigt, dass man jedem Element der zu untersuchenden Menge eine natürliche Zahl zuordnen kann.
+
+Das zweite Cantorsche Diagonalverfahren ist ein indirekter Beweis für die Überabzählbarkeit einer Menge. Es wird also das Gegenteil angenommen, nämlich dass die Menge abzählbar wäre. Dann wird aus dieser Annahme ein Widerspruch hergeleitet, sodass sie fallen gelassen werden muss.
+
+## Transfinite Induktion
+
+Bei der transfiniten Induktion wird die vollständige Induktion auf beliebige wohlgeordnete Klassen verallgemeinert.
+
+Häufig hat man es mit Aussagen über alle Ordinalzahlen zu tun. Wie auch bei der oben vorgestellten vollständigen Induktion in $\N$ muss man die Behauptung für die erste Ordinalzahl 0 beweisen, und dann, dass, wenn die Behauptung für eine Ordinalzahl vorausgesetzt wird, sie auch für deren Nachfolger gilt. Im Gegensatz zu obiger Induktion muss man zusätzlich zeigen, dass die Behauptung auch für jede Limesordinalzahl gilt, wenn sie für alle kleineren Ordinalzahlen zutrifft. Verzichtet man auf diesen zusätzlichen Teil, so funktioniert die transfinite Induktion nur bis unterhalb der ersten Limesordinalzahl, das heißt nur für die Ordinalzahlen $0,1,2,\ldots$. Man erhält dann die gewöhnliche vollständige Induktion in den natürlichen Zahlen, denn diese sind die Ordinalzahlen bis zur ersten Limesordinalzahl.
+
+## In der Maßtheorie
+
+Das Prinzip der guten Mengen wird in der Maßtheorie verwendet, um zu beweisen, dass eine Aussage für alle Elemente einer {σ}-Algebra oder eines anderen Mengensystems zutrifft. Außerdem bedient man sich der maßtheoretische Induktion als Beweismethode, um Aussagen für eine vorgegebene Menge von messbaren Funktionen zu zeigen.
+
+## In der homologischen Algebra
+
+Ein Beweisverfahren der homologischen Algebra ist die Diagrammjagd. Sie findet u. a. bei den Beweisen des Fünferlemmas, des Schlangenlemmas oder des Neunerlemmas Anwendung.
+
+# Beweisstrategien
+
+Neben den Beweismethoden gibt es einige hilfreiche Beweisstrategien: Entscheidet man sich beim Beweis einer Aussage für eine der oben beschriebenen Methoden, so hilft bei der Umsetzung dieser Methode eine Beweisstrategie.
+
+## Extremalprinzip
+
+Das Extremalprinzip tritt insbesondere bei Existenzbeweisen auf: Genauer immer dann, wenn es darum geht, die Existenz eines Objekts innerhalb einer Menge zu beweisen. Das allgemeine Extremalprinzip knüpft an der Idee an, dass dort, wo etwas extremal (etwa größtmöglich, kleinstmöglich usw.) wird, besondere Strukturen entstehen, aus denen im Rahmen der mathematischen Beweisführung wertvolle Fakten abgeleitet werden können. Diese Extremalität findet sich in der Mathematik häufig, etwa in folgenden Eigenschaften:
+
+Ein Beispiel für das Extremalprinzip ist ein Beweis für den Satz von Sylvester-Gallai. In diesem Beweis ist das extremale Objekt, das betrachtet wird, der Abstand des Punktes $p$ von der Geraden $G$. In diesem Beweis werden weitere bewährte Beweismethoden verwendet.
+
+## Invarianzprinzip
+
+Das Invarianzprinzip folgt dem Grundsatz, ein Hauptaugenmerk auf dasjenige zu richten, was invariant (d. h. unverändert) unter Veränderung bleibt. Oft versteht man ein komplexes System besser, wenn man versteht, wie sich dessen Einzelteile verhalten. Das Invarianzprinzip ist hilfreich für Möglichkeitsbeweise und Unmöglichkeitsbeweise.
+
+Ein interessantes anschauliches Beispiel für das Invarianzprinzip sind bestimmte Schiebepuzzles mit genau einem freien Feld, unter anderem das sogenannte 15-Puzzle. Mit dem Invarianzprinzip kann auf ziemlich einfache Weise festgestellt werden, welche Konstellationen eines bestimmten Schiebepuzzles in welche Konstellationen überführt werden können und in welche nicht.
+
+## "Konstruktive Null"
+
+Beweise in der Analysis bedienen sich oft der Strategie des Hinzuaddierens einer "konstruktiven Null". Der Zusatz "konstruktiv" rührt daher, dass das Addieren einer Null einen mathematischen Ausdruck zwar nicht verändert, allerdings in einigen Fällen die Grundlage für eine elegante algebraische Umformung bietet.
+
+Möchte man zeigen, dass jede konvergente Folge eine Cauchy-Folge ist, so bedient man sich der "konstruktiven Null" $0=a-a$, um die Dreiecksungleichung auszunutzen. Sei $(a_n)_{n\in \mathbb{N}}$ eine beliebige konvergente Folge und $a$ ihr Grenzwert. Sei $\varepsilon>0$, dann gibt es nach Definition der (Folgen-)Konvergenz ein $N\in \mathbb{N}$ mit $|a-a_n|<\frac{\varepsilon}{2}$ und $|a-a_m|<\frac{\varepsilon}{2}$ für alle $n,m\geq N$. Sei $n,m\geq N$ nun beliebig, so gilt:
+
+$|a_n-a_m|=|a_n\overbrace{-a+a}^{=0}-a_m|=|(a_n-a)+(a-a_m)|\leq |a_n-a|+|a_m-a|<\frac{\varepsilon}{2}+\frac{\varepsilon}{2}=\varepsilon$
+
+Somit ist jede konvergente Folge sogleich eine Cauchy-Folge, was zu beweisen war. Der Beweis lebt vom Hinzuaddieren einer "konstruktiven Null" im zweiten Schritt.
+
+# Praktische Relevanz
+
+Einige mathematische Beweise haben direkt oder indirekt eine erhebliche praktische Relevanz für das tägliche Leben, zum Beispiel der Beweis, dass jede ganze Zahl eine eindeutige Darstellung im Dezimalsystem, Dualsystem (Binärsystem), Hexadezimalsystem und jedem anderen Stellenwertsystem hat. Jede beliebig große ganze Zahl lässt sich auf solche Weise darstellen und keine ganze Zahl hat mehrere Darstellungen in einem bestimmen Stellenwertsystem. Für reelle Zahlen und komplexe Zahlen gilt das im Wesentlichen ebenfalls.
+
+Wichtig ist auch der Beweis für den Hauptsatz der Differential- und Integralrechnung, der zum Beispiel für die Berechnung und von Volumen und Oberflächen von physischen Objekten relevant ist, beim Thema Beschleunigung oder anderen physikalischen Themen.
+
+Viele mathematische Beweise betreffen nicht nur die Mathematik, sondern auch die Informatik. Einer der relevantesten ist der Beweis, dass $n$ vergleichbare Objekte bei gegebener Hardware prinzipiell nicht schneller sortiert werden können als in einer Laufzeit, die proportional zu $n \cdot \log(n)$ ist (Beweis der unteren Schranke für vergleichsbasiertes Sortieren). Relevant ist auch die Tatsache, dass unter anderem der Dijkstra-Algorithmus und der Bellman-Ford-Algorithmus immer kürzeste Wege von Startknoten zu Zielknoten liefern. Als wissenschaftliche Grundlage für diese Algorithmen werden sogenannte kantengewichtete Graphen verwendet.
+
+Andere mathematische Beweise haben keine praktische Relevanz. Das gilt zum Beispiel für viele Beweise der sogenannten Zahlentheorie.
+
+# Computerbeweise und maschinengestütztes Beweisen
+
+Maschinengestütztes Beweisen basiert auf der Verwendung von Computerprogrammen zur Erzeugung und Überprüfung von mathematischen Beweisen logischer Theoreme. Im Unterschied zu einem Computerbeweis wird versucht, den gesamten formalen Beweis bestehend aus Schritten und Zwischenergebnissen zu konstruieren.
+
+Unzählige numerische Berechnungen sind kein allgemeingültiger Computerbeweis. Zum Beispiel ist die Programmierung von Integralberechnungen (Simpsonregel usw.) kein Beweis für den Hauptsatz der Differential- und Integralrechnung.
+
+Der Vier-Farben-Satz und die Keplersche Vermutung sind bekannte Beispiele für maschinengestütztes Beweisen. Für den Vier-Farben-Satz gab es kurioserweise einen Beweisversuch, der später als unvollständig erkannt und widerlegt wurde.
+
+Computerbeweise für mathematische Aussagen haben insofern eine andere Qualität als die Experimentalphysik oder andere statistische Erhebungen, weil sie nicht von der Anzahl der Experimente oder der Anzahl der untersuchten Dinge abhängen und nur bedingt das Problem von Messabweichungen haben.

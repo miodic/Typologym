@@ -1,0 +1,176 @@
+title: Dreieck
+qid: Q19821
+lang: de
+topic: mathematics
+revision: 272489068
+url: https://de.wikipedia.org/wiki/Dreieck
+license: CC BY-SA 4.0
+
+Ein Dreieck (veraltet auch Triangel, lateinisch: triangulum) ist ein Polygon und eine geometrische Figur. Es handelt sich innerhalb der euklidischen Geometrie um die einfachste Figur in der Ebene, die von geraden Linien begrenzt wird. Seine Begrenzungslinien bezeichnet man als Seiten. In seinem Inneren spannen sich drei Winkel, die sogenannten Innenwinkel auf. Die Scheitel dieser Winkel bezeichnet man als Eckpunkte des Dreiecks. Auch eine Verallgemeinerung des Dreiecksbegriffes auf nichteuklidische Geometrien ist möglich. In diesem Fall müssen die Begrenzungslinien Geodäten sein.
+
+Dreiecke spielen in der ebenen Geometrie eine herausragende Rolle, da alle Polygone in Dreiecke zerlegt und damit mithilfe der Dreiecksgeometrie untersucht werden können. Zudem basiert die Trigonometrie, ein grundlegendes Teilgebiet der Mathematik, auf Dreiecken.
+
+# Einteilung
+
+## Nach Winkeln
+
+Spitz- und stumpfwinklige Dreiecke werden auch unter dem Namen schiefwinkliges Dreieck zusammengefasst.
+
+# Das allgemeine Dreieck
+
+## Definition und Eigenschaften
+
+Ein Dreieck wird durch drei Punkte definiert, die nicht auf einer Geraden liegen. Sie werden Ecken des Dreiecks genannt. Die Verbindungsstrecken zwischen je zwei Ecken heißen Seiten des Dreiecks. Das Dreieck unterteilt die Ebene in zwei Bereiche, das Äußere und das Innere des Dreiecks. Der von je zwei an einem Eckpunkt zusammentreffenden Seiten gebildete Winkel ist eine wichtige Größe zur Charakterisierung des Dreiecks.
+
+In der Geometrie werden die Eckpunkte des Dreiecks in der Regel mit $A$, $B$ und $C$ bezeichnet, üblicherweise so wie abgebildet, gegen den Uhrzeigersinn. Die Seite, die einer Ecke gegenüberliegt, wird analog $a$, $b$ bzw. $c$ genannt. Damit liegt z. B. die Seite $a$ dem Eckpunkt $A$ gegenüber, verbindet also die Punkte $B$ und $C$. Häufig wird mit $a$, $b$ und $c$ auch stattdessen die Länge der jeweiligen Seite $BC$, $CA$ oder $AB$ bezeichnet. Die Winkel werden $\alpha$, $\beta$ und $\gamma$ genannt. $\alpha$ ist der Winkel am Eckpunkt $A$, $\beta$ liegt am Eckpunkt $B$ und $\gamma$ liegt am Eckpunkt $C$
+
+Diese intuitiv einsichtigen Eigenschaften ebener Dreiecke folgen aus den Axiomen der euklidischen Geometrie.
+
+## Berechnung eines beliebigen Dreiecks
+
+Ein Dreieck besitzt drei Seiten und drei Innenwinkel. Liegen drei Angaben zur Größe dieser Seiten oder Winkel vor, kann man daraus die jeweils fehlenden übrigen Seiten oder Winkel berechnen, es sei denn, es sind nur die drei Winkel gegeben.
+
+Je nachdem, welche Kombination bekannter Seiten und/oder Winkel dabei im Einzelnen gegeben ist, ist das Ergebnis entweder ein- oder mehrdeutig (siehe nebenstehende Abbildung).
+
+So liefern die Kongruenzsätze zunächst einmal drei stets eindeutig lösbare Konstellationen, die man symbolisch mit SSS, SWS und WSW bezeichnet, wobei S für eine bekannte Seite und W für einen bekannten Winkel steht.
+
+Der SSW- oder WSS-Fall ist eindeutig, wenn der bekannte Winkel der größeren der beiden gegebenen Seiten gegenüberliegt (SsW-Fall); liegt er der kleineren Seite gegenüber (sSW-Fall), gibt es meist zwei verschiedene Dreiecke, die die Ausgangsbedingungen erfüllen. Dies allerdings muss nicht immer so sein, da das Dreieck auch im sSw-Fall eindeutig bestimmt ist, wenn der Winkel gegenüber der längeren Seite 90{°} beträgt.
+
+Der WWS- oder SWW-Fall kann (wie nebenstehender Abbildung zu entnehmen) auf zweierlei Weise gelöst werden: Entweder man berechnet mittels des Sinussatzes zunächst einmal eine der beiden noch fehlenden Seiten und rechnet dann weiter wie im SSW-Fall, oder aber man bestimmt, was wesentlich bequemer ist, mittels der Winkelsumme im Dreieck den noch fehlenden dritten Winkel und verfährt dann weiter wie im WSW-Fall.
+
+Wenn die größte der drei Seiten kleiner als die Summe der beiden anderen Seiten ist, dann ist das Dreieck (bis auf Kongruenz) eindeutig bestimmt. Ansonsten gibt es kein Dreieck mit den vorgegebenen drei Seiten. Die Innenwinkel des Dreiecks lassen sich z. B. mit dem Kosinussatz berechnen.
+
+Der WWW-Fall ist bei ebenen Dreiecken nicht eindeutig lösbar, weil in diesem Fall in Wirklichkeit nur zwei voneinander unabhängige Angaben vorliegen, die Größe des dritten Winkels dagegen stets zwangsläufig aus der Größe der beiden anderen resultiert. Ohne eine gegebene Seite ist zwar die Form des gesuchten Dreiecks gegeben, seine Größe aber bleibt unbestimmt.
+
+Die wichtigsten Werkzeuge für die Berechnung eines beliebigen Dreiecks sind neben der Winkelsumme im Dreieck der Sinus- und der Kosinussatz, denen gegenüber die weiteren Dreieckssätze wie der Projektionssatz und Tangentensatz sowie die Halbwinkelsätze nur eine untergeordnete Rolle spielen.
+
+Das rechenaufwändigste, aber auch leistungsfähigste der drei Werkzeuge ist dabei der Kosinussatz, da man mit ihm als einzigem für ein Dreieck ohne irgendeine Winkelangabe einen ersten Winkel berechnen (und sich anschließend mit dem einfacheren Sinussatz sowie der Winkelsumme im Dreieck weiterhelfen) kann. Dementsprechend verwendet man den Kosinussatz im hier diskutierten Zusammenhang nur zu Beginn der Berechnung eines Dreiecks vom Typ SSS oder SWS, während alles übrige einfacher und schneller per Sinussatz und Winkelsumme erledigt wird.
+
+Der Kosinussatz stellt eine Verbindung zwischen den Seitenquadraten eines Dreiecks und dem Kosinus eines seiner Winkel her:
+
+~~~
+a^2 = b^2 + c^2 - 2 \cdot b \cdot c \cdot \cos(\alpha)
+b^2 = a^2 + c^2 - 2 \cdot a \cdot c \cdot \cos(\beta)
+c^2 = a^2 + b^2 - 2 \cdot a \cdot b \cdot \cos(\gamma)
+~~~
+
+Der Satz des Pythagoras ist ein Sonderfall des Kosinussatzes: Ist der von zwei gegebenen Seiten eines Dreiecks eingeschlossene Winkel ein rechter, dann ist sein Kosinus null und die entsprechende Gleichung des Kosinussatzes reduziert sich auch eine pythagoreische Gleichung.
+
+Kennt man von einem Dreieck nur seine drei Seiten $a$, $b$ und $c$, lassen sich seine Innenwinkel unter Zuhilfenahme des Arkuskosinus (arccos) wie folgt bestimmen:
+
+~~~
+\begin{align} \cos(\alpha) &= \frac{b^2 + c^2 - a^2}{2 \cdot b \cdot c}\\ \alpha &= \arccos \left(\frac{b^2 + c^2 - a^2}{2 \cdot b \cdot c}\right) \end{align}
+~~~
+
+~~~
+\begin{align} \cos(\beta) &= \frac{a^2 + c^2 - b^2}{2 \cdot a \cdot c}\\ \beta &= \arccos \left(\frac{a^2 + c^2 - b^2}{2 \cdot a \cdot c}\right) \end{align}
+~~~
+
+~~~
+\begin{align} \cos(\gamma) &= \frac{a^2 + b^2 - c^2}{2 \cdot a \cdot b}\\ \gamma &= \arccos \left(\frac{a^2 + b^2 - c^2}{2 \cdot a \cdot b}\right) \end{align}
+~~~
+
+Den Sinussatz gibt es in drei Varianten, die sich wie folgt zusammenfassen lassen:
+
+~~~
+\frac{a}{\sin(\alpha)} = \frac{b}{\sin(\beta)} = \frac{c}{\sin(\gamma)} = 2 \cdot r
+~~~
+
+Wie zu sehen, ist der Sinussatz rechnerisch wesentlich unkomplizierter: Kennt man einen der drei Brüche, kennt man damit automatisch auch alle übrigen. Dafür allerdings muss hier stets wenigstens einer der drei Innenwinkel schon bekannt sein, und, wenn nicht, zunächst einmal auf den Kosinussatz zurückgegriffen werden (s. o.).
+
+## Ausgezeichnete Kreise, Geraden und Punkte
+
+Jedes Dreieck besitzt einen Umkreis, das heißt einen Kreis, der durch seine drei Eckpunkte verläuft. Der Mittelpunkt des Umkreises ist der Schnittpunkt der drei Mittelsenkrechten. Das sind die Lotgeraden durch die Mittelpunkte der Seiten.
+
+Die Winkelhalbierenden der drei Innenwinkel schneiden sich ebenfalls in einem gemeinsamen Punkt, nämlich im Mittelpunkt des Inkreises. Dieser berührt die drei Seiten von innen. Die drei Kreise, die jeweils eine Seite von außen und die Verlängerungen der beiden anderen Seiten berühren, heißen Ankreise des Dreiecks.
+
+Der Schwerpunkt eines Dreiecks ist der gemeinsame Schnittpunkt der drei Seitenhalbierenden, also der jeweiligen Verbindungsstrecken der Eckpunkte mit dem Mittelpunkt der gegenüberliegenden Seite. Der Schwerpunkt teilt dabei die Seitenhalbierenden im Verhältnis 2:1. Beispiel aus dem Bild: $\overline{CS}:\overline{SO}=\overline{AS}:\overline{SJ}=2:1$.
+
+Auch die drei Höhen, also die Lote der Eckpunkte auf die jeweils gegenüberliegende Seite, schneiden sich in einem gemeinsamen Punkt, dem Höhenschnittpunkt. Mit Hilfe der Höhen kann der Flächeninhalt eines Dreiecks berechnet werden (siehe Dreiecksfläche).
+
+Ein weiterer bekannter Kreis am Dreieck ist der Feuerbachkreis. Er wird auch Neunpunktekreis genannt, da er durch die drei Seitenmittelpunkte, die drei Fußpunkte der Höhen und die drei Mittelpunkte der oberen Höhenabschnitte verläuft. Sein Mittelpunkt liegt wie der Schwerpunkt, der Umkreismittelpunkt und der Höhenschnittpunkt auf der eulerschen Geraden.
+
+# Spezielle Dreiecke
+
+## Gleichseitige Dreiecke
+
+Ein Dreieck, bei dem alle drei Seiten gleich lang sind, wird gleichseitiges Dreieck genannt. Alle drei Innenwinkel sind gleich groß und betragen folglich 60{°} (es ist folglich ein spitzwinkliges Dreieck). Damit gehören die gleichseitigen Dreiecke zu den regelmäßigen Polygonen.
+
+Alle gleichseitigen Dreiecke sind zueinander ähnlich und genau dann kongruent, wenn ihre Seitenlängen gleich sind. Mittelsenkrechte, Seitenhalbierende und Höhe zu einer Seite sowie Winkelhalbierende des gegenüberliegenden Winkels fallen bei einem gleichseitigen Dreieck jeweils aufeinander. Entsprechendes gilt für den Umkreismittelpunkt, den Inkreismittelpunkt, den Schwerpunkt und den Höhenschnittpunkt des gleichseitigen Dreiecks, sodass dieser Punkt häufig einfach Mittelpunkt genannt wird.
+
+Für ein gleichseitiges Dreieck mit der Seitenlänge $a$ gilt:
+
+Beweis siehe Weblinks unten.
+
+## Gleichschenklige Dreiecke
+
+Ein gleichschenkliges Dreieck ist nach moderner Auffassung ein Dreieck, bei dem mindestens zwei Seiten gleich lang sind. Diese Seiten werden als Schenkel bezeichnet, die dritte Seite heißt Basis des gleichschenkligen Dreiecks. Die beiden Winkel an der Basis (Basiswinkel) sind gleich groß. Der Punkt, an dem beide Schenkel zusammentreffen, wird Spitze genannt, der dortige Winkel ist der Winkel an der Spitze.
+
+Bei einem Geodreieck handelt es sich um ein Lineal in Form eines rechtwinkligen gleichschenkligen Dreiecks.
+
+In einem gleichschenkligen Dreieck fallen die Mittelsenkrechte der Basis, die Seitenhalbierende der Basis und die Höhe auf der Basis sowie die Winkelhalbierende des Spitzenwinkels aufeinander. Man kann die Länge dieser Strecke, also insbesondere die Höhe $h_c$, bestimmen, indem man den Satz des Pythagoras auf eine Hälfte des Dreiecks anwendet. Es ergibt sich $h_c = \sqrt{a^2 - \tfrac{c^2}{4}}$.
+
+## Rechtwinklige Dreiecke
+
+Ein rechtwinkliges Dreieck ist ein Dreieck, das einen 90{°}-Winkel, also einen rechten Winkel besitzt. Die dem rechten Winkel gegenüberliegende Seite ist die längste Seite des Dreiecks und wird Hypotenuse genannt. Die beiden anderen Seiten heißen Katheten. In Bezug auf einen der spitzen Winkel des Dreiecks bezeichnet man die dem Winkel anliegende Kathete als Ankathete und die dem Winkel gegenüberliegende Kathete als Gegenkathete.
+
+Die Längen der drei Seiten eines rechtwinkligen Dreiecks werden durch den Satz des Pythagoras in Beziehung gebracht: Das Quadrat der Länge der Hypotenuse (in der Grafik als $c$ bezeichnet) ist gleich der Summe der Quadrate der Längen der Katheten ($a$ und $b$). Umgekehrt ist ein Dreieck, bei dem die Seitenlängen in der Beziehung $a^2 + b^2 = c^2$ zueinander stehen, ein rechtwinkliges Dreieck mit Hypotenuse $c$.
+
+Die Höhe $h = h_c$ eines rechtwinkligen Dreiecks teilt die Hypotenuse in zwei Teile $p$ und $q$, sodass die beiden Teildreiecke mit den Seiten $p$, $a$, $h$ und $q$, $h$, $b$ wiederum rechtwinklig sind. Bei Kenntnis zweier der sechs Angaben ($a$, $b$, $c$, $p$, $q$ und $h$) lassen sich die fehlenden vier anderen Werte aus den in folgender Tabelle aufgeführten Formeln berechnen.
+
+Durch das Verhältnis zwischen Katheten und Hypotenuse lassen sich auch die beiden spitzen Winkel des rechtwinkligen Dreiecks eindeutig bestimmen. Die folgenden sechs Funktionen werden Winkelfunktionen oder trigonometrische Funktionen genannt.
+
+Aus den obigen können die folgenden durch Kehrwertbildung dargestellt werden.
+
+Die Umkehrfunktionen der genannten Winkelfunktionen werden Arkussinus, Arkuskosinus, Arkustangens usw. genannt - ihre Hauptanwendung ist es dementsprechend, zu gegebenen Sinus-, Kosinus- oder Tangenswerten die dazugehörigen Winkel zu liefern.
+
+## Unregelmäßige Dreiecke
+
+Unregelmäßig nennt man ein Dreieck, das diese zwei Bedingungen erfüllt:
+
+Wenn eine der beiden Bedingungen erfüllt ist, ist die andere automatisch erfüllt.
+
+# Besondere Flächengleichheiten
+
+Ersetzt man das rechtwinklige Dreieck in der Pythagoras-Figur durch ein beliebiges Dreieck, so erhält man die sogenannte Vecten-Figur, benannt nach dem französischen Mathematiker Vecten, der von 1810 bis 1816 Mathematiklehrer am Lycee de Nimes in Frankreich war und insgesamt 22 Artikel über diese Figur in der Fachzeitschrift Annales seines Kollegen Joseph Diaz Gergonne (1771-1859) veröffentlichte (Figur 1).
+
+Verbindet man benachbarte Eckpunkte der Quadrate in der Vecten-Figur, so entstehen drei weitere sogenannte Flankendreiecke mit der Eigenschaft, dass alle vier Dreiecke (blau, grün, gelb und rot) flächengleich sind (Figur 2).
+
+Die Beweisführung ergibt sich aus den abgebildeten Figuren. Jeweils zwei Winkel mit gleichfarbigen Bögen ergänzen sich zu 180{°}. Dreht man die drei Flankendreiecke jeweils um den zugehörigen Eckpunkt des inneren Dreiecks um 90{°} gegen den Uhrzeigersinn (Figur 3), so entsteht ein konkaves aus vier Dreiecken bestehendes Sechseck (Figur 4). Da die Dreieckspaare $ABC/BEC$, $ABC/ACF$ und $ABC/DBA$ jeweils in der Länge einer Seite und der Länge der darauf errichteten Höhe übereinstimmen, sind alle vier Dreiecke flächengleich.
+
+Eine weitere Flächengleichheit beschreibt der folgende Satz:
+
+# Dreiecke der nichteuklidischen Geometrie
+
+## Sphärische Dreiecke
+
+Dreiecke auf einer Kugel, deren drei Seiten Teile von Großkreisen sind, nennt man sphärische Dreiecke oder Kugeldreiecke. Ihre Seitenlängen werden nicht in der Dimension einer Länge angegeben (Meter, Zentimeter o. ä.), sondern als zugehöriger Winkel im Kugelmittelpunkt.
+
+Ein sphärisches Dreieck hat eine Winkelsumme größer als 180{°}. Der "Überschuss" wird sphärischer Exzess genannt und in Formeln meist mit $\varepsilon$ bezeichnet:
+
+~~~
+\alpha + \beta + \gamma = 180^\circ + \varepsilon
+~~~
+
+Der maximale Exzess von 360{°} tritt bei einem "Dreieck" mit drei auf 180{°} gestreckten Winkeln auf. Dieses zum Großkreis entartete Dreieck hat die Winkelsumme 3 {·} 180{°} = 540{°} und $\varepsilon = 540^\circ - 180^\circ = 360^\circ$.
+
+Der Exzess hängt direkt mit dem Flächeninhalt $F$ des Dreiecks zusammen:
+
+~~~
+\varepsilon = \frac{F}{R^2}
+\displaystyle\varepsilon = \frac{180^\circ \cdot F}{\pi \cdot R^2}
+~~~
+
+wobei $R$ den Kugelradius und $\pi$ die Kreiszahl bedeutet.
+
+Sphärische Dreiecke können analog den ebenen Dreiecken berechnet werden, wofür es in der Geodäsie z. B. den sphärischen Sinussatz, den Kosinussatz, den Projektionssatz und verschiedene Halbwinkelsätze gibt - siehe Sphärische Trigonometrie.
+
+## Hyperbolische Dreiecke
+
+Zur nichteuklidischen Geometrie - in der das Parallelenaxiom nicht gilt - zählen auch Dreiecke auf einer Sattelfläche. Während eine Kugel überall konvex gekrümmt ist, haben Sattel- und andere hyperbolische Flächen sowohl konvexe als auch konkave Krümmung (ihr Produkt, das Krümmungsmaß, ist negativ).
+
+Entsprechend ist auch der Exzess negativ - d. h. die Winkelsumme eines Dreiecks auf einer Sattelfläche ist kleiner als 180{°}. Die Kongruenzsätze machen Aussagen über die Dreiecksgrößen (Seitenlänge, Winkel), die notwendig sind, um ein Dreieck eindeutig zu bestimmen.
+
+# Dreieck als Symbol
+
+Das Dreieck wird als Symbol verwendet, zum Beispiel in der Theologie, als ideologisches Symbol, als mathematisches Symbol und auch in Schildern.

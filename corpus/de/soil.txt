@@ -1,0 +1,127 @@
+title: Boden (Bodenkunde)
+qid: Q36133
+lang: de
+topic: earth-science
+revision: 272760240
+url: https://de.wikipedia.org/wiki/Boden_(Bodenkunde)
+license: CC BY-SA 4.0
+
+Der Boden (von althochdeutsch bodam), umgangssprachlich auch Erde, Erdkrume, Erdboden oder Erdreich genannt, ist der oberste, im Regelfall belebte Teil der Erdkruste. Nach unten wird der Boden von festem oder lockerem Gestein begrenzt, nach oben meist durch eine Vegetationsdecke sowie die Erdatmosphäre. Als Gesamtes wird er auch als Pedosphäre bezeichnet, die als die von bodenbildenden Prozessen geprägte Überschneidungszone zwischen der Lithosphäre (der festen Gesteinshülle der Erde), der Biosphäre, der Erdatmosphäre und der Hydrosphäre.
+
+Im Folgenden wird der Begriff "Boden" aus Sicht der Geo- und Biowissenschaften behandelt, insbesondere aus Sicht der Bodenkunde. In diesem Sinne werden auch bestimmte Substrate am Grund stehender Gewässer zu den Böden gezählt und als subhydrische und semisubhydrische Böden bezeichnet. Geologen rechnen diese Substrate jedoch zu den Sedimenten und bezeichnen sie als Mudden.
+
+# Definition gemäß der deutschen Bodenschutzkonzeption
+
+Die Definition gemäß der Bodenschutzkonzeption der Bundesregierung lautet: "Boden ist das mit Wasser, Luft und Lebewesen durchsetzte, unter dem Einfluss der Umweltfaktoren an der Erdoberfläche entstandene und im Laufe der Zeit sich weiterentwickelnde Umwandlungsprodukt mineralischer und organischer Substanzen mit eigener morphologischer Organisation, das in der Lage ist, höheren Pflanzen als Standort zu dienen. Dadurch ist der Boden in der Lage, eine Lebensgrundlage für Tiere und Menschen zu bilden. Als Raum-Zeit-Struktur ist der Boden ein vierdimensionales System."
+
+"Der Boden ist ein von der Erdoberfläche bis zum Grundgestein reichender Ausschnitt aus der Pedosphäre, das heißt jenes Bereiches der Erdrinde, in dem die Lithosphäre durch Atmosphärilien (Sauerstoff, Kohlenstoffdioxid, Stickstoff, Niederschlag, Einstrahlung, Ausgasen ...) und Organismen (Bakterien, Algen, Pilze) umgewandelt wurde und in dem derartige Umwandlungen weiterhin ablaufen."
+
+# Fachbegriff "edaphisch"
+
+Der ökologische Fachbegriff edaphisch (von Edaphon: Bodenlebewesen) bedeutet "den Boden betreffend" oder "die ökologische Wirkung des Bodens betreffend". Der Begriff wurde zu Beginn des 20. Jahrhunderts vom Botaniker und Mikrobiologen Raoul Heinrich France geprägt. Der Begriff wird nur für terrestrische Böden verwendet. In Böden von Gewässern (als Lebensraum als Benthal bezeichnet) lebende Organismen bilden das Benthon, das dazugehörende Adjektiv wäre benthisch.
+
+# Entstehung
+
+## Bodenbildende Faktoren
+
+Böden bilden sich in geologischen Zeiträumen relativ schnell, nach menschlichen Maßstäben jedoch relativ langsam. Die Böden im heutigen Mitteleuropa sind überwiegend im Laufe der letzten 12.000 Jahre, seit dem Ende der letzten Eiszeit, entstanden. Allerdings enthalten sie oft Relikte älterer Bodenbildungen.
+
+Ein Boden ist nie "fertig". Ein aktuell vorhandener Boden ist weiterhin kontinuierlich diesen Faktoren unterworfen, die für eine ständige Weiterentwicklung sorgen. Dazu kommen die Bodenlebewesen, als Teil des Bodens, sowie, seit etwa 8.000 Jahren (in Mitteleuropa später) die menschlichen (anthropogene) Einflüsse, wie etwa landwirtschaftliche oder forstwirtschaftliche Nutzung oder Schadstoffeinträge.
+
+## Bodenbildende Prozesse
+
+Bodenbildende Prozesse werden durch bodenbildende Faktoren ausgelöst. Sie haben zweierlei Effekte: Sie verändern ein Ausgangsgestein und wandeln es in Boden um, aber sie verändern auch einen bestehenden Boden.
+
+Das Ausgangsgestein wird, unabhängig davon, ob es sich um soliden Fels oder ein Lockersediment handelt, durch Verwitterung physikalisch und chemisch in immer kleinere Teile zerlegt. In einem Festgestein ohnehin vorhandene Klüfte verbreitern sich und bieten Platz für angewehten Staub und Pionierpflanzen. Die Minerale des Ausgangsgesteins werden in andere chemische Verbindungen umgewandelt, die Elemente enthalten, die für Pflanzen und Tiere lebensnotwendig sind und von Pflanzen leichter aufgenommen werden können, z. B. Salze des Calciums, des Magnesiums, des Phosphors oder des Eisens (siehe {→} Silikatverwitterung). Abgestorbene Pionierpflanzen werden unter Beteiligung von Tieren und Mikroorganismen zunächst in organische Verbindungen wie Zucker, Proteine, Zellulose und anschließend in Huminstoffe zersetzt (Humifizierung). Teilweise werden die organischen Verbindungen auch durch Mikroorganismen weiter in einfache anorganische Verbindungen umgewandelt (Mineralisierung). Verschiedene Prozesse (Bioturbation, Kryoturbation, Peloturbation) sorgen für die Durchmischung von organischer und mineralischer Substanz, sowie die Einbringung von Luft in den Porenraum dieses Gemisches (Pedoturbation). So entsteht im Laufe der Zeit ein belebtes, durchlüftetes Gemisch aus mineralischer und organischer Substanz - Boden. Die organische Substanz ist dabei am stärksten im obersten Bodenhorizont, dem Ober- oder Mutterboden, angereichert.
+
+Die Bodenbestandteile dienen Lebewesen zur Energieversorgung und zum Wachstum. Durch Verwitterung entstandene Tonminerale und Huminstoffe verbinden sich, z. B. im Darm eines Regenwurms, zum Ton-Humus-Komplex, der Nährstoffe und Wasser "speichern" kann und den Boden krümelig macht.
+
+Einmal entstandener Boden verändert sich im Laufe der Zeit, insbesondere dann, wenn sich die bodenbestimmenden Faktoren ändern. Es gibt viele Vorgänge, die die Humusbildung beeinflussen oder den Boden anderweitig verändern können. Dazu zählen:
+
+Zudem schreitet in der Regel die primäre Bodenbildung im Grenzbereich von Boden und Ausgangsgestein in die Tiefe fort, sodass sich insgesamt eine Entwicklung von flachgründigen, steinigen, schwach verwitterten, mineralreichen Böden hin zu tiefgründigen, feinkörnigeren, stark verwitterten, ausgewaschenen Böden vollzieht. Aus dem vorhandenen Substrat, der Bodenart, entwickelt sich durch "äußere" Einflüsse (wie Klima, Vegetation, Nutzungsart) im Laufe der Zeit ein Bodentyp mit spezifischen Eigenschaften. Die Bodenform bildet das Gesamtbild aus Bodenart und Bodentyp.
+
+# Eigenschaften
+
+In der Bodenkunde werden die physikalischen, chemischen und biologischen Eigenschaften verschiedener Böden untersucht. Insgesamt sind Böden überaus komplexe Gebilde, die dutzende verschiedene Eigenschaften aufweisen, die sich alle gegenseitig beeinflussen. In der Praxis, z. B. bei vielen Bodenproben in der Landwirtschaft, werden nur sehr wenige dieser Parameter näher untersucht. Von besonderer Bedeutung sind meist die Bodenart, der Humusgehalt, der pH-Wert und die Gehalte an Stickstoff, Kalium und Phosphor. Viele andere Größen werden nur bei Bedarf gezielt erfasst.
+
+Die allermeisten Bodeneigenschaften sind mit entsprechenden Anleitungen und Kennwerttabellen (z. B. die Bodenkundliche Kartieranleitung) ohne viel Technik vor Ort einschätzbar. Mit etwas Erfahrung lassen sich diese z. B. über das Ausgangsmaterial und die Bodenfärbung hinreichend bestimmen. Auch die Nutzung bzw. der Bewuchs mit bestimmten Pflanzenarten (Zeigerarten/Bioindikatoren) kann zuverlässig Hinweise auf Bodeneigenschaften liefern. Exakte Werte, insbesondere bei bodenchemischen Parametern, liefern allerdings nur wissenschaftliche Messungen, oft aber nicht immer im Labor.
+
+## Allgemeine Zusammensetzung
+
+Die Pedosphäre besteht aus der anorganischen (mineralischen) Bodensubstanz (ca. 47 %), der organischen Bodensubstanz (ca. 3 %), dem Bodenwasser (ca. 25 %) und der Bodenluft (ca. 25 %). Die anorganische Bodensubstanz besteht aus Körnern und Partikeln von primären und sekundären (aus der chemischen Verwitterung hervorgegangenen) Mineralen, die tote organische Bodensubstanz wird Humus genannt.
+
+Die grundsätzliche Besonderheit des Lebensraums Boden ist, dass in ihm immer alle drei Phasen nebeneinander vorkommen: Fest, flüssig und gasförmig. Diese sind homogen durchwirkt und untrennbar miteinander verbunden. Dabei setzt sich der feste Bestandteil überwiegend aus dem mineralischen Grundgerüst zusammen, das oft vereinfacht als "der Boden" wahrgenommen wird. Dieses gibt dem Boden seine feste, greifbare Struktur und prägt durch seinen Aufbau und seine Zusammensetzung viele Bodeneigenschaften entscheidend.
+
+Der gesamte Bodenkörper ist nicht massiv, sondern von zahlreichen mikroskopisch kleinen bis sichtbar großen Hohlräumen (Poren, auch interstitielle Räume oder Zwischenkornräume) durchsetzt. Diese machen immerhin im Schnitt etwa 45 % des gesamten Bodenvolumens aus und nehmen damit wesentlich Anteil an seinen Funktionen und Eigenschaften. Die Poren sind, in stark wechselnder Zusammensetzung, von den fluiden Bodenkomponenten gefüllt, dem Bodenwasser (Feuchtigkeit) und der Bodenluft (Durchlüftung).
+
+Darüber hinaus weist jeder Bodenstandort weltweit ein mehr oder weniger ausgeprägtes Bodenleben auf. Böden sind grundsätzlich keine tote Materie, sondern belebte Biotope. Der Einfluss der Bodenlebewesen auf die Bodeneigenschaften und -funktionen sowie deren Masseanteil schwankt allerdings erheblich. Er reicht von fast nicht nachweisbar (extrem aride Wüstenböden oder Standorte mit sehr hohen Schwermetallgehalten) bis hin zu fast 100 % der Feststoffkomponente (Moore).
+
+## Bodenphysikalische Eigenschaften
+
+Die physikalischen Eigenschaften eines Bodens betreffen mechanische Eigenschaften, Körnung, Wasser und Luft im Boden.
+
+## Bodenchemische Eigenschaften
+
+Die chemischen Eigenschaften eines Bodens betreffen chemische Vorgänge und Zusammensetzungen im Boden wie:
+
+# Funktionen
+
+Boden kann zahlreiche Funktionen aufweisen. Diese werden im deutschen Bundes-Bodenschutzgesetz (BBodSchG {§} 2 Abschnitt 2) folgendermaßen eingeteilt und beschrieben:
+
+Weitere, im Gesetz nicht aufgeführte Funktionen sind möglich. Das deutsche Bodenschutzgesetz gewichtet die Funktionen nicht untereinander.
+
+In der Regel weist ein Boden mehrere Funktionen gleichzeitig auf. Unversiegelte Flächen besitzen sogar (in aller Regel) alle natürlichen Funktionen gleichzeitig und erfüllen darüber hinaus Archiv- und auch Nutzungsfunktionen wie Ackerbau oder Forstwirtschaft. In Deutschland ist davon auszugehen, dass bis auf einige Kernzonen in Nationalparks die gesamten Böden unterschiedlichen Nutzungsfunktionen unterliegen.
+
+Die natürlichen Funktionen und die Archivfunktion werden allerdings durch die menschliche Nutzung verändert. Dieser Einfluss reicht von geringen Veränderungen der Eigenschaften (z. B. Komposteintrag in Gärten) über eine mehr oder weniger schwerwiegende Beeinträchtigung (z. B. Bodenverdichtung) bis hin zur völligen Zerstörung einiger Funktionen. Beispiele einer völligen Zerstörung wären der Abtrag von Hügelgräbern durch Flurbereinigungsmaßnahmen (Zerstörung der Archivfunktion) oder der Ausschluss aller natürlichen Funktionen durch die Versiegelung.
+
+Eine Beeinträchtigung von mindestens einer Bodenfunktion wird als Bodenschädigung bezeichnet.
+
+Die ÖNORM L 1076 ("Grundlagen zur Bodenfunktionsbewertung") definiert in Österreich eine Methodik zur Bodenfunktionsbewertung in Hinblick auf Lebensraumfunktion, Standortfunktion, natürliche Bodenfruchtbarkeit, Abflussregulierung, Pufferfunktion und Archivfunktion. Die Bodenfunktionskarten werden von manchen Bundesländern in den jeweiligen Geoinformationsdiensten veröffentlicht (Stand April 2018: in DORIS, SAGIS).
+
+## Bodenwertzahl
+
+Die Bodenwertzahl (BWZ) oder Bodenzahl ist ein Index für die Bodenfruchtbarkeit. Sie wird im Rahmen einer Bodenschätzung für den Boden einer bestimmten Region bestimmt. Die Bodenzahl setzt den erzielbaren Reinertrag eines Bodens zum fruchtbarsten Schwarzerdeboden der Magdeburger Börde in Beziehung, dessen Wert auf 100 gesetzt wurde. Basierend auf der Bodenzahl wird die Ackerzahl oder Ackerwertzahl ermittelt, in deren Berechnung auch klimatische und topographische Standortfaktoren einfließen.
+
+# Gefährdung und Schutz
+
+Böden sind mit ihren Eigenschaften und Funktionen von elementarer Wichtigkeit für die Menschheit und die Natur. Aus diesem Grund ist dieses Umweltmedium seit 1999 in Deutschland gesetzlich geschützt (Bundesbodenschutzgesetz) und damit in seinem Status den anderen beiden Schutzgütern Luft und Wasser gleichgesetzt.
+
+Die Gefährdungen, denen Böden ausgesetzt sind, sind überaus vielfältig:
+
+Einige dieser Vorgänge, wie die Versiegelung, der Saure Regen oder die Verschmutzung mit Schadstoffen kommen in der Natur nicht vor. Andere dagegen sind natürliche Prozesse, die durch menschliche Tätigkeit (Fehl- und Übernutzung) schädigende Dimensionen erreicht haben.
+
+Große Bodenflächen weltweit, insbesondere in urbanen Räumen und landwirtschaftlich genutzten Regionen, sind von einer oder mehreren dieser Gefährdungen betroffen. Dadurch kommt es zu großflächigen Bodenschäden. Allein durch Bodenerosion gehen jährlich etwa 25 Millionen Tonnen Oberboden verloren. Der Gesamtverlust fruchtbaren Bodens betrug bis 2010 jährlich 24 Milliarden Tonnen.
+
+Der UN-Bericht "Global Land Outlook 2" zeigte, dass bis 2022 40 Prozent der Landflächen der Erde geschädigt wurden.
+
+Durch die zunehmende Herabstufung der Wertigkeit von Böden (Bodendegradation) in Kombination mit dem Anstieg der Weltbevölkerung wird sich die nutzbare Fläche pro Mensch von 2012 bis 2050 halbieren.
+
+# Internationales
+
+## Weltbodenkarte
+
+Von 1971 bis 1981 publizierte die FAO zusammen mit der UNESCO eine Weltbodenkarte im Maßstab 1 : 5 Millionen in 10 Blättern. Es ist das erste weltweite Bodenkartenwerk in einem solchen Maßstab und dient bis heute als Grundlage für weitere Bodenkarten. Zur Erstellung der Karten wurde ein eigenes Bodenklassifikationssystem entwickelt, die FAO-Bodenklassifikation, die inzwischen von der WRB abgelöst wurde. Jede Kartiereinheit zeigt neben dem dominanten Bodentyp noch zwei untergeordnete Bodentypen.
+
+## Bodenatlas Europas
+
+2005 hat die EU-Kommission erstmals einen Bodenatlas für Europa herausgegeben. In diesem wird der Zustand der europäischen Böden und potenzielle oder reale Gefahren für diese beschrieben. Die damals für Wissenschaft, Forschung und Umwelt zuständigen Kommissionsmitglieder Janez Potocnik und Stavros Dimas präsentierten dem Europäischen Parlament den Atlas während der Informationstage zu den Aktivitäten der Gemeinsamen Forschungsstelle der Kommission (GFS). Die Kommission hatte die Erstellung des ersten Bodenatlas Europas koordiniert, indem sie führende europäische Bodenkundler zusammengeführt hatte. Die Wissenschaftler stammten aus über 40 Ländern und waren an Nationalen Bodenkundlichen Forschungsinstituten tätig, die alle im (inzwischen nicht mehr aktiven) "Netzwerk Europäische Büros für Böden" der GFS vertreten waren. Bereits vor der eigentlichen Gründung dieses Netzwerkes im Jahre 1996, hatte in den 1970er Jahren die damalige Europäische Gemeinschaft erstmals eine Bodenkarte, seinerzeit im Maßstab 1 : 1 000 000, herausgegeben.
+
+Der Soil Atlas of Europe enthält Bodenkarten sowie leicht verständliche Texte, die durch Fotos ergänzt werden, und beruht auf dem europäischen Bodeninformationssystem MEUSIS, das von der Kommission entwickelt wurde und die gesamte EU mitsamt den angrenzenden Ländern erfasst. Die Karten zeigen die Bodentypen gemäß der 1. Auflage (1998) des internationalen Bodenklassifikationssystems World Reference Base for Soil Resources (WRB). Im Gegensatz zur Weltbodenkarte enthalten die Kartiereinheiten jedoch nur einen, den dominanten Boden. Somit können keine Erkenntnisse über die Homogenität oder Heterogenität der Fläche einer Kartiereinheit abgeleitet werden.
+
+In den folgenden Jahren veröffentlichte die GFS:
+
+## Global Soil Map
+
+Auf Initiative der Arbeitsgruppe "Digital Soil Mapping" der International Union of Soil Sciences (IUSS) gründete sich 2008 ein internationales Konsortium zur Erarbeitung einer digitalen Global Soil Map. Dabei handelt es sich nicht um eine Bodenkarte im engeren Sinne, in der Bodentypen dargestellt werden, sondern um eine Bodeneigenschaftenkarte, in der Bodeneigenschaften wie pH-Wert, Bodenart und Humusgehalt ausgewiesen sind. Nachdem sich das Konsortium aufgelöst hatte, gründete die International Union of Soil Sciences (IUSS) 2016 die Arbeitsgruppe "Global Soil Map" zur weiteren Arbeit an der Erstellung der gleichnamigen Karte.
+
+## Lobby- und Öffentlichkeitsarbeit
+
+Um auf die Bedeutung der Böden für die natürlichen Kreisläufe und für die menschlichen Gesellschaften aufmerksam zu machen, rief die Ernährungs- und Landwirtschaftsorganisation der Vereinten Nationen (FAO) das Jahr 2015 zum Internationalen Jahr der Böden aus. Den gleichen Hintergrund haben der Weltbodentag (World Soil Day), der jedes Jahr am 5. Dezember begangen wird, sowie in Deutschland die Kürung des Bodens des Jahres.
+
+Als Plattform für einen Gedankenaustausch zwischen Wissenschaft, Politik und Wirtschaft zum Thema globaler Bodenschutz findet seit 2012 in unregelmäßigen Abständen in Berlin die Global Soil Week ('Weltbodenwoche') statt.
+
+# Bestimmung
+
+Die Bestimmung eines Bodens, also die Zuteilung zu einem Bodentyp, kann in vielen Fällen im Gelände auf Grund einiger offensichtlicher Eigenschaften wie Bodenart, Farbe und Ausgangsmaterial erfolgen. In manchen Fällen sind weitergehende physikalische und chemische Analysen im Labor notwendig. Entscheidend sind fast immer die vorliegenden Bodenhorizonte (nicht zu verwechseln mit Schichten), also Bereiche innerhalb des Bodens, die charakteristische Merkmale und Eigenschaften besitzen und durch gleiche bodenbildende Prozesse geprägt sind. Horizonte unterscheiden sich untereinander in ihren Eigenschaften wie Gefüge, Bodenart oder Farbe. Um sie zu erkennen, muss ein Bodenprofil angelegt werden.
+
+International gibt es verschiedene Bodenklassifikationen, so dass ein Boden je nach Klassifikation verschiedene Bezeichnungen oder Einteilungen erfahren kann. In Deutschland wird die Deutsche Bodensystematik angewendet. International sind darüber hinaus die World Reference Base for Soil Resources (WRB) und die USDA Soil Taxonomy gebräuchlich. Die früher wichtige FAO-Bodenklassifikation wurde von der WRB abgelöst und hat nur noch wissenschaftshistorischen Wert.

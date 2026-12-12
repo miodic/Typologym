@@ -1,0 +1,87 @@
+title: Isotop
+qid: Q25276
+lang: de
+topic: chemistry
+revision: 270134263
+url: https://de.wikipedia.org/wiki/Isotop
+license: CC BY-SA 4.0
+
+Als Isotope (von altgriechisch {ἴσος} isos "gleich" und {τόπος} topos "Ort, Stelle") bezeichnet man die verschiedenen Atomarten desselben chemischen Elements. Isotope desselben Elements haben in ihren Atomkernen gleich viele Protonen, aber unterschiedlich viele Neutronen. Die Isotope eines Elements haben daher dieselbe Ordnungszahl, aber verschiedene Massenzahlen; es gibt also Sauerstoffisotope, Eisenisotope usw. Die verschiedenen Isotope eines Elements verhalten sich chemisch fast identisch.
+
+Der Name kommt daher, dass alle Isotope eines Elements im Periodensystem am gleichen Platz stehen. Getrennt voneinander dargestellt werden sie in einer Nuklidkarte. Die Bezeichnung Isotop ist älter als der Begriff Nuklid, der ganz allgemein "Atomart" bedeutet. "Isotop" wird daher nach wie vor oft auch im Sinne von Nuklid benutzt, d. h. auch dann, wenn nicht nur von Atomen eines und desselben Elements die Rede ist. Der Begriff Isotop wurde von Frederick Soddy geprägt, der für seine Arbeiten und Erkenntnisse im Bereich der Isotope und Radionuklide 1921 den Nobelpreis für Chemie erhielt.
+
+Von jedem bekannten Element, mit Ausnahme des erstmals 2006 synthetisierten Oganesson (Ordnungszahl 118), sind mehrere Isotope nachgewiesen (s. Liste der Isotope und Nuklidkarte). Insgesamt sind rund 3300 Isotope bekannt, davon sind etwa 240 stabil. Alle anderen sind instabil, das heißt, ihre Atome wandeln sich durch radioaktiven Zerfall ihres Atomkerns nach mehr oder weniger langer Zeit in andere Atome um. Bei manchen lange als stabil angesehenen Isotopen ist diese Zeit so lang, dass ihr Zerfall erst in heutiger Zeit entdeckt wurde oder nur theoretisch vermutet wird.
+
+Von den 91 natürlich vorkommenden Elementen haben die 22 Reinelemente nur jeweils ein stabiles Isotop. Die übrigen 69 werden in der Natur als Gemische mehrerer Isotope vorgefunden (Mischelemente). Dabei variiert das Isotopenverhältnis geringfügig je nach Vorgeschichte des Vorkommens (Isotopenfraktionierung), was in Isotopenuntersuchungen unter anderem zur Bestimmung der Herkunft einer Probe ausgenutzt werden kann. Als chemisches Atomgewicht eines Mischelements wird der gewichtete Durchschnittswert der verschiedenen Atommassen der Isotope dieses Elements in einem repräsentativen natürlichen Vorkommen angegeben.
+
+# Bezeichnung und Formelschreibweise
+
+Die Bezeichnungsweise ist in Nuklid ausführlich beschrieben. Im Text wird ein Isotop mit dem Elementnamen oder -symbol mit der angehängten Massenzahl bezeichnet, beispielsweise Sauerstoff-16 oder O-16, Eisen-56 oder Fe-56. Ausnahmen bilden manchmal die Wasserstoffisotope (siehe folgenden Abschnitt).
+
+Als Formelzeichen wird die Massenzahl dem Elementsymbol links oben hinzugefügt. Die Kernladungszahl ist schon durch den Namen (das Elementsymbol) gegeben, kann aber zusätzlich links unten an das Elementsymbol geschrieben werden, sofern sie - z. B. bei Kernreaktionen - von Interesse ist, wie in
+
+~~~
+{}^{6}_{3}\mathrm{Li}+{}^{2}_{1}\mathrm{H}\rightarrow{}^{4}_{2}\mathrm{He}+{}^{4}_{2}\mathrm{He}
+~~~
+
+Tritt in der Bezeichnung noch ein ^m auf (z. B. ^16m1N), so ist damit ein Kernisomer gemeint. Wenn hinter dem ^m eine Zahl steht, ist dies eine Nummerierung, falls mehrere Isomere existieren.
+
+# Chemische Reaktionen von Isotopen
+
+Isotope eines Elements haben die gleiche Elektronenhülle. Dadurch unterscheiden sie sich nicht in der Art der möglichen Reaktionen, sondern nur in ihrer Reaktionsgeschwindigkeit, weil diese etwas masseabhängig ist.
+
+Der relative Massenunterschied ist bei schweren Elementen sehr gering. Das Verhältnis der Atommassen von Uran-238 und Uran-235 beträgt 1 : 1,013; in ihrem chemischen Verhalten ist kein merklicher Unterschied, zum Trennen müssen physikalische Methoden eingesetzt werden (siehe Urananreicherung). Bei den Lithiumisotopen Lithium-7 und Lithium-6 beträgt das Verhältnis 1 : 1,17; hier sind physikalisch-chemische Trennmethoden möglich (siehe Lithium). Die Massenunterschiede der drei Wasserstoffisotope sind sehr groß (^1H : ^2H : ^3H wie 1 : 2 : 3), weshalb sie chemisch leicht unterschiedlich reagieren und sogar eigene Namen und chemische Symbole erhielten:
+
+Das unterschiedliche chemisch-physikalische Verhalten von H und D zeigt sich bei der Elektrolyse von Wasser. Wasser mit dem normalen ^1H reagiert bevorzugt und wird in Wasserstoff und Sauerstoff zerlegt, während sich Wassermoleküle, die Deuterium enthalten, im Restwasser anreichern (gegenüber dem natürlichen Mengenverhältnis von etwa 1 : 7.000). Dies erklärt auch warum Norsk Hydro (damals aufgrund massenhaft verfügbarer billiger Wasserkraft einer der führenden Wasserelektrolyseure der Welt) zu Beginn des Zweiten Weltkriegs über die größten Vorräte an schwerem Wasser verfügte.
+
+Gerade in biologischen Prozessen sind teilweise Unterschiede zwischen Deuterium und Protium im Reaktionsverhalten bemerkbar, was man sich bei deuteriumhaltigen Medikamenten (deuterated drugs) zunutze macht.
+
+# Mischelemente und Reinelemente
+
+So gut wie alle auf der Erde natürlich vorkommenden Nuklide sind entweder stabil (d. h. ein Zerfall wurde nicht beobachtet) oder sind radioaktiv mit einer Halbwertszeit, die nicht wesentlich kleiner als das Erdalter ist. Diese bezeichnet man als primordiale Nuklide. Dazu kommen gegebenenfalls kürzerlebige Tochterprodukte aus den Zerfallsreihen der primordialen Nuklide.
+
+Insgesamt sind etwa 245 stabile Nuklide bekannt (siehe Nuklidkarte: stabile Nuklide sind mit schwarzem Hintergrund dargestellt). Allerdings ist bei "stabil" zu unterscheiden, ob der Zerfall des Nuklids naturgesetzlich ausgeschlossen erscheint oder ob er möglich erscheint, aber noch nicht beobachtet wurde. Die Anzahl der im letzteren Sinn stabilen Nuklide hat sich mit der Zeit immer wieder verringert: Durch verbesserte Nachweismethoden sind einige ehemals als stabil angesehene Nuklide später als radioaktiv erkannt worden. Mit dem Nachweis der Radioaktivität von Bismut-209 im Jahr 2003 ergab sich, dass Blei-208 das schwerste stabile Nuklid und somit Blei das schwerste Element mit stabilen Isotopen ist.
+
+In der Natur vorkommende Elemente sind mehrheitlich Mischelemente, d. h. Isotopengemische. Die meisten natürlichen Isotope hat Zinn mit 10 Isotopen, gefolgt von Xenon mit 9 natürlichen Isotopen, von denen 8 stabil sind. Elemente, die dagegen nur aus einem natürlichen Isotop bestehen, nennt man Reinelement. Ein Reinelement hat also genau ein primordiales Isotop. Diese Eigenschaft haben 19 stabile und 3 langlebige instabile Elemente.
+
+# Beispiele für Isotope und deren Nutzung
+
+## Wasserstoff
+
+Wasserstoff ist das Element mit dem stärksten chemischen Isotopeneffekt. Schwerer Wasserstoff (^2H oder Deuterium) dient im Schwerwasserreaktor als Moderator. Überschwerer Wasserstoff (^3H oder Tritium) ist radioaktiv. Er entsteht in der Atmosphäre durch die kosmische Strahlung sowie in Kernreaktoren. Tritium wurde zwischen etwa 1960 und 1998 in Leuchtfarben für Uhr-Zifferblätter usw. verwendet. In größeren Mengen sollen Deuterium und Tritium in Zukunft als Brennstoff für Kernfusionsreaktoren gebraucht werden.
+
+## Helium
+
+Helium ist das Element mit dem stärksten physikalischen Isotopeneffekt. Insbesondere im Tieftemperaturbereich verhalten sich die beiden Heliumisotope sehr verschieden, da ^3He ein Fermion und ^4He ein Boson ist. Dies wird in Mischungskryostaten zur Erzeugung besonders tiefer Temperaturen genutzt.
+
+## Kohlenstoff
+
+Das radioaktive Kohlenstoffisotop ^14C wird zur Altersbestimmung organischer Substanzen benutzt (Radiokohlenstoffmethode). Natürlicher Kohlenstoff liegt hauptsächlich in den stabilen Isotopen ^12C und ^13C vor. ^14C entsteht in hohen atmosphärischen Schichten aus der Reaktion von kosmischer Strahlung mit Stickstoff.
+
+## Sauerstoff
+
+Das Verhältnis der beiden stabilen Sauerstoffisotope ^18O und ^16O wird zur Untersuchung von Paläo-Temperaturen herangezogen. Die stabilen Sauerstoffisotope eignen sich auch als natürliche Tracer in aquatischen Systemen.
+
+## Uran
+
+Das Isotop ^235U dient als Brennstoff in Kernkraftwerken. Für die meisten Reaktortypen muss das Natururan dazu an ^235U angereichert werden. Fast reines ^235U wird in manchen Kernwaffen verwendet.
+
+# Isotope in der Analytik
+
+In Messungen des optischen Spektrums mit genügender Auflösung können Isotope eines Elements an ihren Spektrallinien unterschieden werden (Isotopieverschiebung).
+
+Die Isotopenzusammensetzung in einer Probe wird in der Regel mit einem Massenspektrometer bestimmt, im Fall von Spurenisotopen mittels Beschleuniger-Massenspektrometrie.
+
+Radioaktive Isotope können oft anhand ihrer Zerfallsprodukte oder der abgegebenen ionisierenden Strahlung identifiziert werden.
+
+Isotope spielen ferner eine Rolle in der NMR-Spektroskopie. So hat beispielsweise das gewöhnliche Kohlenstoff-Isotop ^12C kein magnetisches Moment und ist daher nicht beobachtbar. Untersuchungen am Kohlenstoff können daher nur mithilfe des wesentlich selteneren ^13C-Isotops erfolgen.
+
+Isotope werden auch in der Aufklärung von Reaktionsmechanismen oder Metabolismen mit Hilfe der sogenannten Isotopenmarkierung verwendet.
+
+Die Isotopenzusammensetzung des Wassers ist an verschiedenen Orten der Welt verschieden und charakteristisch. Diese Unterschiede erlauben es etwa bei Lebensmitteln wie Wein oder Käse, die Deklaration des Ursprungsortes zu überprüfen.
+
+Die Untersuchung von bestimmten Isotopen-Mustern (insbesondere ^13C-Isotopen-Mustern) in organischen Molekülen wird als Isotopomeren-Analyse bezeichnet. Sie erlaubt unter anderem die Bestimmung intrazellulärer Stoffflüsse in lebenden Zellen. Darüber hinaus ist die Analyse von ^13C/^12C-, ^15N/^14N- sowie ^34S/^32S-Verhältnissen in der Ökologie heute weit verbreitet. Anhand der Fraktionierung lassen sich Stoffflüsse in Nahrungsnetzen nachverfolgen oder die Trophieniveaus einzelner Arten bestimmen. Auch in der Medizin dienen stabile Isotope als natürliche Tracer.
+
+In der Hydrologie werden aus den Konzentrationsverhältnissen von Isotopen Rückschlüsse auf hydrologische Prozesse gezogen. Der Wasserkreislauf begleitet die meisten Stoffflüsse ober- und unterhalb der Erdoberfläche. Das Vienna Standard Mean Ocean Water (VSMOV) dient oft als Referenz.
+
+Die Isotopengeochemie befasst sich mit Isotopen in Mineralen, Gesteinen, Boden, Wasser und Erdatmosphäre. Verschiedene Methoden der Geochronologie basieren auf Messung von Isotopenzusammensetzung.

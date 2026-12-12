@@ -1,0 +1,747 @@
+title: Kreis
+qid: Q17278
+lang: de
+topic: mathematics
+revision: 272864679
+url: https://de.wikipedia.org/wiki/Kreis
+license: CC BY-SA 4.0
+
+Ein Kreis ist eine ebene geometrische Figur, die zu den klassischen und grundlegenden Objekten der euklidischen Geometrie gehört. Er ist definiert als die Menge aller Punkte einer Ebene, die den gleichen Abstand (den Radius) zu einem bestimmten Punkt dieser Ebene (dem Mittelpunkt) haben.
+
+In einem kartesischen Koordinatensystem lässt sich ein Kreis mit Radius $r$ und Mittelpunkt $(x_M, y_M)$ durch die folgende Kreisgleichung beschreiben:
+
+~~~
+(x-x_M)^2 + (y-y_M)^2=r^2
+~~~
+
+Bereits die alten Ägypter und Babylonier versuchten, den Flächeninhalt des Kreises näherungsweise zu bestimmen. In der griechischen Antike stieß der Kreis wegen seiner Vollkommenheit auf Interesse. Archimedes versuchte erfolglos, den Kreis mit den Werkzeugen Zirkel und Lineal in ein Quadrat mit exakt gleichem Flächeninhalt zu überführen, um so den Flächeninhalt des Kreises bestimmen zu können (siehe Quadratur des Kreises). Erst 1882 konnte Ferdinand von Lindemann durch den Nachweis einer besonderen Eigenschaft der Kreiszahl, nämlich der Transzendenz, zeigen, dass diese Aufgabe unlösbar ist.
+
+# Worterklärungen
+
+## Radius, Kreis, Kreislinie und Kreisfläche
+
+Der Abstand, den die Punkte eines Kreises zum Mittelpunkt haben, ist der Radius oder Halbmesser des Kreises. Oft wird auch eine Strecke, die den Kreismittelpunkt mit der Kreislinie verbindet, als Radius bezeichnet.
+
+Umgangssprachlich und früher wird mit dem Begriff "Kreis" häufig die von einem Kreis eingeschlossene Fläche bezeichnet, so auch in den Elementen des Euklid. Nach der oben gegebenen Definition ist ein Kreis jedoch eine Kurve, also ein eindimensionales Gebilde, und keine zweidimensionale Fläche. Zur Verdeutlichung verwendet man daher oft anstatt Kreis die Begriffe Kreislinie, Kreisrand oder Kreisperipherie. Die von einer Kreislinie eingeschlossene offene Fläche heißt das Innere des Kreises. Die abgeschlossene Menge aller Punkte einer Kreislinie und ihres Inneren wird dagegen Kreisfläche, Vollkreis oder Kreisscheibe genannt.
+
+## Bogen, Sehne, Sektor, Segment und Ring
+
+Eine zusammenhängende Teilmenge eines Kreises (also der Kreislinie) ist ein Kreisbogen. Eine Verbindungsstrecke von zwei Punkten auf der Kreislinie bezeichnet man als Kreissehne. Zu jeder Sehne gehören zwei Kreisbögen. Die längsten Kreissehnen sind diejenigen, die durch den Mittelpunkt verlaufen, also die Durchmesser. Die zugehörigen Kreisbögen heißen Halbkreise. Ist die Kreissehne kein Durchmesser, so sind die Kreisbögen unterschiedlich lang.
+
+Ein Kreissektor (Kreisausschnitt) ist eine Fläche, die von zwei Radien und einem dazwischen liegenden Kreisbogen begrenzt wird. Bilden die zwei Radien einen Durchmesser, wird der Sektor auch als Halbkreis bezeichnet.
+
+Kreissegmente (Kreisabschnitte) werden von einem Kreisbogen und einer Kreissehne eingeschlossen.
+
+Ein Kreisring entsteht, wenn man aus einer Kreisscheibe eine kleinere Kreisscheibe mit demselben Mittelpunkt herausschneidet.
+
+## Sekante, Tangente und Passante
+
+Für die Lage einer Geraden in Bezug auf einen gegebenen Kreis gibt es drei Möglichkeiten:
+
+# Formale Definition
+
+In einer Ebene $E$ ist ein Kreis $k$ mit Mittelpunkt $M \in E$ und Radius $r > 0$ die Punktmenge
+
+~~~
+k = \left\{X \in E ~ \vert ~ \overline{MX} = r \right\}.
+~~~
+
+Dabei ist der Radius $r$ eine positive reelle Zahl, und $\overline{MX}$ bezeichnet die Länge der Strecke $[MX]$.
+
+Der doppelte Radius heißt Durchmesser und wird oft mit $d$ bezeichnet. Radius $r$ und Durchmesser $d$ sind somit durch die Beziehungen $d = 2r$ oder $r = d/2$ miteinander verknüpft.
+
+Das Innere des Kreises ist formal definiert als die (offene) Punktmenge
+
+~~~
+\left\{\mathrm{X} \in E ~ \vert ~ \overline{MX} < r \right\},
+~~~
+
+die (abgeschlossene) Kreisscheibe als
+
+~~~
+\left\{X \in E ~ \vert ~ \overline{MX} \le r \right\}.
+~~~
+
+# Geschichte
+
+## Zeit der Ägypter und Babylonier
+
+Der Kreis gehört neben dem Punkt und der geraden Linie zu den ältesten Elementen der vorgriechischen Geometrie. Schon vor 4000 Jahren beschäftigten sich die Ägypter mit ihm in ihren geometrischen Studien. Sie konnten den Flächeninhalt $A$ eines Kreises näherungsweise bestimmen, indem sie vom Durchmesser $d$ ein Neuntel seiner Länge abzogen und das Ergebnis mit sich selbst multiplizierten. Sie rechneten also
+
+~~~
+A \approx \left(\frac{8}{9} d \right)^2 = \frac{256}{81} r^2 = 3{,}16049\dotso\cdot r^2
+~~~
+
+und bestimmten so näherungsweise (mit einer Abweichung von nur etwa +0,6 %) den Flächeninhalt einer Kreisfläche. Diese Näherung wurde in der altägyptischen Abhandlung Papyrus Rhind gefunden. Sie lässt sich erhalten (siehe nebenstehendes Bild), wenn man den Kreis durch ein unregelmäßiges Achteck annähert. Um die Seite des zum Kreis annähernd flächengleichen Quadrates (rot) rechnerisch zu erhalten, ermittelt man nach Kurt Vogel den Flächeninhalt des unregelmäßigen Achtecks und bestimmt aus dessen Wert die nächstliegende Quadratzahl. Die Wurzel daraus ist dann die gesuchte Seitenlänge des flächengleichen Quadrates.
+
+Die Babylonier (1900 bis 1600 vor Christus) benutzten eine ganz andere Methode, um den Flächeninhalt der Kreisscheibe zu berechnen. Im Gegensatz zu den Ägyptern gingen sie vom Kreisumfang $U$ aus, den sie als dreimal den Kreisdurchmesser $d$ schätzten. Der Flächeninhalt wurde dann auf ein Zwölftel des Quadrates des Umfanges geschätzt, also mit einer Abweichung von -4,5 % ein deutlich schlechteres Ergebnis.
+
+~~~
+A \approx \frac{1}{12} U^2 \approx \frac{9}{12} d^2 = 3 r^2
+~~~
+
+Die Babylonier beschäftigten sich aber auch schon mit Kreissegmenten. Sie konnten die Länge der Sehne oder die Höhe des Kreissegments (die senkrecht auf der Sehnenmitte stehende Strecke zwischen Sehne und Umfang) berechnen. Damit begründeten sie die Sehnengeometrie, die später von Hipparch weiterentwickelt wurde und die Claudius Ptolemaios an den Anfang seines astronomischen Lehrbuches Almagest stellte.
+
+## Antike
+
+Die Griechen werden meist als die Begründer der Wissenschaft von der Natur angesehen. Als der erste bedeutende Philosoph dieser Zeit, der sich mit Mathematik beschäftigte, gilt Thales von Milet (624-546 v. Chr.). Er brachte Wissen über die Geometrie aus Ägypten mit nach Griechenland, wie zum Beispiel die Aussage, dass der Durchmesser den Kreis halbiert. Andere Aussagen zur Geometrie wurden von Thales selbst aufgestellt. Der heute nach Thales benannte Satz besagt, dass Peripheriewinkel im Halbkreis rechte Winkel sind. Insbesondere war Thales der erste, bei dem der Begriff des Winkels auftrat.
+
+Die erste bekannte Definition des Kreises geht auf den griechischen Philosophen Platon (428/427-348/347 v. Chr.) zurück, die er in seinem Dialog Parmenides formulierte:
+
+Zirka 300 Jahre vor Christus lebte der griechische Mathematiker Euklid von Alexandria. Über ihn selbst ist wenig bekannt, aber sein Werk im Bereich der Geometrie war beachtlich. Sein Name ist heute noch in Zusammenhängen wie euklidischer Raum, euklidische Geometrie oder euklidische Metrik in Gebrauch. Sein wichtigstes Werk waren Die Elemente, eine dreizehnbändige Abhandlung, in der er die Arithmetik und Geometrie seiner Zeit zusammenfasste und systematisierte. Er folgerte die mathematischen Aussagen aus Postulaten und begründete damit die euklidische Geometrie. Der dritte Band der Elemente beschäftigte sich mit der Lehre über den Kreis.
+
+Von Archimedes, der vermutlich zwischen 287 v. Chr. und 212 v. Chr. auf Sizilien lebte, ist eine ausführliche Abhandlung mit dem Titel Die Kreismessung überliefert. Er bewies in dieser Arbeit, dass der Flächeninhalt eines Kreises (AK) gleich dem Flächeninhalt eines rechtwinkligen Dreiecks (AD) mit dem Kreisradius (r) als der einen und dem Kreisumfang (UK) als der anderen Kathete ist. Der Flächeninhalt des Kreises lässt sich also als {½} {·} Umfang {·} Radius angeben (s. Bild). Mit dieser Erkenntnis führte er das Problem der Quadratur des Kreises auf die Frage der Konstruierbarkeit des Umfangs aus dem vorgegebenen Radius zurück.
+
+In seiner Abhandlung Die Kreismessung konnte Archimedes zeigen, dass der Umfang eines Kreises größer als 3 ^10{⁄}71 und kleiner als 3 ^1{⁄}7 des Durchmessers ist. Für praktische Zwecke wird diese Näherung ^22{⁄}7 (~ 3,143) heute noch verwendet.
+
+Aus diesen beiden Aussagen folgert man, dass sich der Flächeninhalt eines Kreises zum Quadrat seines Durchmessers nahezu wie ^11{⁄}14 verhält. Euklid war bereits bekannt, dass sich der Flächeninhalt eines Kreises proportional zum Quadrat seines Durchmessers verhält. Archimedes gibt hier eine gute Näherung der Proportionalitätskonstante an.
+
+In einer weiteren Arbeit Über Spiralen beschreibt Archimedes die Konstruktion der später nach ihm benannten archimedischen Spirale. Mit dieser Konstruktion war es Archimedes möglich, den Umfang eines Kreises auf einer Geraden abzutragen. Auf diese Weise konnte nun der Flächeninhalt eines Kreises exakt bestimmt werden. Jedoch kann diese Spirale nicht mit Zirkel und Lineal konstruiert werden.
+
+Apollonios von Perge lebte zirka 200 Jahre vor Christus. In seiner Kegelschnittlehre Konika fasste er unter anderem die Ellipse und den Kreis als Schnitte eines geraden Kreiskegels auf - genauso wie es heute noch in der algebraischen Geometrie definiert wird. Seine Erkenntnisse gehen auf seine Vorgänger Euklid und Aristaios (um 330 v. Chr.) zurück, deren verfasste Abhandlungen über Kegelschnitte jedoch nicht mehr überliefert sind.
+
+Nach Apollonios ist weiterhin das apollonische Problem benannt, zu drei gegebenen Kreisen mit den euklidischen Werkzeugen Lineal und Zirkel die Kreise zu konstruieren, die die gegebenen berühren. Jedoch im Vergleich zu Euklids Elementen, die auch im Mittelalter die Grundlage der Geometrie bildeten, fanden die Werke von Apollonios zunächst nur im islamischen Bereich Beachtung. In Westeuropa erlangten seine Bücher erst im 17. Jahrhundert größere Bedeutung, als Johannes Kepler die Ellipse als die wahre Bahn eines Planeten um die Sonne erkannte.
+
+## Renaissance
+
+In der Wissenschaftsgeschichte nennt man den Zeitraum zwischen 1400 n. Chr. und 1630 n. Chr. üblicherweise Renaissance, auch wenn der zeitliche Abschnitt nicht mit der Periodisierung etwa der Kunstgeschichte übereinstimmt. In dieser Zeit fanden Euklids Elemente wieder mehr Beachtung. Sie gehörten zu den ersten gedruckten Büchern und wurden in den darauffolgenden Jahrhunderten in vielen verschiedenen Ausgaben verlegt. Erhard Ratdolt stellte 1482 in Venedig die erste gedruckte Ausgabe der Elemente her. Eine der bedeutendsten Ausgaben von Euklids Elementen wurde von dem Jesuiten Christoph Clavius herausgegeben. Er fügte den eigentlichen Texten Euklids neben den spätantiken Büchern XIV und XV noch ein sechzehntes Buch und weitere umfangreiche Ergänzungen hinzu. Beispielsweise ergänzte er eine Konstruktion der gemeinsamen Tangenten zweier Kreise.
+
+## 19. Jahrhundert
+
+Nach Vorleistungen von Leonhard Euler, der die eulersche Identität aufstellte, Johann Heinrich Lambert und Charles Hermite konnte Ferdinand von Lindemann 1882 beweisen, dass die Zahl $\pi$ transzendent ist. Das heißt, es gibt keine Polynomfunktion mit rationalen Koeffizienten, für die {π} eine Nullstelle ist. Da jedoch schon im 17. Jahrhundert gezeigt wurde, dass die Kreiszahl $\pi$ eine Nullstelle einer solchen Polynomfunktion sein müsse, damit die Quadratur des Kreises mit Zirkel und Lineal funktioniere, wurde somit zugleich bewiesen, dass es kein solches Verfahren geben kann.
+
+# Gleichungen
+
+In der analytischen Geometrie werden geometrische Objekte mit Hilfe von Gleichungen beschrieben. Punkte in der Ebene werden dazu meist durch ihre kartesischen Koordinaten $(x,y)$ dargestellt und ein Kreis ist dann die Menge aller Punkte, deren Koordinaten die jeweilige Gleichung erfüllen.
+
+## Koordinatengleichung
+
+Der euklidische Abstand eines Punktes $X = (x,y)$ vom Mittelpunkt $M = (x_M,y_M)$ berechnet sich als
+
+~~~
+\overline{XM} = \sqrt{(x-x_M)^2+(y-y_M)^2}.
+~~~
+
+Durch Quadrieren der definierenden Gleichung $\overline{XM} = r$ ergibt sich die Mittelpunktsgleichung
+
+~~~
+\left(x-x_M\right)^2 + \left(y-y_M\right)^2 = r^2
+~~~
+
+für die Punkte $(x,y)$ auf dem Kreis mit Mittelpunkt $M = (x_M,y_M)$ und Radius $r$. Ausmultipliziert ergibt sich daraus
+
+~~~
+x^2 + y^2 + a x + by + c = 0
+~~~
+
+mit
+
+~~~
+a = -2 x_M
+b = -2 y_M
+c = x_M^2 + y_M^2 - r^2
+~~~
+
+Ein wichtiger Spezialfall ist die Koordinatengleichung des Einheitskreises
+
+~~~
+x^2 + y^2 = 1.
+~~~
+
+## Funktionsgleichung
+
+Da der Kreis kein Funktionsgraph ist, lässt er sich auch nicht durch eine Funktionsgleichung darstellen. Behelfsweise kann ein Paar von Funktionsgleichungen
+
+~~~
+f_1(x) = y_M + \sqrt{r^2 - (x-x_M)^2}\quad
+\quad f_2(x)=y_M - \sqrt{r^2 - (x-x_M)^2}
+~~~
+
+verwendet werden, wobei $f_1$ und $f_2$ jeweils auf $[x_m-r, x_m+r]$ definiert sind. Für den Einheitskreis vereinfacht sich dieses zu
+
+~~~
+f_1 (x) = \sqrt{1 - x^2} \quad
+\quad f_2(x)= - \sqrt{1-x^2}.
+~~~
+
+## Parameterdarstellung
+
+Eine andere Möglichkeit, einen Kreis durch Koordinaten zu beschreiben, bietet die Parameterdarstellung (siehe auch Polarkoordinaten):
+
+~~~
+\begin{align} x &= x_M + r\cos\varphi\\ y &= y_M + r\sin\varphi \end{align}
+~~~
+
+Hier werden die Koordinaten $x$ und $y$ durch den Parameter $\varphi$ ausgedrückt, der alle Werte mit $0 \le \varphi < 2 \pi$ annehmen kann.
+
+Wendet man auch diese Gleichungen speziell auf den Einheitskreis an, so erhält man:
+
+~~~
+\begin{align} x &= \cos\varphi\\ y &= \sin\varphi \end{align}
+~~~
+
+Es ist auch eine Parameterdarstellung ohne den Rückgriff auf trigonometrische Funktion möglich (rationale Parametrisierung), allerdings wird dabei die gesamte Menge der reellen Zahlen als Parameterbereich benötigt und der Punkt $(x_M-r,y_M)$ wird nur als Grenzwert für $t \to \pm \infty$ erreicht.
+
+~~~
+\begin{align} x &= x_M + r \frac{1-t^2}{1+t^2} \\ y &= y_M + r \frac{2t}{1+t^2} \end{align}
+~~~
+
+Für den Einheitskreis ergibt sich dann:
+
+~~~
+\begin{align} x &= \frac{1-t^2}{1+t^2} \\ y &= \frac{2t}{1+t^2} \end{align}
+~~~
+
+## Komplexe Darstellung
+
+In der komplexen Zahlenebene lässt sich der Kreis um $m \in \Complex$ mit Radius $r > 0$ durch die Gleichung
+
+~~~
+|z-m| = r
+~~~
+
+darstellen. Mit Hilfe der komplexen Exponentialfunktion erhält man die Parameterdarstellung
+
+~~~
+z = m + r e^{i \varphi},\quad 0 \leq \varphi < 2\pi.
+~~~
+
+## Dreipunkteform einer Kreisgleichung
+
+Die Koordinatengleichung des Kreises durch drei vorgegebene Punkte $(x_1,y_1),(x_2,y_2),(x_3,y_3)$, die nicht auf einer Gerade liegen, ergibt sich durch Umformung der 3-Punkteform (Beseitigung der Nenner und quadratische Ergänzung):
+
+~~~
+\frac{({\color{green}x}-x_1)({\color{green}x}-x_2)+({\color{red}y}-y_1)({\color{red}y}-y_2)} {({\color{red}y}-y_1)({\color{green}x}-x_2)-({\color{red}y}-y_2)({\color{green}x}-x_1)}= \frac{(x_3-x_1)(x_3-x_2)+(y_3-y_1)(y_3-y_2)} {(y_3-y_1)(x_3-x_2)-(y_3-y_2)(x_3-x_1)}
+~~~
+
+Aus der Dreipunkteform und der Koordinatengleichung ergibt sich für den Kreis durch drei vorgegebene Punkte $(x_1,y_1), (x_2,y_2), (x_3,y_3)$ mit
+
+~~~
+z_1 := {x_1}^2 + {y_1}^2, \quad z_2 := {x_2}^2 + {y_2}^2, \quad z_3 := {x_3}^2 + {y_3}^2
+~~~
+
+und den Determinanten
+
+~~~
+A := \det \begin{pmatrix} 1 & 1 & 1 \\ y_1 & y_2 & y_3 \\ z_1 & z_2 & z_3 \end{pmatrix}, \quad B := \det \begin{pmatrix} x_1 & x_2 & x_3 \\ 1 & 1 & 1 \\ z_1 & z_2 & z_3 \end{pmatrix}, \quad C := \det \begin{pmatrix} x_1 & x_2 & x_3 \\ y_1 & y_2 & y_3 \\ 1 & 1 & 1 \end{pmatrix}, \quad D := \det \begin{pmatrix} x_1 & x_2 & x_3 \\ y_1 & y_2 & y_3 \\ z_1 & z_2 & z_3 \end{pmatrix} \quad
+~~~
+
+für den Mittelpunkt $(x_m, y_m)$ und den Radius $r\colon$
+
+~~~
+x_m = -\frac {A}{2C}, \quad y_m = -\frac {B}{2C}; \quad r^2 = \frac {A^2 + B^2 + 4CD}{4C^2}
+~~~
+
+Liegen die drei gegebenen Punkte auf einer Geraden, so ist $C = 0$.
+
+# Kreisberechnung
+
+## Kreiszahl
+
+Das Verhältnis von Kreisumfang zu Kreisdurchmesser ist aus Gründen der Ähnlichkeit für alle Kreise gleich groß. Der Zahlenwert dieses Verhältnisses wird in der Elementargeometrie als die Kreiszahl
+
+~~~
+\pi = \frac{U}{d} = \frac{U}{2r}
+~~~
+
+definiert. Die Zahl $\pi$ hat den Wert $\pi = 3{,}14159\dots$. Sie ist eine transzendente Zahl, die auch in vielen anderen Bereichen der Mathematik eine herausragende Bedeutung hat.
+
+## Umfang
+
+Entsprechend der obigen Definition von $\pi$ als das Verhältnis von Kreisumfang $U$ zu Kreisdurchmesser $d$ gilt
+
+~~~
+U = \pi d = 2 \pi r.
+~~~
+
+Dabei ist $r$ der Radius des Kreises.
+
+## Kreisfläche
+
+Der Flächeninhalt $A$ (lat. area: Fläche) der Kreisfläche, auch Kreisinhalt genannt, lässt sich durch Grenzwert-Betrachtungen berechnen, die auf Archimedes zurückgehen. Wenn man den Kreis, wie in der nebenstehenden Abbildung veranschaulicht, in Kreissektoren zerlegt, lässt sich seine Fläche in eine annähernd rechteckige Form (rechte Figur) bringen. Der Flächeninhalt bleibt gleich. Je feiner man nun den Kreis in Sektoren unterteilt, um so mehr nähert sich die nur annähernd rechteckige Form (rechte Figur) einem Rechteck an mit der Länge $\pi \, r$ (halber Umfang) und der Breite $r$. Im Grenzwert ergibt sich als Flächeninhalt $A$ der Kreisfläche somit:
+
+~~~
+A = \pi r^2 = \frac{\pi d^2}{4} \approx 0{,}78540 \; d^2.
+~~~
+
+Ein formaler Beweis dieser Formel lässt sich zum Beispiel über Integrieren der Kreisgleichung führen oder nutzt, wie Archimedes, die unten beschriebene Annäherung durch regelmäßige Vielecke.
+
+Aus Gründen der Ähnlichkeit ist der Flächeninhalt $A$ der Kreisfläche proportional zum Quadrat des Radius $r$ (und damit auch zum Quadrat des Durchmessers $d$) eines Kreises. Die Grenzwert-Betrachtung mittels der Zerlegung des Kreises in Sektoren (siehe Abbildung oben) zeigt, dass der Proportionalitätsfaktor identisch ist mit dem Proportionalitätsfaktor beim Verhältnis von Umfang und Durchmesser eines Kreises, also gleich $\pi$.
+
+## Durchmesser
+
+Der Durchmesser $d$ eines Kreises mit Flächeninhalt $A$ und mit Radius $r$ lässt sich durch
+
+~~~
+d = 2r = 2 \sqrt{\frac A\pi} \approx 1{,}12838 \; \sqrt A
+~~~
+
+berechnen.
+
+## Krümmung
+
+Eine im Vergleich zu den bisher beschriebenen Größen weniger elementare Eigenschaft des Kreises ist die Krümmung. Zur präzisen Definition der Krümmung werden Begriffe aus der Analysis benötigt, sie lässt sich jedoch aufgrund der Symmetrieeigenschaften des Kreises einfach berechnen. Anschaulich gibt die Krümmung in jedem Punkt $P$ an, wie stark der Kreis in der unmittelbaren Umgebung des Punktes $P$ von einer Geraden abweicht. Die Krümmung $\kappa$ des Kreises im Punkt $P$ lässt sich durch
+
+~~~
+\kappa(P) = \frac{1}{r}
+~~~
+
+berechnen, wobei $r$ wieder der Radius des Kreises ist. Im Gegensatz zu anderen Kurven hat der Kreis in jedem Punkt die gleiche Krümmung. Außer dem Kreis hat nur noch die Gerade eine konstante Krümmung, mit $\kappa = 0$. Bei allen anderen Kurven ist die Krümmung vom betrachteten Punkt $P$ abhängig.
+
+## Weitere Formeln
+
+In den folgenden Formeln bezeichnet $\alpha$ den Sektorwinkel im Bogenmaß. Bezeichnet $\alpha'$ den Winkel im Gradmaß, so gilt die Umrechnung $\alpha = \tfrac{\pi}{180^{\circ}} \alpha'$.
+
+# Näherungen für den Flächeninhalt
+
+Da die Kreiszahl $\pi$ eine transzendente Zahl ist, gibt es kein Konstruktionsverfahren mit Zirkel und Lineal, mit dem man den Flächeninhalt exakt bestimmen kann. Außerdem sind transzendente Zahlen auch irrational, und daher hat $\pi$ auch keine endliche Dezimalbruchentwicklung, weshalb der Kreisflächeninhalt bei rationalem Radius auch keine endliche Dezimalbruchentwicklung besitzt. Aus diesen Gründen wurden bis heute unterschiedliche Näherungsverfahren für den Flächeninhalt und somit auch den Umfang eines Kreises entwickelt. Manche der Näherungsverfahren, wie beispielsweise das im Abschnitt Annäherung durch Vielecke erläuterte Verfahren, können durch mehrfache Wiederholung ein beliebig genaues Ergebnis liefern.
+
+## Annäherung durch Quadrate
+
+Ein Kreis mit Radius $r$ wird mit einem Quadrat der Seitenlänge $2r$ umschrieben. Ihm wird weiter ein Quadrat mit der Diagonalen $2r$ einbeschrieben. Der Flächeninhalt des äußeren Quadrates ist $4r^2$, der des inneren nach der Dreiecksflächenformel $2r^2$ und der Mittelwert ist somit $3r^2$. Mit dieser Näherung $3r^2$ wird die Kreisfläche mit einem relativen Fehler von weniger als 5 % bestimmt.
+
+## Auszählen in einem Raster
+
+Die Kreisfläche lässt sich annähernd bestimmen, indem man ihr viele kleine Quadrate unterlegt (z. B. mit Millimeterpapier). Zählt man alle Quadrate, die vollständig innerhalb des Kreises liegen, so erhält man einen etwas zu niedrigen Wert für die Fläche, zählt man auch alle Quadrate mit, die den Kreis lediglich schneiden, so ist der Wert zu groß. Der Mittelwert beider Ergebnisse ergibt eine Näherung für den Flächeninhalt des Kreises, deren Güte mit der Feinheit des Quadratrasters steigt.
+
+## Annäherung durch Vielecke
+
+Bei einer anderen Möglichkeit zur Kreisflächenbestimmung ist in den Kreis ein regelmäßiges Sechseck einzuzeichnen, dessen Ecken auf dem Kreis liegen. Werden nun die Seitenmitten vom Mittelpunkt aus auf den Kreis projiziert und diese neuen Punkte mit den alten Ecken verbunden, so entsteht ein regelmäßiges Zwölfeck. Wird dieser Vorgang wiederholt, entstehen nacheinander ein 24-Eck, ein 48-Eck und so fort.
+
+In jedem Sechseck sind die Seiten gleich lang wie der Umkreisradius. Die Seiten der folgenden Vielecke ergeben sich mit Hilfe des Satzes von Pythagoras jeweils aus den Seiten der vorhergehenden. Aus den Seiten lassen sich die Flächen der Vielecke durch Dreiecksflächenberechnung exakt bestimmen. Sie sind alle etwas kleiner als die Kreisfläche, der sie sich bei steigender Eckenzahl jedoch annähern.
+
+Entsprechend kann man mit einem Sechseck verfahren, das von außen an den Kreis gezeichnet ist, dessen Seitenmitten also auf ihm liegen. Man erhält eine fallende Folge von Flächenmaßen, deren Grenzwert wiederum die Kreisfläche ist.
+
+# Geometrische Sätze und Begriffe rund um den Kreis
+
+## Symmetrie und Abbildungseigenschaften
+
+Der Kreis ist eine geometrische Figur von sehr hoher Symmetrie. Jede Gerade durch seinen Mittelpunkt ist eine Symmetrieachse. Zudem ist der Kreis rotationssymmetrisch, d. h. jede Drehung um den Mittelpunkt bildet den Kreis auf sich selbst ab. In der Gruppentheorie werden die genannten Symmetrieeigenschaften des Kreises durch seine Symmetriegruppe charakterisiert. Formal ergibt sich dafür die orthogonale Gruppe $\mathrm O(2)$, das ist die Gruppe der orthogonalen $2 \times 2$-Matrizen.
+
+Alle Kreise mit dem gleichen Radius sind zueinander kongruent, lassen sich also durch Bewegungen - sogar durch Parallelverschiebungen - aufeinander abbilden. Zwei beliebige Kreise sind zueinander ähnlich. Sie lassen sich stets durch eine zentrische Streckung und eine Parallelverschiebung aufeinander abbilden.
+
+## Kreiswinkel und Winkelsätze
+
+Eine Kreissehne mit Endpunkten $A$ und $B$ teilt einen gegebenen Kreis in zwei Kreisbögen. Ein Winkel $\angle ACB$ mit Scheitel $C$ auf einem der Kreisbögen wird Umfangswinkel oder Peripheriewinkel genannt. Der Winkel $\angle AMB$ mit Scheitel im Mittelpunkt $M$ heißt Mittelpunktswinkel oder Zentriwinkel.
+
+Im Spezialfall, dass die Sehne den Mittelpunkt enthält, also ein Durchmesser des Kreises ist, ist der Mittelpunktswinkel ein gestreckter Winkel mit 180{°}. In dieser Situation gilt eine grundlegende Aussage der Kreisgeometrie, der Satz von Thales: Er besagt, dass Umfangswinkel über einem Durchmesser stets rechte Winkel sind, also 90{°} betragen. Der Kreis um das rechtwinklige Dreieck wird in dieser Situation auch Thaleskreis genannt (Weiteres im Abschnitt Thaleskreis).
+
+Auch im Fall einer beliebigen Kreissehne sind alle Umfangswinkel, die auf dem gleichen Kreisbogen liegen, gleich groß. Diese Aussage wird auch Umfangswinkelsatz genannt. Der Kreisbogen, auf dem die Scheitel der Umfangswinkel liegen, heißt Fasskreisbogen. Liegen Umfangswinkel und Zentriwinkel auf der gleichen Seite der Sehne, dann ist der Zentriwinkel doppelt so groß wie der Umfangswinkel (Kreiswinkelsatz). Zwei Umfangswinkel, die auf gegenüberliegenden Seiten der Sehne liegen, ergänzen einander zu 180{°}.
+
+Der Umfangswinkel ist genauso groß wie der spitze Sehnentangentenwinkel zwischen der Sehne und der durch einen ihrer Endpunkte verlaufenden Tangente (Sehnentangentenwinkelsatz).
+
+## Sätze über Sehnen, Sekanten und Tangenten
+
+Für Kreise gilt der Sehnensatz, der besagt: Schneiden sich zwei Sehnen $[AC]$ und $[BD]$ in einem Punkt $S$, so gilt
+
+~~~
+\overline{AS} \cdot \overline{CS} = \overline{BS} \cdot \overline{DS},
+~~~
+
+d. h., die Produkte der jeweiligen Sehnenabschnitte sind gleich.
+
+Zwei Sehnen eines Kreises, die sich nicht schneiden, können verlängert werden zu Sekanten, die entweder parallel sind oder sich in einem Punkt $S$ außerhalb des Kreises schneiden. Ist Letzteres der Fall, so gilt analog zum Sehnensatz der Sekantensatz
+
+~~~
+\overline{AS} \cdot \overline{CS}= \overline{BS} \cdot \overline{DS}.
+~~~
+
+Im Fall einer Sekante, die den Kreis in den Punkte $A$ und $C$ schneidet, und einer Tangente, die den Kreis im Punkt $B$ berührt, gilt der Sekanten-Tangenten-Satz: Ist $S$ der Schnittpunkt von Sekante und Tangente, so folgt
+
+~~~
+\overline{AS} \cdot \overline{CS} = {\overline{BS}}^2.
+~~~
+
+## Umkreise und Inkreise in Dreiecken
+
+Sind $A, B, C$ drei Punkte, die nicht auf einer Geraden liegen, also ein nicht ausgeartetes Dreieck bilden, dann existiert ein eindeutig bestimmter Kreis durch diese Punkte, nämlich der Umkreis des Dreiecks $ABC$. Der Mittelpunkt des Umkreises ist der Schnittpunkt der drei Mittelsenkrechten des Dreiecks. Ebenso kann jedem Dreieck ein eindeutig bestimmter Kreis einbeschrieben werden, der die drei Seiten berührt, d. h., die Dreiecksseiten bilden Tangenten des Kreises. Dieser Kreis wird Inkreis des Dreiecks genannt. Sein Mittelpunkt ist der Schnittpunkt der drei Winkelhalbierenden.
+
+In der Elementargeometrie werden noch weitere Kreise am Dreieck betrachtet: Die Ankreise liegen außerhalb des Dreiecks und berühren eine Seite und die Verlängerungen der beiden anderen Seiten. Ein weiterer interessanter Kreis am Dreieck ist der Feuerbachkreis, benannt nach Karl Wilhelm Feuerbach. Auf ihm liegen die drei Seitenmittelpunkte und die drei Fußpunkte der Höhen. Da auf ihm außerdem die drei Mittelpunkte der Strecken zwischen dem Höhenschnittpunkt und den Ecken des Dreiecks liegen, wird der Feuerbachkreis auch Neunpunktekreis genannt. Sein Mittelpunkt liegt wie der Schwerpunkt, der Umkreismittelpunkt und der Höhenschnittpunkt auf der eulerschen Geraden.
+
+## Umkreise in unregelmäßigen Vielecken
+
+Im Gegensatz zu Dreiecken besitzen unregelmäßige Polygone (Vielecke) mit mehr als drei Ecken im Allgemeinen keinen Umkreis oder Inkreis. Für regelmäßige Polygone existieren aber beide stets.
+
+Ein Viereck, das einen Umkreis besitzt, wird Sehnenviereck genannt. Ein konvexes Viereck ist genau dann ein Sehnenviereck, wenn sich gegenüberliegende Winkel zu 180{°} ergänzen. Ein Viereck, das einen Inkreis besitzt, wird Tangentenviereck genannt. Ein konvexes Viereck ist genau dann ein Tangentenviereck, wenn die Summe der Seitenlängen zweier gegenüberliegender Seiten gleich der Summe der beiden anderen Seitenlängen ist.
+
+Ein unregelmäßiges Sechseck mit Umkreis (auch Sehnensechseck genannt), dessen Diagonalen sich in einem Punkt schneiden, hat besondere Eigenschaften, die an den Satz von Ceva erinnern. In der Fachliteratur wird der nachfolgende Satz deshalb mitunter auch als "Satz von Ceva für Kreise" bezeichnet:
+
+In einem Kreis schneiden sich die drei Sehnen $AX$, $BY$ und $CZ$ in einem Punkt $P$ (siehe Abbildung). Dann gilt für die Seiten des einbeschriebenen Sechsecks $AZBXCY$ die Verhältnisgleichung
+
+~~~
+\frac{d}{e} = \frac{f}{g} = \frac{h}{k}
+~~~
+
+Nach dem Sehnensatz sind folgende Dreiecke ähnlich zueinander:
+
+~~~
+AZP
+XCP
+BXP
+YAP
+CYP
+ZBP
+~~~
+
+Also gilt:
+
+~~~
+\frac{d}{g} = \frac{a}{x} = \frac{z}{c}
+\frac{f}{k} = \frac{b}{y} = \frac{x}{a}
+\frac{h}{e} = \frac{c}{z} = \frac{y}{b}
+~~~
+
+Da die Flächeninhalte ähnlicher Figuren wie die Quadrate der entsprechenden Seitenlängen ansteigen, folgt
+
+~~~
+\frac{d}{e} \cdot \frac{f}{g} \cdot \frac{h}{k} = \frac{d}{g} \cdot \frac{f}{k} \cdot \frac{h}{e} = \left( \frac{az}{cx} \cdot \frac{bx}{ay} \cdot \frac{cy}{bz} \right)^\frac{1}{2} = 1
+~~~
+
+und weiter für die Flächeninhalte der Teildreiecke:
+
+~~~
+\frac{[AZP]}{[XCP]} = \frac{d^2}{g^2}
+\frac{[XPB]}{[PYA]} = \frac{f^2}{k^2}
+\frac{[PCY]}{[ZBP]} = \frac{h^2}{e^2}
+~~~
+
+Somit gilt:
+
+~~~
+\frac{[AZP] \cdot [XPB] \cdot [PCY]}{[XCP] \cdot [PYA] \cdot [ZBP]} = \left( \frac{d}{e} \cdot \frac{f}{g} \cdot \frac{h}{k} \right)^2 = 1
+~~~
+
+Daraus folgt
+
+~~~
+\frac{d}{e} = \frac{f}{g} = \frac{h}{k}
+~~~
+
+und gleichzeitig, dass das Produkt der Flächen der grünen Dreiecke gleich dem Produkt der Flächen der gelben Dreiecke ist.
+
+Damit ist die Aussage des Satzes bewiesen.
+
+## Einem Kreis einbeschriebene Kreise
+
+Gegeben sei ein Dreipass mit drei sich paarweise berührenden kongruenten Kreisen mit Radius $r$, die einem Kreis $k$ mit Radius $R$ einbeschrieben sind. Dann gilt
+
+~~~
+r=R\cdot\left(2\sqrt{3}-3\right)
+~~~
+
+Beweis:
+
+Der Umkreis eines gleichseitigen Dreiecks mit der Seitenlänge $s$ hat den Radius
+
+~~~
+R=\frac{s}{3}\sqrt{3}
+~~~
+
+was gleichbedeutend ist mit
+
+~~~
+s=R\sqrt{3}
+~~~
+
+Hieraus folgt nach dem Strahlensatz im gelben Dreieck von Figur 1
+
+~~~
+(R-r):R=(2r):\left(R\sqrt{3}\right)
+~~~
+
+und weiter nach elementaren algebraischen Termumformungen
+
+~~~
+r=R\cdot\left(2\sqrt{3}-3\right)
+~~~
+
+Gegeben sei ein Vierpass aus Dreiviertelkreisbögen von vier kongruenten Kreisen mit Radius $r$, die einem Kreis $k$ mit Radius $R$ einbeschrieben sind. Dann gilt
+
+~~~
+r=R\cdot\left(\sqrt{2}-1\right)
+~~~
+
+Beweis:
+
+Nach dem Satz des Pythagoras gilt im gelben Dreieck von Figur 2
+
+~~~
+(2r)^2=2\cdot\left(R-r\right)^2
+~~~
+
+Hieraus folgt nach elementaren algebraischen Termumformungen
+
+~~~
+r=R\cdot\left(\sqrt{2}-1\right)
+~~~
+
+Gegeben sei ein Sechspass aus Zweidrittelkreisbögen von sechs kongruenten Kreisen mit Radius $r$, die einem Kreis mit Radius $R$ einbeschrieben sind. Dann gilt
+
+~~~
+r=\frac{R}{3}
+~~~
+
+Der Beweis ergibt sich unmittelbar aus Figur 3 aufgrund der Eigenschaften der eingezeichneten gleichseitigen Dreiecke.
+
+## Bogendreieck
+
+Drei Eckpunkte eines Quadrats seien Mittelpunkte dreier Kreise, die durch den Diagonalenschnittpunkt des Quadrates verlaufen. Dann ist das Quadrat flächengleich zu dem von den drei Kreisen begrenzten gelben Bereich, dem sogenannten Bogendreieck (Figuren 4 und 5).
+
+Der Beweis ergibt sich durch geometrische Verschiebungen und Drehungen aus den Figuren 6, 7 und 8.
+
+Eine andere Beweisvariante verwendet eine Parkettierung der Ebene mit den gelben Kreisteilen bzw. den rot umrandeten Quadraten. Die Flächengleichheit resultiert aus der Tatsache, dass einerseits die gelben Kreisteile und andererseits die rot umrandeten Quadrate jeweils die gesamte Ebene parkettieren (Figur 9).
+
+Im Gegensatz zum Kreis ist es möglich, zu einem von drei Kreisen begrenzten Bogendreieck ein flächengleiches Quadrat zu konstruieren.
+
+## Kreisspiegelungen und Möbiustransformationen
+
+Die Kreisspiegelung, auch Inversion genannt, ist eine spezielle Abbildung der ebenen Geometrie, die eine Spiegelung der euklidischen Ebene an einem gegebenen Kreis $k$ mit Mittelpunkt $M$ und Radius $r$ beschreibt. Ist $P \neq M$ ein gegebener Punkt, dann ist sein Bildpunkt $P'$ dadurch bestimmt, dass er auf der Halbgeraden $MP$ liegt und sein Abstand von $M$ die Gleichung
+
+~~~
+\overline{MP} \cdot \overline{MP'} = r^2
+~~~
+
+erfüllt. Die Kreisspiegelung bildet das Innere des gegebenen Kreises $k$ auf sein Äußeres ab und umgekehrt. Alle Kreispunkte von $k$ werden auf sich selbst abgebildet. Kreisspiegelungen sind winkeltreu, orientierungsumkehrend und kreistreu. Letzteres bedeutet, dass verallgemeinerte Kreise - das sind Kreise und Geraden - wieder auf verallgemeinerte Kreise abgebildet werden.
+
+Die Hintereinanderausführung zweier Kreisspiegelungen ergibt eine Möbiustransformation. Möbiustransformationen - eine weitere wichtige Klasse von Abbildungen der Ebene - sind daher ebenfalls winkeltreu und kreistreu, allerdings orientierungserhaltend.
+
+Kreisspiegelungen und Möbiustransformationen lassen sich besonders übersichtlich mit Hilfe komplexer Zahlen darstellen: Bei einer Kreisspiegelung eines Punktes $z \in \Complex \setminus \{z_0\}$ an dem Kreis $\{x \in \Complex: |x - z_0| = r\}$ lautet die Formel für den Bildpunkt $w \in \Complex \setminus \{z_0\}$
+
+~~~
+w = z_0 + \frac{r^2}{\bar z - \bar z_0}.
+~~~
+
+Für die Spiegelung am Einheitskreis gilt einfach $w = 1/ \bar z$.
+
+Möbiustransformationen der komplexen Ebene werden durch gebrochen lineare Funktionen der Gestalt
+
+~~~
+w = \frac{a z + b}{c z + d}
+~~~
+
+mit $a,b,c,d \in \Complex$ und $ad \neq bc$ dargestellt.
+
+# Konstruktionen mit Zirkel und Lineal
+
+Ein klassisches Problem der Geometrie ist die Konstruktion geometrischer Objekte mit Zirkel und Lineal in endlich vielen Konstruktionsschritten aus einer gegebenen Punktemenge. In jedem Schritt dürfen dabei Geraden durch gegebene oder bereits konstruierte Punkte gezogen werden sowie Kreise um solche Punkte mit gegebenem oder bereits konstruiertem Radius gezogen werden. Die dadurch konstruierten Punkte ergeben sich als Schnittpunkte zweier Geraden, zweier Kreise oder einer Geraden mit einem Kreis. Naturgemäß spielen daher bei allen Konstruktionen mit Zirkel und Lineal Kreise eine wichtige Rolle.
+
+Im Folgenden sollen exemplarisch einige Konstruktionen angesprochen werden, die im Zusammenhang mit der Geometrie von Kreisen von Bedeutung sind.
+
+## Thaleskreis
+
+Für die Konstruktion des Thaleskreises über einer gegebenen Strecke $\overline{\rm AB}$ wird zunächst der Mittelpunkt $\mathrm{M}$ dieser Strecke konstruiert, der auch der Mittelpunkt des Thaleskreises ist. Dazu werden um $\mathrm{A}$ und $\mathrm{B}$ jeweils zwei kurze Kreisbögen mit dem gleichen Radius $r$ geschlagen, wobei $r$ so groß gewählt werden muss, dass die vier Kreisbögen sich in zwei Punkten $C$ und $D$ schneiden. Das ist z. B. für $r = \overline{\rm AB}$ der Fall. Die Strecke $\overline{\rm CD}$ schneidet dann $\overline{\rm AB}$ im Mittelpunkt $\mathrm{M}$. Der gesuchte Thaleskreis ist nun der Kreis mit Mittelpunkt $\mathrm{M}$ und Radius $\overline{\rm AM} = \overline{\rm MB}$ (Figur 1).
+
+## Konstruktion von Tangenten
+
+Gegeben sei ein Punkt $P$ außerhalb eines Kreises $k$ mit Mittelpunkt $M$ und es sollen die beiden Tangenten an den Kreis konstruiert werden, die durch den Punkt $P$ laufen. Diese elementare Konstruktionsaufgabe lässt sich einfach mit Hilfe des Satzes von Thales lösen: Man konstruiert den Thaleskreis mit der Strecke $\overline{PM}$ als Durchmesser. Die Schnittpunkte dieses Kreises mit $k$ sind dann die Berührpunkte der gesuchten Tangenten (Figur 1).
+
+## Kreis durch drei gegebene Punkte
+
+Gegeben sind die Punkte $A, B$ und $C$, gesucht ist jener Kreis, der durch diese Punkte verläuft.
+
+Es beginnt mit dem Ziehen dreier Kreise mit gleicher Zirkelöffnung mit dem Radius gleich dem zweitgrößten Abstand $|\overline{AB}|$ um die Punkte $A, B$ und $C$. Als Schnittpunkte ergeben sich $D, E, F$ und $G$. Nun werden die beiden Mittelsenkrechten $ms_1$ bzw. $ms_2$ der Abstände $|\overline{BC}|$ und $|\overline{AB}|$ mithilfe der Verbindungen der Punkte $D$ mit $E$ und $F$ mit $G$ generiert. Schnittpunkt der beiden Mittelsenkrechten ist der Mittelpunkt $M$ des gesuchten Kreises, der abschließend durch die drei Punkte $A, B$ und $C$ gezogen wird.
+
+## Streckendrittelung
+
+Im Gegensatz zur klassischen Streckendrittelung mithilfe des Strahlensatzes nutzen die folgenden Spezialkonstruktionen die besonderen Symmetrieeigenschaften kongruenter Kreise aus. Sie kommen mit einer einzigen, festen Zirkelöffnung aus, die stets dem Radius gleich der gegebenen Strecke $\overline{AB}$ entspricht - sind also auch mit einem sogenannten kollabierenden Zirkel durchführbar. Dadurch ergibt sich die Drittelung unmittelbar aus den Schnittpunkten der Kreise (bzw. ihrer Verbindungsgeraden). Die alphabetisch bezeichneten Punkte geben jeweils die Reihenfolge der Konstruktionsschritte an.
+
+Bei beiden Figuren erzeugt jeweils der Schnittpunkt $F$ die Streckendrittelung, wobei die Strecke $\overline{AF}$ halb so lang ist wie die Strecke $\overline{FB}$.
+
+Die Figur 2 mit den Kreismittelpunkten $A, B, C$ ist eine elementare Vereinfachung der Konstruktionen "Zwei Mal halbieren" von Hans Walser aus dem Jahr 2007.
+
+## Flächenverdoppelung
+
+Die Fläche eines Kreises lässt sich geometrisch verdoppeln, indem ein Quadrat gezeichnet wird, dessen eine Ecke im Kreismittelpunkt liegt, wobei zwei weitere Ecken auf dem Kreisbogen liegen. Durch die vierte Ecke wird ein Kreis um den alten Mittelpunkt gezogen. Dieses Verfahren wurde im 13. Jahrhundert im Bauhüttenbuch des Villard de Honnecourt dargestellt. Dieses Verfahren funktioniert, da (nach dem Satz des Pythagoras)
+
+~~~
+R^2 = r^2+r^2 = 2 r^2
+~~~
+
+und damit der Flächeninhalt des großen Kreises
+
+~~~
+\pi R^2 = 2 \pi r^2
+~~~
+
+genau doppelt so groß ist wie der des kleinen Kreises (Figur 6).
+
+## Kreisteilung
+
+Ein weiteres bereits in der Antike untersuchtes Konstruktionsproblem ist die Kreisteilung. Hierbei soll zu einer gegebenen natürlichen Zahl $n$ einem gegebenen Kreis ein regelmäßiges $n$-Eck einbeschrieben werden. Die auf dem Kreis gelegenen Eckpunkte teilen diesen dann in $n$ gleich lange Kreisbögen. Diese Konstruktion ist nicht für alle $n$ möglich: Mit Hilfe der algebraischen Theorie der Körpererweiterungen lässt sich zeigen, dass sie genau dann durchführbar ist, wenn $n$ eine Primfaktorzerlegung der Form
+
+~~~
+n = 2^k \cdot p_1 \dotsm p_m
+~~~
+
+hat mit $k \in \N_0$ und paarweise verschiedenen fermatschen Primzahlen $p_1,\dots,p_m$, also Primzahlen der Form $2^{2^r}+1$. Damit ist die Konstruktion also beispielsweise für $n = 3,4,5,6,8,10,12,15,16,17$ möglich, jedoch nicht für z. B. $n = 7,9,11,13,14$. Carl Friedrich Gauß wies im Jahre 1796 nach, dass die Konstruktion des regelmäßigen Siebzehnecks unter alleiniger Verwendung von Zirkel und Lineal möglich ist.
+
+## Konstruktionen nur mit dem Zirkel
+
+Bei gewissen geometrischen Konstruktionen kann auf ein Lineal verzichtet werden. Der französische Kaiser Napoleon Bonaparte, der sich unter anderem auch mit geometrischen Fragestellungen befasste, lieferte zwei Beispiele für solche Konstruktionsaufgaben, die in der Fachliteratur auch als Napoleonische Probleme bezeichnet werden.
+
+Sind ein Kreis $k$ mit dem Mittelpunkt $M$ und dem Radius $r$ sowie ein Punkt $P$ auf der Kreislinie gegeben, so sind die Eckpunkte eines einbeschriebenen Quadrats ausschließlich mit dem Zirkel konstruierbar.
+
+1. Konstruktionsschritt:
+
+Zeichne einen Kreis um $P$ mit dem Radius $r$. Der eine Schnittpunkt dieses Kreises mit $k$ sei $A$ (von $P$ aus gegen den Uhrzeigersinn).
+
+2. Konstruktionsschritt:
+
+Zeichne einen Kreis um $A$ mit dem Radius $r$. Der eine Schnittpunkt dieses Kreises mit $k$ sei $B$ (von $A$ aus gegen den Uhrzeigersinn).
+
+3. Konstruktionsschritt:
+
+Zeichne einen Kreis um $B$ mit dem Radius $r$. Der eine Schnittpunkt dieses Kreises mit $k$ sei $R$ (von $B$ aus gegen den Uhrzeigersinn).
+
+4. Konstruktionsschritt:
+
+Zeichne einen Kreis um $P$ durch $B$ und einen Kreis um $R$ durch $A$. Der eine Schnittpunkt dieser beiden Kreise sei $C$ ($C$ liege außerhalb von $k$).
+
+5. Konstruktionsschritt:
+
+Zeichne einen Kreis um $P$ mit dem Radius $\overline{CM}$. Die Schnittpunkte dieses Kreises mit $k$ seien $Q$ und $S$.
+
+Hierbei resultiert die Wahl des Radius $\overline{CM}$ aus folgendem Sachverhalt:
+
+Das Dreieck $CMP$ hat den rechten Winkel $\angle PMC$. Dieser setzt sich zusammen aus dem 60{°}-Winkel $\angle PMA$ des gleichseitigen Dreiecks $AMP$ und dem 30{°}-Winkel $\angle AMC$ des durch $CM$ symmetrisch geteilten gleichseitigen Dreiecks $ABM$.
+
+~~~
+\overline{MC}^2 + \overline{MP}^2 = \overline{PC}^2
+~~~
+
+$PB$ - und damit auch $PC$ - ist doppelt so lang wie die Höhe $\frac{r}{2}\cdot\sqrt{3}$ des gleichseitigen Dreiecks $AMP$, bzw. $ABM$.
+
+~~~
+\overline{MC}^2=\overline{PC}^2-\overline{MP}^2=3r^2-r^2=2r^2
+\overline{MC}=r\cdot\sqrt{2}
+~~~
+
+Dies ist die Diagonalenlänge des einbeschriebenen Quadrats $PQRS$.
+
+Damit sind die Eckpunkte des einbeschriebenen Quadrats $PQRS$ ausschließlich mit dem Zirkel konstruiert.
+
+Grafische Darstellung der Konstruktionsschritte (Die hinzugekommenen Schritte sind jeweils rot markiert.):
+
+Sind ein Kreis $k$ mit dem Radius $r$ sowie ein Punkt $P$ auf der Kreislinie gegeben, so ist der Mittelpunkt von $k$ ausschließlich mit dem Zirkel konstruierbar.
+
+1. Konstruktionsschritt:
+
+Zeichne einen Kreis $h$ um $P$ mit einem Radius zwischen $r$ und $2r$. Die Schnittpunkte von $h$ und $k$ seien $A$ und $B$.
+
+2. Konstruktionsschritt:
+
+Zeichne einen Kreis um $A$ mit dem Radius $\overline{AP}$ und einen Kreis um $B$ mit dem Radius $\overline{BP}$. Der zweite Schnittpunkt dieser beiden Kreise sei $C$.
+
+3. Konstruktionsschritt:
+
+Zeichne einen Kreis $c$ um $C$ mit dem Radius $\overline{CP}$. Die Schnittpunkte von $c$ und $h$ seien $D$ und $E$.
+
+4. Konstruktionsschritt:
+
+Zeichne einen Kreis um $D$ mit dem Radius $\overline{DP}$ und einen Kreis um $E$ mit dem Radius $\overline{EP}$. Der zweite Schnittpunkt dieser beiden Kreise ist der Mittelpunkt $M$ von $k$.
+
+Grafische Darstellung der Konstruktionsschritte (Die hinzugekommenen Schritte sind jeweils rot markiert.):
+
+# Kreisberechnung in der Analysis
+
+In der modernen Analysis werden die trigonometrischen Funktionen und die Kreiszahl $\pi$ üblicherweise zunächst ohne Rückgriff auf die elementargeometrische Anschauung und auf spezielle Eigenschaften des Kreises definiert. So lassen sich etwa Sinus und Kosinus über ihre Darstellung als Potenzreihe definieren. Eine gängige Definition für den Wert von $\pi$ ist dann das Doppelte der kleinsten positiven Nullstelle des Kosinus.
+
+## Flächeninhalt als Integral unter einer Kurve
+
+Man kann die Fläche des Kreises aus im Verhältnis zum Radius sehr schmalen, parallelen Streifen annähern. Für gegen 0 gehende Streifenbreite erhält man den exakten Wert als Integral, wobei folgende Gleichungen verwendet werden
+
+~~~
+y = \sqrt{r^2 - x^2},\;\; -r \le x \le r
+~~~
+
+$A_K = 2 \int_{-r}^r \sqrt{r^2-x^2}\,\mathrm dx = \ldots = \pi r^2$ für das Doppelte der Fläche unter der Kurve, also die gesuchte Kreisfläche.
+
+Bei der Integration treten trigonometrische Funktionen auf, die das $\pi$ ins Spiel bringen.
+
+## Der Kreis als Kurve
+
+In der Differentialgeometrie, einem Teilgebiet der Analysis, das geometrische Formen mit Hilfe der Differential- und Integralrechnung untersucht, werden Kreise als spezielle Kurven angesehen. Diese Kurven lassen sich mit Hilfe der oben genannten Parameterdarstellung als Weg beschreiben. Legt man den Koordinatenursprung in den Mittelpunkt eines Kreises mit Radius $r$, dann ist durch die Funktion $f \colon [0, 2\pi] \to \R^2$ mit
+
+~~~
+f(t) = \begin{pmatrix} r \cos t \\ r \sin t \end{pmatrix}
+~~~
+
+eine solche Parametrisierung gegeben. Mit Hilfe der trigonometrischen Formel $\sin^2 t + \cos^2 t = 1$ folgt für die euklidische Norm der parametrisierten Punkte $|f(t)| = r$, das heißt, sie liegen tatsächlich auf einem Kreis mit Radius $r$. Da Sinus und Kosinus $2\pi$-periodische Funktionen sind, entspricht das Definitionsintervall $[0,2\pi]$ von $f$ genau einem Kreisumlauf.
+
+## Kreisumfang
+
+Der Umfang des Kreises ergibt sich als Länge des Weges $f$ durch Integration zu
+
+~~~
+U = L(f) = \int_0^{2\pi} |f'(t)| \, dt = \int_0^{2\pi} \left|\begin{pmatrix} -r \sin t \\ r \cos t \end{pmatrix}\right| \,dt = \int_0^{2\pi} \sqrt{r^2 \sin^2 t + r^2\cos^2 t} \, dt = r \int_0^{2\pi} 1 \, dt = 2 \pi r.
+~~~
+
+Analog gilt für die Länge $s(t)$ des durch $f|_{[0,t]}$ gegebenen Teilkreisbogens $s(t) = r t$. Dadurch erhält man als Parametrisierung des Kreises nach der Bogenlänge
+
+~~~
+\hat f(s) = \begin{pmatrix} r \cos (s/r) \\ r \sin(s/r)\end{pmatrix}
+~~~
+
+mit $s \in [0,2\pi r]$.
+
+## Flächeninhalt als Maß der Fläche
+
+Der Flächeninhalt $A$ der Kreisscheibe $K = \{(x,y) \in \R^2: x^2 + y^2 \leq r^2\}$, also das Maß der Menge $K$, kann als (zweidimensionales) Integral
+
+~~~
+A = \int_K 1 \, d(x,y)
+~~~
+
+dargestellt werden. Um die etwas mühsame Berechnung dieses Integrals in kartesischen Koordinaten zu umgehen, ist es günstig, eine Transformation $x = \rho\cos\varphi$, $y = \rho\sin\varphi$ auf Polarkoordinaten durchzuführen. Damit ergibt sich
+
+~~~
+A = \int_0^{2\pi} \int_0^r \rho \, d\rho \, d\varphi = \int_0^r \rho \, d\rho \cdot \int_0^{2\pi} d\varphi = \frac{1}{2}r^2 \cdot 2\pi = \pi r^2.
+~~~
+
+Eine andere Möglichkeit zur Berechnung der Kreisfläche besteht darin, die Sektorformel von Leibniz auf die Parameterdarstellung des Kreisrandes anzuwenden. Mit $x(t) = r \cos t$, $y(t) = r \sin t$ erhält man damit ebenfalls
+
+~~~
+A = \frac{1}{2} \int_0^{2\pi} x(t)y'(t) - x'(t)y(t)\, dt = \frac{1}{2} \int_0^{2\pi} r^2 \cos^2 t + r^2 \sin^2 t \, dt = \frac{1}{2} r^2 \int_0^{2\pi} dt = \pi r^2.
+~~~
+
+## Krümmung
+
+Für die oben hergeleitete Parametrisierung $\hat f(s)$ des Kreises nach seiner Bogenlänge ergibt sich
+
+~~~
+\hat{f}'(s) = \begin{pmatrix} -\sin \frac sr \\ \cos \frac sr\end{pmatrix} \quad\text{und}\quad \hat{f}''(s) = \begin{pmatrix} -\frac{1}{r}\cos \frac sr \\ -\frac{1}{r}\sin \frac sr\end{pmatrix}.
+~~~
+
+Für die Krümmung des Kreises erhält man daher
+
+~~~
+\kappa = |\hat{f}''(s)| = \sqrt{\frac{1}{r^2}\cos^2 \frac sr + \frac{1}{r^2}\sin^2 \frac sr} = \frac{1}{r}.
+~~~
+
+Die Krümmung des Kreises ist also konstant und der Krümmungsradius $\tfrac{1}{\kappa} = r$ ist gerade sein Radius.
+
+In der Differentialgeometrie wird gezeigt, dass eine ebene Kurve bis auf Kongruenz durch ihre Krümmung eindeutig bestimmt ist. Die einzigen ebenen Kurven mit konstanter positiver Krümmung sind daher Kreisbögen. Im Grenzfall, dass die Krümmung konstant gleich 0 ist, ergeben sich Geradenstücke.
+
+## Isoperimetrisches Problem
+
+Unter allen Flächen der euklidischen Ebene mit gegebenem Umfang besitzt die Kreisfläche den größten Flächeninhalt. Umgekehrt hat die Kreisfläche bei gegebenem Flächeninhalt den kleinsten Umfang. In der Ebene ist der Kreis daher die eindeutig bestimmte Lösung des sog. isoperimetrischen Problems. Obwohl diese anschaulich einleuchtende Tatsache schon den Mathematikern im antiken Griechenland bekannt war, wurden formale Beweise erst im 19. Jahrhundert erbracht. Da eine Kurve gesucht ist, die ein Funktional maximiert, nämlich den umschlossenen Flächeninhalt, handelt es sich dabei aus moderner Sicht um ein Problem der Variationsrechnung. Ein gängiger Beweis für stückweise stetige Kurven verwendet die Theorie der Fourierreihen.
+
+# Verallgemeinerungen und verwandte Themen
+
+## Sphäre
+
+Es ist möglich, den Kreis als Objekt der Ebene in den dreidimensionalen Raum zu verallgemeinern. Dann erhält man die Hülle einer Kugel. Dieses Objekt wird in der Mathematik Sphäre oder genauer 2-Sphäre genannt. Analog lässt sich die 2-Sphäre auf $n$ Dimensionen zur $n$-Sphäre verallgemeinern. In diesem Kontext nennt man den Kreis auch 1-Sphäre.
+
+## Kegelschnitte
+
+In der ebenen Geometrie kann der Kreis als spezielle Ellipse aufgefasst werden, bei der die beiden Brennpunkte mit dem Kreismittelpunkt zusammenfallen. Beide Halbachsen sind dabei gleich dem Kreisradius. Der Kreis ist daher ein spezieller Kegelschnitt: Er entsteht als Schnitt eines geraden Kreiskegels mit einer Ebene senkrecht zur Kegelachse. Er ist damit ein Spezialfall einer zweidimensionalen Quadrik.
+
+Hierbei ergibt sich eine weitere, äquivalente Definition für Kreise (Kreis des Apollonios): Ein Kreis ist die Menge aller Punkte in der Ebene, für die der Quotient $q$ ihrer Abstände von zwei gegebenen Punkten konstant ist. Die beiden Punkte liegen auf einem von $M$ ausgehenden Strahl im Abstand $r/q$ bzw. $r \cdot q$ und wechselseitig auf der Polaren des jeweils anderen Punktes als Pol. Ähnliche Definitionen gibt es auch für die Ellipse (konstante Summe), Hyperbel (konstante Differenz) und die Cassinische Kurve (konstantes Produkt der Abstände).
+
+## Kreise in der synthetischen Geometrie
+
+In der synthetischen Geometrie können Kreise in bestimmten affinen Ebenen (zum Beispiel präeuklidischen Ebenen) ohne einen Abstandsbegriff allein durch eine Orthogonalitätsrelation definiert werden, indem der Satz vom Umkreis (Mittellotensatz) zur Definition des Kreises verwendet wird. Dadurch kann dann ein schwächerer Begriff der "Abstands-" oder "Längengleichheit" von Punktepaaren $(A,B)$ in solchen Ebenen eingeführt werden. {→} Siehe dazu Präeuklidische Ebene.
+
+## Zeichnung im digitalen Raster
+
+Für das Zeichnen von angenäherten Kreisen in einem Punktraster wurden mehrere Algorithmen entwickelt, siehe dazu Rasterung von Kreisen. Diese Verfahren sind insbesondere für die Computergrafik von Belang. Für die zweifarbige Rasterung von Kreisen reichen die Grundrechenarten aus.
