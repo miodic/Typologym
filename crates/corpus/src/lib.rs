@@ -32,7 +32,8 @@ pub struct InvalidValue {
 }
 
 impl InvalidValue {
-    fn new(expected: &'static str, found: &str) -> Self {
+    #[must_use]
+    pub fn new(expected: &'static str, found: &str) -> Self {
         Self {
             expected,
             found: found.to_string(),
@@ -203,6 +204,12 @@ impl Qid {
     #[must_use]
     pub const fn get(self) -> NonZeroU32 {
         self.0
+    }
+}
+
+impl From<NonZeroU32> for Qid {
+    fn from(id: NonZeroU32) -> Self {
+        Self(id)
     }
 }
 

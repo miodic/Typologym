@@ -1,0 +1,9 @@
+title: Entropy
+qid: Q48235
+lang: en
+topic: physics
+revision: 3000
+url: https://en.wikipedia.org/w/index.php?title=Entropy&oldid=3000
+license: CC BY-SA 4.0
+
+Entropy measures how many microstates fit one macrostate.

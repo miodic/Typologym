@@ -1,8 +1,10 @@
 use alloc::string::{String, ToString};
 use alloc::vec::Vec;
+use core::fmt;
 use core::ops::Range;
 
-use serde::{Deserialize, Serialize};
+use serde::ser::SerializeStruct;
+use serde::{Deserialize, Serialize, Serializer};
 
 use crate::{Article, Block, Category, HeadingLevel, ParagraphIdx, Span};
 
@@ -10,6 +12,7 @@ const SHORT_FLOOR: usize = 200;
 const LONG_TARGET: usize = 10_000;
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]
+#[serde(rename_all = "kebab-case")]
 pub enum Style {
     Text,
     Math,
@@ -25,7 +28,8 @@ pub enum Token {
     Show { text: String, style: Style },
 }
 
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+#[derive(Debug, Clone, PartialEq, Eq, Deserialize)]
+#[serde(try_from = "Wire")]
 pub struct Passage {
     tokens: Vec<Token>,
     paragraph_starts: Vec<usize>,
@@ -54,6 +58,141 @@ impl Passage {
             .iter()
             .filter(|token| matches!(token, Token::Type { .. }))
             .count()
+    }
+}
+
+impl Serialize for Passage {
+    fn serialize<S: Serializer>(&self, serializer: S) -> Result<S::Ok, S::Error> {
+        let mut out = serializer.serialize_struct("Passage", 3)?;
+        out.serialize_field("runs", &Runs(&self.tokens))?;
+        out.serialize_field("paragraph_starts", &self.paragraph_starts)?;
+        out.serialize_field("first_paragraph", &self.first_paragraph)?;
+        out.end()
+    }
+}
+
+struct Runs<'a>(&'a [Token]);
+
+impl Serialize for Runs<'_> {
+    fn serialize<S: Serializer>(&self, serializer: S) -> Result<S::Ok, S::Error> {
+        let mut rest = self.0;
+        serializer.collect_seq(core::iter::from_fn(move || {
+            let (first, tail) = rest.split_first()?;
+            match first {
+                Token::Show { text, style } => {
+                    rest = tail;
+                    Some(RunOut {
+                        style: *style,
+                        typed: None,
+                        show: Some(text),
+                    })
+                }
+                Token::Type { style, .. } => {
+                    let len = rest
+                        .iter()
+                        .position(
+                            |token| !matches!(token, Token::Type { style: s, .. } if s == style),
+                        )
+                        .unwrap_or(rest.len());
+                    let (run, tail) = rest.split_at(len);
+                    rest = tail;
+                    let typed = run
+                        .iter()
+                        .filter_map(|token| match token {
+                            Token::Type { ch, .. } => Some(*ch),
+                            Token::Show { .. } => None,
+                        })
+                        .collect();
+                    Some(RunOut {
+                        style: *style,
+                        typed: Some(typed),
+                        show: None,
+                    })
+                }
+            }
+        }))
+    }
+}
+
+#[derive(Serialize)]
+struct RunOut<'a> {
+    style: Style,
+    #[serde(rename = "type", skip_serializing_if = "Option::is_none")]
+    typed: Option<String>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    show: Option<&'a str>,
+}
+
+#[derive(Deserialize)]
+#[serde(deny_unknown_fields)]
+struct RunIn {
+    style: Style,
+    #[serde(rename = "type", default)]
+    typed: Option<String>,
+    #[serde(default)]
+    show: Option<String>,
+}
+
+#[derive(Deserialize)]
+#[serde(deny_unknown_fields)]
+struct Wire {
+    runs: Vec<RunIn>,
+    paragraph_starts: Vec<usize>,
+    first_paragraph: ParagraphIdx,
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+enum WireError {
+    RunKind,
+    EmptyRun,
+    ParagraphStarts,
+}
+
+impl fmt::Display for WireError {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        f.write_str(match self {
+            Self::RunKind => "a passage run needs exactly one of `type` and `show`",
+            Self::EmptyRun => "a passage run of type `type` is empty",
+            Self::ParagraphStarts => {
+                "the paragraph starts of a passage decrease or point past its tokens"
+            }
+        })
+    }
+}
+
+impl TryFrom<Wire> for Passage {
+    type Error = WireError;
+
+    fn try_from(wire: Wire) -> Result<Self, Self::Error> {
+        let mut tokens = Vec::with_capacity(wire.runs.len());
+        for run in wire.runs {
+            match (run.typed, run.show) {
+                (Some(typed), None) => {
+                    if typed.is_empty() {
+                        return Err(WireError::EmptyRun);
+                    }
+                    tokens.extend(typed.chars().map(|ch| Token::Type {
+                        ch,
+                        style: run.style,
+                    }));
+                }
+                (None, Some(text)) => tokens.push(Token::Show {
+                    text,
+                    style: run.style,
+                }),
+                (Some(_), Some(_)) | (None, None) => return Err(WireError::RunKind),
+            }
+        }
+        let starts = &wire.paragraph_starts;
+        let ordered = starts.windows(2).all(|pair| pair[0] <= pair[1]);
+        if !ordered || starts.last().is_some_and(|&last| last > tokens.len()) {
+            return Err(WireError::ParagraphStarts);
+        }
+        Ok(Self {
+            tokens,
+            paragraph_starts: wire.paragraph_starts,
+            first_paragraph: wire.first_paragraph,
+        })
     }
 }
 
@@ -463,5 +602,70 @@ mod tests {
         );
         assert_eq!(passage.paragraph_starts(), &[0, 7]);
         assert_eq!(passage.typable_len(), 5);
+    }
+
+    fn wire_sample() -> Passage {
+        let article = article(vec![
+            Block::Paragraph(vec![
+                Span::Text("ab".to_string()),
+                Span::Math("x".to_string()),
+                Span::Shown("θ".to_string()),
+                Span::Shown("".to_string()),
+            ]),
+            section("S"),
+            Block::Paragraph(vec![Span::Text("c d".to_string())]),
+        ]);
+        article.marathon_from(ParagraphIdx::from(0)).unwrap()
+    }
+
+    #[test]
+    fn wire_form_is_runs() {
+        let json = serde_json::to_string(&wire_sample()).unwrap();
+        assert_eq!(
+            json,
+            concat!(
+                r#"{"runs":[{"style":"text","type":"ab"},{"style":"math","type":"x"},"#,
+                r#"{"style":"skipped","show":"θ"},{"style":"skipped","show":""},"#,
+                r#"{"style":"break","type":"\n"},{"style":"section","show":"S"},"#,
+                r#"{"style":"text","type":"c d"}],"paragraph_starts":[0,7],"first_paragraph":0}"#
+            )
+        );
+    }
+
+    #[test]
+    fn wire_round_trip() {
+        let long = article(vec![
+            para(300),
+            para(20),
+            section("A"),
+            para(10_000),
+            subsection("B"),
+            Block::Skip("code\nmore".to_string()),
+            para(5),
+        ]);
+        let mut passages: Vec<Passage> = Category::ALL
+            .into_iter()
+            .filter_map(|category| long.passage(category))
+            .collect();
+        passages.push(wire_sample());
+        passages.push(article(vec![]).passage(Category::Marathon).unwrap());
+        for passage in passages {
+            let json = serde_json::to_string(&passage).unwrap();
+            assert_eq!(serde_json::from_str::<Passage>(&json).unwrap(), passage);
+        }
+    }
+
+    #[test]
+    fn wire_rejects() {
+        for bad in [
+            r#"{"runs":[{"style":"text"}],"paragraph_starts":[0],"first_paragraph":0}"#,
+            r#"{"runs":[{"style":"text","type":"a","show":"b"}],"paragraph_starts":[0],"first_paragraph":0}"#,
+            r#"{"runs":[{"style":"text","type":""}],"paragraph_starts":[0],"first_paragraph":0}"#,
+            r#"{"runs":[{"style":"text","type":"ab"}],"paragraph_starts":[1,0],"first_paragraph":0}"#,
+            r#"{"runs":[{"style":"text","type":"ab"}],"paragraph_starts":[3],"first_paragraph":0}"#,
+            r#"{"runs":[{"style":"Text","type":"ab"}],"paragraph_starts":[0],"first_paragraph":0}"#,
+        ] {
+            assert!(serde_json::from_str::<Passage>(bad).is_err(), "{bad}");
+        }
     }
 }
