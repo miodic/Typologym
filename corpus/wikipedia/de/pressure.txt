@@ -1,0 +1,295 @@
+title: Druck (Physik)
+qid: Q39552
+lang: de
+topic: physics
+revision: 272941046
+url: https://de.wikipedia.org/wiki/Druck_(Physik)
+license: CC BY-SA 4.0
+
+In der Physik ist der Druck die Wirkung einer flächenverteilten Kraft, die senkrecht auf einen Körper wirkt. Der Druck ist positiv, wenn er zum Körper hin gerichtet ist, ein negativer Druck entspricht einem Zug. Ein Beispiel ist der Schneeball, der von Hand geformt wird, indem durch Druck der Handinnenfläche der lockere Schnee zusammengedrückt wird. Umgekehrt übt der Schnee dabei auch einen spürbaren Gegendruck auf die Handinnenfläche aus. Druck tritt nicht nur an Grenz- und Oberflächen, sondern auch im Inneren von Festkörpern, Flüssigkeiten oder Gasen auf. So ist der Luftdruck auf der Erdoberfläche allgegenwärtig. Nach dem Pascal'schen Prinzip (von Blaise Pascal) breitet sich Druck in ruhenden Flüssigkeiten und Gasen allseitig aus und wirkt nach Leonhard Euler im Volumen in alle Richtungen, aber immer senkrecht auf Wände.
+
+Druck ist eine intensive, skalare physikalische Größe, die insbesondere in der Strömungsmechanik und Thermodynamik eine wichtige Rolle spielt. Die flächenverteilte Kraft ist genauer der mechanische Druck, der eine in alle Raumrichtungen gleichermaßen wirkende Normalspannung (ein Spezialfall der mechanischen Spannung) ist. Der thermodynamische Druck ist eine Zustandsgröße, die bei einem Gas mit einer Zustandsgleichung definiert wird, und diese Zustandsgröße kann im Ungleichgewicht vom mechanischen Druck abweichen. Das übliche Formelzeichen p lehnt sich an das lateinische bzw. englische Wort für Druck (lateinisch pressio, englisch pressure) an.
+
+Das Pauli-Prinzip der Quantenphysik führt bei Fermionen zu einem Entartungsdruck, der beispielsweise einen Weißen Zwergstern vor dem weiteren Kollaps bewahrt. Nach der allgemeinen Relativitätstheorie trägt auch Druck zur Gravitationswirkung bei.
+
+In der Kontinuumsmechanik stellt der Druck ein skalares Druckfeld dar, das jeden Körper ausfüllt.
+
+# Geschichte
+
+Im Altertum war bereits Archimedes, Ktesibios, Philon von Byzanz, Heron von Alexandria und Sextus Iulius Frontinus die Wirkung des Drucks von Wasser und Luft bekannt. Im Mittelalter ist Alhazen zu erwähnen, der sich eine richtige Vorstellung vom Luftdruck machte, bevor in der Renaissance der holländische Kaufmann Simon Stevin (1548-1620) die ersten Prinzipien der Hydrostatik und das hydrostatische Paradoxon formulierte, siehe Abb. 2.
+
+Grundlegende Forschungsarbeiten nahmen im 17. Jahrhundert ihren Ausgang am Hof des Großherzogs Cosimo II. de' Medici. Dort stellte der Brunnenmeister mit Erstaunen fest, dass er Wasser mittels einer Saugpumpe nicht höher als 32 Fuß (10,26 m) heben konnte. Über der Wassersäule bildete sich - wie im Rohr in Abb. 3 - ein luftleerer Raum, der das weitere Aufsteigen verhindert. Dieses Phänomen wurde dem Lehrer und Hofmathematiker Cosimos II., Galileo Galilei, mitgeteilt, der es daraufhin in seinen Discorsi behandelte (S. 16-17). Vincenzo Viviani, ein Mitarbeiter Galileis, schloss 1643 als Erster, dass es der Luftdruck ist, der das Wasser im Saugrohr hochdrückt (in Abb. 3 bei B). Evangelista Torricelli, Assistent und Nachfolger Galileis, machte Versuche mit einem mit Quecksilber gefüllten Rohr wie in Abb. 3 und erklärte aus der unterschiedlichen Dichte von Wasser und Quecksilber, warum jenes 13{½}-mal höher steigt als dieses mit 760 mm. Dabei erfand Torricelli das Quecksilberbarometer.
+
+Die Kunde vom "italienischen Experiment" kam 1644 über Marin Mersenne und den Physiker Pierre Petit zu Blaise Pascal. Dieser wiederholte Torricellis Experimente und folgerte, dass der Druck in einer Flüssigkeit oder einem Gas proportional zur Tiefe ist. Entsprechend muss, wenn die Quecksilbersäule vom Luftdruck getragen wird, ihre Höhe auf einem Berg kleiner als im Tal sein. Petit und Pascals Schwager Florin Perier führten am 19. September 1648 die entsprechenden Messungen in Clermont-Ferrand und auf dem Gipfel des 1465 m hohen Puy de Dome durch und erhielten die erwarteten Ergebnisse. Schon im Oktober veröffentlichte Pascal seine Resultate als Bericht vom großen Experiment über das Gleichgewicht von Flüssigkeiten (Pascal: Recit de la grande experience de l'equilibre des liqueurs). In der Abhandlung über das Gleichgewicht von Flüssigkeiten und vom Gewicht der Masse der Luft von 1653 formulierte Pascal unter anderem
+
+Otto von Guericke führte 1654 vor dem Reichstag zu Regensburg sein berühmtes Experiment mit den Magdeburger Halbkugeln vor, siehe Abb. 4.
+
+Neue Erkenntnisse kamen unter anderem von
+
+# Definition
+
+Druck ist eine flächenverteilte Kraft, wie sie in Abb. 5 dargestellt ist. Sie ergibt sich als Grenzwert des Verhältnisses, der auf ein Flächenstück $\mathrm dA$ wirkenden flächenverteilten Kraft $\mathrm dF_n$:
+
+~~~
+p=\lim_{\mathrm{d}A\to 0}\frac{\mathrm d F_n}{\mathrm d A}
+~~~
+
+mit:
+
+~~~
+p
+\mathrm{d}F_n
+\mathrm{d}A
+~~~
+
+Im Inneren eines Körpers kann ein Flächenelement mit Hilfe des Schnittprinzips hergestellt werden. Im betrachteten Punkt X wird der Körper gedanklich in zwei Teile geteilt und der Druck in X wirkt auf den Schnittflächen senkrecht. In einem isotropen, ruhenden oder idealen Fluid ist der Druck in X immer derselbe, egal welche Orientierung die Schnittfläche hat: Im Punkt X im Inneren des Fluids wirkt der Druck allseitig. Im Allgemeinen ergibt sich der Druck aus dem Mittelwert der flächenverteilten Kräfte auf allen möglichen Schnittflächen in X, siehe #Definition in Technischer Mechanik und Kontinuumsmechanik.
+
+In der Realität sind Kräfte immer flächen- oder volumenverteilt. Gedanklich kann die resultierende Kraft $F_n$ der flächenverteilten Kraft diese ersetzen und auf die gesamte Fläche bezogen werden, auf der sie wirkt, siehe Abb. 6:
+
+~~~
+p = \frac{F_n}{A}
+~~~
+
+Der Druck ergibt sich ausschließlich aus der senkrecht zur Fläche stehenden Komponente $F_n$ bzw. $\mathrm dF_n$. Vektoriell ist der Druck die Proportionalitätskonstante zwischen dem vektoriellen Oberflächenelement $\mathrm{d}\vec A$ und der Normalkraft $\mathrm{d}\vec{F}_n,$ die auf dieses Element wirkt:
+
+~~~
+\mathrm{d}\vec{F}_n=-p\,\mathrm{d}\vec{A} = -p\,\hat{n}\,\mathrm{d}A
+~~~
+
+Der Normaleneinheitsvektor $\hat n$ auf der Fläche ist parallel zur Kraft und weist hier vom Körper weg nach außen. Das Minuszeichen bewirkt einen positiven Druck, wenn die Kraft auf den Körper gerichtet ist. Eine Druckkraft wirkt antiparallel zu diesem nach außen gerichteten Normalenvektor, also zum Körper hin (eine in Richtung des Normalenvektors nach außen wirkende Kraft ist eine Zugkraft).
+
+Gelegentlich wird gesagt, Druck wirke in eine bestimmte Richtung. Physikalisch wäre hier richtiger von der Druckkraft die Rede, die in eine Richtung drücken kann. In der Physik ist Druck jedoch als skalare Größe richtungslos oder "allseitig wirkend".
+
+Für inkompressible und für kompressible Fluide tragen unterschiedliche Komponenten zum Gesamtdruck bei. Bei frei strömenden Fluiden kann bei Geschwindigkeiten weit unterhalb der Wellenausbreitungsgeschwindigkeit insbesondere in Flüssigkeiten in guter Näherung Inkompressibilität angenommen werden. Ruhende Gase hingegen sind kompressibel.
+
+# Definition in Technischer Mechanik und Kontinuumsmechanik
+
+In der Festigkeitslehre der Technischen Mechanik und der Kontinuumsmechanik ist der Druck eine in alle Raumrichtungen wirkende Normalspannung $\sigma_n$. Diese ist die Kraftkomponente $F_n$ senkrecht zur Fläche $A$ mit Normale $n$, auf der sie wirkt, siehe Abb. 5:
+
+~~~
+\sigma_{n} = \lim_{\Delta A \to 0}\frac{\Delta F_n}{\Delta A}
+~~~
+
+Der Druck ist definiert als eine in alle Raumrichtungen wirkende Normalspannung.
+
+In der Kontinuumsmechanik gilt die Vorzeichenregel, dass Zugkräfte eine positive Spannung bewirken und durch Druckkräfte hervorgerufene Spannungen ein negatives Vorzeichen besitzen. Gleichzeitig gilt die Konvention, dass positiver Druck komprimierend wirkt: Somit ruft positiver Druck eine negative Spannung hervor.
+
+Der Spannungszustand in einem Körper wird durch den Spannungstensor {σ} zu einem mathematischen Objekt zusammengefasst. Der mechanische Druck ist als das negative Drittel der Spur des Spannungstensors definiert:
+
+~~~
+p_\text{mech} := -\frac{1}{3}(\sigma_x + \sigma_y + \sigma_z) = -\frac{1}{3}\operatorname{Sp}\boldsymbol{\sigma}
+~~~
+
+Hier sind $\sigma_{x,y,z}$ die Normalspannungen in $x$-, $y$- und $z$-Richtung eines kartesischen Koordinatensystems. Weil der Spannungstensor objektiv und die Spur eine Hauptinvariante ist, ist dieser negative Mittelwert der Normalspannungen - der mechanische Druck - bezugssysteminvariant, d. h. unabhängig von der genauen Ausrichtung der $x$-, $y$- und $z$-Achsen. In Festkörpern kann negativer absoluter Druck, siehe unten, auftreten, was in Flüssigkeiten nur in geringerem Maß und in Gasen fast gar nicht möglich ist (siehe #Geschichte, Metastabilität, Casimir-Effekt, kosmologische Konstante). Falls der Spannungstensor gemäß
+
+~~~
+\boldsymbol{\sigma} = -p\,\mathbf{1}
+~~~
+
+ausschließlich Druckspannungen enthält, wird er Drucktensor genannt. Hier ist 1 der Einheitstensor.
+
+In einem durch eine Fläche berandeten Körper sei der Normaleneinheitsvektor $\hat n$ auf der Fläche nach außen gerichtet. Der Spannungsvektor auf der Fläche ergibt sich dann aus $\vec{T}^{(\hat n)}=\boldsymbol{\sigma}\cdot\hat{n}$. Im Spezialfall des Drucks berechnet sich also wie oben:
+
+~~~
+\mathrm{d}\vec{F}_n = \vec{T}^{(\hat n)}\mathrm{d} A = \boldsymbol{\sigma}\cdot\hat n\,\mathrm{d} A = -p\,\mathbf{1}\cdot\hat{n}\,\mathrm{d} A = -p\,\hat{n}\,\mathrm{d} A
+~~~
+
+D. h., die Richtung der Kraft ist auf einer Fläche immer normal und bei positivem Druck auf den Körper gerichtet.
+
+Frei strömende Fluide sind bei Geschwindigkeiten weit unterhalb der Wellenausbreitungsgeschwindigkeit in guter Näherung inkompressibel. Dann ist der Druck eine "Zwangsspannung", die als Reaktion des Fluids auf Kompressionsversuche die Inkompressibilität aufrechterhält. Mathematisch ist der Druck hier ein Lagrange'scher Multiplikator für die Nebenbedingung "Inkompressibilität". Ein Beispiel zur Berechnung des Drucks in der Festkörpermechanik ist im Artikel zur Hyperelastizität gegeben.
+
+Materialmodelle definieren den Spannungstensor als Funktion der Deformation des Körpers, wobei der Begriff der Deformation hier so weit gefasst wird, dass auch das Fließen einer Flüssigkeit oder das Strömen eines Gases darunter fällt. Die in der Strömungsmechanik benutzten Materialmodelle für das ideale Gas und das newtonsche Fluid haben die Form
+
+~~~
+\boldsymbol{\sigma} = -p_\text{thermo}\,\mathbf{1} + \mathbf{S}
+~~~
+
+wobei der Anteil S im newtonschen Fluid durch Viskosität entsteht und im idealen Gas wegfällt. Der Druck pthermo ist der thermodynamische Druck, der sich bei einem Gas aus einer Zustandsgleichung bestimmt und im Allgemeinen eine Funktion der Dichte und Temperatur ist. Der mechanische Druck ist dann:
+
+~~~
+p_\text{mech} = -\frac13 \operatorname{Sp}\boldsymbol{\sigma} = p_\text{thermo} - \frac13 \operatorname{Sp}\mathbf{S}
+~~~
+
+Bei vorhandener Volumenviskosität des Fluids kann der zweite Summand im Ungleichgewicht von Null verschieden sein, sodass sich dann der mechanische und thermodynamische Druck im Fluid voneinander unterscheiden. Die Differenz wäre eine Folge eines erhöhten Widerstands gegen Kompression aufgrund der Volumenviskosität und würde bei Annäherung an ein Gleichgewicht gegen Null gehen.
+
+Der Spannungstensor ist in jedem Punkt des Fluids definiert und stellt somit ein Feld dar. Aus diesem Feld kann ein ebenfalls den ganzen Körper ausfüllendes Druckfeld abgeleitet werden. Der Kraftfluss im Fluid wird vom Spannungstensor repräsentiert und daher bremst seine Divergenz gemäß $\operatorname{div}(-p\mathbf{1})=-\operatorname{grad}p=\nabla p$ Fluidelemente ab, siehe Navier-Stokes-Gleichungen und Euler-Gleichungen der Strömungsmechanik.
+
+# Bernoullische Druckgleichung
+
+In strömenden Flüssigkeiten und Gasen (Fluiden) nimmt der Druck gegenüber ruhenden Bereichen des Strömungsfelds ab. Der Druck wird hier statischer Druck genannt und die Druckabnahme dynamischer Druck. Letzterer manifestiert sich erst, wenn das strömende Fluid abgebremst wird (Staudruck). Während beide Teile mit der Dichte wachsen, nimmt nur der statische Anteil mit dem hydrostatischen Druck zu, der von der Ortshöhe und von der Erdbeschleunigung, also der Gravitation, abhängig ist.
+
+In Strömungen, wo die Bernoulli-Gleichung anwendbar ist (insbesondere in dünnflüssigen inkompressiblen Fluiden) gibt es eine Bewegungskonstante, den Total- oder Gesamtdruck, der auf einer Stromlinie überall denselben Wert hat. Er ist die Summe aus dem statischen und dem dynamischen Druck sowie einem Anteil, der die Lageenergie berücksichtigt und gegenläufig zum hydrostatischen Druck zunimmt.
+
+In einem realen System sind zusätzlich die Druckverluste im Strömungsverlauf zu beachten, etwa durch den Impulsaustausch des viskosen Fluids mit der Wandung der Rohrleitung infolge der Haftbedingung.
+
+## Hydrostatischer Druck
+
+Ein in einem Schwerefeld ruhendes Fluid übt auf jeden in ihm eingetauchten Körper nach dem Pascal'schen Prinzip einen allseitig wirkenden hydrostatischen Druck aus, der nach dem Pascal'schen Gesetz mit der Tiefe zunimmt. Beispiele für einen hydrostatischen Druck sind der Wasserdruck und der Luftdruck.
+
+In der ruhenden Flüssigkeit existieren ausschließlich Normalspannungen, die in alle Richtungen gleichermaßen wirken, eben jener hydrostatische Druck. Im schubfreien hydrostatischen Spannungszustand degeneriert der Mohr'sche Spannungskreis zu einem Punkt.
+
+Der hydrostatische Druck $p(h)$ am Grund einer stehenden Flüssigkeitssäule der Höhe $h$ und der Dichte $\rho$ unter Wirkung der Schwerebeschleunigung $g$ ergibt sich aus dem Pascal'schen Gesetz zu
+
+~~~
+p(h) := \rho g h + p_\mathrm{s}
+~~~
+
+Dabei ist $p_\mathrm{s}$ ein Druckanteil, der von der Umgebung am oberen Ende der Flüssigkeitssäule (bei $h=0$) aufgebracht wird; er wird entsprechend Umgebungsdruck oder Betriebsdruck genannt. In einem strömenden Fluid kann der Druck $p_\mathrm{s}$ von Ort zu Ort variieren.
+
+## Statischer Druck
+
+Der statische Druck ist der thermomechanische Druck in einer Strömung, den also ein Fluidelement spürt oder den ein mit ihm bewegter Beobachter messen würde. In der Bernoulli'schen Druckgleichung tritt er als Druck $p$ auf und entspricht in ruhenden Bereichen des Strömungsfeldes dem dort herrschenden hydrostatischen Druck. In bewegten Teilen des Strömungsfeldes nimmt der statische Druck um den dynamischen Druckanteil ab, denn ihre Summe, der #Totaldruck, ist auf einer horizontalen Stromlinie eine Konstante.
+
+## Dynamischer Druck
+
+Der dynamische Druck $p_\mathrm{d}$ (auch hydrodynamischer Druck oder Staudruck) entspricht der volumenspezifischen kinetischen Energie der strömenden Fluidelemente in einer Strömung. Er wird erst dann als mechanischer Druck spürbar und messbar, wenn die Strömung, wie beispielsweise im Staupunkt, gestoppt wird. Der Staudruck leistet im Staupunkt die Arbeit, die notwendig ist, um das Fluidelement zum Stillstand zu bringen. Der Staudruck nimmt mit der Dichte $\rho$ und dem Quadrat der Strömungsgeschwindigkeit $v$ der Fluidelemente zu:
+
+~~~
+p_\mathrm d := \frac12 \rho v^2
+~~~
+
+Der dynamische Druck ist nicht direkt messbar, lässt sich aber bei verlustfreier, horizontaler und stationärer Strömung aus der Messung der Differenz zwischen Totaldruck und statischem Druck bestimmen (siehe Prandtlsonde). Aus dem dynamischen Druck kann dann die Geschwindigkeit des Fluids ermittelt werden.
+
+## Totaldruck
+
+Der Totaldruck $p_\mathrm{t}$ ist die Summe aus dem statischen Druck, der potentiellen und der kinetischen Energie der Fluidelemente:
+
+~~~
+p_\mathrm{t} = p_\mathrm{s} + \rho g z + \frac{\rho}{2} v^2
+~~~
+
+In Bereichen, wo die Bernoulli'sche Druckgleichung anwendbar ist, ist der Totaldruck entlang eines Stromfadens konstant. Beim Übergang von einem größeren zu einem kleineren Querschnitt, wie in Abb. 7, muss gemäß dem Kontinuitätsgesetz die Strömungsgeschwindigkeit (und damit auch der dynamische Druck) zunehmen. Dies kann nur geschehen, wenn der statische Druck in den kleineren Querschnitten entsprechend abnimmt. Der statische Druckanteil $p_\mathrm{s}$ ist der Druck, den ein mit der Strömung mitschwimmendes Fluidelement verspürt. Der Druckanteil $\rho g z$ repräsentiert die Lageenergie des Fluidelements, nimmt also mit der Höhe $z$ zu und nicht mit der Tiefe, wie der hydrostatische Druck.
+
+Wenn beispielsweise die Stromlinie im Punkt 1 die Niveaufläche $z=0$ passiert, wo der Umgebungsdruck $p_0$ herrscht, und die Beiträge der dynamischen Drücke vernachlässigbar sind, dann ergibt obige Gleichung bei einem anderen Punkt 2 auf derselben Stromlinie
+
+$p_\mathrm{t} = p_\mathrm{s1}+\rho g z_1 = p_0 = p_\mathrm{s2}+\rho g z_2 \;\rightarrow\quad p_\mathrm{s2} = p_0-\rho g z_2 = p_0+\rho g h_2$,
+
+wo nun $h_2$ mit der Tiefe zunimmt und mithin $p_\mathrm{s2}$ den hydrostatischen Druck im Punkt 2 angibt, so wie es sein muss.
+
+Druckverluste durch einen Impulsverlust an den Strömungsrändern können mit Druckverlustbeiwerten in der erweiterten Bernoulli'schen Druckgleichung zäher Flüssigkeiten berücksichtigt werden.
+
+# Druck in der kinetischen Gastheorie
+
+Der Gasdruck, wie der Luftdruck einer ist, entsteht als Summe aller durch ein Gas oder Gasgemisch wirkenden Kräfte auf eine Fläche. Stößt ein Gasteilchen an eine Wand, tauschen beide wie bei einem elastischen Stoß einen Impuls aus. Je höher die innere Energie des Gases ist, desto schneller sind die Teilchen und desto größer ist auch der Druck. Die Impulsübertragung hängt nämlich von der kinetischen Energie des Gasteilchens ab. Ebenfalls abhängig ist die Impulsübertragung von der Richtung, mit der das Teilchen auf die Wand trifft. Für viele Teilchen addieren sich diese Impulsüberträge zu einer Gesamtkraft. Diese hängt von der Anzahl der Teilchen ab, die pro Zeitspanne auf die Wand treffen, und ihrem mittleren Impuls. In einem Gasgemisch entsteht der Gasdruck aus den Partialdrücken der Komponenten des Gemisches. Verdampfende Flüssigkeiten erzeugen einen Dampfdruck, der sich bis zum Sättigungsdampfdruck aufbauen kann. Der Luftdruck ist ein Beispiel für einen Gasdruck.
+
+Die kinetische Gastheorie liefert aus den genannten mechanischen und statistischen Überlegungen die Zustandsgleichung
+
+~~~
+p := -\frac{\partial U(S,V,n)}{\partial V}
+~~~
+
+mit der in der Thermodynamik der Druck als intensive Größe definiert wird (siehe auch Fundamentalgleichung). In einem zweiten Schritt wird gezeigt, dass dieser Druck auch tatsächlich dem Quotient aus Kraft und Fläche gleicht.
+
+Im Spezialfall eines idealen Gases gilt die thermische Zustandsgleichung:
+
+~~~
+p = \frac{n \, R \, T}{V}
+~~~
+
+Aufgrund der kinetischen Gastheorie folgt:
+
+~~~
+p = \frac{n \, M \, \overline{v^2}}{3 V}
+~~~
+
+Hierbei stehen die einzelnen Symbole für folgende Größen:
+
+~~~
+V
+~~~
+
+~~~
+n
+~~~
+
+~~~
+R
+~~~
+
+~~~
+T
+~~~
+
+~~~
+M
+~~~
+
+~~~
+\overline{v^2}
+~~~
+
+Der gemittelte Impulsübertrag ist im Produkt aus Gaskonstante und Temperatur der Zustandsgleichung enthalten. Der Gasdruck liefert über die Zustandsgleichung das Materialmodell für das ideale Gas:
+
+~~~
+\boldsymbol{\sigma} = -p(\rho, T)\mathbf{1} = -\frac{nRT}{V}\mathbf{1} = -R_\mathrm{s} T\rho\mathbf{1}
+~~~
+
+Darin ist $R_\mathrm{s}$ die spezifische Gaskonstante, ein Materialparameter des Gases. Die Strömung eines idealen Gases gehorcht den Euler'schen Gleichungen der Strömungsmechanik und auf einer Stromlinie zusätzlich der Bernoulli-Gleichung, wenn die Strömung isoterm oder isentrop ist.
+
+# Definition in der statistischen Physik und Thermodynamik
+
+In der statistischen Physik ist der Druck allgemein durch folgenden Erwartungswert gegeben:
+
+~~~
+p := -\left\langle \frac{\partial\hat{H}}{\partial V}\right\rangle
+~~~
+
+Dabei ist $\hat{H}$ der Hamiltonoperator des Systems, $V$ das Volumen und $\langle\ldots\rangle$ ein Ensemblemittel über das jeweilige statistische Ensemble.
+
+Diese Definition führt im mikrokanonischen Ensemble zu
+
+~~~
+p = -\frac{\partial U}{\partial V}
+~~~
+
+($U$ ist die innere Energie), im kanonischen Ensemble zu
+
+~~~
+p = -\frac{\partial F}{\partial V}
+~~~
+
+($F$ ist die freie Energie) und im großkanonischen Ensemble zu
+
+~~~
+p = -\frac{\partial \Omega}{\partial V}
+~~~
+
+($\Omega$ ist das großkanonische Potential).
+
+Gemäß der Hypothese von Stokes aus dem Jahr 1845 ist der mechanische Druck gleich dem thermodynamischen Druck. Dies gilt jedoch nur unter Einschränkungen, siehe oben.
+
+# Absoluter/relativer Druck
+
+Der absolute Druck $p_\text{abs}$ (englisch absolute pressure) bezieht sich auf das perfekte Vakuum. Bei diesem absolut teilchenfreien Raum ist der Nullpunkt des absoluten Drucks definiert. Ein Beispiel für einen häufig "absolut" angegebenen Wert ist der Luftdruck.
+
+Als relativen Druck bezeichnet man eine relative Druckbeziehung zwischen zwei Volumina. Häufig wird der Umgebungsdruck als Bezugsgröße verwendet, jedoch bieten sich je nach Zusammenhang auch andere Bezugsgrößen an. Beispiele für einen häufig "relativ" angegebenen Druck sind der Fülldruck eines Reifens und der Blutdruck.
+
+Zur Verdeutlichung: Füllt man bei einem Luftdruck von 1 bar einen Reifen mit einem relativen Druck von 2 bar, herrscht im Reifen ein absoluter Druck von 3 bar. Analog muss der Luftdruck zum Blutdruck addiert werden, um den absoluten Blutdruck zu erhalten.
+
+# Einheiten
+
+Blaise Pascal zu Ehren wird die SI-Einheit des Drucks Pascal (mit dem Einheitenzeichen Pa) genannt, die einer Kraft von einem Newton (also der Gewichtskraft von etwa 100 Gramm), senkrecht verteilt auf einer Fläche von einem Quadratmeter, entspricht:
+
+~~~
+\mathrm{1 \, Pa = 1 \, \frac{N}{m^2} = 1 \, \frac{kg}{m \cdot s^2}}
+~~~
+
+Im Ingenieurwesen wird für Druck (ebenso wie für die mechanische Spannung) auch die Einheit N/mm{²} oder MPa verwendet:
+
+~~~
+1 \, \frac{\mathrm{N}}{\mathrm{mm}^2} = 1 \, \mathrm{MPa}
+~~~
+
+## Umrechnung zwischen den gebräuchlichsten Einheiten
+
+Weitere gebräuchliche Einheiten waren oder sind:
+
+Die Umrechnung zwischen diesen Einheiten ist auf fünf signifikante Stellen genau in der Tabelle angegeben, ausgenommen die exakten Umrechnungsfaktoren für atm {→} Pa/bar und at {→} Pa/bar.
+
+## Weitere Einheiten
+
+Die folgenden nicht SI-konformen Druckeinheiten sind in Literatur zu finden:
+
+# Druckmessgeräte und -verfahren
+
+Ein Druckmessgerät wird auch Manometer genannt. In den meisten Anwendungen wird der Relativdruck - also bezogen auf den atmosphärischen Luftdruck - gemessen. Absolutdruckmessinstrumente verwenden ein Vakuum als Bezugsdruck (z. B. Barometer). Differenzdruckmessgeräte messen, wie die anderen auch, einen Druckunterschied, jedoch zwischen zwei beliebigen Systemen. Druckmessgeräte beruhen auf verschiedenen Messprinzipien:

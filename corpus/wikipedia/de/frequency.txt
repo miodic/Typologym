@@ -1,0 +1,59 @@
+title: Frequenz
+qid: Q11652
+lang: de
+topic: physics
+revision: 264698471
+url: https://de.wikipedia.org/wiki/Frequenz
+license: CC BY-SA 4.0
+
+Die Frequenz (von lateinisch frequentia 'Häufigkeit'; auch Schwingungszahl genannt) ist in Physik und Technik ein Maß dafür, wie schnell bei einem periodischen Vorgang die Wiederholungen aufeinander folgen, z. B. bei einer fortdauernden Schwingung. Die Frequenz ist der Kehrwert der Periodendauer.
+
+Die SI-Einheit der Frequenz ist das Hertz (Einheitenzeichen Hz); 1 Hz = 1 s^-1 ("eins pro Sekunde"). Gelegentlich werden aber auch andere Einheiten verwendet, wie z. B. min^-1 oder h^-1. Bei der Frequenzangabe aus Zahlenwert und Einheit sagt demnach der Zahlenwert aus, wie viele Perioden innerhalb der gewählten Zeiteinheit stattfinden.
+
+Bei manchen Vorgängen werden auch die Bezeichnungen Folgefrequenz, Impulsfolgefrequenz oder Hubfrequenz verwendet, bei Drehbewegungen Drehzahl.
+
+# Definition der Frequenz
+
+Die Frequenz $f$ oder $\nu$ eines sich regelmäßig wiederholenden Vorgangs ist definiert als der Kehrwert der Periodendauer $T$:
+
+~~~
+f = \frac1T
+~~~
+
+Da eine Anzahl $\Delta N$ der sich periodisch wiederholenden Vorgänge das Zeitintervall $\Delta t = \Delta N\cdot T$ benötigt, gilt ebenso:
+
+~~~
+f = \frac{\Delta N}{\Delta t}\,
+~~~
+
+Dies wird gelegentlich auch als Definition der Frequenz angegeben. Die Frequenz ist eine beliebig fein veränderbare, kontinuierliche Größe.
+
+# Frequenz von Wellen
+
+Bei Wellen ist die Frequenz über die Phasengeschwindigkeit $c$ mit ihrer Wellenlänge $\lambda$ verknüpft:
+
+~~~
+f = \frac c\lambda
+~~~
+
+Bei elektromagnetischen Wellen ist $c = \tfrac{c_0}{n}$ und $\lambda = \tfrac{\lambda_0}{n}$. Dabei ist $c_0$ die Naturkonstante Lichtgeschwindigkeit, $\lambda_0$ die Wellenlänge im Vakuum und $n$ der Brechungsindex des Mediums. Bei einer Welle, die während ihrer Ausbreitung das Medium wechselt, ändern sich die Ausbreitungsgeschwindigkeit und die Wellenlänge. Ihre Frequenz bleibt dagegen gleich.
+
+# Frequenz im Alltag
+
+Für jeden periodischen Vorgang in der Natur und im Alltag kann eine Frequenz angegeben werden.
+
+# Messung
+
+Eine Reihe unterschiedlicher Messgeräte werden unter Frequenzmesser aufgeführt. Die Frequenz gilt in der digitalen Messtechnik als sehr einfach zu messende Größe, da lediglich deren Schwingungen oder Impulse während einer geeigneten Zeit gezählt werden müssen, so dass diese Messgeräte dann als Frequenzzähler bezeichnet werden.
+
+Die relative Fehlergrenze solcher Frequenzmessung ergibt sich unmittelbar aus der relativen Fehlergrenze der Zeitbegrenzung, zuzüglich einer Unsicherheit darüber, welcher Bruchteil einer vollen Periode noch in das vorgegebene Zeitintervall fällt. Dazu werden Zeitdauern aus einer Anzahl von Periodendauern eines möglichst genauen Frequenzgenerators gebildet, etwa eines Schwingquarzes. Selbst als Konsumartikel haben Schwingquarze relative Fehlergrenzen in der Größenordnung 0,001 %, was ungefähr 1 Sekunde pro Tag entspricht; dieser Wert wird von der Messabweichung in Uhren vielfach noch unterboten.
+
+Derartig kleine Fehlergrenzen sind sonst in der Messtechnik nur mit extremem Aufwand oder gar nicht erreichbar.
+
+# Frequenzspektrum
+
+Reale, nicht diskrete Schwingungen bestehen immer aus mehreren überlagerten Schwingungen mit unterschiedlichen Frequenzen, da in der Natur keine perfekt sinusförmigen Schwingungen existieren. Das lässt sich unter anderem dadurch begründen, dass reale Schwingungen eine endliche Länge haben und somit durch einen Aus- und Einschwingvorgang begrenzt sind. Auch können schwingende Systeme von außen gestört werden, was mit dem Einbringen weiterer Frequenzen in die Schwingung verbunden ist. Eine mathematisch exakte Sinusschwingung ist hingegen zeitlich unbegrenzt und ungestört. Die Gesamtheit der in einer Schwingung vertretenen Frequenzen mit ihren jeweiligen Amplituden heißt Frequenzspektrum. Die Bestimmung des Frequenzspektrums einer gegebenen Schwingung heißt Fourieranalyse.
+
+# Verwandte Größen
+
+Auch bei weiteren Größen, die zwar die Dimension einer Rate, d. h. die SI-Einheit s^-1, haben, aber keine Frequenz darstellen, etwa die radioaktive Zerfallsrate, ist die Einheit Hertz nicht zu verwenden.

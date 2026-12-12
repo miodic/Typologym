@@ -1,0 +1,187 @@
+title: Kernspaltung
+qid: Q11429
+lang: de
+topic: physics
+revision: 272851717
+url: https://de.wikipedia.org/wiki/Kernspaltung
+license: CC BY-SA 4.0
+
+Kernspaltung (englisch nuclear fission; lateinisch fissio 'Spaltung') bezeichnet Vorgänge in der Kernphysik, bei denen ein Atomkern unter Energiefreisetzung in zwei oder mehr kleinere Spaltprodukte zerlegt wird. Typisch ist, dass bei der Spaltung Neutronen emittiert werden.
+
+Seltener wird die Kernspaltung auch als Kernfission bezeichnet. Die Kernspaltung ist nicht zu verwechseln mit der Kernfusion, der Verschmelzung zweier Atomkerne - diese stellt die wesentliche Energiequelle der Sterne und auch unserer Sonne dar.
+
+Die Anwendung der Kernspaltungsreaktion hat seit ihrer Entdeckung bzw. dem Nachweis der Kernspaltung im Dezember 1938 durch die zivile Nutzung (Kernenergie) und die militärische Nutzung (Kernwaffen) große Bedeutung erlangt. Sie hatte signifikanten Einfluss auf die Entwicklungen des Atomzeitalters, jedoch wurde die Radioaktivität bereits Jahrzehnte zuvor erforscht (Atomzeitalter).
+
+# Theoretische Modelle
+
+## Deutung mittels Tröpfchenmodell (Bohr-Wheeler)
+
+Kernspaltung wird nur bei genügend schweren Nukliden beobachtet, von Thorium-232 aufwärts. Genauer ist Kernspaltung zunächst bei den spaltbaren Nukliden Uran-233, Uran-235, Plutonium-239 und Plutonium-241 mittels langsamen Neutronen möglich. Die Kerne spalten sich in zwei (weniger in drei) leichtere Produkte (Fragmente), siehe die nebenstehende Abbildung. Dieser Prozess ist verbunden mit der Freisetzung von Bindungsenergie.
+
+Anschaulich und auch theoretisch lässt sich die Kernspaltung nach dem Tröpfchenmodell durch Schwingung und Zerreißen des Kerns verstehen: Die animierte Großansicht des obigen Bildes zeigt, wie der Kern (rot) von einem einfallenden thermischen Neutron (blau) getroffen wird, sich als Zwischenkern anregt, in seiner Form deformiert, in der Mitte (Potentialsattel) einschnürt und folglich in Bruchstücke mit hoher kinetischer Energien auseinander platzt. Die lange (theoretisch unendliche) Reichweite der gegenseitigen elektrischen Abstoßung (Ladung) der Protonen überwiegt bei ausreichender Deformierung die anziehenden Kernkräfte mit ihrer kurzen Reichweite und treibt die beiden Enden auseinander, so dass der Kern in zwei (oder selten in drei) Bruchstücke - hoch angeregte mittelschwere Kerne - zerfällt. Durch die Änderung der Bindungsenergie nimmt die Gesamtmasse entsprechend ab (Massendefekt). Außer den Bruchstück-Kernen (Spaltfragmenten) werden einige einzelne prompte Neutronen freigesetzt, typischerweise zwei oder, wie in der Animation, drei. Die Natur des Kernspaltungsprozess und von daher die Neutronenanzahl ist statistisch verteilt. Ebenfalls werden prompte $\gamma$-Quanten und erst später von den Spaltfragmenten die (für den stabilen Reaktorbetrieb wichtigen) verzögerten Neutronen freigesetzt.
+
+Die Stabilität des Kerns kann mithilfe der Terme der Formel zur Berechnung der Bindungsenergie bestimmt werden. Dabei wird der Kern als geladenes Tröpfchen einer Flüssigkeit betrachtet. Es wirken zwei gegeneinander gerichtete Kräfte: die Kraft der Oberflächenspannung und die abstoßende Coulombschen-Wechselwirkung. Das Verhältnis dieser beiden Kräfte bestimmt die Stabilität des Kerns gegenüber seiner Spaltung,
+
+$x = F_C / F_O = \frac{Z^2/A^{1/3}}{A^{2/3}} = k \cdot \frac{Z^2}{A}$
+
+mit $k \approx 0,021$ und den folgenden Fällen:
+
+Die Halbwertszeit für $k \approx 0,021$ ist in der Größenordnung $10^{-20} s$, d. h. die Kernspaltung erfolgt sofort. Für schwere Kerne (wie Uran) gilt etwa $A \approx 2,5 Z$, woraus sich eine Obergrenze von $Z \approx 110$ und $A \approx 280$ für die Stabilität ergibt. Will man diese Grenze überschreiten, benötigt der Kern Aktivierungsenergie $E_a$ in Form von Deformationsarbeit in MeV. Sie entspricht der Potentialbarriere des Spaltprozesses (vgl. der Alphazerfall, nur hier tunnelt der Kern selbst) und ist laut den geometrischen Näherungen von Bohr-Wheeler
+
+$E_{a}=A^{2 / 3} \cdot\left[10,2 \cdot(1-x)^3-4,6 \cdot(1-x)^4\right]$.
+
+Nach dem Modell findet sich für $x = 0 \rightarrow E_a \approx 213$, für $x = 0,7 \rightarrow E_a \approx 9$, für $x = 0,8 \rightarrow E_a \approx 2,8$ und folglich $x = 1 \rightarrow E_a = 0$. Hier ist $x = \frac{Z^2/A}{(Z^2/A)_{crit}}$.
+
+Lagert oder bindet sich ein Neutron (Neutroneneinfang) mit einer Bindungsenergie $B_n$ an den Kern an, gibt die Differenz der Energien Auskunft über die Spaltbarkeit. Bei $B_n - E_a > 0$ werden nach experimentellen Beobachtungen Kerne durch langsame Neutronen gespalten, im anderen Fall muss eine größere kinetische Energie hinzugefügt werden, was an den Uran-Isotopen deutlich wird:
+
+Die Theorie von Bohr und Wheeler sagt eine Variation der Spaltbarriere bzw. der kritischen Deformationsenergie für die Spaltung voraus, die von $Z^2/A$ abhängt. Glenn Seaborg (später auch Robert Vandenbosch) untersuchte die spontane Spaltung in Bezug auf den Fissilitätsparameter $Z^2/A$. Für Kerne mit gerader Protonen- und Neutronenzahl (gg) fand er eine qualitative Beziehung für die Transmissionsrate (bzw. Wahrscheinlichkeit)
+
+$T=10^{-21} \cdot 10^{178-3,75~Z^2 / A} ~ sec$
+
+Seaborg kombinierte mit einem Ergebnis aus numerischen Berechnung von Stan Frankel und Nicholas Metropolis zu dem Tröpfchenmodell,
+
+$T=10^{-21} \cdot 10^{7,85 E_b} ~ sec$
+
+wobei $E_b$ die Spaltbarriere in MeV ist. Er leitete mit der Annahme der Korrektheit der o. g. Formeln für die Spaltbarriere
+
+$E_b = (19,0 - 0,36 Z^2/A + \varepsilon)$
+
+mit
+
+$\begin{aligned} \varepsilon & = 0 \text{ für gg-}\\ \varepsilon & = 0,4 \text{ für gu/ug-}\\ \varepsilon & = 0,7 \text{ für uu-Kerne } \end{aligned}$
+
+her. Die Spaltbarriere $E_b$ (in MeV) stellt eine Obergrenze dar. Die neutroneninduzierte Spaltung tritt jedoch auch bei einer Anregungsenergie unterhalb dieser Barriere auf, sodass sich grob abschätzen lässt, das $E_a \approx E_b - 0,9$. Mithilfe kernphysikalischer Messungen konnten die Spaltschwellen verschiedener Nuklide frühzeitig untersucht werden. Die Messwerte erlaubten Rückschlüsse auf deren Kernenergien und, in Kombination mit weiteren Kerndaten, auf die Neutronenbindungsenergien. Dabei wurden Zwischenkerne mit einer Anregungsenergie erzeugt, die unterhalb der Bindungsenergie des letzten Neutrons liegt. Entscheidend ist außerdem die Tatsache, dass Kernspaltung nur eine mögliche Art und Weise ist, wie sich der angeregte Kern abregen kann. Typischerweise konkurriert der Spaltkanal daher mit beispielsweise dem Neutroneneinfang unter Gammaemission. Von daher bestehen gewisse Wahrscheinlichkeiten in Bezug auf die Spaltreaktion.
+
+Grundsätzlich ist zu beachten, dass der Spaltprozess von der Kernkonfiguration abhängt. Bindet sich ein Neutron an einen Uran-235 Kern, erfolgt der Übergang von einem ug-Kern zu einem gg-Kern (Uran-236). Die Differenz der Bindungsenergie ($B_{236} - B_{235}$) ist damit höher also bei dem Übergang von einem gg-Kern zu einem ug-Kern (Uran-238 nach Uran-239). Kernspaltung ist bei diesem Isotop mit thermischen Neutronen, d. h. Neutronen mit geringer kinetischer Energie möglich. Im andere Fall sind Neutronen mit hoher kinetischer Energie (> 1 MeV) notwendig. Die Berechnung kann mittels der Formel zur Berechnung der Bindungsenergie leicht nachvollzogen werden.
+
+Mit der klassischen Theorie des Tröpfchenmodells lassen sich jedoch nicht alle Effekte des Kernspaltungsprozesses erklären. Diese Theorie verlangt nach Kernen, die sich in ihrem Gleichgewichtszustand in Kugelform befinden. Tatsächlich sind spaltbare Kerne in ihrer Gleichgewichtsform jedoch alles andere als kugelförmig. Der dafür verantwortliche Faktor wird vom Tröpfchenmodell nicht berücksichtigt. Daher ist keine genaue Darstellung der Barrierenhöhen und ihrer Variation mit Z und A zu erwarten.
+
+Ende der 1960er Jahre führte Wilem Strutinski Schalen- und Paarungskorrekturen ein. Dabei wurde der Ansatz der kollektiven Oberflächen- und Coulomb-Effekte des Tröpfchenmodells beibehalten und die Korrekturen in die Berechnung der Spaltbarriere einbezogen.
+
+Deformiert man den ruhenden Kern (mit $i$, einer Energie des Kerns in seiner sphärischen oder ungestörten Form),
+
+$\delta B=\left(E_O-E_O^i\right)+\left(E_C-E_C^i\right)$
+
+und beschreibt ihn mathematisch unter Einführung von Legendre-Polynomen unter Vernachlässigung höherer Potenzen (eindimensional),
+
+$\begin{aligned} E_O & =E_O^i\left(1+\frac{2}{5} \alpha_2^2\right) \\ E_C & =E_C^i\left(1-\frac{1}{5} \alpha_2^2\right) \end{aligned}$
+
+so ergibt sich
+
+$\delta B=\frac{1}{5} \alpha_2^2\left(2 E_O^i-E_C^i\right)$.
+
+Der Kern ist für $2 E_O^i = E_C^i$ instabil. Unter Berücksichtigung der Bethe-Weizsäcker-Koeffizienten $a_C$ und $a_O$ berechnet man
+
+$x=\frac{E_C^i}{2 E_O^i}=\frac{0,714~Z^2 / A^{1 / 3}}{2 \cdot 17,23~A^{2 / 3}} \approx 0,021 ~Z^2/A$.
+
+Der Grenzwert von $x$ ist damit
+
+$\left( Z^2/A \right)_{lim} \approx 0,021^{-1} \approx 48$
+
+bei welchem die Spaltbarriere verschwindet. Spaltung tritt damit sicher ein, wenn
+
+$Z^2/A > \left( Z^2/A \right)_{lim}$ bzw. $Z^2/A > 2a_O/a_C$.
+
+## Andere Modelle und Weiterentwicklungen
+
+Die Bohr-Wheeler Theorie war 1939 die erste quantitative geometrische Beschreibung der Kernspaltung mittels Tröpfchenmodell. Ein vereinfachter Ansatz zum sphärischen Tröpfchenmodell des Atomkerns wurde im gleichen Jahr auch von Eugene Feenberg gemacht. Sie wurde im Verlauf der letzten Jahrzehnte weiterentwickelt. Neben dieser Theorie gibt es auch einen statistischen Ansatz.
+
+J. Rayford Nix et al. führten in den 1970er Jahren weitere Studien zu Spaltbarrieren und anderen Eigenschaften der Kernspaltung fort. Auf mikroskopischer Ebene wurden die Kerne zudem mit der Hartree-Fock-Methode unter Verwendung einer Skyrme-Wechselwirkung untersucht. Arnold Sierk untersuchte Ende der 1980er Jahre rotierende Kerne.
+
+Das Tröpfchenmodell wurde ebenso erweitert und berücksichtigt heutzutage neben makroskopischen auch mikroskopische Anteile. Fission wird heutzutage durch eine mean-field Ansatz modelliert. Eine genauere Beschreibung lautet wie folgt (übersetzt):
+
+Die Kernkräfte werden mittels der Quantenchromodynamik (QCD) erfasst.
+
+# Spontanspaltung
+
+Einige Atomkernarten (Nuklide) spalten sich ohne äußere Einwirkung. Diese spontane Spaltung ist eine Art des radioaktiven Zerfalls. Sie lässt sich quantenmechanisch ähnlich dem Alpha-Zerfall durch den Tunneleffekt erklären. Auch natürlich vorkommende schwere Atomkerne wie ^232Th, ^235U, vor allem aber ^238U sind zur Spontanspaltung in der Lage. Allerdings ist der Alphazerfall in diesen Nukliden um Größenordnungen wahrscheinlicher. Akademische Relevanz hat dieser Vorgang insofern als er - entweder direkt oder durch die entstehende Neutronenstrahlung - die Quelle des nicht-anthropogenen Technetiums sowie ^239Pu auf Erden ist.
+
+Praktische Anwendung findet die Spontanspaltung als Quelle freier Neutronen. Hierfür wird meist das Californium-Isotop $^{252}\mathrm{Cf}$ verwendet.
+
+# Induzierte Kernspaltungen
+
+## Neutroneninduzierte Kernspaltung
+
+Große technische Bedeutung hat die neutroneninduzierte Kernspaltung. Sie ist eine eigenständige Kernreaktion. Dabei kommt ein freies Neutron einem Atomkern so nahe, dass es von ihm absorbiert werden kann. Der Kern gewinnt dadurch die Bindungsenergie und eventuelle kinetische Energie dieses Neutrons, befindet sich dadurch in einem angeregten Zustand, welcher zur Spaltung führen kann. Da es sich um ein statistisches Ereignis handelt, sind statt der Spaltung auch andere Abläufe möglich, beispielsweise der Neutroneneinfang. Dabei regt sich der angeregte Atomkern durch Emission eines oder mehrerer Gammaquanten ab und geht in seinen Grundzustand über.
+
+Die neutroneninduzierte Spaltung ist grundsätzlich - mit kleinerem oder größerem Wirkungsquerschnitt - bei allen Elementen mit Ordnungszahlen Z ab 90 (Thorium) möglich und bei vielen ihrer Isotope beobachtet worden.
+
+## Andere Arten der Kernspaltung
+
+Der Stoß eines energiereichen Gammaquants (im MeV-Energiebereich) kann zur Spaltung eines schweren Kerns führen (photoinduzierte-Kernspaltung). Diese ist vom Kernphotoeffekt zu unterscheiden, bei dem sich nur ein Neutron, ein Proton oder ein Alphateilchen aus dem Kern löst, dieser aber nicht gespalten wird. Auch der Stoß eines geladenen Teilchens kann zur Kernspaltung führen, wenn er eine genügend hohe Energie auf den Kern überträgt. Beispielsweise wurden Proton- und Myon-induzierte Spaltvorgänge beobachtet. Auch ein Compoundkern mit sehr großem Kernspin, wie er in Schwerionen-Reaktionen entstehen kann, kann seine Anregungsenergie durch Spaltung abbauen.
+
+Technische Anwendungen (im Sinne der Nutzung der Kernenergie) haben diese Spaltvorgänge nicht, da diese Kernspaltungen entweder endotherm ablaufen oder nicht die benötigten Neutronen freisetzen, welche zur Aufrechterhaltung einer Kettenreaktion notwendig sind.
+
+# Prompte Neutronen
+
+Etwa 99 % der Neutronen werden als prompte Neutronen direkt bei der Spaltung innerhalb etwa 10^-14 Sekunden emittiert. Der Rest, die verzögerten Neutronen, wird Millisekunden bis Minuten später aus einigen Spaltfragmenten freigesetzt. Das Energiespektrum der prompten Neutronen hat die Form einer Maxwell-Verteilung, ist also kontinuierlich und reicht bis etwa 15 MeV hinauf. Die in der Boltzmann-Statistik maßgebliche absolute Temperatur hat hier allerdings kaum physikalische Bedeutung, sondern wird als freier Parameter behandelt, um die Kurve an die gemessene Form des Spektrums anzupassen. Die mittlere Neutronenenergie liegt bei etwa 2 MeV. Sie hängt etwas vom gespaltenen Nuklid und im Fall der neutroneninduzierten Spaltung (s. unten) auch von der der Energie des spaltenden Neutrons ab. Wegen der Asymmetrie der Maxwell-Verteilungskurve ist die mittlere Energie verschieden von der wahrscheinlichsten Energie, dem Maximum der Kurve; diese liegt bei etwa 0,7 MeV.
+
+# Spaltfragmente
+
+Die Gesamtzahl der Protonen und Neutronen bleibt bei jeder Kernspaltung erhalten. Der bei weitem häufigste Fall ist die Spaltung in nur zwei neue Kerne (Spaltfragmente); nur in wenigen Promille aller Spaltungen entsteht noch ein drittes Fragment (ternäre Spaltung) mit meist sehr kleiner Massenzahl bis maximal etwa 30.
+
+Bei zwei Spaltfragmenten sind viele verschiedene Nuklidpaare möglich. Meist entsteht ein leichteres (Massenzahl um 90) und ein schwereres Spaltfragment (Massenzahl um 140). Die Häufigkeitsverteilung (die Ausbeute aufgetragen als Funktion der Massenzahl des Spaltfragments) hat deshalb zwei Maxima.
+
+Als Beispiel seien zwei Möglichkeiten der Spaltung von Plutonium-239 nach Absorption eines Neutrons (n) genannt:
+
+Die Spaltfragmente sind mittelschwere Nuklide mit einem relativ hohen Neutronenanteil. Diesen Neutronenüberschuss haben sie vom Ursprungskern übernommen. Sie sind daher instabil und geben zunächst in einigen Fällen weitere Neutronen ab. Auch diese verzögerten Neutronen können weitere Kernspaltungen auslösen; sie sind für die Regelbarkeit von Kernreaktoren bedeutsam.
+
+Die danach noch immer instabilen Spaltprodukte bauen ihren Neutronenüberschuss durch aufeinander folgende Beta-minus-Zerfälle weiter ab. Da beim Betazerfall die Massenzahl des Atomkerns unverändert bleibt, bilden die Nuklide, die so aus einem gegebenen Spaltfragmentkern nacheinander entstehen, eine Isobarenkette; sie sind also Atomkerne verschiedener chemischer Elemente, aber gleichbleibender Massenzahl. Diese Umwandlungskette endet, wenn ein stabiles Nuklid entstanden ist. Die Halbwertszeiten sind am Anfang der Kette kurz, können aber für die letzten Zerfälle viele Jahre betragen. Genaue Zahlenwerte für die Häufigkeit der verschiedenen Isobarenketten, abhängig vom gespaltenen Nuklid und von der Energie des spaltenden Neutrons, finden sich in der Literatur.
+
+# Energiefreisetzung und Energiebilanz
+
+## Energiefreisetzung
+
+Die beiden Spaltprodukte weisen zusammen einen höheren Massendefekt auf als der schwere Ausgangskern. Wegen der Äquivalenz von Masse und Energie wird diese Differenz der Massendefekte als Energie frei. In der folgenden Erklärung wird zur Vereinfachung angenommen, dass ein ^235U-Kern ein Neutron aufnimmt und dann in zwei gleiche Bruchstücke der Massenzahl 118 zerfällt (bei tatsächlich ablaufenden Kernspaltungen sind die entstehenden Kerne meist verschieden schwer, und es bleiben einige einzelne Neutronen übrig). Zur Berechnung werden mittlere Werte der Bindungsenergie pro Nukleon aus der Grafik verwendet. Die Energie wird in der Einheit Megaelektronenvolt (MeV) angegeben.
+
+## Energiebilanz
+
+Die bei der Kernspaltung freiwerdende Energie von rund 200 MeV pro Spaltung verteilt sich auf die Teilchen und Strahlungen, die bei der Kernspaltung entstehen. Die Tabelle zeigt Energiewerte eines typischen Spaltungsvorgangs. Der größte Teil dieser Energie kann in einem Kernreaktor genutzt werden; nur die Energie der entweichenden Antineutrinos und eines Teils der Gammastrahlung wird nicht in Wärme umgesetzt.
+
+# Spaltbarkeit
+
+## Thermische Neutronen
+
+Durch thermische Neutronen - d. h. solche mit relativ geringer kinetischer Energie - sind meistens nur Isotope mit ungerader Neutronenzahl gut spaltbar. Nur diese Atomkerne gewinnen durch die Aufnahme eines Neutrons Paarenergie hinzu. "Gut spaltbar" heißt dabei, dass der Wirkungsquerschnitt des Kerns für Spaltung durch ein thermisches Neutron hunderte bis tausende Barn (b) beträgt. "Schlecht spaltbar" bedeutet entsprechend, dass dieser Wirkungsquerschnitt nur von der Größenordnung 1 b oder kleiner ist.
+
+Beispiel: Americium hat als Element 95 mit seiner ungeraden Protonenzahl bei ungeraden Nukleonenzahlen eine gerade Zahl von Neutronen, während Plutonium, als 94. Element, mit seiner geraden Protonenzahl bei ungeraden Nukleonenzahlen auch ungerade Neutronenzahlen hat. Deshalb ist Americium ^241Am mit thermischen Neutronen schlecht spaltbar (3,1 Barn), im Gegensatz zu Plutonium ^241Pu (1010 Barn).
+
+## Schnelle Neutronen
+
+Die bei der Spaltung neu freigesetzten Neutronen haben kinetische Energien im MeV-Bereich. Mit solchen schnellen Neutronen sind auch Nuklide mit gerader Neutronenzahl spaltbar; die Paarenergie wirkt sich dann auf den Wirkungsquerschnitt kaum noch aus. Allerdings erreichen die Wirkungsquerschnitte für die "schnelle Spaltung" nicht die hohen Werte mancher "thermischen" Spaltungen.
+
+Die schnelle Spaltung führt bei einigen Spaltstoffen zu einer besonders hohen Ausbeute an neuen Neutronen pro gespaltenem Kern. Dies wird in Brutreaktoren ausgenutzt.
+
+In der Dreistufenbombe werden durch Kernfusion von Wasserstoffisotopen sehr schnelle Neutronen mit mehr als 14 MeV erzeugt. Diese spalten in der aus abgereichertem Uran bestehenden Bombenhülle Uran-238-Kerne. Die Sprengkraft der Bombe und auch der Fallout werden dadurch stark erhöht.
+
+# Kritische Masse
+
+Die kleinste Masse eines spaltbaren Materials, in der eine Kettenreaktion aufrechterhalten werden kann, heißt kritische Masse. Sie hängt von der Anwesenheit und Menge einer Moderatorsubstanz, der geometrischen Anordnung und anderen Faktoren ab. Ein dünnes Blech würde fast alle Neutronen nach außen verlieren, während innerhalb eines kompakten Objekts Neutronen eher auf weitere Atomkerne treffen. Die kleinste kritische Masse wird bei kugelförmiger Anordnung erreicht. Durch Kompression des Materials kann diese noch verringert werden; eine absolute untere Grenze existiert nicht. Die Geometrieabhängigkeit der kritischen Masse wird ausgenutzt, um beim Herstellen oder Bearbeiten von Kernbrennstoffen die zur Kettenreaktion führende Kritikalität zu vermeiden. So werden etwa chemische Reaktionen in flachen Wannen durchgeführt, in denen das Material über weite Flächen verteilt ist.
+
+# Technische Bedeutung
+
+## Kernreaktoren
+
+Wirtschaftliche Bedeutung hat die neutroneninduzierte Spaltung als Kettenreaktion in Kernreaktoren. Hauptsächlich werden die Nuklide Uran-235 und Plutonium-239 verwendet. In Planung bzw. Erprobung waren auch Kernreaktoren auf Basis von Thorium-232 und Uran-233.
+
+Die freigesetzte Energie der Kernspaltung liegt mit rund 200 MeV pro Atomkern um ein Vielfaches höher als bei chemischen Reaktionen (typischerweise etwa 20 eV pro Molekül). Die Energie tritt hauptsächlich als kinetische Energie der Spaltfragmente auf, zu einem kleineren Teil auch in der Strahlung aus deren radioaktiven Zerfällen. Auch die für die Regelbarkeit von Kernreaktoren entscheidend wichtigen verzögerten Neutronen werden nach der eigentlichen Spaltungsreaktion aus den Spaltfragmenten freigesetzt.
+
+In Reaktoren werden die Bewegungsenergie der Spaltprodukte und die Energie der entstehenden Strahlung durch Stöße mit dem Material der Umgebung in Wärme gewandelt. Nur die entstehenden Elektron-Antineutrinos, ein Teil der Gammastrahlung und ein Teil der freien Neutronen entweichen aus der Reaktionszone, dem Reaktorkern.
+
+## Kernwaffen
+
+Die exponentiell anwachsende Kernspaltungs-Kettenreaktion einer prompt überkritischen Spaltstoffanordnung dient als Energiequelle für "normale" Kernwaffen. Die "zerstörende Energie" wird primär als Lichtstrahlung, Hitze und Radioaktivität sowie sekundär in Form einer Druckwelle freigesetzt.
+
+Bei Wasserstoffbomben dient eine Kernspaltung als Zünder für eine Kernfusion, also das Verschmelzen von leichten Atomkernen.
+
+# Forschungsgeschichte
+
+Seit den Arbeiten von Ernest Rutherford war bekannt, dass Atomkerne durch den Beschuss mit schnellen Teilchen verändert werden können. Rutherford selbst verwandelte 1917 einen Stickstoffkern durch Beschuss mit Alphateilchen in Sauerstoff plus Proton. Solche Kernreaktionen und Kern-Umwandlungen wurden in den 1920er Jahren "Atomzertrümmerung" genannt. Erste Beschleunigeranlagen wurden damit auch als englisch atom smasher bezeichnet, wie z. B. der Westinghouse Atom Smasher.
+
+Mit Entdeckung des Neutrons im Jahre 1932 durch James Chadwick wurde klar, dass es viele Möglichkeiten der Umwandlung von Atomkernen geben musste. Unter anderem versuchte man, durch Einbringen von Neutronen in schwere Kerne neue, noch schwerere Nuklide herzustellen.
+
+Nach Vermutungen von Enrico Fermi, der in Rom bereits Spaltprodukte des Urans sah, aber falsch interpretierte, vertrat u. a. Ida Noddack-Tacke die zutreffende Annahme der Spaltung des neugebildeten Kerns. Allerdings galten diese spekulativen Vermutungen 1934 noch als unseriös, und kein Physiker überprüfte diese experimentell, auch Ida Noddack selbst nicht. Otto Hahn und seinem Assistenten Fritz Straßmann gelang dann am 17. Dezember 1938 am Berliner Kaiser-Wilhelm-Institut für Chemie der Beweis einer neutroneninduzierten Kernspaltung von Uran durch den radiochemischen Nachweis des Spaltprodukts Barium. Sie veröffentlichten ihre Entdeckung im Januar und Februar 1939 in der Zeitschrift "Die Naturwissenschaften". Lise Meitner befand sich zu diesem Zeitpunkt bereits seit einigen Monaten in Schweden, wohin sie mit Hahns Hilfe emigriert war, da sie als Jüdin aus Deutschland fliehen musste. Gemeinsam mit ihrem ebenfalls emigrierten Neffen Otto Frisch konnte sie am 10. Februar 1939 eine erste physikalische Deutung des Spaltungsprozesses in der englischen Wissenschaftszeitschrift "Nature" veröffentlichen, da Hahn sie als erste über die radiochemischen Ergebnisse brieflich unterrichtet hatte. Otto Hahn und Fritz Straßmann gelten daher als die Entdecker der Kernspaltung, und Lise Meitner und Otto Frisch als die ersten, die eine korrekte theoretische Erklärung des Vorgangs publizierten. Von Frisch stammt auch der Ausdruck nuclear fission, also "Kernspaltung", der dann international übernommen wurde, während Hahn ursprünglich die Bezeichnung "Uranspaltung" verwendet hatte.
+
+Am 16. Januar 1939 reiste Niels Bohr in die USA, um einige Monate mit Albert Einstein physikalische Probleme zu erörtern. Kurz vor seiner Abreise aus Dänemark berichteten ihm Frisch und Meitner von ihrer Deutung der Hahn-Straßmannschen Versuchsergebnisse. Bohr teilte dies nach seiner Ankunft in den USA seinem früheren Schüler John Archibald Wheeler sowie anderen Interessierten mit. Durch sie verbreitete sich die Neuigkeit unter anderen Physikern, unter ihnen auch Enrico Fermi von der Columbia-Universität, New York, genauer dem Pupin Physics Laboratory. Dort gelang es Herbert Anderson, John Dunning, Enrico Fermi, u. a. noch im selben Jahr (1939) erstmals, die Uran-Spaltung in den USA zu reproduzieren und zu bestätigen.
+
+Fermi, neben Leo Szilard, erkannte die Möglichkeit der Nutzung einer kontrollierten Spaltungs-Kettenreaktion und führte mit seinem Team 1942 in Chicago das erste erfolgreiche Reaktorexperiment, genannt Chicago Pile No 1, durch. Genauer gelang es dem Team, eine spaltbare Anordnung so zu konfigurieren, dass eine selbst erhaltende Kettenreaktion eintrat. Insgesamt wurden hunderte Anordnung aufgebaut und erprobt. Harry Daghlian und Louis Slotin fügten erstmals Atomkerne zu einer Kettenreaktion zusammen. Wenige Jahre später ging man dann zu großen Reaktoren über, wie z. B. dem Brookhaven Reaktor oder dem X-Reaktor am Oak Ridge National Laboratory (ORNL). Ab diesem Zeitpunkt entwickelte sich die Theorie der Kernspaltung und Reaktorphysik zu einem eigenständigen Forschungsgebiet.

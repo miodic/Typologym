@@ -77,6 +77,31 @@ physics: Sun
 physics: Star
 physics: Galaxy
 physics: Big Bang
+physics: Proton
+physics: Neutron
+physics: Atomic nucleus
+physics: Quark
+physics: Neutrino
+physics: Standard Model
+physics: Velocity
+physics: Speed of light
+physics: Pressure
+physics: Heat
+physics: Friction
+physics: Supernova
+physics: Electric current
+physics: Voltage
+physics: Radioactive decay
+physics: Nuclear fission
+physics: Nuclear fusion
+physics: Frequency
+physics: Optics
+physics: Refraction
+physics: Planet
+physics: Solar System
+physics: Moon
+physics: Universe
+physics: Dark matter
 chemistry: Periodic table
 chemistry: Chemical element
 chemistry: Molecule
