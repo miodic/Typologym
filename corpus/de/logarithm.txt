@@ -1,0 +1,812 @@
+title: Logarithmus
+qid: Q11197
+lang: de
+topic: mathematics
+revision: 271567434
+url: https://de.wikipedia.org/wiki/Logarithmus
+license: CC BY-SA 4.0
+
+Als Logarithmus (Plural: Logarithmen; von altgriechisch {λόγος} logos, "Verständnis, Lehre, Verhältnis", und {ἀριθμός}, arithmos, "Zahl") einer Zahl bezeichnet man den Exponenten, mit dem eine vorher festgelegte Zahl, die Basis, potenziert werden muss, um die gegebene Zahl, den Numerus, zu erhalten. Logarithmen sind zunächst nur für positive reelle Zahlen definiert, auch die Basis muss positiv - und von 1 verschieden - sein.
+
+Der Logarithmus einer positiven reellen Zahl $x$ zur Basis $b$ ist also diejenige Zahl $y$, welche die Gleichung $b^y = x$ löst. Man schreibt $y=\log_b(x)$; weitere Notationen siehe Bezeichnungen. Das Logarithmieren, d. h. der Übergang von $x$ zu $\log_b(x)$, ist damit eine Umkehroperation des Potenzierens. Die Funktion, die bei gegebener fester Basis $b$ jeder positiven Zahl ihren Logarithmus zuordnet, nennt man Logarithmusfunktion zur Basis $b$.
+
+Mit Logarithmen lassen sich sehr stark wachsende Zahlenreihen übersichtlich darstellen, da der Logarithmus für große Zahlen viel langsamer steigt als die Zahlen selbst. Wie die Gleichung $\log_b(x\cdot y)=\log_b(x)+\log_b(y)$ zeigt, kann man durch Logarithmieren eine Multiplikation durch die viel weniger rechenintensive Addition ersetzen. Auch beschreiben Logarithmen auf mathematisch elegante Weise viele technische Prozesse sowie Phänomene der Natur wie etwa das Verhalten einer Halbleiter-Diode, die Spirale eines Schneckenhauses oder die Wahrnehmung unterschiedlicher Lautstärken durch das menschliche Ohr.
+
+Entsprechende mathematische Berechnungen sind bereits aus der Zeit vor Christi Geburt aus Indien überliefert. Der Begriff Logarithmus wurde von John Napier im frühen 17. Jahrhundert geprägt. Napier zu Ehren wird der Natürliche Logarithmus (s. u.) manchmal auch Napierscher Logarithmus oder Neperscher Logarithmus genannt.
+
+# Überblick
+
+Die Verwendung des Logarithmus lässt sich bis in die indische Antike zurückverfolgen. Mit dem aufstrebenden Bankwesen und dem Fortschritt der Astronomie im Europa des 17. Jahrhunderts erlangte der Logarithmus immer mehr Bedeutung. Seine Funktionswerte wurden in Tabellenwerken, den Logarithmentafeln, erfasst, um sie nachschlagen zu können und nicht immer neu berechnen zu müssen. Diese Tabellen wurden schließlich durch Rechenschieber und später durch Taschenrechner verdrängt. Der Wechsel von den Tabellen zum Rechenschieber erfolgte in deutschen Schulen in den 1960er Jahren, der Wechsel zu Taschenrechnern ab den 1970er Jahren.
+
+Zentrale Aspekte des Lebens lassen sich mit Hilfe von Logarithmen beschreiben. So nimmt zum Beispiel die Stärke eines Sinneseindrucks in Abhängigkeit von einer physikalischen Größe wie Helligkeit oder Lautstärke entsprechend dem Verlauf einer Logarithmusfunktion zu. Gleiches gilt für die wahrgenommene Tonhöhe in Abhängigkeit von der Frequenz eines Tones.
+
+Logarithmen erlangten ihre historische Bedeutung durch den Zusammenhang
+
+~~~
+\log(xy) = \log x + \log y,
+~~~
+
+der es erlaubt, eine Multiplikation durch eine Addition auszudrücken.
+
+Formal sind Logarithmen alle Lösungen $x$ der Gleichung
+
+~~~
+a = b^x
+~~~
+
+zu vorgegebenen Größen $a$ und $b$.
+
+Je nachdem, über welchem Zahlenbereich und für welche Größen diese Gleichung betrachtet wird, hat sie keine, mehrere oder genau eine Lösung. Ist die Lösung eindeutig, dann wird sie als der Logarithmus von $a$ zur Basis $b$ bezeichnet und man schreibt
+
+~~~
+x = \log_b a
+~~~
+
+Beispielsweise ist der Logarithmus von 8 zur Basis 2 gleich 3, geschrieben $\log_2 8 = 3$, denn es ist $2^3=8$.
+
+Falls die obige Gleichung nach $b$ aufzulösen ist anstatt nach $x$, so ist die Lösung gegeben durch die $x$-te Wurzel aus $a$.
+
+Am bekanntesten und am weitesten verbreitet ist der Logarithmus über den positiven reellen Zahlen, der im Folgenden vornehmlich dargestellt wird.
+
+# Geschichte
+
+Indische Mathematiker im 2. Jahrhundert v. Chr. haben als Erste Logarithmen erwähnt. Schon in der Antike nutzten sie Logarithmen zur Basis 2 für ihre Berechnungen. Im 8. Jahrhundert beschrieb der indische Mathematiker Virasena Logarithmen zur Basis 3 und 4. Ab dem 13. Jahrhundert wurden von arabischen Mathematikern ganze logarithmische Tabellenwerke erstellt.
+
+Nicolas Chuquet arbeitete klar die Rechengesetze für Potenzen $a^n\cdot a^m=a^{n+m}$ und $(a^n)^m = a^{n\cdot m}$ heraus durch eine gegenüberstellende Anordnung einer arithmetischen und einer geometrischen Reihe.
+
+Der deutsche Mathematiker Michael Stifel formulierte ähnlich im Jahr 1544 die Beziehungen $q^m\cdot q^n = q^{m+n}$ und $\tfrac{q^m}{q^n} = q^{m-n}$ neben anderen Autoren des 16. Jahrhunderts. Die Reduktion von Multiplikation auf Addition steht neben trigonometrischen Additionsformeln am Beginn der Entwicklung der Logarithmen. Stifel ließ nur ganzzahlige Exponenten zu. John Napiers (1550-1617) Idee war dagegen, einen stetigen Wertebereich für die Exponenten zuzulassen.
+
+Im 17. Jahrhundert entwickelte der Schweizer Uhrmacher Jost Bürgi (1552-1632) ein neues System zur Berechnung von Logarithmen, das er 1620 nach langer Arbeit veröffentlichte. Aber schon vorher, im Jahre 1614, veröffentlichte der schottische Denker John Napier ein Buch über Logarithmen, das ihn als "Erfinder der Logarithmen" berühmt machte. Ihre Arbeiten und Erkenntnisse über Logarithmen entwickelten Bürgi und Napier jedoch unabhängig voneinander.
+
+Das griechische Wort "Logarithmus" bedeutet auf Deutsch "Verhältniszahl" und stammt von Napier. Es gilt nämlich: Genau dann steht $a$ zu $b$ im selben Verhältnis wie $c$ zu $d$ (als Formel: $a:b = c:d$), wenn die Unterschiede ihrer Logarithmen übereinstimmen (als Formel: $\log(a) - \log(b) = \log(c) - \log(d)$). Erstmals veröffentlicht wurden Logarithmen von diesem unter dem Titel Mirifici logarithmorum canonis descriptio, was mit Beschreibung des wunderbaren Kanons der Logarithmen übersetzt werden kann.
+
+Nachdem sich Henry Briggs mit dieser Schrift beschäftigt hatte, nahm er mit ihrem Autor Kontakt auf und schlug vor, für die Logarithmen die Basis 10 zu verwenden (abgekürzt lg). Diese verbreiteten sich schnell und wurden besonders in der Astronomie geschätzt, was auch Pierre-Simon Laplace, im Vergleich zu den vorher benutzten trigonometrischen Tafeln, feststellte:
+
+Wird die Eulersche Zahl $\mathrm{e}$ - die im Jahre 1728 von Leonhard Euler (1707-1783) bestimmt und erstmals 1742 veröffentlicht wurde - als Basis des Logarithmus verwendet, so nennt man ihn den natürlichen Logarithmus. Der natürliche Logarithmus wird dabei durch "ln" abgekürzt.
+
+Mit den Logarithmen war die mathematische Grundlage für die Weiterentwicklung des mechanischen Rechenschiebers gelegt; denn die Funktionsweise des Rechenschiebers basiert auf dem Prinzip der Addition und Subtraktion von Logarithmen.
+
+# Logarithmus in Anwendung und Natur
+
+Anwendungen des Logarithmus finden sich vielfach in der Wissenschaft, wenn der Wertebereich viele Größenordnungen umfasst. Daten werden entweder mit einer logarithmischen Skala dargestellt, oder es werden logarithmisch definierte Größen verwendet, wie zum Beispiel beim pH-Wert oder bei der Empfindlichkeit der Sinnesorgane.
+
+## In der belebten Natur
+
+In der belebten Natur finden sich zahlreiche Beispiele logarithmischer Spiralen, so z. B. das Wachstum von Schneckenhäusern oder die Anordnung der Kerne auf der Sonnenblume.
+
+## Schalldruckpegel
+
+Der Schalldruckpegel wird als logarithmisches Maß zur Beschreibung der Stärke eines Schallereignisses verwendet. Dazu wird die Hilfsmaßeinheit Dezibel (dB) verwendet.
+
+## Helligkeitsempfindung
+
+Auch für die Sinnesempfindung der Helligkeit hat sich eine logarithmische Bewertung bewährt (Weber-Fechner-Gesetz), da das menschliche Auge zwischen Dämmerung und hellem Sonnenschein bis zu 10,5 Zehnerpotenzen an physikalischer Leuchtdichte überbrücken kann.
+
+## pH-Wert
+
+Der pH-Wert ist das Maß für den sauren oder basischen Charakter einer wässrigen Lösung. Anmerkung: In der Chemie werden logarithmische Skalen im Allgemeinen durch ein vorangestelltes p (für Potenz) gekennzeichnet, zum Beispiel beim pKS- oder pKB-Wert.
+
+## Richterskala
+
+Die Richterskala, die zur Beschreibung von Erdbebenstärken genutzt wird, basiert auf einer deka-logarithmischen Einteilung. Die Erdbebenstärke steigt daher von Stufe zu Stufe exponentiell.
+
+## Sternhelligkeiten
+
+Sternhelligkeiten werden in astronomischen Größenklassen angegeben, die ein logarithmisches Maß der tatsächlichen Strahlungsstärke darstellt.
+
+## Rechenschieber
+
+Bevor elektronische Rechenmaschinen zur Verfügung standen, nutzte man die Logarithmengesetze aus, um Multiplikationen zu Additionen und Divisionen zu Subtraktionen zu vereinfachen. Die Berechnung der Quadratwurzel vereinfacht sich auf der Ebene des Logarithmus zu einer Division durch Zwei. Weil der Logarithmus selbst nicht so leicht zu berechnen ist, waren Rechenschieber mit ihren logarithmischen Skaleneinteilungen und Logarithmische Rechentafeln (Logarithmentafeln) weit verbreitete Hilfsmittel.
+
+## Wachstums- und Zerfallsprozesse
+
+Typische Aufgabenstellungen bei Wachstums- und Zerfallsprozessen lassen sich durch die Umkehrfunktion des Logarithmus - die Exponentialfunktion - modellieren. Siehe Exponentieller Vorgang, Absorption.
+
+## Anzahl der Ziffern einer Zahl
+
+Berechnung der Anzahl der Ziffern, die zur Darstellung einer natürlichen Zahl in einem Stellenwertsystem benötigt werden. Um eine natürliche Zahl $n$ zur Basis $b$ darzustellen, werden $1+\lfloor \log_b n \rfloor$ Stellen benötigt. Die Klammern bedeuten dabei Abrunden auf die nächste ganze Zahl, die kleiner oder gleich ist.
+
+Zum Beispiel ist $\log_2 100\approx 6{,}64$. Die obige Formel liefert den Wert 7. Man braucht also 7 Ziffern, um 100 im Dualsystem darzustellen, nämlich $100=1100100_2$. Stellt man hingegen 100 im Hexadezimalsystem dar, dann benötigt man dazu zwei Stellen, denn $\log_{16} 100\approx 1{,}66$. Es ist $100=64_{16}$.
+
+## Benfordsches Gesetz
+
+Die Verteilung der Ziffern von Zahlen in empirischen Datensätzen, zum Beispiel ihrer ersten Ziffern, folgt einer logarithmischen Verteilung, dem Benfordschen Gesetz.
+
+## Informationseinheit
+
+Messung der Informationsmenge; die Informationstheorie sagt, dass, wenn etwas mit Wahrscheinlichkeit $p$ auftritt, das Wissen über das tatsächliche Auftreten davon eine Informationsmenge von $\log_2 \tfrac 1p$ bit ergibt. Zum Beispiel erhält man beim Ergebnis "Kopf" eines fairen Münzwurfs ($p=0{,}5$) die Informationsmenge $\log_2 2 = 1$ bit, und es genügt ein Bit, um diese Information zu codieren.
+
+## Kryptographie
+
+Der diskrete Logarithmus ist in endlichen Körpern und darauf definierten elliptischen Kurven erheblich aufwändiger zu berechnen als seine Umkehrfunktion, die diskrete Exponentialfunktion. Letztere kann daher als sogenannte Einwegfunktion in der Kryptografie zur Verschlüsselung angewandt werden.
+
+## Logarithmische Zeitskalen
+
+Logarithmische Zeitskalen finden sich in der Geschichte der Technik ebenso wie in der geologischen Zeitskala.
+
+## Intervalle der Musiktheorie
+
+Intervalle haben einen exponentiellen Frequenzverlauf. Das Gehör jedoch empfindet diese als linear. Die Größen von Intervallen werden daher als multiplikative Faktoren auf Frequenzen aufgefasst und als rationale Zahlen oder als Logarithmen angegeben. In diesem Fall wird die Oktave in 1200 Cent unterteilt. Beispiel:
+
+~~~
+1200\cdot\log_2\big(\tfrac{5}{4}\big)\,\text{Cent} \approx 386{,}314\,\text{Cent}
+1200\cdot\log_2\big(\tfrac{3}{2}\big)\,\text{Cent} \approx 701{,}955\,\text{Cent}
+~~~
+
+## Graphische Darstellung von Funktionen
+
+Zur graphischen Darstellung von Funktionen werden spezielle mathematische Papiere verwendet, wie beispielsweise einfachlogarithmisches Papier oder doppeltlogarithmisches Papier.
+
+# Bezeichnungen
+
+Man schreibt für den Logarithmus von $a$ zur Basis $b$
+
+~~~
+x = \log_b a
+~~~
+
+und sagt: "$x$ ist der Logarithmus von $a$ zur Basis $b$". $a$ heißt Numerus oder veraltet auch Logarithmand. Das Ergebnis $x$ des Logarithmierens gibt also an, mit welchem Exponenten man die Basis $b$ potenzieren muss, um den Numerus $a$ zu erhalten.
+
+Für die Vorkommastellen des Logarithmus wird meist der Begriff Charakteristik (manchmal auch Kennzahl) verwendet, seine Nachkommastellen werden Mantisse genannt.
+
+Die Schreibweise
+
+~~~
+\operatorname{log}_b a
+~~~
+
+ist das allgemeine mathematische Zeichen für den Logarithmus gemäß DIN 1302. Seltener findet man auch davon abweichende Schreibweisen, wie zum Beispiel ${}_b \,\!\log a$.
+
+Das Zeichen $\log$ ohne eine angegebene Basis wird verwendet, wenn die verwendete Basis keine Rolle spielt, wenn diese getrennt vereinbart wird, aus dem Zusammenhang ersichtlich ist oder aufgrund einer Konvention festgelegt ist. In technischen Anwendungen (so z. B. auf den meisten Taschenrechnern) steht $\log$ oft für den dekadischen Logarithmus. In theoretischen Abhandlungen, insbesondere zu zahlentheoretischen Themen, steht $\log$ oft für den natürlichen Logarithmus.
+
+Darüber hinaus sind für den Logarithmus in DIN 1302 je nach Anwendung spezielle Schreibweisen festgelegt:
+
+Ein ähnlich aussehendes Funktionszeichen ist $\operatorname{li}a$ für den Integrallogarithmus. Bei dieser Funktion handelt es sich aber nicht um eine Logarithmusfunktion.
+
+# Definition
+
+Der Logarithmus kann mathematisch stets als eine Schar von Funktionen (deren Parameter mit $b$ bezeichnet sei)
+
+~~~
+\log_b\colon \R^+ \to \R
+~~~
+
+aufgefasst werden. Ihre einzelnen Logarithmusfunktionen sind dabei nur unterschiedliche (reelle, aber ungleich null) Vielfache voneinander.
+
+Über den positiven reellen Zahlen kann er auf verschiedene Arten eingeführt werden. Je nach Hintergrund und Intention wird man den einen oder anderen didaktischen Zugang wählen. Die verschiedenen Definitionen des reellen Logarithmus sind dabei untereinander äquivalent und erfolgen hier mit besonderem Fokus auf den natürlichen Logarithmus, der aus Sicht des Mathematikers auf natürliche Weise auftritt, wie bei dem Zugang über die Stammfunktion von $\tfrac{1}{t}$ erkennbar ist.
+
+## Als Umkehrfunktion der Exponentialfunktion
+
+Der Logarithmus zur Basis $b$ ist die Umkehrfunktion der allgemeinen Exponentialfunktion zur positiven Basis $b\ne 1$:
+
+~~~
+x \mapsto b^x.
+~~~
+
+Die Funktionen $b^x$ und $\log_b x$ sind also Umkehrfunktionen voneinander, d. h. Logarithmieren macht Exponenzieren rückgängig und umgekehrt:
+
+~~~
+b^{\log_b x} = x \quad \text{und} \quad \log_b(b^x) = x.
+~~~
+
+Der natürliche Logarithmus ergibt sich mit der Basis $b=\mathrm{e}$, wobei
+
+~~~
+\mathrm{e} = 2{,}718281828459\ldots
+~~~
+
+die Eulersche Zahl ist.
+
+## Als Lösung einer Funktionalgleichung
+
+Die Logarithmusfunktionen sind die nicht-trivialen, stetigen Lösungen $L$ der Funktionalgleichung
+
+~~~
+L(x \cdot y) = L(x) + L(y).
+~~~
+
+Ihre Lösungen erfüllen stets $L(1)=0$ und erweisen sich sogar als differenzierbar. Den natürlichen Logarithmus erhält man dann zusammen mit der Zusatzbedingung
+
+~~~
+L'(1) = 1.
+~~~
+
+Die Zusatzbedingung ist einer der Gründe dafür, den so erhaltenen Logarithmus als natürlich zu bezeichnen. Wollte man den Logarithmus zu einer anderen Basis $b$ über die Zusatzbedingung erhalten, dann müsste man
+
+~~~
+L'(1) = \frac 1{\ln b}
+~~~
+
+fordern und würde wieder den natürlichen Logarithmus benötigen.
+
+Die triviale Lösung obiger Funktionalgleichung ist die Nullfunktion $L(x) = 0$, die nicht als Logarithmusfunktion angesehen wird, und die einzige Lösung der Funktionalgleichung, für die auch $L(0)$ definiert ist.
+
+Der Logarithmus vermittelt aufgrund obiger Funktionalgleichung daher insbesondere eine strukturerhaltende Abbildung von den positiven reellen Zahlen mit ihrer multiplikativen Struktur auf die gesamten reellen Zahlen mit deren additiver Struktur. Dies kann man auch explizit als Bedingung fordern und gelangt damit zur Herleitung.
+
+## Als Isomorphismus
+
+Die reellwertigen Logarithmen sind genau die stetigen Isomorphismen
+
+~~~
+L\colon(\R^+\!,\,\cdot\,) \longrightarrow (\R,+)
+~~~
+
+Diese Definition legt die Funktion $L$ bis auf eine multiplikative Konstante eindeutig fest.
+
+Der algebraische Zugang betont ebenso wie der Zugang über die Funktionalgleichung die historische Bedeutung des Logarithmus als Rechenhilfe: Er ermöglicht es, eine Multiplikation in eine Addition "umzuwandeln".
+
+## Als Stammfunktion von f mit f(x)=1/x
+
+Die Funktion
+
+~~~
+L\colon t \mapsto \int_1^t \frac 1x\,\mathrm dx
+~~~
+
+mit $t>0$ ist gerade der natürliche Logarithmus: Es ist $L=\ln$. Zum Logarithmus mit der Basis $b$ gelangt man durch Division der Funktion $L$ durch die Konstante $L(b)= \ln b$. Als uneigentliches Integral von $f$, oder beliebiger willkürlicher (positiver) unterer Integrationsgrenze, betrachtet, würde man nur noch eine zusätzliche, additive Konstante erhalten, aber immer nur den Logarithmus zur Basis $\mathrm{e}$ bekommen.
+
+## Als Potenzreihe
+
+Der natürliche Logarithmus kann als Potenzreihe gemäß
+
+~~~
+\ln(1+x) = \sum_{k=1}^\infty (-1)^{k+1} \frac{x^k}k = x-\frac{x^2}2 + \frac{x^3}3 -\frac{x^4}4 + \dotsb
+~~~
+
+eingeführt werden. Diese Reihe konvergiert für $|x|<1$ und für $x=1$.
+
+Für eine numerische Berechnung des Werts $\ln(1+x)$ für $x>1$ ist die Beziehung $\ln(1+x)=-\ln\Bigl(1 - \frac x{1+x}\Bigr)$ nützlich.
+
+## Anmerkung
+
+Diese Definitionen können auch herangezogen werden, um Logarithmen auf anderen mathematischen Strukturen zu erhalten, wie z. B. auf den komplexen Zahlen. Das setzt voraus, dass in der betreffenden Struktur die zur Definition verwendeten Konzepte existieren.
+
+Um etwa den diskreten Logarithmus auf einer Gruppe zu definieren, können Konzepte wie Differentiation/Integration nicht herangezogen werden, weil sie dort gar nicht existieren. (Die Definition geschieht dort als Umkehrung der Potenzierung mit ganzen Exponenten, die wiederum aus mehrfachem Anwenden der einen Verknüpfung der Gruppe definiert ist.)
+
+# Rechenregeln und grundlegende Eigenschaften
+
+## Logarithmengesetze
+
+Im Folgenden wird stets vorausgesetzt, dass die Variablen $x, y, x_i, r, a, b$ von Null verschieden sind; im Falle des reellen Logarithmus werden die Zahlen sogar als positiv vorausgesetzt. Die Basen $a, b$ des Logarithmus dürfen ferner nicht 1 sein.
+
+Für das Rechnen mit Logarithmen von Produkten steht die hilfreiche Rechenregel
+
+~~~
+\log_b (x \cdot y) = \log_b x + \log_b y
+~~~
+
+zur Verfügung; oder allgemeiner:
+
+~~~
+\log_b(x_1 x_2 \dotsm x_n) = \log_b x_1 + \log_b x_2 + \dotsb + \log_b x_n
+~~~
+
+bzw.
+
+~~~
+\log_b\prod_{i=1}^n x_i = \sum_{i=1}^n \log_b x_i.
+~~~
+
+Der Logarithmus eines Produkts ist die Summe der Logarithmen der Faktoren.
+
+Die Quotienten leiten sich direkt aus den Logarithmen von Produkten ab. Hier sei nur der einfache Fall
+
+~~~
+\log_b \frac xy = \log_b x - \log_b y
+~~~
+
+angegeben. Der Logarithmus eines Quotienten ist der Logarithmus des Zählers $x$ minus den Logarithmus des Nenners $y$.
+
+Insbesondere ergibt sich daraus (da $\log 1 = 0$):
+
+~~~
+\log_b \frac 1x = - \log_b x
+~~~
+
+Allgemeiner ergibt sich direkt aus der obigen Quotientenregel das Reziprozitätsgesetz:
+
+~~~
+\log_b \frac{x}{y} = - \log_b \frac{y}{x}
+~~~
+
+Aus der Formel für Produkte kann eine Formel für Logarithmen von Summen (und Differenzen) wie $x+y$ hergeleitet werden, indem $x$ ausgeklammert wird:
+
+~~~
+x+y = x \left(1+\frac yx\right).
+~~~
+
+Damit ergibt sich die "Regel"
+
+~~~
+\log_b (x + y) = \log_b x + \log_b \left(1 + \frac yx\right).
+~~~
+
+Für Potenzen mit reellem Exponenten $r$ gilt die Regel
+
+~~~
+\log_b \left(x^r\right) = r \log_b x.
+~~~
+
+Der Logarithmus einer Potenz ist also das Produkt aus dem Exponenten mit dem Logarithmus der Basis.
+
+Auch daraus lässt sich für $r = -1$
+
+~~~
+\log_b \frac 1x = -\log_b x
+~~~
+
+ermitteln.
+
+Der Logarithmus eines Stammbruchs $\tfrac{1}{x}$ ist der negative Logarithmus des Nenners $x$.
+
+Diese Rechenregeln lassen sich von den Potenzgesetzen ableiten.
+
+Da Wurzeln nichts anderes als Potenzen mit gebrochenem Exponenten sind, ergibt sich nach der oben angegebenen Potenzregel des Logarithmus die Rechenregel
+
+~~~
+\log_b \sqrt[n]{x} = \log_b \left(x^{\frac 1n}\right) = \frac 1n\log_b x.
+~~~
+
+## Basisumrechnung
+
+Um Logarithmen zur Basis $b\ne1$ mithilfe von Logarithmen einer beliebigen Basis $a\ne1$ zu berechnen, verwendet man den Zusammenhang
+
+~~~
+\log_b x = \frac{\log_a x}{\log_a b}
+~~~
+
+denn mit $y = \log_b x$ gelten die Umformungen
+
+~~~
+\begin{align} b^y &= x \\ \log_a b^y &= \log_a x \\ y \log_a b &= \log_a x \\ y &= \frac{\log_a x}{\log_a b} \end{align}
+~~~
+
+Damit sieht man, dass sich Logarithmen zu verschiedenen Basen nur um einen konstanten Faktor voneinander unterscheiden. Die meisten Tabellenwerke stellen Logarithmen nur zur Basis 10 zur Verfügung, Taschenrechner auch zur Basis $\mathrm e$ (den natürlichen Logarithmus). Mit der obigen Formel lassen sich daraus Logarithmen zu einer beliebigen Basis berechnen.
+
+Ein prominenter Spezialfall, der sich für $\; a\ne 1 \land b\ne 1 \;$ aus obiger Formel ergibt, ist
+
+~~~
+\log_a b = \frac{1}{\log_b a} \quad
+\quad \log_a b \cdot \log_b a=1
+~~~
+
+## Nichtpositive Zahlen
+
+In den reellen Zahlen ist der Logarithmus für nichtpositive Zahlen, also Null und negative Zahlen, nicht definiert. Allerdings erfüllt $\log_b |x|$ obige Funktionalgleichung für $L(\cdot)$, solange nur $x,y \not= 0$ ist, da diese dort eine Unstetigkeitsstelle hat. Ansonsten würde für $x=0$ ja für alle $y$ stets $0 = L(y)$ folgen, wenn man ihre Gültigkeit auf ganz $\R$, also auch bei $x=0$, verlangen würde.
+
+In der Funktionentheorie, in der Funktionen von komplexen Zahlen betrachtet werden, kann man den Logarithmus auch für negative Zahlen definieren (siehe Komplexer Logarithmus), allerdings gelten dann einige der Rechenregeln nicht mehr. Auch in diesem Zusammenhang ist 0 keine isolierte Singularität, sondern ein Verzweigungspunkt.
+
+## Ableitung und Integral
+
+Die natürliche Logarithmusfunktion ist die Umkehrfunktion der Exponentialfunktion. Daher erhält man die Ableitung des natürlichen Logarithmus einfach durch Anwendung der Umkehrregel (siehe Beispiel dort). Es ergibt sich
+
+~~~
+\frac{\mathrm d}{\mathrm dx} \ln (x) = \frac 1x
+~~~
+
+für positives $x$. Für negatives $x$ folgt daraus (wegen $-x > 0$ und unter Anwendung der Kettenregel)
+
+~~~
+\frac{\mathrm d}{\mathrm dx} \ln (-x) = \frac{1}{-x}\cdot (-1) = \frac 1x
+~~~
+
+und wegen $|x|=\begin{cases} x, & \text{für }x>0\\-x, & \text{für }x<0\end{cases}$ lässt sich beides zu
+
+~~~
+\forall\ x\ne 0\colon \frac{\mathrm d}{\mathrm dx} \ln |x| = \frac 1x
+~~~
+
+zusammenfassen. Für allgemeine Logarithmen gilt:
+
+~~~
+\frac{\mathrm d}{\mathrm dx} \log_b |x| = \frac 1{x\ln b}.
+~~~
+
+Für alle reellen $x \ne 0$ ist
+
+~~~
+\int_{-1}^x{\frac{1}{t}\,\mathrm dt} = \ln |x|,
+~~~
+
+wobei für positives $x$ (wenn also über den Pol bei $t=0$ integriert wird) der Hauptwert des Integrals zu nehmen ist.
+
+Die Stammfunktion (auch bekannt als unbestimmtes Integral) des natürlichen Logarithmus lässt sich durch partielle Integration gewinnen:
+
+~~~
+\begin{align} \int{\ln |x|\,\mathrm dx} &= \int 1\cdot\ln |x|\,\mathrm dx\\ &= \int \frac{\mathrm d}{\mathrm dx} x \cdot \ln |x|\,\mathrm dx\\ &= x\ln |x|-\int x\frac 1x\,\mathrm dx\\ &= x\ln |x|\;-x+C. \end{align}
+~~~
+
+Ist bei einem bestimmten Integral des natürlichen Logarithmus eine der Grenzen Null, so kann die Regel von de L'Hospital angewendet werden.
+
+da
+
+~~~
+\begin{align} \lim_{x\to 0^+} x\ln x &= \lim_{x\to 0^+} \frac{\ln x}{1/x}\\ &= \lim_{x\to 0^+} \frac{1/x}{-1/x^2}\\ &= \lim_{x\to 0^+} -x\\ &= 0. \end{align}
+~~~
+
+## Kurvendiskussion
+
+~~~
+\lim_{x \to 0^+} \log_b x = \begin{cases} -\infty, & \text{wenn } b>1\\ +\infty, & \text{wenn } b<1 \end{cases}
+~~~
+
+~~~
+\lim_{x \to \infty} \log_b x = \begin{cases} +\infty, & \text{wenn } b>1\\ -\infty, & \text{wenn } b<1 \end{cases}
+~~~
+
+~~~
+(\log_b |x|)' = \frac 1{x\ln b}
+~~~
+
+# Natürlicher Logarithmus
+
+Der Logarithmus zur Basis $\mathrm{e}$ (der Eulerschen Zahl) wird auch als natürlicher Logarithmus bezeichnet und mit "ln" oder oft auch "log" (ohne Tiefstellung) abgekürzt:
+
+~~~
+y = \mathrm{e}^x
+x = \log_\mathrm{e} y = \ln y
+~~~
+
+~~~
+\ln(\mathrm{e}^x) = x
+~~~
+
+Die Zahl $\mathrm{e}$ ist z. B. dadurch ausgezeichnet (und könnte auch so definiert werden), dass die Exponentialfunktion $\mathrm{e}^x$ sich bei Ableitung nach $x$ wieder selbst reproduziert, als Formel:
+
+~~~
+\frac{\mathrm d}{\mathrm dx} \mathrm{e}^x = \mathrm{e}^x.
+~~~
+
+Der Begriff natürlicher Logarithmus wurde gewählt, weil sowohl die Exponentialfunktion als auch der Logarithmus zur Basis $\mathrm{e}$ in vielen Zusammenhängen (Integralrechnung, Differentialrechnung, Komplexe Zahlen, Trigonometrie) auf natürliche Weise ohne Vorfaktoren auftreten. Insbesondere lässt sich der natürliche Logarithmus sehr einfach integrieren und differenzieren.
+
+Der natürliche Logarithmus $\ln$ ist eine Stammfunktion $F$ der Kehrwertfunktion $f$ mit $f(x)=x^{-1}=\tfrac{1}{x}$, nämlich genau die mit $F(1)=0$.
+
+# Berechnung des Logarithmus
+
+Die Berechnung eines Logarithmus lässt sich "mit Papier und Bleistift" nur mühsam durch die vielfache Wiederholung bestimmter Rechenvorgänge erreichen, wobei das Ergebnis des gerade ausgeführten Schrittes als Ausgangsbasis für den nächsten Rechenschritt verwendet wird, also durch eine iterative Vorgehensweise.
+
+Meist wird der Wert mittels einer numerischen Approximation genähert. Dazu gibt es verschiedene mögliche Vorgehensweisen, von denen einige im Folgenden dargestellt sind. Anfangs ist das Ergebnis dieser Teilschritte jeweils relativ weit entfernt von dem korrekten Ergebnis, wird aber bei jedem weiteren Rechenschritt genauer: Der numerische Wert konvergiert zu dem korrekten Ergebnis.
+
+Iterativen Rechenoperationen sind, so der Algorithmus ausreichend gut konvergiert und numerisch stabil ist, auch geeignet, um sie automatisch von einem Rechner ausführen zu lassen. Meist kommen dabei speziell auf digitalen Schaltungen optimierte Algorithmen wie CORDIC zu Anwendung, welche beispielsweise ab den 1960er-Jahren in Taschenrechnern und in Folge in Gleitkommaeinheiten in Prozessoren eingesetzt werden.
+
+Die folgenden Rechenbeispiele sind jeweils zur Berechnung des Logarithmus einer beliebigen Zahl zur Basis e (natürlicher Logarithmus) oder 2 geeignet.
+
+## Potenzreihe
+
+Die Potenzreihenentwicklung des natürlichen Logarithmus um den Entwicklungspunkt 1 ergibt sich für $-1 < x \leq 1$ als
+
+~~~
+\begin{align} \ln(1+x) &= - \sum_{k=0}^\infty \frac{(-x)^{k+1}}{k+1} \\ &= x-\frac{x^2}{2} + \frac{x^3}{3} -\frac{x^4}4 \pm \dotsb \\ &\qquad \dotsb+(-1)^{n+1}\frac{x^n}{n}\;+\;R_{n+1}(x)\,. \end{align}
+~~~
+
+Das Restglied der $n$-ten Partialsumme lässt sich abschätzen durch
+
+~~~
+|R_{n+1}(x)| \le \begin{cases} \frac{|x|^{n+1}}{(n+1)(1-|x|)} & \text{wenn } -1< x \le 0\\ \frac{|x|^{n+1}}{(n+1)} & \text{wenn } \quad \,\, 0\le x\le 1 .\\ \end{cases}
+~~~
+
+An den Rändern des Konvergenzintervalls konvergiert die Reihe nicht sonderlich schnell.
+
+Mit Hilfe der Beziehung
+
+~~~
+\ln(x)=m\ln(2)+\ln(2^{-m}x)
+~~~
+
+kann die Berechnung des Logarithmus für beliebige $x$ auf die Berechnung für Werte im Intervall $\big[\tfrac23,\tfrac43\big]$ zurückgeführt werden, denn es existieren Werte $m$ und $y$ mit $2^{-m}x=1+y$ und $|y|\le\tfrac13$.
+
+Mehr Flexibilität in der Reduktion auf Zahlen nahe 1 und eine Halbierung des Berechnungsaufwandes bietet folgende Reihendarstellung, die auf der Potenzreihenentwicklung des Areatangens hyperbolicus $\operatorname{artanh}$ beruht,
+
+~~~
+\begin{align} \ln x &= 2 \operatorname{artanh} \frac{x-1}{x+1} \\ &= \sum_{k=0}^{\infty} \frac{2}{2k+1} \cdot \left(\frac{x-1}{x+1}\right)^{2k+1} \\ &= \sum_{k=0}^n \frac{2}{2k+1} \cdot \left(\frac{x-1}{x+1}\right)^{2k+1} \!\!+\,\, R_{n+1}(x) \end{align}
+~~~
+
+mit der Restgliedabschätzung
+
+~~~
+|R_{n+1}(x)| \leq \frac{(x-1)^2}{2(2n+3)\,|x|} \left| \frac{x-1}{x+1}\right|^{2n+1} .
+~~~
+
+Die Reihe konvergiert für $x>0$, zeigt für $x$ und $\tfrac{1}{x}$ ähnliches Konvergenzverhalten und konvergiert umso besser, je näher $x$ bei 1 liegt. Um dies zu erreichen, verwendet man wieder
+
+~~~
+\ln x = 2m \ln(\sqrt 2) + \ln(2^{-m} x).
+~~~
+
+Durch Wahl einer geeigneten ganzen Zahl $m$ kann man immer erreichen, dass gilt $\tfrac1{\sqrt2} \leq 2^{-m}x \leq \sqrt2$ und erhöht damit die Konvergenzgeschwindigkeit der Reihe, die man jetzt für $2^{-m}x$ berechnet. Allerdings muss man zusätzlich noch eine Näherung für $\ln\sqrt 2=\tfrac12\ln 2$ berechnen, was über die gleiche Reihe erfolgt. Eine solche Transformation auf ein Intervall $\big[\tfrac{1}{b} , b \big]$ durch Skalierung von $x$ mit $b^{2m}$ ist auch für andere Werte von $b$ möglich, durch die besonders einfache Handhabung der 2 in binär dargestellten Zahlen wird selten ein anderer Faktor verwendet.
+
+## Kettenbruch
+
+Die oben angegebene Potenzreihe von $\ln(1+x)$ lässt sich auch als Kettenbruch darstellen:
+
+~~~
+\ln(1+x) = \cfrac{x} {1-0x+\cfrac{1^2x} {2-1x+\cfrac{2^2x} {3-2x+\cfrac{3^2x} {4-3x+\ddots}}}}
+~~~
+
+## Additive Zerlegung
+
+Der natürliche Logarithmus $\ln$ steht, wie im obigen Abschnitt erwähnt, mit dem Areatangens hyperbolicus $\operatorname{artanh}$ per
+
+~~~
+\ln x = 2 \operatorname{artanh} \frac{x-1}{x+1} \qquad \, (0 < x)
+~~~
+
+in Beziehung, was nach der anderen Seite aufgelöst
+
+~~~
+\operatorname{artanh} u = \frac12\ln\frac{1+u}{1-u} \qquad (-1 < u < 1)
+~~~
+
+ergibt.
+
+Die Logarithmen der positiv-ganzzahligen Numeri lassen sich damit in aufsteigenden Einerstufen der Form
+
+~~~
+\begin{align} \ln(n+1) &= \ln n + \ln \frac{n+1}{n} = \ln n + 2 \operatorname{artanh} \frac{1}{2n+1} \\ &= 2 \sum_{\nu=1}^n \operatorname{artanh} \frac{1}{2 \nu+1} \end{align}
+~~~
+
+darstellen und ausrechnen. Dabei verbessert sich das Konvergenzverhalten der Taylorreihe
+
+~~~
+\operatorname{artanh} u = \sum_{k=0}^\infty \frac{u^{2k+1}}{2k+1} = u + \frac13 u^3 + \frac15 u^5+\frac17 u^7+\ldots
+~~~
+
+geringfügig mit wachsendem $n .$
+
+Mithilfe des Additionstheorems
+
+~~~
+\operatorname{artanh} u + \operatorname{artanh} v = \operatorname{artanh} \frac{u + v}{1 + u v}
+~~~
+
+lässt sich $\operatorname{artanh}$ und damit auch $\ln$ additiv zerlegen. So ergeben sich beispielsweise die folgenden Identitäten für die natürlichen Logarithmen der ersten Primzahlen. Dabei werde der Übersichtlichkeit halber das Additionstheorem als Gruppengesetz $\oplus$
+
+~~~
+u \oplus v := \tanh( \operatorname{artanh} u + \operatorname{artanh} v ) = \frac{u + v}{1 + u v} ,
+~~~
+
+sowie seine $n$-fache Vervielfältigung als
+
+~~~
+n \! \odot \! u := \underbrace{u \oplus u \oplus \dotsb \oplus u}_{n \text{-mal}} = \bigoplus_{\nu=1}^n u
+~~~
+
+formuliert.
+
+~~~
+\tanh \left( \tfrac12 \ln 2 \right)
+=\tfrac{1}{3}
+=2 \! \odot \! \tfrac{1}{7} \; \oplus \; \tfrac{1}{17}
+= \; \, 7 \! \odot \! \tfrac{1}{19} \; \ominus \; \; \, 2 \! \odot \! \tfrac{1}{49} \; \oplus \; 3 \! \odot \! \tfrac{1}{161} ,
+\tanh \left( \tfrac12 \ln 3 \right)
+=\tfrac{1}{2}
+=3 \! \odot \! \tfrac{1}{7} \; \oplus \; 2 \! \odot \! \tfrac{1}{17}
+=11 \! \odot \! \tfrac{1}{31} \; \oplus \; \; \, 8 \! \odot \! \tfrac{1}{49} \; \oplus \; 5 \! \odot \! \tfrac{1}{161} ,
+\tanh \left( \tfrac12 \ln 5 \right)
+=\tfrac{2}{3}
+=4 \! \odot \! \tfrac{1}{5} \; \ominus \; \tfrac{1}{161}
+=16 \! \odot \! \tfrac{1}{31} \; \oplus \; 12 \! \odot \! \tfrac{1}{49} \; \oplus \; 7 \! \odot \! \tfrac{1}{161} ,
+\tanh \left( \tfrac12 \ln 7 \right)
+=\tfrac{3}{4}
+=3 \! \odot \! \tfrac{1}{3} \; \ominus \; \tfrac{1}{15}
+=14 \! \odot \! \tfrac{1}{15} \; \oplus \; \; \,6 \! \odot \! \tfrac{1}{97} \; \ominus \; 3 \! \odot \! \tfrac{1}{127}
+\tanh \left( \tfrac12 \ln 11 \right)
+=\tfrac{5}{6}
+=2 \! \odot \! \tfrac{1}{2} \; \oplus \; \tfrac{1}{10}
+=24 \! \odot \! \tfrac{1}{23} \; \oplus \; 11 \! \odot \! \tfrac{1}{65} \; \ominus \; 7 \! \odot \! \tfrac{1}{485} .
+~~~
+
+Für die praktische Rechnung sind Zerlegungen bevorzugt, deren Summanden eine Eins im Zähler haben. Wie beim Arkustangens bleiben bei der Verdoppelung
+
+~~~
+\tfrac{1}{n} = 2 \! \odot \! \tfrac{1}{2 n} \; \oplus \; \tfrac{1}{4 n^3 - 3 n}
+~~~
+
+die Einsen im Zähler erhalten.
+
+## Grenzwerte nach Hurwitz
+
+Für den natürlichen Logarithmus gelten die Grenzwerte
+
+~~~
+\ln x = \lim_{n \to \infty} n \left(\sqrt[n]x -1 \right) = \lim_{n \to \infty} n \left(1-\frac{1}{\sqrt[n]{x}}\right)
+~~~
+
+sowie gleichbedeutend damit
+
+~~~
+\ln x = \lim_{h \to 0} \frac{x^h-1}h = \lim_{h \to 0} \int_1^x \frac{1}{t^{1-h}}\,\mathrm dt
+~~~
+
+die man leicht mit der Regel von de L'Hospital bestätigt.
+
+Hierauf basieren die von Adolf Hurwitz für den natürlichen Logarithmus angegebenen Grenzwerte der Folgen $a_n$ bzw. $b_n$, die über
+
+~~~
+\begin{align} a_n&=2^n(x_n-1)\\ b_n&=2^n \left(1- \frac{1}{x_n} \right), \end{align}
+~~~
+
+wobei
+
+~~~
+x_{n+1}=\sqrt{x_n}\quad\text{mit}\quad x_0=x
+~~~
+
+definiert sind. Wegen $1-\tfrac1{x}\le b_n \le a_n < x-1$ und weil $a_n$ monoton fallend und $b_n$ monoton wachsend ist, folgt die Konvergenz dieser beiden Folgen. Aufgrund von $a_n=b_n x_n$ und $x_n \rightarrow 1$ ergibt sich die Gleichheit der beiden Grenzwerte:
+
+~~~
+\lim_{n\to\infty}a_n = \lim_{n\to\infty}b_n = \ln x.
+~~~
+
+Für eine praktische Berechnung von ln $x$ sind diese Grenzwerte wegen der auftretenden Auslöschung jedoch nicht gut geeignet.
+
+## Berechnung einzelner Ziffern
+
+Eine weitere Möglichkeit zur Berechnung des Logarithmus besteht darin, nacheinander die Ziffern des Logarithmus einer gewählten Basis zu bestimmen. Die aufwändigste Operation in diesem Verfahren ist ein schrittweises Potenzieren von Zwischenwerten mit der gewählten Basis als Exponent. Notwendige Divisionen durch Potenzen der Basis lassen sich durch Schiebeopertionen mit wenig Aufwand realisieren.
+
+Wählt man 2 als Basis, kann dieses Verfahren sehr effizient per Software auch auf kleinen eingebetteten Systemen realisiert werden, auch in Festkomma-Arithmetik. Weiterhin ist es dann sehr gut für die Umsetzung in Hardware geeignet, z. B. in FPGA-Anwendungen.
+
+Zunächst wird die Zahl $x$, deren Zweierlogarithmus im Dualsystem bestimmt werden soll, durch Schieben auf einen Wert zwischen 1 und 2 normiert. Ist die Zahl $x\ge2$, muss sie dafür nach rechts geschoben werden und die Anzahl der Schiebeschritte wird positiv gezählt. Ist die Zahl $x < 1$, muss sie hingegen nach links geschoben werden und die Anzahl der Schiebeschritte wird negativ gezählt.
+
+Danach wird, wie weiter unten beschrieben, der Zweierlogarithmus $b$ des normierten Werts $x$ bestimmt. Der Logarithmus der ursprünglichen Zahl $x$ ergibt sich dann als Summe aus der Anzahl der Schiebeschritte und dem Logarithmus $b$ des normierten Werts.
+
+Der Logarithmus von dem normierten Wert $x$ hat die Darstellung
+
+~~~
+\begin{align} \log_2(x)&=b=0,b_1b_2b_3\cdots = \sum_{k>0} b_k 2^{-k} \text{ mit } b_k\in\{0,1\}\\ \log_2(x^2)&=b_1,b_2b_3\cdots \qquad\text{ wegen }\quad \log(x^2) = 2\log x. \end{align}
+~~~
+
+Quadrieren von $x$ schiebt den Logarithmus $b$ also um eine Binärstelle nach links, wodurch die Vorkommastelle möglicherweise Eins wird. Dies ist dann der Fall, wenn $x^2\ge 2$ ist. In diesem Falle wird $x$ durch Division durch 2 wieder normiert, was keinen Einfluss auf die verbleibenden Nachkommastellen hat. Damit ergibt sich die folgende Skizze des Verfahrens:
+
+~~~
+INPUT 1 ≤ x < 2
+OUTPUT Nachkommastellen bi der Binärdarstellung von log2(x)
+~~~
+
+~~~
+i ← 0
+LOOP
+   i ← i + 1
+   x ← x2
+   IF x ≥ 2 THEN
+      x ← x / 2
+      bi ← 1
+   ELSE
+      bi ← 0
+   END IF
+END LOOP
+~~~
+
+## Analogrechner
+
+Zur Berechnung des Logarithmus mithilfe eines Analogrechners - also etwa der Erzeugung einer elektrischen Ausgangsspannung $U_{\text{a}}$, die den Logarithmus des Nennwerts der Eingangsspannung $U_{\text{e}}$ annimmt - kann man sich den exponentiellen Verlauf der Strom-Spannungs-Kennlinie einer Diode zunutze machen. Die nebenstehende Skizze zeigt den prinzipiellen Aufbau eines Logarithmierers mit einem Operationsverstärker, einer Diode $D$ und einem Widerstand $R$.
+
+# Komplexer Logarithmus
+
+Analog zur reellen Definition heißt jede komplexe Zahl $w$, welche die Gleichung
+
+~~~
+\mathrm{e}^w = z
+~~~
+
+erfüllt, ein natürlicher Logarithmus von $z$. Für jedes $z \in \Complex \setminus \{0\}$ existiert ein solches $w$, das jedoch im Unterschied zum reellen Logarithmus wegen
+
+~~~
+\mathrm{e}^{2k\pi \mathrm{i}} = 1, \quad k \in \Z
+~~~
+
+nicht eindeutig bestimmt ist. Hat man also einen Logarithmus $w$ von $z$ gefunden, so ist damit auch
+
+~~~
+w' =\,\! w + 2k\pi \mathrm{i}
+~~~
+
+mit jeder ganzen Zahl $k$ ein Logarithmus von $z$, denn es gilt
+
+~~~
+\mathrm{e}^{w'} = \mathrm{e}^{w + 2k\pi \mathrm{i}} = \mathrm{e}^w \cdot \mathrm{e}^{2k\pi \mathrm{i}} = \mathrm{e}^w \cdot 1 = \mathrm{e}^w = z
+~~~
+
+Um Eindeutigkeit zu erreichen, wählt man aus den möglichen Werten für $w$ solche Werte aus, die in einem geeigneten Streifen der komplexen Zahlenebene liegen. Man kann z. B. den Streifen
+
+~~~
+\left\{w \in \mathbb C: -\pi < \operatorname{Im}\,w \leq \pi \right\}
+~~~
+
+verwenden. Ein Wert $w$ aus diesem Streifen heißt Hauptwert (englisch principal value) des Logarithmus, und man schreibt $w = \ln z$. Stellt man $z = |z| \cdot \mathrm{e}^{\mathrm{i} \arg z}$ in Polarform dar, so erhält man eine einfache Darstellung des k-ten Zweiges der Logarithmusfunktion:
+
+~~~
+w = \ln |z| + \mathrm{i}\left(\arg z + 2k\pi\right), \quad k\in\Z
+~~~
+
+mit der Argument-Funktion $\arg$. Im Summanden $\ln |z|$ wird der bereits oben definierte reelle Logarithmus $\ln$ verwendet. Für $k = 0$ erhält man den Hauptzweig des komplexen Logarithmus zurück:
+
+~~~
+\ln z = \ln|z| + \mathrm{i}\arg z
+~~~
+
+$\ln$ ist nicht stetig auf $\mathbb C\setminus\{0\}$. Entfernt man jedoch die negative reelle Achse, so ist $\ln$ auf dem Gebiet
+
+~~~
+\mathbb C\setminus\{x \in \R: x\leq 0\}
+~~~
+
+stetig und sogar holomorph.
+
+## Zweige des Logarithmus als Potenzreihen
+
+Jede auf einem Gebiet $G$ holomorphe Funktion lässt sich lokal in eine Potenzreihe entwickelt. Durch den Zusammenhang von $\frac{1}{z}$ und dem Logarithmus erhält man auch eine Potenzreihendarstellung für beliebige Entwicklungspunkte $z_o=|z_o|\cdot e^{it} \not=0$ über die geometrische Reihe mit $q=\frac{z-z_o}{-z_o}$ und $|z-z_0| < |z_0|$:
+
+~~~
+f(z)= \frac{1}{z} = \frac{1}{z_o} \cdot \frac{1}{ 1- \underbrace{\frac{z-z_o}{-z_o} }_{=q} } = \sum_{n=0}^\infty \underbrace{ \frac{ (-1)^n }{z_o^{n+1}} }_{=a_n} \cdot (z-z_o)^n
+~~~
+
+Für den Zweig des Logarithmus erhält man daher folgende Potenzreihendarstellung auf $\overline{D_r(z_0)}$ mit $r< |z_0|$ und $c= \ln(|z_o|) + i\cdot t$:
+
+~~~
+F(z)= c + \sum_{n=0}^\infty \frac{ (-1)^n }{z_o^{n+1} \cdot (n+1)} \cdot (z-z_o)^{n+1}
+~~~
+
+Der zugehörige Zweig von $F$ ist insgesamt auf dem Gebiet $G:= \C \setminus \{ z\in \C \, : \, z=\lambda \cdot z_0 \mbox{ mit } 0 \geq \lambda \in \R \}$ definiert.
+
+Für den Hauptzweig des komplexen Logarithmus $\ln$ gelten nicht alle der weiter oben angeführten Rechenregeln für die reelle Logarithmusfunktion. Sie gelten nur $\text{mod } 2\pi \mathrm{i}$. Diese Mehrdeutigkeit ist eine direkte Folge aus der Periodizität seiner Umkehrfunktion, der komplexen Exponentialfunktion. Der Vergleich von
+
+~~~
+\ln(-1+\mathrm{i}) + \ln(-1+\mathrm{i}) = \left(\ln\sqrt2+\frac{3\pi}4\mathrm{i}\right) + \left(\ln\sqrt2+\frac{3\pi}4\mathrm{i}\right) = \ln2 + \frac{3\pi}2\mathrm{i}
+~~~
+
+mit
+
+~~~
+\ln\bigl((-1+\mathrm{i})(-1+\mathrm{i})\bigr) = \ln(-2\mathrm{i})=\ln2-\frac\pi2\mathrm{i}
+~~~
+
+zeigt, dass
+
+~~~
+\ln x + \ln y = \ln(x \cdot y)
+~~~
+
+nicht für alle von $0$ verschiedenen komplexen Zahlen $x$ und $y$ richtig ist. Auch die Gleichung
+
+~~~
+y \cdot \ln x = \ln{x^y}
+~~~
+
+ist nicht immer erfüllt, wie das Gegenbeispiel
+
+~~~
+2\pi \mathrm{i} \ln \mathrm{e} = 2\pi \mathrm{i} \; \neq \; 0 = \ln 1 = \ln(\mathrm{e}^{2\pi \mathrm{i}})
+~~~
+
+beweist.
+
+Mit dem oben definierten Hauptzweig des komplexen Logarithmus kann man den Logarithmus für negative reellen Zahlen erklären:
+
+~~~
+\ln(-x) = \ln\left\vert-x\right\vert+ \mathrm{i}\arg(-x) = \ln x + \mathrm{i}\pi, \quad x\in\R^+\ .
+~~~
+
+Das setzt voraus, dass die Argument-Funktion $\arg$ negativen reellen Zahlen den Wert $\pi$ zuweist.
+
+Diese Betrachtungen zeigen, dass die Mehrdeutigkeit des komplexen Logarithmus letztlich auf die Mehrdeutigkeit der Argument-Funktion zurückzuführen ist.
+
+# Diskrete Logarithmen
+
+Diskrete Logarithmen sind Lösungen von Gleichungen der Form
+
+~~~
+a^n = \underbrace{a \circ a \circ \dotsb \circ a}_{n \text{-mal}} = b
+~~~
+
+über einer endlichen zyklischen Gruppe $(G,\circ) = \langle a \rangle$. Der diskrete Logarithmus $x$ von $b$ zur Basis $a$ ist modulo der Gruppenordnung von $G$ eindeutig bestimmt und existiert - da $a$ ein Erzeuger der Gruppe ist - für alle Elemente der Gruppe.
+
+Diskrete Logarithmen sind im Sinne der Komplexitätstheorie für viele Gruppen aufwändig zu berechnen und finden Anwendung in der Kryptographie, etwa in auf elliptischen Kurven basierenden Kryptosystemen.
+
+Beispiel:
+
+~~~
+2^x\bmod 11 = 5
+~~~
+
+hat als Lösung den Wert 4, denn es gilt 2^4 = 16, und 16 lässt den Rest 5 bei Division mit Rest durch 11. Die Lösung ist eindeutig modulo 10, also modulo der Gruppenordnung von $(\mathbb Z\,/\,11 \,\mathbb Z)^\times$. Dementsprechend ist mit $x$ auch $x\pm 10$ eine Lösung der Kongruenz.

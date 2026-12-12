@@ -4,12 +4,72 @@
 biology: Photosynthesis
 biology: DNA
 biology: Evolution
+biology: Cell (biology)
+biology: Gene
+biology: Protein
+biology: Enzyme
+biology: Chromosome
+biology: Mitosis
+biology: Bacteria
+biology: Species
+biology: Natural selection
+biology: Ecosystem
 physics: Black hole
 physics: Entropy
+physics: Atom
+physics: Electron
+physics: Force
+physics: Energy
+physics: Gravity
+physics: Light
+physics: Electromagnetism
+physics: Thermodynamics
+physics: Quantum mechanics
+physics: Theory of relativity
 chemistry: Periodic table
+chemistry: Chemical element
+chemistry: Molecule
+chemistry: Ion
+chemistry: Chemical compound
+chemistry: Chemical bond
+chemistry: Covalent bond
+chemistry: Chemical reaction
+chemistry: Acid
+chemistry: Redox
+chemistry: Catalysis
 earth-science: Plate tectonics
+earth-science: Earth
+earth-science: Atmosphere of Earth
+earth-science: Weather
+earth-science: Climate
+earth-science: Ocean
+earth-science: Mineral
+earth-science: Rock (geology)
+earth-science: Erosion
+earth-science: Volcano
+earth-science: Earthquake
 mathematics: Pythagorean theorem
 mathematics: Prime number
+mathematics: Set (mathematics)
+mathematics: Real number
+mathematics: Function (mathematics)
+mathematics: Logarithm
+mathematics: Geometry
+mathematics: Matrix (mathematics)
+mathematics: Probability
+mathematics: Algebra
+mathematics: Derivative
+mathematics: Integral
 computer-science: Turing machine
 computer-science: Compiler
 computer-science: Quicksort
+computer-science: Computer
+computer-science: Central processing unit
+computer-science: Operating system
+computer-science: Programming language
+computer-science: Algorithm
+computer-science: Data structure
+computer-science: Sorting algorithm
+computer-science: Database
+computer-science: Computer network
+computer-science: Cryptography

@@ -1,0 +1,350 @@
+title: Funktion (Mathematik)
+qid: Q11348
+lang: de
+topic: mathematics
+revision: 265566749
+url: https://de.wikipedia.org/wiki/Funktion_(Mathematik)
+license: CC BY-SA 4.0
+
+In der Mathematik ist eine Funktion (lateinisch functio) oder Abbildung eine Beziehung (Relation) zwischen zwei Mengen, die jedem Element der einen Menge (Funktionsargument, unabhängige Variable, $x$-Wert) genau ein Element der anderen Menge (Funktionswert, abhängige Variable, $y$-Wert) zuordnet. Der Funktionsbegriff wird in der Literatur unterschiedlich definiert, jedoch geht man generell von der Vorstellung aus, dass Funktionen mathematischen Objekten mathematische Objekte zuordnen, zum Beispiel jeder reellen Zahl deren Quadrat. Das Konzept der Funktion oder Abbildung nimmt in der modernen Mathematik eine zentrale Stellung ein; es enthält als Spezialfälle unter anderem parametrische Kurven, Skalar- und Vektorfelder, Transformationen, Operationen, Operatoren und vieles mehr.
+
+# Definition
+
+## Grundidee
+
+Eine Funktion $f$ ordnet jedem Element $x$ einer Definitionsmenge $D$ genau ein Element $y$ einer Zielmenge $Z$ zu.
+
+Schreibweise:
+
+~~~
+f\colon D\to Z,\; x\mapsto y
+f\colon \begin{cases} D\to Z \\ x\mapsto y\end{cases}
+~~~
+
+Für das dem Element $x \in D$ zugeordnete Element der Zielmenge schreibt man im Allgemeinen $f(x)$. Man bezeichnet $f(x)$ als den Funktionswert der Funktion $f$ an der Stelle $x$, häufig sprachlich stark verkürzt zu $f$ von $x$.
+
+Anmerkungen:
+
+## Mengentheoretische Definition
+
+Mengentheoretisch ist eine Funktion eine spezielle Relation:
+
+Eine Funktion von der Menge $D$ in die Menge $Z$ ist eine Menge $f$ mit den folgenden Eigenschaften: $f$ ist eine Teilmenge des kartesischen Produkts $D\times Z$ von $D$ und $Z$, d. h., $f$ ist eine Relation zwischen $D$ und $Z$. Für jedes Element $x$ aus $D$ existiert mindestens ein Element $y$ in $Z$, sodass das geordnete Paar $(x,y)$ Element der Relation $f$ ist. $f$ ist also linkstotal. Zu jedem Element $x$ von $D$ gibt es höchstens ein Element $y$ von $Z$, sodass das Paar $(x,y)$ in $f$ liegt. $f$ ist damit rechtseindeutig oder funktional.
+
+Die letzten beiden Eigenschaften lassen sich auch wie folgt zusammenfassen:
+
+Zu jedem Element $x$ von $D$ gibt es genau ein Element $y$ von $Z$, sodass das Paar $(x,y)$ Element der Relation $f$ ist.
+
+Manchmal möchte man alle möglichen Funktionen von beliebigen Mengen $D$ zu beliebigen Mengen $Z$ in einer Klasse zusammenfassen. Um dann Aussagen über etwa Surjektivität zu treffen, muss der Kontext, also die Information, um welche $D$ und $Z$ es sich handelt, von den Objekten selbst mitgebracht werden. Der jeweilige Definitionsbereich lässt sich aus den Graphen rekonstruieren, der Zielbereich nicht. Eine minimale Kodierung wäre dann:
+
+Ein Paar $f = (G,Z)$, bestehend aus einer Menge $Z$ und einer Menge von Paaren $G \sube D \times Z$ mit einer weiteren Menge $D$, heißt Funktion von der Menge $D$ nach $Z$, wenn gilt: Zu jedem Element $x$ von $D$ gibt es genau ein Element $y$ von $Z$ (geschrieben $f(x) = y$), sodass das Paar $(x,y)$ Element von $G$ ist.
+
+$G$ wird dann auch der Graph der Funktion $f$ genannt. Die Definitionsmenge $D$ der Funktion ist dabei durch ihren Graphen eindeutig bestimmt und besteht aus den ersten Komponenten aller Elemente des Graphen. Stimmen zwei Funktionen in ihren Graphen überein, so sagt man auch, sie seien im Wesentlichen gleich. Insbesondere ist jede Funktion $f = (G,Z)$ im Wesentlichen gleich mit der surjektiven Funktion $(G, W(f))$ mit der Bildmenge $W(f) := \{y\in{Z}|\exist x\in{D} \mid (x,y)\in G\}$.
+
+Findet man die Asymmetrie unschön, dass der Zielbereich angegeben wird, der Quellbereich aber nicht, definiert man die Objekte der Klasse als Tripel $f = (G,D,Z)$.
+
+# Notation
+
+## Schreibweisen
+
+Eine Zuordnung kann unter anderem in einer der folgenden Formen beschrieben werden:
+
+~~~
+f(x) = x^2, \qquad x \in \N
+~~~
+
+~~~
+x \mapsto x^2, \qquad x \in \N
+~~~
+
+~~~
+f\colon \N \rightarrow \N,\; x \mapsto x^2
+f\colon \begin{cases} \N\to \N \\ x\mapsto x^2\end{cases}
+~~~
+
+~~~
+(f_x)_{x\in{\N}}
+~~~
+
+~~~
+x
+y
+~~~
+
+~~~
+f = \{(x,x^2) \mid x\in\mathbb{N}\} = \{(1,1), (2,4), (3,9), (4,16), \ldots\}
+~~~
+
+~~~
+f(x)=\begin{cases} x,&\text{falls }x\geq 0, \\ -x, &\text{sonst} \end{cases}
+~~~
+
+~~~
+x\in\mathbb R
+~~~
+
+~~~
+f = (g^\prime\circ h)^{-1}
+~~~
+
+## Sprechweisen
+
+Für die Zuordnung eines Funktionswertes $y$ zu einem Argument $x$ gibt es eine Reihe verschiedener Sprech- oder ausführlicher Schreibweisen, die alle mehr oder weniger gleichwertig sind und vor allem in Abhängigkeit von dem, was vordergründig ausgedrückt werden soll, vom jeweiligen Kontext, der benutzten Symbolik und auch vom Geschmack des Sprechers (Schreibers) gewählt werden. Hier einige Beispiele:
+
+~~~
+x
+f
+x
+~~~
+
+$f$ von $x$ wird $x$ eindeutig zugeordnet (vornehmlich, wenn das $\mapsto$-Symbol in der Symbolik steht).
+
+$y$ gleich $f$ von $x$ (vornehmlich, wenn ein Gleichheitszeichen in der Symbolik steht).
+
+~~~
+y
+x
+f
+~~~
+
+Davon zu unterscheiden ist die Sprech- und Schreibweise "$y$ ist eine Funktion von $x$", die vor allem in der Physik sehr nahestehenden Bereichen der Mathematik auftaucht. Sie ist die ältere und ursprüngliche Sprech- und Schreibweise und beschreibt die Abhängigkeit einer Variablen $y$ von einer anderen Variablen $x$, im Gegensatz dazu, dass mit Hilfe der Variablen $x$ und $y$ (stellvertretend) die Zuordnung bestimmter Elemente von Mengen beschrieben wird. Die "physikalische" Sprechweise stammt von dem Vorgehen, zunächst zwei veränderlichen Größen (der physikalischen Realität) Symbole, nämlich die Variablen $x$ und $y$, zuzuordnen und danach deren Abhängigkeit festzustellen. Steht beispielsweise $y$ für die Raumtemperatur und $x$ für die Zeit, so wird man feststellen können, dass sich die Raumtemperatur in Abhängigkeit von der Zeit ändert und somit "die Raumtemperatur eine Funktion der Zeit ist" oder stellvertretend "$y$ eine Funktion von $x$ ist".
+
+Statt Definitionsmenge $D$ wird auch Definitionsbereich, Urbildmenge oder schlicht Urbild gesagt. Die Elemente von $D$ heißen Funktionsargumente, Funktionsstellen oder Urbilder, umgangssprachlich auch $x$-Werte. Die Elemente der Zielmenge $Z$ heißen Zielwerte oder Zielelemente, umgangssprachlich auch $y$-Werte. Diejenigen Elemente von $Z$, die tatsächlich auch als Bild eines Arguments auftreten, heißen Funktionswerte, Bildelemente oder schlicht Bilder. Sie bilden die Wertemenge oder den Wertebereich, der oft nur eine echte Teilmenge von $Z$ ist.
+
+# Darstellung
+
+Eine Funktion $f\colon U \to \R$, $U\subseteq\R$, kann man visualisieren, indem man ihren Graphen in ein (zweidimensionales) Koordinatensystem zeichnet. Der Funktionsgraph einer Funktion $f$ kann mathematisch definiert werden als die Menge aller Elementepaare $(x,y)$, für die $y = f(x)$ ist. Der Graph einer stetigen Funktion auf einem zusammenhängenden Intervall bildet eine zusammenhängende Kurve (genauer: Die Menge der Punkte der Kurve, aufgefasst als Unterraum des topologischen Raumes $\R^2$, ist zusammenhängend).
+
+Analog kann man Funktionen $f\colon U \to \R^2$, $U\subseteq\R$, und $g\colon U \to \R$, $U\subseteq\R^2$, visualisieren, indem man sie in ein dreidimensionales Koordinatensystem zeichnet. Ist $f$ stetig, so ergibt sich eine Kurve (die auch Ecken haben kann), die sich durch das Koordinatensystem "schlängelt". Ist $g$ stetig, so ergibt sich eine Fläche als Bild, typischerweise in Form einer "Gebirgslandschaft".
+
+Computerprogramme zur Darstellung von Funktionen heißen Funktionenplotter. Funktionsprogramme gehören auch zum Funktionsumfang von Computeralgebrasystemen (CAS), matrizenfähigen Programmierumgebungen wie MATLAB, Scilab, GNU Octave und anderen Systemen. Die wesentlichen Fähigkeiten eines Funktionenplotters sind auch auf einem graphikfähigen Taschenrechner verfügbar. Es gibt auch browsergestützte Angebote.
+
+# Grundeigenschaften
+
+## Bild und Urbild
+
+Das Bild eines Elements $x$ der Definitionsmenge ist einfach der Funktionswert $f(x)$. Das Bild einer Funktion ist die Menge der Bilder aller Elemente der Definitionsmenge $D$, also
+
+~~~
+f(D) := \{ f(x) \mid x \in D \}
+~~~
+
+Das Bild einer Funktion ist folglich eine Teilmenge der Zielmenge und wird Bild- oder Wertemenge genannt. Ist allgemeiner $S$ eine Teilmenge von $D$, dann ist
+
+~~~
+f(S) = \{ f(x) \mid x \in S \}
+~~~
+
+das Bild von $S$ unter der Funktion $f$.
+
+Das Urbild eines Elements $y$ der Zielmenge $Z$ ist die Menge aller Elemente der Definitionsmenge, deren Bild $y$ ist. Es ist
+
+~~~
+\kappa_{f^{-1}}(y) = f^{-1}(\{y\}) = \{ x \in D \mid f(x) = y \}
+~~~
+
+($f^{-1}$ ist im Allgemeinen keine eindeutige Funktion, sondern eine Multifunktion, zur Schreibweise $\kappa_{f^{-1}}$ siehe dort sowie bei Relation (Mathematik)#Relationen und Funktionen und Korrespondenz (Mathematik)).
+
+Oft werden diese Fasern einfach mit $f^{-1}(y)$ bezeichnet, was aber im Fall (eindeutig) umkehrbarer Funktionen einerseits x, andererseits \{x\} bezeichnet.
+
+Das Urbild einer Teilmenge $T$ der Zielmenge ist die Menge aller Elemente der Definitionsmenge, deren Bild Element dieser Teilmenge ist:
+
+~~~
+f^{-1}(T) = \{ x \in D \mid f(x) \in T \}
+~~~
+
+## Stelligkeit
+
+Eine Funktion $f \colon D \to Z$, deren Definitionsmenge $D$ eine Produktmenge $D=A\times B$ ist, heißt oft zweistellig. Den Wert von $f$, der bei Anwendung von $f$ auf das Paar $(a,b) \in D$ erhalten wird, schreibt man (unter Weglassung eines Klammernpaares) als $f(a,b)$.
+
+Analoges gilt für höhere Stelligkeiten. Eine Funktion $f\colon A\times B \times C \to Z$ bezeichnet man üblicherweise als dreistellig. Eine Funktion, deren Definitionsmenge keine Produktmenge ist (oder bei der die innere Struktur der Definitionsmenge keine Rolle spielt), bezeichnet man als einstellig. Unter einer nullstelligen Funktion versteht man eine Funktion, deren Definitionsmenge das leere Produkt $\{()\} = \{\emptyset\}$ ist, bei einem beliebigen Funktionswert. Daher können nullstellige Funktionen als Konstanten aufgefasst werden, was bei algebraischen Strukturen (wie auch bei heterogenen Algebren) Anwendung findet.
+
+Statt nullstellig, einstellig, zweistellig, dreistellig sagt man auch oft unär, binär, ternär; Stelligkeit wird daher auch als "Arität" (englisch: arity) bezeichnet.
+
+## Menge der Funktionen
+
+Mit $Z^D, \ {}^DZ, \ [D \to Z]$ oder $\operatorname{Abb}(D,Z)$ wird die Menge aller Abbildungen von $D$ nach $Z$ bezeichnet:
+
+~~~
+Z^D := \{f \mid f\colon D \to Z\}
+~~~
+
+Für die Mächtigkeit gilt
+
+~~~
+\left|Z^D\right| = |Z|^{|D|}
+~~~
+
+# Operationen
+
+## Einschränkung
+
+Die Einschränkung einer Funktion $f \colon A \to B$ auf eine Teilmenge $C$ der Definitionsmenge $A$ ist die Funktion $f|_C \colon C \to B$, deren Graph durch
+
+~~~
+G_{f|_C} := G_f \cap (C\times B) = \{(x,y) \in G_f \mid x \in C\}
+~~~
+
+gegeben ist.
+
+## Umkehrfunktion
+
+Zu jeder bijektiven Funktion $f \colon A \to B$ gibt es eine Umkehrfunktion
+
+~~~
+f^{-1} \colon B \to A, \, y \mapsto f^{-1}(y)
+~~~
+
+sodass $f^{-1}(y)$ das eindeutig bestimmte Element $x \in A$ ist, für das $f(x) = y$ gilt. Die Umkehrfunktion erfüllt damit für alle $x \in A$
+
+~~~
+f^{-1}(f(x)) = x
+~~~
+
+Bijektive Funktionen werden daher auch als eindeutig umkehrbare Funktionen bezeichnet.
+
+## Verkettung
+
+Zwei Funktionen $f \colon A \to B$ und $g \colon B \to C$, bei denen der Wertebereich der ersten Funktion mit dem Definitionsbereich der zweiten Funktion übereinstimmt (oder als Teilmenge enthalten ist), können verkettet werden. Die Verkettung oder Hintereinanderausführung dieser beiden Funktionen ist dann eine neue Funktion, die durch
+
+~~~
+g \circ f \colon A \to C, \, x \mapsto (g \circ f)(x) := g(f(x))
+~~~
+
+gegeben ist. In dieser Notation steht meist die zuerst angewandte Abbildung rechts, das heißt, bei $g \circ f$ wird zuerst die Funktion $f$ angewandt und dann die Funktion $g$ ("g nach f"). Gelegentlich wird in der Literatur allerdings auch die umgekehrte Reihung verwendet und $(g \circ f)(x) := f(g(x))$ geschrieben ("g vor f").
+
+## Verknüpfung
+
+Ist auf der Zielmenge $B$ eine innere zweistellige Verknüpfung $* \colon B \times B \to B$ gegeben, so lässt sich auch für Funktionen $f,g \in B^A$ eine innere zweistellige Verknüpfung definieren:
+
+~~~
+f*g \colon A \to B, \, x \mapsto (f*g)(x) := f(x) * g(x)
+~~~
+
+Beispiele hierfür sind die punktweise Addition und Multiplikation von Funktionen. Weiter lässt sich mit Hilfe einer äußeren zweistelligen Verknüpfung der Form $* \colon C \times B \to B$ auch die Verknüpfung einer Funktion mit einem Element aus $C$ definieren:
+
+~~~
+c*f \colon A \to B, \, x \mapsto (c*f)(x) := c * f(x)
+~~~
+
+Beispiel hierfür ist die punktweise Multiplikation einer Funktion mit einem Skalar. Analog lässt sich so auch eine äußere Verknüpfung der Form $f*c$ definieren. Sind Verknüpfungen der gleichen Art sowohl auf der Definitionsmenge als auch auf der Zielmenge gegeben, dann heißt eine Funktion verträglich mit diesen Verknüpfungen, wenn sich die Bilder bezüglich der einen Verknüpfung genauso verhalten wie die Urbilder bezüglich der anderen Verknüpfung.
+
+# Spezielle Funktionen
+
+## Funktionale
+
+Vor allem in der Funktionalanalysis finden Funktionale große Anwendung. Als Funktional bezeichnet man eine Funktion, deren Definitionsmenge als Teilmenge in einem Vektorraum $V$ enthalten ist, während ihre Zielmenge im zugehörigen Skalarkörper liegt.
+
+Sei $V$ ein $\mathbb{K}$-Vektorraum mit $\mathbb{K} \in \{\R , \Complex\}$. Ein Funktional $T$ ist eine Abbildung $T \colon V \to \mathbb{K}.$ Funktionale können somit als Argumente selbst Funktionen haben.
+
+Ein lineares Funktional auf dem Vektorraum $\mathcal{F}(\mathbb{R},\mathbb{K})$, der Funktionen auf der reellen Achse, ist bspw. das Auswertungsfunktional an der Stelle Null
+
+~~~
+\delta\colon \mathcal{F}(\mathbb{R},\mathbb{K})\to\mathbb{K}, \quad f\mapsto \delta[f] := f(0).
+~~~
+
+Dieses Funktional heißt Delta-Distribution oder Dirac-Delta.
+
+Ein anderes Beispiel ist das Funktional
+
+~~~
+f_u \colon L_2(-1,1) \to\mathbb{K}, \quad f_u := \langle u, \cdot \rangle_{L_2(-1,1)}, \quad u \in L_2(-1,1)
+~~~
+
+das jeder quadratintegrierbaren Funktion $w \in L_2(-1,1)$ den Wert $f_u(w) = \langle u, w \rangle_{L_2(-1,1)} \in \mathbb{K}$ zuordnet.
+
+## Matrixfunktionen
+
+Matrixfunktionen sind Funktionen, welche als Funktionsargument eine Matrix besitzen, das heißt, für eine Matrix $M$ kann $f(M)$ gebildet werden. In der Regel beschränkt man solche Funktionen auf quadratische Matrizen. Im einfachen Fall ist der Funktionswert ein Skalar, dieser Fall ist oft selbsterklärend. Häufig meint man aber mit Matrixfunktion explizit den Fall, wenn der Funktionswert wieder eine Matrix ist, das heißt
+
+~~~
+f:\mathbb{C}^{n\times n}\to \mathbb{C}^{n\times n}.
+~~~
+
+Klassische Funktionen können auf solche Matrixfunktionen verallgemeinert werden. Es gibt dafür unterschiedliche Ansätze, solche Funktionen zu definieren. In der Mathematik spielen aber nur die Ansätze eine wesentliche Rolle, bei denen die Regeln der Matrizen-Algebra weiterhin gelten. Dies schließt insbesondere den Fall aus, wo man die Funktion auf jedes Element der Matrix anwendet, da dies die Regeln der Matrix-Algebra bricht.
+
+# Anwendungen
+
+Ein fundamentales Konzept in der Mathematik stellen Strukturen dar, die dadurch entstehen, dass Mengen in Verbindung mit dazugehörigen Abbildungen gesehen werden. Derartige Strukturen bilden die Grundlage praktisch aller mathematischen Disziplinen, sobald sie über elementare Mengenlehre, kombinatorische Probleme oder grundlegende mathematisch-philosophische Fragestellungen hinausgehen.
+
+Mengen können beispielsweise durch sogenannte Verknüpfungen strukturiert werden. Der wichtigste Spezialfall ist die innere zweistellige Verknüpfung, dabei handelt es sich um eine Abbildung der Form $f\colon A\times A \rightarrow A$. Beispiele für innere zweistellige Verknüpfungen sind Rechenoperationen wie die Addition oder Multiplikation auf Zahlenmengen. Dementsprechend wird das Bild $*(x,y)$ eines Paares $(x,y)$ unter einer Verknüpfung $*$ üblicherweise in der Form $x*y$ geschrieben.
+
+Weitere wichtige Beispiele solcher Strukturen sind algebraische, geometrische und topologische Strukturen, wie beispielsweise Skalarprodukte, Normen und Metriken.
+
+# Begriffsgeschichte
+
+Erste Ansätze zu einer impliziten Verwendung des Funktionsbegriffs in Tabellenform (Schattenlänge abhängig von der Tageszeit, Sehnenlängen abhängig vom Zentriwinkel etc.) sind bereits in der Antike zu erkennen. Den ersten Beleg einer expliziten Definition des Funktionsbegriffs findet man bei Nikolaus von Oresme, der im 14. Jahrhundert Abhängigkeiten sich ändernder Größen (Wärme, Bewegung etc.) graphisch durch senkrecht aufeinander stehende Strecken (longitudo, latitudo) darstellte. Am Beginn des Prozesses zur Entwicklung des Funktionsbegriffs stehen Descartes und Fermat, die mit Hilfe der von Vieta eingeführten Variablen die analytische Methode der Einführung von Funktionen entwickelten. Funktionale Abhängigkeiten sollten durch Gleichungen wie zum Beispiel $y = x^2$ dargestellt werden. In der Schulmathematik wurde dieser naive Funktionsbegriff bis weit in die zweite Hälfte des 20. Jahrhunderts beibehalten. Die erste Umschreibung des Funktionsbegriffs nach dieser Idee stammt von Gregory in seinem 1667 erschienenen Buch Vera circuli et hyperbolae quadratura. Der Begriff Funktion kommt wohl erstmals 1673 in einem Manuskript von Leibniz vor, der in seiner Abhandlung von 1692 De linea ex lineis numero infinitis ordinatim ductis auch die Begriffe "Konstante", "Variable", "Ordinate" und "Abszisse" benutzt. Im Schriftwechsel zwischen Leibniz und Johann I Bernoulli wird der Funktionsbegriff von der Geometrie losgelöst und in die Algebra übertragen. In Beiträgen von 1706, 1708 und 1718 stellt Bernoulli diese Entwicklung dar. 1748 präzisiert Leonhard Euler, ein Schüler Johann Bernoullis, in seinem Buch Introductio in analysin infinitorum den Funktionsbegriff weiter.
+
+Bei Euler findet man zwei verschiedene Erklärungen des Funktionsbegriffs: Zum einen stellt jeder "analytische Ausdruck" in $x$ eine Funktion dar, zum anderen wird $y(x)$ im Koordinatensystem durch eine freihändig gezeichnete Kurve definiert. 1755 formuliert er diese Vorstellungen ohne Verwendung des Terminus "analytischer Ausdruck" um. Außerdem führte er bereits 1734 die Schreibweise $f(x)$ ein. Er unterscheidet zwischen eindeutigen und mehrdeutigen Funktionen. Bei Euler ist damit auch die Umkehrung der Normalparabel, bei der jeder nichtnegativen reellen Zahl sowohl ihre positive als auch ihre negative Wurzel zugeordnet wird, als Funktion zugelassen. Für Lagrange sind nur Funktionen zulässig, die durch Potenzreihen definiert sind, wie er 1797 in seiner Theorie des fonctions analytiques festlegt. Eine fruchtbare Auseinandersetzung über das Bewegungsgesetz einer schwingenden Saite, zu dem d'Alembert 1747, Euler 1748 und Daniel Bernoulli 1753 unterschiedliche Lösungen vorstellten, führte zur Entdeckung der Definitionsmenge und einem weiter präzisierten Funktionsbegriff, in dem schon so etwas wie eindeutige Zuordnung umschrieben wird, durch Fourier in seinem 1822 erschienenen Buch Theorie analytique de la chaleur. Ähnliches formuliert Cauchy 1823 in Resume des lecons ... sur le calcul infinitesimal.
+
+Als die Analysis im 19. Jahrhundert mit einem exakten Grenzwertbegriff auf eine neue Grundlage gestellt wurde, wurden Eigenschaften, die bisher als für Funktionen konstituierend aufgefasst wurden, in einem Exaktifizierungsprozess vom Funktionsbegriff losgelöst und als selbständige Begriffe eingeführt. Dirichlet, ein Schüler Fouriers, formulierte diese neue Sicht: "Ideen an die Stelle von Rechnungen" und stellte 1837 seine Ideen dar. Stokes führte in Arbeiten 1848 und 1849 ähnliche Ansichten aus. So verfuhr Riemann, Schüler von Dirichlet, 1851 in Grundlagen für eine allgemeine Theorie der Functionen einer veränderlichen complexen Größe mit der Stetigkeit, später folgten Integrierbarkeit und Differenzierbarkeit. Eine Zusammenfassung dieser Entwicklung macht Hankel 1870 in Untersuchungen über die unendlich oft oscillierenden und unstetigen Functionen. Auch hier wird noch nicht zwischen der Funktion $f$ und dem Funktionswert $f(x)$ an der Stelle $x$ unterschieden.
+
+Weierstraß, Dedekind und andere entdeckten, dass Grenzwerte unendlicher Folgen "klassischer" Funktionen sprunghaft sein können und sich nicht immer durch "geschlossene" Formeln, d. h. mit endlich vielen Rechenoperationen, ausdrücken lassen. Das erzwang eine schrittweise Ausweitung des Funktionsbegriffs.
+
+Davon unabhängig wurde im 19. Jahrhundert die Gruppentheorie begründet, mit der man systematisch untersuchen kann, wie sich algebraische Gleichungen unter der Wirkung aufeinanderfolgender Transformationen verändern. Bei der Anwendung dieser Theorie auf geometrische Probleme wurden gleichbedeutend mit Transformation auch die Begriffe Bewegung und Abbildung gebraucht.
+
+Als Anfang des 20. Jahrhunderts die Grundlagen der Mathematik einheitlich in der Sprache der Mengenlehre formuliert wurden, stellten sich die mathematischen Begriffe Funktion und Abbildung als deckungsgleich heraus. Im Sprachgebrauch wirken die unterschiedlichen Traditionen jedoch fort. In der Analysis spricht man heute häufig noch von Funktionen, während man in der Algebra und in der Geometrie von Abbildungen spricht. Einige Mathematiker unterscheiden auch heute noch streng zwischen einer Abbildung und einer Funktion. Sie verstehen unter einer Funktion eine Abbildung in den reellen oder komplexen Zahlenkörper ($\R$ bzw. $\Complex$) oder auch Potenzen davon ($\R^n$ bzw. $\Complex^n$), andererseits ist es in der Booleschen Algebra gebräuchlich, von Booleschen Funktionen zu sprechen.
+
+Weitere Synonyme für Funktion in spezielleren Zusammenhängen sind unter anderem Operator in der Analysis, Operation, Verknüpfung und (etwas verallgemeinert) Morphismus in der Algebra.
+
+Heute beschränken manche Autoren den Funktionsbegriff (genauso wie den Relationsbegriff) nicht unbedingt auf Mengen, sondern lassen jede aus geordneten Paaren bestehende Klasse, die keine verschiedenen Elemente mit gleicher linker Komponente enthält, als Funktion gelten. Mengentheoretisch ausgedrückt werden Funktionen also als rechtseindeutige Relationen definiert.
+
+# Verallgemeinerungen
+
+## Multifunktionen
+
+Eine Multifunktion (auch mehrwertige Funktion oder Korrespondenz genannt) ist eine linkstotale Relation. Das heißt, die Elemente der Definitionsmenge $X$ können auf mehrere Elemente der Zielmenge $Y$ abgebildet werden. Man schreibt auch $f\colon X\multimap Y$.
+
+Wenn $Y$ eine Menge ist, dann kann man jede Multifunktion $f\colon X\multimap Y$ auch als eine Funktion $\kappa_f$ darstellen, die in die Potenzmenge von $Y$ geht:
+
+~~~
+\kappa_f\colon X \rightarrow \mathcal P(Y), \ x \mapsto \{y\in{Y} \mid (x,y) \in G_f\}
+~~~
+
+Im Fall $Y = X$ stellt eine mehrwertige Funktion $f$ eine Transitionsrelation dar, und $\kappa_f$ ist die zugehörige Transitionsfunktion.
+
+Die Verkettung von Multifunktionen lässt sich genauso definieren wie für (eindeutige) Funktionen, mengentheoretisch ist dies äquivalent einer Verkettung zweier zweistelliger Relationen.
+
+## Umkehrungen von Funktionen als Multifunktionen
+
+Ein Beispiel für Multifunktionen sind die Umkehrfunktionen (Umkehrungen) von nicht injektiven Funktionen. Wenn $f\colon X\rightarrow Y$ surjektiv ist, gilt automatisch: $f^{-1}\colon Y\multimap X$ ist eine Multifunktion. Die Darstellung der Umkehrfunktion in die Potenzmenge von $X$ liefert mit $\kappa_{f^{-1}}(y)$ die Fasern von $f$ (siehe oben).
+
+Die Verkettung einer Funktion mit ihrer (im Allgemeinen nicht eindeutigen) Umkehrung in der Form $f^{-1} \circ f$ ist eine Äquivalenzrelation, die durch $f$ induzierte Äquivalenzrelation. Zwei Elemente aus dem Definitionsbereich sind genau dann äquivalent, wenn sie denselben Funktionswert haben.
+
+## Partielle Funktionen
+
+Wohl zu unterscheiden vom Begriff der Funktion ist der Begriff der partiellen Funktion, man spricht auch von einer "nicht überall definierten Funktion" oder "funktionalen Relation". Hier darf es Elemente der Quellmenge ($x$-Werte) geben, denen kein Wert der Zielmenge (kein $y$-Wert) zugeordnet ist. Hier ist dann die Nennung der Quellmenge in der obigen Tripelschreibweise tatsächlich notwendig. Allerdings darf es auch dort für einen $x$-Wert nicht mehr als einen $y$-Wert geben. Um partielle Funktionen von Funktionen zu unterscheiden, bezeichnet man Letztere auch als totale oder überall definierte Funktionen.
+
+Die Menge $[D \rightharpoonup Z]$ der partiellen Abbildungen von $D$ nach $Z$ ist die Vereinigung der totalen Abbildungen von Teilmengen von $D$ nach $Z$:
+
+~~~
+[D \rightharpoonup Z] = \bigcup\limits_{X \subseteq{D}} [X \to Z] = \bigcup\limits_{X\subseteq{D}} Z^X
+~~~
+
+Sind die Mengen endlich, so gilt für ihre Kardinalzahlen
+
+~~~
+\left|[D \rightharpoonup Z]\right| = (|Z|+1)^{|D|}
+~~~
+
+schließlich kann man jede partielle Abbildung auf D umkehrbar eindeutig zu einer totalen Abbildung fortsetzen, indem man einen beliebigen festen Funktionswert $c$ festschreibt, der nicht in $Z$ enthalten ist; und diese Operation stellt eine bijektive Abbildung auf $(Z \cup \{c\})^D$ dar.
+
+Jede partielle Funktion $f = (G_f,X,Z)$ ist im Wesentlichen gleich mit der (totalen) Funktion $(G_f, Db(f),Z)$ mit der Urbildmenge $Db(f) := \{x\in{X} \mid \exist y\in Z\colon (x,y)\in G_f\}$.
+
+## Funktionen mit Werten in einer echten Klasse
+
+Häufig liegen die Werte einer Funktion nicht in einer Zielmenge, sondern lediglich in einer echten Klasse, beispielsweise sind Mengenfolgen "Funktionen" mit Definitionsmenge $\N$ und Werten in der Allklasse. Um die mengentheoretischen Probleme, die sich daraus ergeben, zu vermeiden, betrachtet man nur noch den Graph der entsprechenden Funktion, genauer: Ein funktionsartiger Graph ist eine Menge $G$ von Paaren $(x,y)$, sodass keine zwei Paare im ersten Eintrag übereinstimmen:
+
+~~~
+\forall x,y_1,y_2\colon (x,y_1), (x,y_2) \in G \implies y_1=y_2
+~~~
+
+Definitions- und Wertemenge sind tatsächlich Mengen, aber es ist nicht nötig, sich von vornherein auf eine Zielmenge festzulegen, solange die Funktionen im Wesentlichen gleich sind.
+
+Bei partiellen Funktionen gilt Gleiches für den Ziel- und Quellbereich. Beide können einzeln oder zusammen echte Klassen sein; mengentheoretische Probleme entstehen nicht, solange der Graph eine Menge bleibt.
+
+# Symbolik
+
+Für Funktionen gibt es zahlreiche symbolische Schreibweisen, die jeweils einige spezielle Eigenschaften der Funktion ausdrücken. Im Folgenden werden einige wichtige genannt.
+
+Die Symbole können auch, wo sinnvoll, miteinander kombiniert werden.

@@ -1,0 +1,173 @@
+title: Enzym
+qid: Q8047
+lang: de
+topic: biology
+revision: 271924601
+url: https://de.wikipedia.org/wiki/Enzym
+license: CC BY-SA 4.0
+
+Ein Enzym, auch Ferment genannt, ist ein Stoff, der aus biologischen Großmolekülen besteht und als Katalysator bestimmte chemische Reaktionen beschleunigen kann. Die katalysierte Reaktion kann zwar prinzipiell auch ohne das jeweilige Enzym ablaufen, doch sehr viel langsamer. Die meisten Enzyme sind Proteine; gebildet werden sie in der Zelle wie die meisten anderen Proteine über die Proteinbiosynthese an den Ribosomen, auch die nichtribosomalen Peptidsynthetasen. Ausnahmen hiervon sind Nukleinsäuren mit katalytischer Aktivität, so natürlich vorkommende RNA wie snRNA als Ribozym oder künstlich hergestellte katalytisch aktive DNA (Desoxyribozym).
+
+Enzyme haben wichtige Funktionen im Stoffwechsel von Organismen. Mit der enzymatischen Katalyse regulieren Zellen den Energiefluss und Umsatz über die von ihnen bevorzugten Stoffwechselwege. Enzyme steuern den überwiegenden Teil biochemischer Reaktionen - von der Transkription (RNA-Polymerase) und der Replikation (DNA-Polymerase) der Erbinformationen bis hin zur Verdauung.
+
+# Wortherkunft und Geschichte der Enzymforschung
+
+Menschen nutzen seit mehreren tausend Jahren die Wirkung von Enzymen wie jener von Hefen und Bakterien; so ist bekannt, dass die Sumerer bereits 3000 v. Chr. Bier brauten, Brot backten und Käse herstellten. Für den Gebrauch von Bier- oder Backhefe, wie beim Maischen oder im Hefeteig, und die damit eingeleiteten Vorgänge der Gärung entstand die Bezeichnung "Fermentation", noch ohne Kenntnis der Existenz von Bakterien (bzw. der mikrobiellen Hefepilze) und ihrer Wirkung durch Enzyme.
+
+Die Wörter Fermentation und Ferment hielten im 15. Jahrhundert Einzug in die deutsche Sprache, sie gehen auf das lateinische Wort fermentum ("Gärung; Gärstoff", speziell "Sauerteig, Malz" - als Fermentum animale wie bei Scribonius Largus auch "Lab") zurück. Diesen Ausdruck verwendet Columella etwa 60 n. Chr. auch für das Auflockern und Quellen des Bodens, während Seneca etwa gleicher Zeit in seinen Epistulae damit einen Gärungsvorgang bezeichnet, den er für die Bildung von Honig als nötig ansah. Mit dieser Bedeutung als "Gärungsmittel" oder "Sauerteig" wurde das Wort Ferment aus dem Lateinischen entlehnt, und davon fermentieren, Fermentation sowie Fermenter abgeleitet. In der Alchemie wurde als "Ferment" unter anderem der "Stein der Weisen" bezeichnet, da er die Kraft haben sollte, wie Hefe Substanzen (hier unedle Metalle) umzuwandeln (hier in Gold).
+
+Die ersten Gärungsprozesse beschrieben Paracelsus und Andreas Libavius. Die ersten Versuche zur Erklärung kamen von Johann Baptist van Helmont und Georg Ernst Stahl. Nachdem Rene Reaumur 1752 die Verdauung bei Vögeln untersucht und herausgestellt hatte, dass Greifvögel keinen Körner zerkleinernden Muskelmagen haben, sondern im Magen eine Flüssigkeit absondern, konnte Lazzaro Spallanzani 1783 belegen, dass allein deren Magensaft schon hinreicht, Fleisch zu verflüssigen. Damit war die Theorie eines nur mechanischen Verdauungsprozesses widerlegt.
+
+Die erste unmittelbare Nutzung von Enzymen ohne die Mitbeteiligung von Mikroorganismen erfolgte durch den deutschen Apotheker Constantin Kirchhoff im Jahre 1811, als er entdeckte, dass man durch Erhitzen von Stärke unter Beigabe von Schwefelsäure größere Mengen Zucker herstellen kann. Der französische Chemiker Anselme Payen verfeinerte 1833 den Prozess; da man zu dieser Zeit annahm, dass man den Zucker lediglich von der Stärke trenne, bezeichnete man diesen Prozess als "Diastase" (griechisch für "Trennung"); heute wird der Begriff "Diastase" synonym zu Amylase verwendet. Es folgte die Entdeckung von Erhard Friedrich Leuchs im Jahre 1831, dass der menschliche Mundspeichel Stärke scheinbar verzuckere. 1833 wurde von Eilhard Mitscherlich der Begriff "Ferment" im Zusammenhang mit einem Stoff gebraucht, der bei einer Reaktion nicht verwandelt wird, aber zum Kontakt für eine Reaktion erforderlich ist. 1835 wurde die Diastase vom schwedischen Chemiker Jöns Jakob Berzelius als chemischer Prozess mit der Einwirkung von katalytischen Kräften vermutet.
+
+1837 entdeckten die drei Wissenschaftler Charles Cagniard de la Tour, Theodor Schwann und Friedrich Traugott Kützing unabhängig voneinander, dass Hefe aus Mikroorganismen besteht. Louis Pasteur wies 1862 nach, dass Mikroorganismen für die Fermentation verantwortlich sind; er schlussfolgerte, dass die Fermentation durch eine vitale Kraft erfolge, die in der Schimmelzelle vorhanden sei, welche er "Fermente" nannte, die nicht mit dem Tod der Schimmelzelle an Wirkung verlieren.
+
+1878 führte Wilhelm Friedrich Kühne das heutige neoklassische Kunstwort Enzym (griechisch {ἔνζυμον} enzymon) ein, abgeleitet vom Präfix {ἐν}- en- ("in-") und {ζύμη} zyme, welches "Sauerteig" oder "Hefe" bedeutet; der Sinn ist daher "das in Sauerteig/Hefe Enthaltene" (nämlich der die Gärung auslösende oder beeinflussende Stoff). Dieser Begriff hielt dann Einzug in die internationale Wissenschaft und ist nun auch Bestandteil der neugriechischen Sprache.
+
+Kühne grenzte den Begriff Enzyme als Bezeichnung für außerhalb lebender Zellen wirksame Biokatalysatoren jedoch von Fermenten ab, die ihre Wirkung nach Pasteurs Auffassung nur innerhalb lebender Zellen entfalten könnten.
+
+Einen weiteren Meilenstein stellen die Untersuchungen zur Enzymspezifität von Emil Fischer dar. Er postulierte um 1890, dass Enzyme und ihr Substrat sich wie ein Schloss und der passende Schlüssel verhalten. 1897 entdeckte Eduard Buchner anhand der alkoholischen Gärung, dass Enzyme auch ohne die lebende Zelle katalytisch wirken können; 1907 erhielt er für den Nachweis einer Zell-freien Fermentation den Nobelpreis. 1903 schafften Eduard Buchner und Jakob Meisenheimer es, Mikroorganismen, die Milch- und Essigsäuregärung auslösten, abzutöten, ohne ihre Enzymwirkung zu beeinflussen. Der deutsche Chemiker Otto Röhm isolierte 1908 erstmals Enzyme und entwickelte Verfahren zur enzymatischen Ledergerbung, Fruchtsaftreinigung sowie eine Reihe diagnostischer Anwendungen.
+
+Anfang des 20. Jahrhunderts war die chemische Komposition von Enzymen noch unbekannt. Man vermutete, dass Enzyme aus Protein bestehen und ihre enzymatische Aktivität mit ihrer Struktur assoziiert sei. Andere Wissenschaftler wie Richard Willstätter argumentierten jedoch, dass Proteine nur Träger der "echten Enzyme" wären und von sich aus unfähig wären eine katalytische Reaktion einzuleiten. James B. Sumner zeigte 1926, dass das Enzym Urease ein pures Protein ist, und war fähig, es zu kristallisieren. Die letzten Zweifel zur Komposition von Enzymen wurden von John H. Northop und Wendell M. Stanley ausgeräumt, als diese 1930 nachwiesen, dass Pepsin, Trypsin und Chymotrypsin aus purem Protein bestehen. Northrop und Stanley erhielten dafür 1946 den Nobelpreis für Chemie.
+
+Die Erkenntnis, wie man Enzyme kristallisiert, erlaubte es den Forschern nun durch Kristallstrukturanalyse die Struktur und die Funktionsweise von Enzymen auf der atomaren Ebene aufzuklären. In den Jahren 1930 bis 1939 konnten die Kristallstrukturen von elf weiteren Enzymen aufgedeckt werden. Die erste Aminosäuresequenz, die von einem Enzym komplett entschlüsselt war, ist die der Ribonuklease. Dieser Schritt gelang Stanford Moore und William Howard Stein. 1969 synthetisierte Robert Bruce Merrifield dann die gesamte Sequenz der Ribonuklease mit der nach ihm benannten Technik (Merrifield-Synthese). Gleichzeitig schafften dies auch R. G. Denkewalter und R. Hirschmann.
+
+In den 1980er Jahren wurden katalytische Antikörper von Richard Lerner entdeckt, die eine Enzymaktivität aufwiesen, nachdem gegen ein dem Übergangszustand nachempfundenes Molekül immunisiert wurde. Linus Pauling hatte bereits 1948 vermutet, dass Enzyme dem Übergangszustand ähnliche Moleküle besonders gut binden. Ende der 1980er Jahre wurde entdeckt, dass auch RNA im Organismus katalytische (enzymatische) Aktivität entfalten kann (Ribozym). 1994 wurde das erste Desoxyribozym, GR-5, entwickelt.
+
+Forscher wie Leonor Michaelis und Maud Menten leisteten Pionierarbeit in der Erforschung der Enzymkinetik mit der Formulierung der Michaelis-Menten-Theorie.
+
+# Nomenklatur und Klassifikation nach IUPAC und IUBMB
+
+## Nomenklatur
+
+Die IUPAC und die IUBMB haben zusammen eine sogenannte Nomenklatur der Enzyme erarbeitet, die diese homogene und zahlreiche Vertreter enthaltende Gruppe der Moleküle klassifiziert. Hierzu erarbeitete die IUPAC Prinzipien der Nomenklatur:
+
+Außerdem wurde ein Codesystem, das EC-Nummern-System, entwickelt, in dem die Enzyme unter einem Zahlencode aus vier Zahlen eingeteilt werden. Die erste Zahl bezeichnet eine der sieben Enzymklassen. Listen aller erfassten Enzyme gewährleisten ein schnelleres Auffinden des angegebenen Enzymcodes, z. B. bei BRENDA. Zwar orientieren sich die Codes an Eigenschaften der Reaktion, die das Enzym katalysiert, in der Praxis erweisen sich Zahlencodes jedoch als unhandlich. Häufiger gebraucht werden systematische, nach den oben genannten Regeln konzipierte Namen. Probleme der Nomenklatur ergeben sich etwa bei Enzymen, die mehrere Reaktionen katalysieren. Für sie existieren deshalb manchmal mehrere Namen. Einige Enzyme tragen Trivialnamen, die nicht erkennen lassen, dass es sich bei der genannten Substanz um Enzyme handelt. Da die Namen traditionell eine breite Verwendung fanden, wurden sie teilweise beibehalten (Beispiele: die Verdauungsenzyme Trypsin und Pepsin des Menschen).
+
+## Klassifikation
+
+Enzyme werden entsprechend der von ihnen katalysierten Reaktion in sieben Enzymklassen eingeteilt:
+
+Manche Enzyme sind in der Lage, mehrere, zum Teil sehr unterschiedliche Reaktionen zu katalysieren. Ist dies der Fall, werden sie mehreren Enzymklassen zugerechnet.
+
+# Aufbau
+
+Enzyme lassen sich anhand ihres Aufbaus unterscheiden. Während viele Enzyme aus nur einer Polypeptidkette bestehen, so genannte Monomere, bestehen andere Enzyme, die Oligomere, aus mehreren Untereinheiten/Proteinketten. Einige Enzyme lagern sich mit weiteren Enzymen zu sogenannten Multienzymkomplexen zusammen und kooperieren oder regulieren sich gegenseitig. Umgekehrt gibt es auch einzelne Proteinketten, welche mehrere, verschiedene Enzymaktivitäten ausüben können (multifunktionelle Enzyme). Eine weitere mögliche Einteilung hinsichtlich ihres Aufbaus berücksichtigt das Vorhandensein von Kofaktoren:
+
+Eine spezielle Gruppe bilden die Protein-RNA-Komplexe bzw. Protein-Ribozym-Komplexe, Beispiele hierfür sind die Telomerasen. Auch die Ribosomen sind solche Komplexe.
+
+# Funktion
+
+Enzyme sind Biokatalysatoren. Sie beschleunigen biochemische Reaktionen, indem sie die Aktivierungsenergie herabsetzen, die überwunden werden muss, damit es zu einer Stoffumsetzung kommt. Damit wird die Reaktionsrate erhöht (siehe Theorie des Übergangszustandes). Theoretisch ist eine enzymatische Umsetzung reversibel, d. h., die Produkte können wieder in die Ausgangsstoffe umgewandelt werden. Die Ausgangsstoffe (Edukte) einer Enzymreaktion, die Substrate, werden im so genannten aktiven Zentrum des Enzyms gebunden, es bildet sich ein Enzym-Substrat-Komplex. Das Enzym ermöglicht nun die Umwandlung der Substrate in die Reaktionsprodukte, die anschließend aus dem Komplex freigesetzt werden. Wie alle Katalysatoren liegt das Enzym nach der Reaktion wieder in der Ausgangsform vor. Enzyme zeichnen sich durch hohe Substrat- und Reaktionsspezifität aus, unter zahlreichen Stoffen wählen sie nur die passenden Substrate aus und katalysieren genau eine von vielen denkbaren Reaktionen.
+
+## Energetische Grundlagen der Katalyse
+
+Die meisten biochemischen Reaktionen würden ohne Enzyme in den Lebewesen nur mit vernachlässigbarer Geschwindigkeit ablaufen. Wie bei jeder spontan ablaufenden Reaktion muss die freie Reaktionsenthalpie ($\Delta G$) negativ sein. Das Enzym beschleunigt die Einstellung des chemischen Gleichgewichts - ohne es zu verändern. Die katalytische Wirksamkeit eines Enzyms beruht einzig auf seiner Fähigkeit, in einer chemischen Reaktion die Aktivierungsenergie $(\Delta G^{\ddagger})$ zu senken: das ist der Energiebetrag, der zunächst investiert werden muss, um die Reaktion in Gang zu setzen. Während dieser wird das Substrat zunehmend verändert, es nimmt einen energetisch ungünstigen Übergangszustand ein. Die Aktivierungsenergie ist nun der Energiebetrag, der benötigt wird, um das Substrat in den Übergangszustand zu zwingen. Hier setzt die katalytische Wirkung des Enzyms an: Durch nicht-kovalente Wechselwirkungen mit dem Übergangszustand stabilisiert es diesen, so dass weniger Energie benötigt wird, um das Substrat in den Übergangszustand zu bringen. Das Substrat kann wesentlich schneller in das Reaktionsprodukt umgewandelt werden, da ihm gewissermaßen ein Weg "geebnet" wird.
+
+## Das aktive Zentrum - strukturelle Grundlage für Katalyse und Spezifität
+
+Für die katalytische Wirksamkeit eines Enzyms ist das aktive Zentrum (katalytisches Zentrum) verantwortlich. An dieser Stelle bindet es das Substrat und wird danach "aktiv" umgewandelt. Das aktive Zentrum besteht aus gefalteten Teilen der Polypeptidkette oder reaktiven Nicht-Protein-Anteilen (Kofaktoren, prosthetische Gruppen) des Enzymmoleküls und bedingt eine Spezifität der enzymatischen Katalyse. Diese Spezifität beruht auf der Komplementarität der Raumstruktur und der oberflächlich möglichen Wechselwirkungen zwischen Enzym und Substrat. Es kommt zur Bildung eines Enzym-Substrat-Komplexes.
+
+Die Raumstruktur des aktiven Zentrums bewirkt, dass nur ein strukturell passendes Substrat gebunden werden kann. Veranschaulichend passt ein bestimmtes Substrat zum entsprechenden Enzym wie ein Schlüssel in das passende Schloss (Schlüssel-Schloss-Prinzip). Dies ist der Grund für die hohe Substratspezifität von Enzymen. Neben dem Schlüssel-Schloss-Modell existiert das nicht starre Induced fit model: Da Enzyme flexible Strukturen sind, kann das aktive Zentrum durch Interaktion mit dem Substrat neu geformt werden.
+
+Bereits kleine strukturelle Unterschiede in Raumstruktur oder Ladungsverteilung des Enzyms können dazu führen, dass ein dem Substrat ähnlicher Stoff nicht mehr als Substrat erkannt wird. Glucokinase beispielsweise akzeptiert Glucose als Substrat, deren Stereoisomer Galactose jedoch nicht. Enzyme können verschieden breite Substratspezifität haben, so bauen Alkohol-Dehydrogenasen neben Ethanol auch andere Alkohole ab und Hexokinase IV akzeptiert neben der Glucose auch andere Hexosen als Substrat.
+
+Die Erkennung und Bindung des Substrats gelingt durch nicht-kovalente Wechselwirkungen (Wasserstoffbrücken, elektrostatische Wechselwirkung oder hydrophobe Effekte) zwischen Teilen des Enzyms und des Substrats. Die Bindung des Enzyms muss stark genug sein, um das oft gering konzentrierte Substrat (mikro- bis millimolare Konzentrationen) zu binden, sie darf jedoch nicht zu stark sein, da die Reaktion nicht mit der Bindung des Substrates endet. Wichtig ist eine noch stärkere Bindung des Übergangszustandes der Reaktion und damit dessen Stabilisierung. Nicht selten nehmen zwei Substrate an einer Reaktion teil, das Enzym muss dann die richtige Orientierung der Reaktionspartner zueinander garantieren. Diese letzteren mechanistischen Eigenheiten einer enzymatischen Reaktion sind die Grundlage der Wirkungsspezifität eines Enzyms. Es katalysiert immer nur eine von vielen denkbaren Reaktionen der Substrate. Die Aktivität von Enzymen wird teilweise durch Pseudoenzyme (Varianten von Enzymen ohne Enzymaktivität) reguliert.
+
+## Katalytische Mechanismen
+
+Obwohl die Mechanismen enzymatischer Reaktionen im Detail vielgestaltig sind, nutzen Enzyme in der Regel eine oder mehrere der folgenden katalytischen Mechanismen.
+
+# Enzymkinetik
+
+Die Enzymkinetik beschäftigt sich mit dem zeitlichen Verlauf enzymatischer Reaktionen. Eine zentrale Größe hierbei ist die Reaktionsgeschwindigkeit. Sie ist ein Maß für die Änderung der Substratkonzentration mit der Zeit, also für die Stoffmenge Substrat, die pro Reaktionsvolumen und pro Zeitspanne umgesetzt wird (Einheit: mol/(l{·}s)). Neben den Reaktionsbedingungen wie Temperatur, Salzkonzentration und pH-Wert der Lösung hängt sie von den Konzentrationen des Enzyms, der Substrate und Produkte sowie von Effektoren (Aktivatoren oder Inhibitoren) ab.
+
+Im Zusammenhang mit der Reaktionsgeschwindigkeit steht die Enzymaktivität. Sie gibt an, wie viel aktives Enzym sich in einer Enzym-Präparation befindet. Die Einheiten der Enzymaktivität sind Unit (U) und Katal (kat), wobei 1 U definiert ist als diejenige Menge Enzym, welche unter angegebenen Bedingungen ein Mikromol Substrat pro Minute umsetzt: 1 U = 1 {µ}mol/min. Katal wird selten benutzt, ist jedoch die SI-Einheit der Enzymaktivität: 1 kat = 1 mol/s. Eine weitere wichtige Messgröße bei Enzymen ist die spezifische Aktivität (Aktivität pro Masseneinheit, U/mg). Daran kann man sehen, wie viel von dem gesamten Protein in der Lösung wirklich das gesuchte Enzym ist.
+
+Die gemessene Enzymaktivität ist proportional zur Reaktionsgeschwindigkeit und damit stark von den Reaktionsbedingungen abhängig. Sie steigt mit der Temperatur entsprechend der RGT-Regel an: eine Erhöhung der Temperatur um ca. 5-10 {°}C führt zu einer Verdoppelung der Reaktionsgeschwindigkeit und damit der Aktivität. Dies gilt jedoch nur für einen begrenzten Temperaturbereich. Bei Überschreiten einer optimalen Temperatur kommt es zu einem steilen Abfallen der Aktivität durch Denaturierung des Enzyms. Änderungen im pH-Wert der Lösung haben oft dramatische Effekte auf die Enzymaktivität, da dieser die Ladung einzelner für die Katalyse wichtiger Aminosäuren im Enzym beeinflussen kann. Jenseits des pH-Optimums vermindert sich die Enzymaktivität und kommt irgendwann zum Erliegen. Ähnliches gilt für die Salzkonzentration bzw. die Ionenstärke in der Umgebung.
+
+## Michaelis-Menten-Theorie
+
+Ein Modell zur kinetischen Beschreibung einfacher Enzymreaktionen ist die Michaelis-Menten-Theorie (MM-Theorie). Sie liefert einen Zusammenhang zwischen der Reaktionsgeschwindigkeit v einer Enzymreaktion sowie der Enzym- und Substratkonzentration [E0] und [S]. Grundlage ist die Annahme, dass ein Enzym mit einem Substratmolekül einen Enzym-Substrat-Komplex bildet und dieser entweder in Enzym und Produkt oder in seine Ausgangsbestandteile zerfällt. Was schneller passiert, hängt von den jeweiligen Geschwindigkeitskonstanten k ab.
+
+Das Modell besagt, dass mit steigender Substratkonzentration auch die Reaktionsgeschwindigkeit steigt. Das geschieht anfangs linear und flacht dann ab, bis eine weitere Steigerung der Substratkonzentration keinen Einfluss mehr auf die Geschwindigkeit des Enzyms hat, da dieses bereits mit Maximalgeschwindigkeit vmax arbeitet. Die MM-Gleichung lautet wie folgt:
+
+~~~
+v = \frac{k_\text{cat}[E_0][S_0]}{K_\text{m} + [S_0]}
+~~~
+
+Die Parameter Km (Michaeliskonstante) und kcat (Wechselzahl) sind geeignet, Enzyme kinetisch zu charakterisieren, d. h. Aussagen über ihre katalytische Effizienz zu treffen. Ist Km beispielsweise sehr niedrig, heißt das, das Enzym erreicht schon bei niedriger Substratkonzentration seine Maximalgeschwindigkeit und arbeitet damit sehr effizient. Bei geringen Substratkonzentrationen ist die Spezifitätskonstante kcat/ Km ein geeigneteres Maß für die katalytische Effizienz. Erreicht sie Werte von mehr als 10^8 bis 10^9 M^-1 s^-1, wird die Reaktionsgeschwindigkeit nur noch durch die Diffusion der Substrat- und Enzymmoleküle begrenzt. Jeder zufällige Kontakt von Enzym und Substrat führt zu einer Reaktion. Enzyme, die eine solche Effizienz erreichen, nennt man "katalytisch perfekt".
+
+## Kooperativität und Allosterie
+
+Einige Enzyme zeigen nicht die hyperbolische Sättigungskurve, wie sie die Michaelis-Menten-Theorie vorhersagt, sondern ein sigmoides Sättigungsverhalten. So etwas wurde erstmals bei Bindeproteinen wie dem Hämoglobin beschrieben und wird als positive Kooperativität mehrerer Bindungsstellen gedeutet: die Bindung eines Liganden (Substratmolekül) beeinflusst weitere Bindungsstellen im gleichen Enzym (oft aber in anderen Untereinheiten) in ihrer Affinität. Bei positiver Kooperativität hat ein Bindeprotein mit vielen freien Bindungsstellen eine schwächere Affinität als ein größtenteils besetztes Protein. Bindet derselbe Ligand an alle Bindungszentren, spricht man von einem homotropen Effekt. Die Kooperativität ist bei Enzymen eng mit der Allosterie verknüpft. Unter Allosterie versteht man das Vorhandensein weiterer Bindungsstellen (allosterischen Zentren) in einem Enzym, abgesehen vom aktiven Zentrum. Binden Effektoren (nicht Substratmoleküle) an allosterische Zentren, liegt ein heterotroper Effekt vor. Die Allosterie ist zwar begrifflich von der Kooperativität zu unterscheiden, dennoch treten sie oft gemeinsam auf.
+
+## Mehrsubstrat-Reaktionen
+
+Die bisherigen Überlegungen gelten nur für Reaktionen, an denen ein Substrat zu einem Produkt umgesetzt wird. Viele Enzyme katalysieren jedoch die Reaktion zweier oder mehrerer Substrate bzw. Kosubstrate. Ebenso können mehrere Produkte gebildet werden. Bei reversiblen Reaktionen ist die Unterscheidung zwischen Substrat und Produkt ohnehin relativ. Die Michaelis-Menten-Theorie gilt für eines von mehreren Substraten nur, wenn das Enzym mit den anderen Substraten gesättigt ist.
+
+Für Mehrsubstrat-Reaktionen sind folgende Mechanismen vorstellbar:
+
+## Enzymhemmung
+
+Als Enzymhemmung (Inhibition) bezeichnet man die Herabsetzung der katalytischen Aktivität eines Enzyms durch einen spezifischen Hemmstoff (Inhibitor). Grundlegend unterscheidet man die irreversible Hemmung, bei der ein Inhibitor eine unter physiologischen Bedingungen nicht umkehrbare Verbindung mit dem Enzym eingeht (so wie Penicillin mit der D-Alanin-Transpeptidase), von der reversiblen Hemmung, bei der der gebildete Enzym-Inhibitor-Komplex wieder in seine Bestandteile zerfallen kann. Bei der reversiblen Hemmung unterscheidet man wiederum zwischen
+
+# Regulation und Kontrolle der Enzymaktivität im Organismus
+
+Enzyme wirken im lebenden Organismus in einem komplexen Geflecht von Stoffwechselwegen zusammen. Um sich schwankenden inneren und äußeren Bedingungen optimal anpassen zu können, ist eine feine Regulation und Kontrolle des Stoffwechsels und der zugrundeliegenden Enzyme nötig. Unter Regulation versteht man Vorgänge, die der Aufrechterhaltung stabiler innerer Bedingungen bei wechselnden Umweltbedingungen (Homöostase) dienen. Als Kontrolle bezeichnet man Veränderungen, die auf Grund von externen Signalen (beispielsweise durch Hormone) stattfinden. Es gibt schnelle/kurzfristige, mittelfristige sowie langsame/langfristige Regulations- und Kontrollvorgänge im Stoffwechsel:
+
+## Kurzfristige Anpassung
+
+Schnelle Veränderungen der Enzymaktivität erfolgen als direkte Antwort der Enzyme auf veränderte Konzentrationen von Stoffwechselprodukten, wie Substrate, Produkte oder Effektoren (Aktivatoren und Inhibitoren). Enzymreaktionen, die nahe am Gleichgewicht liegen, reagieren empfindlich auf Veränderungen der Substrat- und Produktkonzentrationen. Anhäufung von Substrat beschleunigt die Hinreaktion, Anhäufung von Produkt hemmt die Hinreaktion und fördert die Rückreaktion (kompetitive Produkthemmung). Allgemein wird aber den irreversiblen Enzymreaktionen eine größere Rolle bei der Stoffwechselregulation und Kontrolle zugeschrieben.
+
+Von großer Bedeutung ist die allosterische Modulation. Substrat- oder Effektormoleküle, die im Stoffwechsel anfallen, binden an allosterische Zentren des Enzyms und verändern seine katalytische Aktivität. Allosterische Enzyme bestehen aus mehreren Untereinheiten (entweder aus gleichen oder aus verschiedenen Proteinmolekülen). Die Bindung von Substrat- oder Hemmstoff-Molekülen an eine Untereinheit führt zu Konformationsänderungen im gesamten Enzym, welche die Affinität der übrigen Bindungsstellen für das Substrat verändern. Eine Endprodukt-Hemmung (Feedback-Hemmung) entsteht, wenn das Produkt einer Reaktionskette auf das Enzym am Anfang dieser Kette allosterisch hemmend wirkt. Dadurch entsteht automatisch ein Regelkreis.
+
+## Mittelfristige Anpassung
+
+Eine häufige Form der Stoffwechselkontrolle ist die kovalente Modifikation von Enzymen, besonders die Phosphorylierung. Wie durch einen molekularen Schalter kann das Enzym beispielsweise nach einem hormonellen Signal durch phosphat-übertragende Enzyme (Kinasen) ein- oder ausgeschaltet werden. Die Einführung einer negativ geladenen Phosphatgruppe zieht strukturelle Änderungen im Enzym nach sich und kann prinzipiell sowohl aktive als auch inaktive Konformationen begünstigen. Die Abspaltung der Phosphatgruppe durch Phosphatasen kehrt diesen Vorgang um, so dass eine flexible Anpassung des Stoffwechsels an wechselnde physiologische Anforderungen möglich ist.
+
+## Langfristige Anpassung
+
+Als langfristige Reaktion auf geänderte Anforderungen an den Stoffwechsel werden Enzyme gezielt abgebaut oder neugebildet. Die Neubildung von Enzymen wird über die Expression ihrer Gene gesteuert. Eine solche Art der genetischen Regulation bei Bakterien beschreibt das Operon-Modell von Jacob und Monod. Der kontrollierte Abbau von Enzymen in eukaryotischen Zellen kann durch Ubiquitinierung realisiert werden. Das Anheften von Polyubiquitin-Ketten an Enzyme, katalysiert durch spezifische Ubiquitin-Ligasen, markiert diese für den Abbau im Proteasom, einem "Müllschlucker" der Zelle.
+
+# Biologische Bedeutung
+
+Enzyme haben eine hohe biologische Bedeutung, sie spielen die zentrale Rolle im Stoffwechsel aller lebenden Organismen. Nahezu jede biochemische Reaktion wird von Enzymen bewerkstelligt und kontrolliert. Bekannte Beispiele sind Glycolyse und Citrat-Zyklus, Atmungskette und Photosynthese, Transkription und Translation sowie die DNA-Replikation. Enzyme wirken nicht nur als Katalysatoren, sie sind auch wichtige Regulations- und Kontrollpunkte im Stoffwechselgeschehen.
+
+Die Bedeutung der Enzyme beschränkt sich jedoch nicht auf den Stoffwechsel, auch bei der Reizaufnahme und -weitergabe sind sie wichtig. An der Signaltransduktion, also der Vermittlung einer Information innerhalb einer Zelle, sind häufig Rezeptoren mit enzymatischer Funktion beteiligt. Auch Kinasen, wie die Tyrosinkinasen und Phosphatasen spielen bei der Weitergabe von Signalen eine entscheidende Rolle. Die Aktivierung und Deaktivierung der Träger der Information, also der Hormone, geschehen durch Enzyme.
+
+Weiterhin sind Enzyme an der Verteidigung des eigenen Organismus beteiligt, so sind zum Beispiel diverse Enzyme wie die Serinproteasen des Komplementsystems Teil des unspezifischen Immunsystems des Menschen.
+
+Fehler in Enzymen können fatale Folgen haben. Durch solche Enzymdefekte ist die Aktivität eines Enzyms vermindert oder gar nicht mehr vorhanden. Manche Enzymdefekte werden genetisch vererbt, d. h., das Gen, das die Aminosäuresequenz des entsprechenden Enzyms codiert, enthält eine oder mehrere Mutationen oder fehlt ganz. Beispiele für vererbbare Enzymdefekte sind die Phenylketonurie und Galaktosämie.
+
+Artifizielle Enzyme (beispielsweise in Brotteig, die beim Backvorgang nicht denaturiert werden,) bergen das Risiko Allergien auszulösen.
+
+# Verwendung und Auftreten im Alltag
+
+Enzyme sind wertvolle Werkzeuge der Biotechnologie. Ihre Einsatzmöglichkeiten reichen von der Käseherstellung (Labferment) über die Enzymatik bis hin zur Gentechnik. Für bestimmte Anwendungen entwickeln Wissenschaftler heute gezielt leistungsfähigere Enzyme durch Protein-Engineering. Zudem konstruierte man eine neuartige Form katalytisch aktiver Proteine, die katalytischen Antikörper, die aufgrund ihrer Ähnlichkeit zu den Enzymen Abzyme genannt wurden. Auch Ribonukleinsäuren (RNA) können katalytisch aktiv sein; diese werden dann als Ribozyme bezeichnet.
+
+Enzyme werden unter anderem in der Industrie benötigt. Waschmitteln und Geschirrspülmitteln fügt man Lipasen (Fett spaltende Enzyme), Proteasen (Proteine spaltende Enzyme) und Amylasen (Stärke spaltende Enzyme) zur Erhöhung der Reinigungsleistung hinzu, weil diese Enzyme die entsprechenden Flecken in Kleidung oder Speisereste am Geschirr zersetzen.
+
+Enzyme werden auch zur Herstellung einiger Medikamente und Insektenschutzmittel verwendet. Bei der Käseherstellung wirkt das Labferment mit, ein Enzym, das aus Kälbermägen gewonnen wurde.
+
+Viele Enzyme können heute mit Hilfe von gentechnisch veränderten Mikroorganismen hergestellt werden.
+
+Die in rohen Ananas, Kiwifrüchten und Papayas enthaltenen Enzyme verhindern das Erstarren von Tortengelatine, ein unerwünschter Effekt, wenn beispielsweise ein Obstkuchen, der rohe Stücke dieser Früchte enthält, mit einem festen Tortengelatinebelag überzogen werden soll. Das Weichbleiben des Übergusses tritt nicht bei der Verwendung von Früchten aus Konservendosen auf, diese werden pasteurisiert, wobei die eiweißabbauenden Enzyme deaktiviert werden.
+
+Beim Schälen von Obst und Gemüse werden pflanzliche Zellen verletzt und in der Folge Enzyme freigesetzt. Dadurch kann das geschälte Gut (bei Äpfeln und Avocados gut ersichtlich) durch enzymatisch unterstützte Reaktion von Flavonoiden oder anderen empfindlichen Inhaltsstoffen mit Luftsauerstoff braun werden. Ein Zusatz von Zitronensaft wirkt dabei als Gegenmittel. Die im Zitronensaft enthaltene Ascorbinsäure verhindert die Oxidation oder reduziert bereits oxidierte Verbindungen (Zusatz von Ascorbinsäure als Lebensmittelzusatzstoff).
+
+In der Medizin spielen Enzyme eine wichtige Rolle. Viele Arzneimittel hemmen Enzyme oder verstärken ihre Wirkung, um eine Krankheit zu heilen. Prominentester Vertreter solcher Arzneistoffe ist wohl die Acetylsalicylsäure, die das Enzym Cyclooxygenase hemmt und somit unter anderem schmerzlindernd wirkt.
+
+## Enzyme in der Technik
+
+Die folgende Tabelle gibt einen Überblick über die Einsatzgebiete von Enzymen. Zur Herstellung siehe Protein.
+
+## Einsatz von Enzymen für Plastikrecycling
+
+Enzyme kommen auch für das Recycling von Plastik zum Einsatz. Diese müssen ausreichend hitzestabil sein, d. h., sie müssen Temperaturen um die 70 Grad aushalten. Die französische Firma Carbios hat ein Enzym gefunden, das Polyethylenterephthalat (PET) in seine Monomere (Ethylenglycol und Terephthalsäure) zerlegt. Die Flaschen müssen vor dem Erhitzen zuerst verkleinert werden. Am Ende des Prozesses steht ein Plastikgranulat, das für neue PET-Produkte verwendet werden kann. Trotz des relativ hohen Aufwands wird das Verfahren als lohnend bewertet, da die Ausgaben sich nur auf etwa 4 % der Kosten belaufen, die für die Produktion neuer Plastikflaschen aus Rohöl anfallen.
+
+## Bedeutung von Enzymen in der medizinischen Diagnostik
+
+Die Diagnostik verwendet Enzyme, um Krankheiten zu entdecken. In den Teststreifen für Diabetiker befindet sich zum Beispiel ein Enzymsystem, das unter Einwirkung von Blutzucker einen Stoff produziert, dessen Gehalt gemessen werden kann. So wird indirekt der Blutzuckerspiegel gemessen. Man nennt diese Vorgehensweise eine "enzymatische Messung". Sie wird auch in medizinischen Laboratorien angewandt, zur Bestimmung von Glucose (Blutzucker) oder Alkohol. Enzymatische Messungen sind relativ einfach und preisgünstig anzuwenden. Man macht sich dabei die Substratspezifität von Enzymen zu Nutze. Es wird also der zu analysierenden Körperflüssigkeit ein Enzym zugesetzt, welches das zu messende Substrat spezifisch umsetzen kann. An der entstandenen Menge von Reaktionsprodukten kann man dann ablesen, wie viel des Substrats in der Körperflüssigkeit vorhanden war.
+
+Im menschlichen Blut sind eine Reihe von Enzymen anhand ihrer Aktivität direkt messbar. Die im Blut zirkulierenden Enzyme entstammen teilweise spezifischen Organen. Es können daher anhand der Erniedrigung oder Erhöhung von Enzymaktivitäten im Blut Rückschlüsse auf Schädigungen bestimmter Organe gezogen werden. So kann eine Bauchspeicheldrüsenentzündung durch die stark erhöhte Aktivität der Lipase und der Pankreas-Amylase im Blut erkannt werden.

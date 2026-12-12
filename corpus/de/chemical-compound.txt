@@ -1,0 +1,71 @@
+title: Chemische Verbindung
+qid: Q11173
+lang: de
+topic: chemistry
+revision: 270955927
+url: https://de.wikipedia.org/wiki/Chemische_Verbindung
+license: CC BY-SA 4.0
+
+Als chemische Verbindung bezeichnet man einen Reinstoff, dessen kleinste Einheiten (zum Beispiel Moleküle) aus Atomen von zwei oder mehr chemischen Elementen besteht, wobei - im Gegensatz zu Gemischen - die Atomarten zueinander in einem festen stöchiometrischen Verhältnis stehen. Das zahlenmäßige Verhältnis der Atome zueinander wird durch chemische Bindungen zwischen den Atomen bestimmt, und das Verhältnis lässt sich in einer Summenformel darstellen. Eine Summenformel ist jedoch oft nicht eindeutig, da isomere Verbindungen dieselbe Summenformel haben, aber unterschiedliche Verbindungen sind. Charakteristisch für jede chemische Verbindung ist ihre eindeutige chemische Struktur.
+
+# Arten von chemischen Verbindungen
+
+Bei den mehr als 150 Millionen (Stand: Mai 2019) bekannten chemischen Verbindungen unterscheidet man grob ionische oder salzartige Verbindungen sowie Komplexe, metallische und molekulare Verbindungen. Auch die Unterteilung anorganisch oder organisch ist grundlegend, wobei als "organisch" - mit wenigen Ausnahmen - die Kohlenstoff-Verbindungen bezeichnet werden. Es gibt deutlich mehr organische Verbindungen als anorganische Verbindungen.
+
+Grundsätzlich gibt es also im Hinblick auf die Art der Bindung zwischen den beteiligten Elementen vier Arten von chemischen Verbindungen:
+
+Eine genauere Unterscheidung von Verbindungen und deren Zuordnung zu einem dieser vier Typen kann mit Hilfe der Elektronegativitätsdifferenz der an der Bindung beteiligten Elemente vorgenommen werden. Zudem gibt es Übergangsformen zwischen den vier o. g. Idealtypen.
+
+## Molekulare Verbindungen
+
+Molekulare Verbindungen entstehen typischerweise aus Nichtmetall und Nichtmetall - sie sind Nichtleiter (Isolatoren) mit zumeist relativ niedrigem Siedepunkt (diamantartige oder kunststoffartige Verbindungen mit Riesenmolekülen ausgenommen).
+
+Die kleinsten Teilchen molekularer Verbindungen sind neutrale Atomverbände (Moleküle). Diese bestehen aus zwei Atomen (zum Beispiel im Kohlenmonoxid, CO), aus drei Atomen (zum Beispiel im Kohlendioxid) oder auch aus einigen Tausend oder Zehntausend Atomen (Riesenmoleküle, Polymere, zum Beispiel im Kunststoff Polyethylen oder im Erbgut-Molekül Desoxyribonukleinsäure DNA). Die Atome in den Molekülen sind über kovalente Bindungen verknüpft, das heißt, dass die miteinander verbundenen Atome Paare von Außenelektronen gemeinsam nutzen (Elektronenpaarbindung).
+
+Beispiele für molekulare Verbindungen sind neben Wasser auch Methangas, Zucker, Kohlendioxid, Polyethylen usw.
+
+## Ionische Verbindungen
+
+Ionische Verbindungen (Salze) bestehen aus Kationen und Anionen. Sie sind oft salzartig:
+
+Die Ionen entstehen bei der Reaktion von Metall- und Nichtmetallatomen dadurch, dass die Metallatome Elektronen abgeben (Oxidation), die dann von den Nichtmetallatomen aufgenommen werden (Reduktion). Die so gebildeten Metall-Kationen und Nichtmetall-Anionen vereinigen sich auf Grund der elektrischen Anziehungskräfte zu Ionenkristallen. Nach den Nichtmetallen unterscheidet man bei ionischen Verbindungen zum Beispiel Oxide (Sauerstoff als Anion), Sulfide (mit Schwefel), Fluoride, Chloride, Bromide, Iodide, Nitride (mit Stickstoff), Carbide (mit Kohlenstoff), Hydride (mit Wasserstoff) usw. Oft kommt Sauerstoff als drittes Element hinzu; man spricht dann von Sulfaten, Chloraten, Nitraten, Carbonaten usw.
+
+Beispiele für Ionenverbindungen sind Eisen(III)-oxid (dem Rost ähnlich), Pyrit (Eisensulfid), Natriumchlorid (Kochsalz) und Calciumsulfat (Gips).
+
+## Intermetallische Verbindung
+
+Intermetallische Verbindung (umgangssprachlich oft auch als Legierungen bezeichnet) entstehen aus Metall und Metall - sie sind:
+
+Die Vereinigung von unterschiedlichen Metallen zu Legierungen kann - insbesondere beim Zusammengießen von Metallschmelzen - in beliebigen Mengenverhältnissen erfolgen.
+
+Wenn sich jedoch "intermetallische Verbindungen" bilden, so sind in ihnen die beteiligten Elemente nur in ganz bestimmten Mengenverhältnissen enthalten ("intermetallische Phase", "stöchiometrische Zusammensetzung").
+
+Beispiele für Legierungen sind Bronze (aus Kupfer und Zinn), Messing (Kupfer mit Zink) und Kupfernickel (als Münzmetall). Beispiele für intermetallische Verbindungen sind die zwischen Magnesium und Germanium (Formel: Mg2Ge), das Al2Cu, das Magnesiumsilicid Mg2Si, die Bronze Cu4Sn sowie das Zementit Fe3C (aus Eisen und Kohlenstoff, wobei dieser sich wie ein Metall verhält) und WC (Wolframcarbid).
+
+## Komplexe
+
+Verbindungen höherer Ordnung (Komplexe) entstehen bei einer Komplexbildungsreaktion zumeist aus Buntmetallkation und Molekülen mit freien Elektronenpaaren (Liganden). Sie sind oft auffallend farbig.
+
+Beispiele: Der rote Blutfarbstoff Hämoglobin aus Eisen-II-Ionen und Proteinen und der tiefblaue Kupfertetrammin-Komplex aus Kupfer-II-Ionen und Ammoniak.
+
+# Binäre, ternäre und quaternäre Verbindungen
+
+Chemische Verbindungen lassen sich auch über die Anzahl der beteiligten chemischen Elemente einteilen.
+
+Binäre Verbindungen setzen sich aus zwei verschiedenen Elementen zusammen und haben die allgemeine Formel AxBy. Chlorwasserstoff (HCl), Natriumfluorid (NaF) und Wasser (H2O) setzen sich jeweils aus zwei Elementen zusammen und sind damit alle binäre Verbindungen. Die Verbindungen können molekulare, ionische (Salze) oder intermetallische Verbindungen sein.
+
+Analog dazu setzen sich ternäre Verbindungen aus drei verschiedenen Elementen zusammen, wie zum Beispiel Natriumcarbonat (Na2CO3), das sich aus Natrium, Kohlenstoff und Sauerstoff zusammensetzt.
+
+Eine quaternäre Verbindung ist beispielsweise Kaliumhydrogencarbonat (KHCO3).
+
+Der Begriff primäre Verbindung ergibt hingegen keinen Sinn, da definitionsgemäß chemische Verbindungen aus mindestens zwei Elementen zusammengesetzt sein müssen. Unterschiedliche Stoffe aus nur einem Element werden Modifikationen genannt. Gelegentlich wird auch der Begriff Elementverbindung verwendet.
+
+# Organische Verbindungen
+
+Alle molekulare Verbindungen des Kohlenstoffs mit Ausnahme der Wasserstoff-freien Chalkogenide wie Kohlenmonoxid, Kohlendioxid oder Schwefelkohlenstoff und deren Derivate, der metallischen oder salzartigen Carbide und der Metallcarbonyle werden als organische Verbindungen bezeichnet. Sie bilden den weitaus größten Teil aller chemischen Verbindungen und leiten sich vom Methangas, der Gruppe der Alkane bzw. den Kohlenwasserstoffen ab. Im Kohlenwasserstoffgerüst organischer Verbindungen befinden sich oft weitere Atomgruppen, die die Eigenschaften der organischen Verbindung beeinflussen.
+
+Dem Kohlenstoffgerüst entsprechend werden organische Verbindungen unterteilt in:
+
+Den funktionellen Gruppen entsprechend teilt man organische Verbindungen ein in
+
+Daneben gibt es organische Salze, z. B. Hydrochloride und Hydrobromide. Als Verbindungen der per Definition anorganischen Kohlensäure (H2CO3) zählen Carbonate jedoch nicht dazu.
