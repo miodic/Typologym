@@ -1,0 +1,343 @@
+//! The shared JSON types of the server and the UI.
+
+#![no_std]
+
+extern crate alloc;
+
+use alloc::string::String;
+use alloc::vec::Vec;
+use core::fmt;
+use core::str::FromStr;
+
+use serde::{Deserialize, Serialize};
+
+pub use corpus::{Category, InvalidValue, Lang, ParagraphIdx, Passage, Qid, Revision, Topic};
+pub use typing::Counts;
+
+pub const NAME_MAX_CHARS: usize = 32;
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]
+#[serde(transparent)]
+pub struct PlayerId(i64);
+
+impl PlayerId {
+    #[must_use]
+    pub const fn get(self) -> i64 {
+        self.0
+    }
+}
+
+impl From<i64> for PlayerId {
+    fn from(id: i64) -> Self {
+        Self(id)
+    }
+}
+
+impl FromStr for PlayerId {
+    type Err = InvalidValue;
+
+    fn from_str(s: &str) -> Result<Self, Self::Err> {
+        s.parse()
+            .map(Self)
+            .map_err(|_| InvalidValue::new("player id", s))
+    }
+}
+
+impl fmt::Display for PlayerId {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        fmt::Display::fmt(&self.0, f)
+    }
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Hash, Serialize, Deserialize)]
+#[serde(try_from = "String", into = "String")]
+pub struct PlayerName(String);
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum InvalidName {
+    Empty,
+    TooLong { chars: usize },
+    Control { ch: char },
+}
+
+impl fmt::Display for InvalidName {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        match self {
+            Self::Empty => f.write_str("a player name is empty after trimming"),
+            Self::TooLong { chars } => write!(
+                f,
+                "a player name of {chars} characters exceeds the maximum {NAME_MAX_CHARS}"
+            ),
+            Self::Control { ch } => {
+                write!(f, "a player name holds the control character {ch:?}")
+            }
+        }
+    }
+}
+
+impl core::error::Error for InvalidName {}
+
+impl PlayerName {
+    #[must_use]
+    pub fn as_str(&self) -> &str {
+        &self.0
+    }
+
+    #[must_use]
+    pub fn key(&self) -> String {
+        self.0.to_lowercase()
+    }
+}
+
+impl TryFrom<String> for PlayerName {
+    type Error = InvalidName;
+
+    fn try_from(name: String) -> Result<Self, Self::Error> {
+        let trimmed = name.trim();
+        if let Some(ch) = trimmed.chars().find(|ch| ch.is_control()) {
+            return Err(InvalidName::Control { ch });
+        }
+        match trimmed.chars().count() {
+            0 => Err(InvalidName::Empty),
+            chars if chars > NAME_MAX_CHARS => Err(InvalidName::TooLong { chars }),
+            _ if trimmed.len() == name.len() => Ok(Self(name)),
+            _ => Ok(Self(String::from(trimmed))),
+        }
+    }
+}
+
+impl From<PlayerName> for String {
+    fn from(name: PlayerName) -> Self {
+        name.0
+    }
+}
+
+impl fmt::Display for PlayerName {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        f.write_str(&self.0)
+    }
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct Player {
+    pub id: PlayerId,
+    pub name: PlayerName,
+    pub lang: Lang,
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct NewPlayer {
+    pub name: String,
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
+pub struct SetLang {
+    pub lang: Lang,
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize, Deserialize)]
+pub struct PassageId {
+    pub qid: Qid,
+    pub lang: Lang,
+    pub category: Category,
+}
+
+impl FromStr for PassageId {
+    type Err = InvalidValue;
+
+    fn from_str(s: &str) -> Result<Self, Self::Err> {
+        let mut parts = s.split('/');
+        let (Some(qid), Some(lang), Some(category), None) =
+            (parts.next(), parts.next(), parts.next(), parts.next())
+        else {
+            return Err(InvalidValue::new("passage id", s));
+        };
+        Ok(Self {
+            qid: qid.parse()?,
+            lang: lang.parse()?,
+            category: category.parse()?,
+        })
+    }
+}
+
+impl fmt::Display for PassageId {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        write!(f, "{}/{}/{}", self.qid, self.lang, self.category)
+    }
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct ArticleSummary {
+    pub qid: Qid,
+    pub lang: Lang,
+    pub topic: Topic,
+    pub title: String,
+    pub categories: Vec<(Category, u32)>,
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct PassageResponse {
+    pub id: PassageId,
+    pub title: String,
+    pub url: String,
+    pub revision: Revision,
+    pub license: String,
+    pub passage: Passage,
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
+pub struct NewAttempt {
+    pub player: PlayerId,
+    pub passage: PassageId,
+    pub revision: Revision,
+    pub counts: Counts,
+    pub completed: bool,
+    pub start_paragraph: ParagraphIdx,
+    pub end_paragraph: ParagraphIdx,
+}
+
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
+pub struct Attempt {
+    pub passage: PassageId,
+    pub title: String,
+    pub counts: Counts,
+    pub wpm: f64,
+    pub accuracy: f64,
+    pub completed: bool,
+    pub start_paragraph: ParagraphIdx,
+    pub end_paragraph: ParagraphIdx,
+    pub ended_ms: i64,
+}
+
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
+pub struct AttemptResult {
+    pub attempt: Attempt,
+    pub personal_best: bool,
+    pub previous_best_wpm: Option<f64>,
+}
+
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
+pub struct Best {
+    pub passage: PassageId,
+    pub title: String,
+    pub wpm: f64,
+    pub accuracy: f64,
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct Collected {
+    pub qid: Qid,
+    pub topic: Topic,
+    pub title: String,
+    pub longest: Category,
+}
+
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
+pub struct Stats {
+    pub history: Vec<Attempt>,
+    pub bests: Vec<Best>,
+    pub category_bests: Vec<(Category, f64)>,
+    pub collection: Vec<Collected>,
+}
+
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
+pub struct LeaderboardEntry {
+    pub name: PlayerName,
+    pub wpm: f64,
+    pub accuracy: f64,
+    pub ended_ms: i64,
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
+pub struct Resume {
+    pub qid: Qid,
+    pub lang: Lang,
+    pub from: ParagraphIdx,
+    pub total: u32,
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum ErrorCode {
+    InvalidName,
+    NameTaken,
+    NotFound,
+    InvalidAttempt,
+    Internal,
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct Error {
+    pub code: ErrorCode,
+    pub detail: String,
+}
+
+impl fmt::Display for Error {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        f.write_str(&self.detail)
+    }
+}
+
+impl core::error::Error for Error {}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use alloc::string::ToString;
+
+    #[test]
+    fn player_name() {
+        let accepted = [
+            ("User", "User"),
+            ("  Ärger  ", "Ärger"),
+            ("ß", "ß"),
+            (&"ö".repeat(32), &"ö".repeat(32)),
+            (" a b ", "a b"),
+        ];
+        for (input, name) in accepted {
+            let parsed = PlayerName::try_from(input.to_string()).unwrap();
+            assert_eq!(parsed.as_str(), name);
+        }
+        let rejected = [
+            ("", InvalidName::Empty),
+            ("   ", InvalidName::Empty),
+            ("\t\n", InvalidName::Empty),
+            (&"a".repeat(33), InvalidName::TooLong { chars: 33 }),
+            ("a\u{7}b", InvalidName::Control { ch: '\u{7}' }),
+            ("a\nb", InvalidName::Control { ch: '\n' }),
+        ];
+        for (input, error) in rejected {
+            assert_eq!(
+                PlayerName::try_from(input.to_string()),
+                Err(error),
+                "{input:?}"
+            );
+        }
+        let json: Result<PlayerName, _> = serde_json::from_str(r#""  ""#);
+        assert!(json.is_err());
+        let name = PlayerName::try_from("ÄRGER".to_string()).unwrap();
+        assert_eq!(name.key(), "ärger");
+    }
+
+    #[test]
+    fn passage_id() {
+        let id: PassageId = "Q11982/de/short".parse().unwrap();
+        assert_eq!(id.qid.to_string(), "Q11982");
+        assert_eq!(id.lang, Lang::De);
+        assert_eq!(id.category, Category::Short);
+        assert_eq!(id.to_string(), "Q11982/de/short");
+        for bad in [
+            "",
+            "Q11982/de",
+            "Q11982/de/short/x",
+            "11982/de/short",
+            "Q11982/fr/short",
+            "Q11982/de/tiny",
+            "Q11982//short",
+        ] {
+            assert!(bad.parse::<PassageId>().is_err(), "{bad}");
+        }
+        let json = serde_json::to_string(&id).unwrap();
+        assert_eq!(json, r#"{"qid":11982,"lang":"de","category":"short"}"#);
+    }
+}

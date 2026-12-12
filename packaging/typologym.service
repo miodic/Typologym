@@ -1,0 +1,16 @@
+[Unit]
+Description=Typologym typing practice server
+After=network.target
+
+[Service]
+Type=simple
+User=@USER@
+ExecStart=/usr/local/bin/typologym @ARGS@
+Restart=on-failure
+NoNewPrivileges=yes
+ProtectSystem=strict
+ReadWritePaths=/var/lib/typologym
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target

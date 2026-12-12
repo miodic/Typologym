@@ -1,0 +1,835 @@
+use core::time::Duration;
+use std::fs;
+use std::path::{Path, PathBuf};
+
+use api::{
+    ArticleSummary, AttemptResult, Category, Counts, Error, ErrorCode, LeaderboardEntry,
+    NewAttempt, ParagraphIdx, PassageId, PassageResponse, Player, PlayerId, Resume, Revision,
+    Stats,
+};
+use axum::Router;
+use axum::body::Body;
+use axum::http::{Request, StatusCode, header};
+use serde::Serialize;
+use serde::de::DeserializeOwned;
+use server::{AppState, CorpusIndex, Store, router};
+use tower::ServiceExt;
+
+const FIXTURES: &str = concat!(env!("CARGO_MANIFEST_DIR"), "/tests/fixtures");
+
+fn fixture(name: &str) -> PathBuf {
+    Path::new(FIXTURES).join(name)
+}
+
+fn app(store: &Store, corpus: &Path) -> Router {
+    let corpus = CorpusIndex::load(corpus).expect("the fixture corpus loads");
+    router(AppState::new(store.clone(), corpus, fixture("site")))
+}
+
+fn fresh() -> (Store, Router) {
+    let store = Store::open_in_memory().expect("an in-memory store opens");
+    let router = app(&store, &fixture("corpus"));
+    (store, router)
+}
+
+fn updated_corpus(test: &str) -> PathBuf {
+    let dir = Path::new(env!("CARGO_TARGET_TMPDIR")).join(test);
+    let _ = fs::remove_dir_all(&dir);
+    for lang in ["de", "en"] {
+        fs::create_dir_all(dir.join(lang)).expect("the target tmpdir is writable");
+        for entry in fs::read_dir(fixture("corpus").join(lang)).expect("the fixture corpus exists")
+        {
+            let path = entry.expect("the fixture corpus is readable").path();
+            let text = fs::read_to_string(&path).expect("a fixture file is UTF-8");
+            let text = text.replace("revision: 1000\n", "revision: 1001\n");
+            let name = path.file_name().expect("a directory entry has a name");
+            fs::write(dir.join(lang).join(name), text).expect("the target tmpdir is writable");
+        }
+    }
+    dir
+}
+
+#[derive(Debug, Clone, Copy)]
+struct Close(f64);
+
+impl PartialEq for Close {
+    fn eq(&self, other: &Self) -> bool {
+        (self.0 - other.0).abs() <= 1e-12 * self.0.abs().max(other.0.abs())
+    }
+}
+
+struct Response {
+    status: StatusCode,
+    body: Vec<u8>,
+}
+
+impl Response {
+    fn json<T: DeserializeOwned>(&self) -> T {
+        serde_json::from_slice(&self.body).unwrap_or_else(|error| {
+            panic!("{error}: {}", String::from_utf8_lossy(&self.body));
+        })
+    }
+
+    fn error(&self) -> ErrorCode {
+        self.json::<Error>().code
+    }
+}
+
+async fn send(router: &Router, method: &str, uri: &str, body: Option<String>) -> Response {
+    let builder = Request::builder().method(method).uri(uri);
+    let request = match body {
+        Some(body) => builder
+            .header(header::CONTENT_TYPE, "application/json")
+            .body(Body::from(body)),
+        None => builder.body(Body::empty()),
+    }
+    .expect("the test request is well formed");
+    let response = router
+        .clone()
+        .oneshot(request)
+        .await
+        .expect("the router is infallible");
+    let status = response.status();
+    let body = axum::body::to_bytes(response.into_body(), usize::MAX)
+        .await
+        .expect("the response body is complete")
+        .to_vec();
+    Response { status, body }
+}
+
+async fn get(router: &Router, uri: &str) -> Response {
+    send(router, "GET", uri, None).await
+}
+
+async fn post(router: &Router, uri: &str, body: &impl Serialize) -> Response {
+    send(
+        router,
+        "POST",
+        uri,
+        Some(serde_json::to_string(body).expect("a request body serializes")),
+    )
+    .await
+}
+
+async fn put(router: &Router, uri: &str, body: &impl Serialize) -> Response {
+    send(
+        router,
+        "PUT",
+        uri,
+        Some(serde_json::to_string(body).expect("a request body serializes")),
+    )
+    .await
+}
+
+async fn new_player(router: &Router, name: &str) -> Player {
+    let response = post(router, "/api/players", &serde_json::json!({ "name": name })).await;
+    assert_eq!(response.status, StatusCode::CREATED, "{name}");
+    response.json()
+}
+
+async fn passage(router: &Router, id: &str) -> PassageResponse {
+    let response = get(router, &format!("/api/passages/{id}")).await;
+    assert_eq!(response.status, StatusCode::OK, "{id}");
+    response.json()
+}
+
+async fn finished(router: &Router, player: PlayerId, id: &str, secs: u64) -> NewAttempt {
+    let passage = passage(router, id).await;
+    let starts = passage.passage.paragraph_starts().len();
+    let first = passage.passage.first_paragraph().get();
+    NewAttempt {
+        player,
+        passage: passage.id,
+        revision: passage.revision,
+        counts: Counts {
+            typed: u32::try_from(passage.passage.typable_len())
+                .expect("a fixture passage fits u32"),
+            errors: 3,
+            elapsed: Duration::from_secs(secs),
+        },
+        completed: true,
+        start_paragraph: ParagraphIdx::from(first),
+        end_paragraph: ParagraphIdx::from(
+            first + u32::try_from(starts).expect("a fixture passage fits u32") - 1,
+        ),
+    }
+}
+
+async fn record(router: &Router, attempt: &NewAttempt) -> AttemptResult {
+    let response = post(router, "/api/attempts", attempt).await;
+    assert_eq!(
+        response.status,
+        StatusCode::OK,
+        "{}",
+        String::from_utf8_lossy(&response.body)
+    );
+    response.json()
+}
+
+async fn stats_of(router: &Router, player: PlayerId) -> Stats {
+    let response = get(router, &format!("/api/players/{player}/stats")).await;
+    assert_eq!(response.status, StatusCode::OK);
+    response.json()
+}
+
+async fn leaderboard(router: &Router, id: &str) -> Vec<LeaderboardEntry> {
+    let response = get(router, &format!("/api/leaderboard/{id}")).await;
+    assert_eq!(response.status, StatusCode::OK, "{id}");
+    response.json()
+}
+
+#[tokio::test]
+async fn player_name_rules() {
+    let (_, router) = fresh();
+    let long = "a".repeat(33);
+    let longest = "ä".repeat(32);
+    let cases: [(&str, Option<&str>); 8] = [
+        ("", None),
+        ("   ", None),
+        (&long, None),
+        ("a\u{1}b", None),
+        ("tab\there", None),
+        (&longest, Some(&longest)),
+        ("  Jörg Müßig ", Some("Jörg Müßig")),
+        ("Ägäis", Some("Ägäis")),
+    ];
+    for (name, accepted) in cases {
+        let response = post(
+            &router,
+            "/api/players",
+            &serde_json::json!({ "name": name }),
+        )
+        .await;
+        match accepted {
+            Some(stored) => {
+                assert_eq!(response.status, StatusCode::CREATED, "{name:?}");
+                assert_eq!(response.json::<Player>().name.as_str(), stored);
+            }
+            None => {
+                assert_eq!(response.status, StatusCode::BAD_REQUEST, "{name:?}");
+                assert_eq!(response.error(), ErrorCode::InvalidName, "{name:?}");
+            }
+        }
+    }
+    let malformed = send(&router, "POST", "/api/players", Some("{".to_string())).await;
+    assert_eq!(malformed.status, StatusCode::BAD_REQUEST);
+    assert_eq!(malformed.error(), ErrorCode::InvalidName);
+}
+
+#[tokio::test]
+async fn create_and_list_players() {
+    let (_, router) = fresh();
+    let created = new_player(&router, "User").await;
+    assert_eq!(created.name.as_str(), "User");
+    assert_eq!(created.lang, api::Lang::De);
+    let other = new_player(&router, "Ada").await;
+    let players: Vec<Player> = get(&router, "/api/players").await.json();
+    assert_eq!(players, vec![other, created]);
+}
+
+#[tokio::test]
+async fn name_unique_ignoring_case() {
+    let (_, router) = fresh();
+    new_player(&router, "ärger").await;
+    for name in ["Ärger", " ÄRGER "] {
+        let response = post(
+            &router,
+            "/api/players",
+            &serde_json::json!({ "name": name }),
+        )
+        .await;
+        assert_eq!(response.status, StatusCode::CONFLICT, "{name}");
+        assert_eq!(response.error(), ErrorCode::NameTaken);
+    }
+    let players: Vec<Player> = get(&router, "/api/players").await.json();
+    assert_eq!(players.len(), 1);
+}
+
+#[tokio::test]
+async fn set_language() {
+    let (_, router) = fresh();
+    let player = new_player(&router, "User").await;
+    let uri = format!("/api/players/{}/lang", player.id);
+    let response = put(&router, &uri, &serde_json::json!({ "lang": "en" })).await;
+    assert_eq!(response.status, StatusCode::OK);
+    assert_eq!(response.json::<Player>().lang, api::Lang::En);
+    let players: Vec<Player> = get(&router, "/api/players").await.json();
+    assert_eq!(players[0].lang, api::Lang::En);
+    let unknown = put(
+        &router,
+        "/api/players/999/lang",
+        &serde_json::json!({ "lang": "en" }),
+    )
+    .await;
+    assert_eq!(unknown.status, StatusCode::NOT_FOUND);
+    assert_eq!(unknown.error(), ErrorCode::NotFound);
+    let bad = put(&router, &uri, &serde_json::json!({ "lang": "fr" })).await;
+    assert_eq!(bad.status, StatusCode::NOT_FOUND);
+    assert_eq!(bad.error(), ErrorCode::NotFound);
+}
+
+#[tokio::test]
+async fn articles_by_language() {
+    let (_, router) = fresh();
+    let de: Vec<ArticleSummary> = get(&router, "/api/articles?lang=de").await.json();
+    assert_eq!(de.len(), 1);
+    let article = &de[0];
+    assert_eq!(article.qid.to_string(), "Q11982");
+    assert_eq!(article.lang, api::Lang::De);
+    assert_eq!(article.topic, api::Topic::Biology);
+    assert_eq!(article.title, "Fotosynthese");
+    let offered: Vec<Category> = article.categories.iter().map(|(c, _)| *c).collect();
+    assert_eq!(offered, Category::ALL);
+    for (category, len) in &article.categories {
+        let passage = passage(&router, &format!("Q11982/de/{category}")).await;
+        assert_eq!(passage.passage.typable_len(), *len as usize, "{category}");
+    }
+    let en: Vec<ArticleSummary> = get(&router, "/api/articles?lang=en").await.json();
+    let titles: Vec<&str> = en.iter().map(|a| a.title.as_str()).collect();
+    assert_eq!(titles, ["Photosynthesis", "Entropy"]);
+    assert!(en.iter().all(|a| a.lang == api::Lang::En));
+    let entropy: Vec<Category> = en[1].categories.iter().map(|(c, _)| *c).collect();
+    assert_eq!(entropy, [Category::Medium, Category::Marathon]);
+    let unknown = get(&router, "/api/articles?lang=fr").await;
+    assert_eq!(unknown.status, StatusCode::NOT_FOUND);
+}
+
+#[tokio::test]
+async fn passage_by_id() {
+    let (_, router) = fresh();
+    let short = passage(&router, "Q11982/en/short").await;
+    assert_eq!(short.id.to_string(), "Q11982/en/short");
+    assert_eq!(short.title, "Photosynthesis");
+    assert_eq!(
+        short.url,
+        "https://en.wikipedia.org/w/index.php?title=Photosynthesis&oldid=1000"
+    );
+    assert_eq!(short.revision, Revision::from(1000));
+    assert_eq!(short.license, "CC BY-SA 4.0");
+    assert!(short.passage.typable_len() >= 200);
+    assert_eq!(short.passage.paragraph_starts(), &[0]);
+    let marathon = passage(&router, "Q11982/en/marathon").await;
+    assert_eq!(marathon.passage.paragraph_starts().len(), 4);
+    for missing in [
+        "Q48235/en/short",
+        "Q48235/de/medium",
+        "Q999/en/short",
+        "Q11982/en/tiny",
+        "Q11982/fr/short",
+        "11982/en/short",
+    ] {
+        let response = get(&router, &format!("/api/passages/{missing}")).await;
+        assert_eq!(response.status, StatusCode::NOT_FOUND, "{missing}");
+        assert_eq!(response.error(), ErrorCode::NotFound, "{missing}");
+    }
+}
+
+#[tokio::test]
+async fn record_attempt_and_best() {
+    let (store, router) = fresh();
+    let player = new_player(&router, "User").await.id;
+    let first = finished(&router, player, "Q11982/en/short", 60).await;
+    let result = record(&router, &first).await;
+    assert!(result.personal_best);
+    assert_eq!(result.previous_best_wpm, None);
+    assert_eq!(Close(result.attempt.wpm), Close(first.counts.wpm()));
+    assert_eq!(
+        Close(result.attempt.accuracy),
+        Close(first.counts.accuracy())
+    );
+    assert_eq!(result.attempt.title, "Photosynthesis");
+    assert_eq!(result.attempt.passage, first.passage);
+    assert!(result.attempt.ended_ms > 1_700_000_000_000);
+    let first_wpm = result.attempt.wpm;
+
+    let slower = finished(&router, player, "Q11982/en/short", 120).await;
+    let result = record(&router, &slower).await;
+    assert!(!result.personal_best);
+    assert_eq!(result.previous_best_wpm, Some(first_wpm));
+
+    let faster = finished(&router, player, "Q11982/en/short", 30).await;
+    let result = record(&router, &faster).await;
+    assert!(result.personal_best);
+    assert_eq!(result.previous_best_wpm, Some(first_wpm));
+
+    let updated = app(&store, &updated_corpus("record_attempt_and_best"));
+    let newer = finished(&updated, player, "Q11982/en/short", 600).await;
+    assert_eq!(newer.revision, Revision::from(1001));
+    let result = record(&updated, &newer).await;
+    assert!(result.personal_best);
+    assert_eq!(result.previous_best_wpm, None);
+}
+
+#[tokio::test]
+async fn attempt_validation() {
+    let (_, router) = fresh();
+    let player = new_player(&router, "User").await.id;
+    let short = finished(&router, player, "Q11982/en/short", 60).await;
+    let marathon = finished(&router, player, "Q11982/en/marathon", 6000).await;
+    let stopped = NewAttempt {
+        completed: false,
+        counts: Counts {
+            typed: 100,
+            ..marathon.counts
+        },
+        end_paragraph: ParagraphIdx::from(0),
+        ..marathon
+    };
+    let typed = short.counts.typed;
+    let cases = [
+        (
+            "old revision",
+            NewAttempt {
+                revision: Revision::from(999),
+                ..short
+            },
+        ),
+        (
+            "typed above the passage",
+            NewAttempt {
+                counts: Counts {
+                    typed: typed + 1,
+                    ..short.counts
+                },
+                ..short
+            },
+        ),
+        (
+            "typed above the marathon",
+            NewAttempt {
+                counts: Counts {
+                    typed: marathon.counts.typed + 1,
+                    ..marathon.counts
+                },
+                completed: false,
+                ..marathon
+            },
+        ),
+        (
+            "completed short of the length",
+            NewAttempt {
+                counts: Counts {
+                    typed: typed - 1,
+                    ..short.counts
+                },
+                ..short
+            },
+        ),
+        (
+            "completed before the last paragraph",
+            NewAttempt {
+                end_paragraph: ParagraphIdx::from(2),
+                ..marathon
+            },
+        ),
+        (
+            "end before start",
+            NewAttempt {
+                start_paragraph: ParagraphIdx::from(2),
+                end_paragraph: ParagraphIdx::from(1),
+                ..stopped
+            },
+        ),
+        (
+            "end past the article",
+            NewAttempt {
+                end_paragraph: ParagraphIdx::from(4),
+                ..stopped
+            },
+        ),
+        (
+            "start past the article",
+            NewAttempt {
+                start_paragraph: ParagraphIdx::from(4),
+                end_paragraph: ParagraphIdx::from(4),
+                ..stopped
+            },
+        ),
+        (
+            "short not starting at its paragraph",
+            NewAttempt {
+                start_paragraph: ParagraphIdx::from(1),
+                end_paragraph: ParagraphIdx::from(1),
+                ..short
+            },
+        ),
+        (
+            "stopped outside a marathon",
+            NewAttempt {
+                completed: false,
+                ..short
+            },
+        ),
+        (
+            "category not offered",
+            NewAttempt {
+                passage: PassageId {
+                    category: Category::Short,
+                    ..entropy_id()
+                },
+                ..short
+            },
+        ),
+        (
+            "unknown player",
+            NewAttempt {
+                player: PlayerId::from(999),
+                ..short
+            },
+        ),
+    ];
+    for (name, attempt) in cases {
+        let response = post(&router, "/api/attempts", &attempt).await;
+        assert_eq!(response.status, StatusCode::BAD_REQUEST, "{name}");
+        assert_eq!(response.error(), ErrorCode::InvalidAttempt, "{name}");
+    }
+    let malformed = send(&router, "POST", "/api/attempts", Some("{}".to_string())).await;
+    assert_eq!(malformed.status, StatusCode::BAD_REQUEST);
+    assert_eq!(malformed.error(), ErrorCode::InvalidAttempt);
+    assert!(stats_of(&router, player).await.history.is_empty());
+    record(&router, &short).await;
+    record(&router, &stopped).await;
+    assert_eq!(stats_of(&router, player).await.history.len(), 2);
+}
+
+fn entropy_id() -> PassageId {
+    "Q48235/en/medium".parse().expect("the id is well formed")
+}
+
+#[tokio::test]
+async fn marathon_outside_bests() {
+    let (_, router) = fresh();
+    let player = new_player(&router, "User").await.id;
+    let marathon = finished(&router, player, "Q11982/en/marathon", 6000).await;
+    let stopped = NewAttempt {
+        completed: false,
+        counts: Counts {
+            typed: 400,
+            ..marathon.counts
+        },
+        end_paragraph: ParagraphIdx::from(1),
+        ..marathon
+    };
+    let result = record(&router, &stopped).await;
+    assert!(!result.personal_best);
+    assert_eq!(result.previous_best_wpm, None);
+    let stats = stats_of(&router, player).await;
+    assert_eq!(stats.history.len(), 1);
+    assert!(!stats.history[0].completed);
+    assert_eq!(stats.history[0].end_paragraph, ParagraphIdx::from(1));
+    assert!(stats.bests.is_empty());
+    assert!(stats.category_bests.is_empty());
+    assert!(stats.collection.is_empty());
+
+    let result = record(&router, &marathon).await;
+    assert!(!result.personal_best);
+    let stats = stats_of(&router, player).await;
+    assert_eq!(stats.history.len(), 2);
+    assert!(stats.bests.is_empty());
+    assert!(stats.category_bests.is_empty());
+    assert_eq!(stats.collection.len(), 1);
+    assert_eq!(stats.collection[0].longest, Category::Marathon);
+    assert!(leaderboard(&router, "Q11982/en/marathon").await.is_empty());
+}
+
+#[tokio::test]
+async fn stats() {
+    let (_, router) = fresh();
+    let player = new_player(&router, "User").await.id;
+    let other = new_player(&router, "Ada").await.id;
+    let en_short = finished(&router, player, "Q11982/en/short", 60).await;
+    let en_short_fast = finished(&router, player, "Q11982/en/short", 30).await;
+    let en_medium = finished(&router, player, "Q11982/en/medium", 50).await;
+    let de_short = finished(&router, player, "Q11982/de/short", 20).await;
+    let entropy = finished(&router, player, "Q48235/en/medium", 10).await;
+    let posted = [en_short, en_short_fast, en_medium, de_short, entropy];
+    for attempt in &posted {
+        record(&router, attempt).await;
+    }
+    record(
+        &router,
+        &finished(&router, other, "Q11982/en/long", 600).await,
+    )
+    .await;
+
+    let stats = stats_of(&router, player).await;
+    let history: Vec<PassageId> = stats.history.iter().map(|a| a.passage).collect();
+    let newest_first: Vec<PassageId> = posted.iter().rev().map(|a| a.passage).collect();
+    assert_eq!(history, newest_first);
+    assert_eq!(stats.history[1].title, "Fotosynthese");
+
+    let mut bests: Vec<(String, Close)> = stats
+        .bests
+        .iter()
+        .map(|best| (best.passage.to_string(), Close(best.wpm)))
+        .collect();
+    bests.sort_by(|a, b| a.0.cmp(&b.0));
+    assert_eq!(
+        bests,
+        [
+            ("Q11982/de/short".to_string(), Close(de_short.counts.wpm())),
+            (
+                "Q11982/en/medium".to_string(),
+                Close(en_medium.counts.wpm())
+            ),
+            (
+                "Q11982/en/short".to_string(),
+                Close(en_short_fast.counts.wpm())
+            ),
+            ("Q48235/en/medium".to_string(), Close(entropy.counts.wpm())),
+        ]
+    );
+    let en_best = stats
+        .bests
+        .iter()
+        .find(|best| best.passage == en_short.passage)
+        .unwrap();
+    assert_eq!(en_best.title, "Photosynthesis");
+    assert_eq!(
+        Close(en_best.accuracy),
+        Close(en_short_fast.counts.accuracy())
+    );
+
+    let short_best = de_short.counts.wpm().max(en_short_fast.counts.wpm());
+    let medium_best = en_medium.counts.wpm().max(entropy.counts.wpm());
+    assert_eq!(
+        stats
+            .category_bests
+            .iter()
+            .map(|&(category, wpm)| (category, Close(wpm)))
+            .collect::<Vec<_>>(),
+        [
+            (Category::Short, Close(short_best)),
+            (Category::Medium, Close(medium_best))
+        ]
+    );
+
+    let collection: Vec<(String, &str, Category)> = stats
+        .collection
+        .iter()
+        .map(|c| (c.qid.to_string(), c.title.as_str(), c.longest))
+        .collect();
+    assert_eq!(
+        collection,
+        [
+            ("Q11982".to_string(), "Fotosynthese", Category::Medium),
+            ("Q48235".to_string(), "Entropy", Category::Medium),
+        ]
+    );
+    assert_eq!(stats.collection[0].topic, api::Topic::Biology);
+
+    let unknown = get(&router, "/api/players/999/stats").await;
+    assert_eq!(unknown.status, StatusCode::NOT_FOUND);
+}
+
+#[tokio::test]
+async fn leaderboard_current_revision() {
+    let (store, router) = fresh();
+    let old = new_player(&router, "Old").await.id;
+    let ada = new_player(&router, "Ada").await.id;
+    let bob = new_player(&router, "Bob").await.id;
+    record(
+        &router,
+        &finished(&router, old, "Q11982/en/short", 10).await,
+    )
+    .await;
+    let before = leaderboard(&router, "Q11982/en/short").await;
+    assert_eq!(before.len(), 1);
+
+    let updated = app(&store, &updated_corpus("leaderboard_current_revision"));
+    let ada_slow = finished(&updated, ada, "Q11982/en/short", 90).await;
+    let ada_fast = finished(&updated, ada, "Q11982/en/short", 40).await;
+    let bob_run = finished(&updated, bob, "Q11982/en/short", 60).await;
+    for attempt in [&ada_slow, &ada_fast, &bob_run] {
+        record(&updated, attempt).await;
+    }
+    let board = leaderboard(&updated, "Q11982/en/short").await;
+    let rows: Vec<(&str, Close)> = board
+        .iter()
+        .map(|e| (e.name.as_str(), Close(e.wpm)))
+        .collect();
+    assert_eq!(
+        rows,
+        [
+            ("Ada", Close(ada_fast.counts.wpm())),
+            ("Bob", Close(bob_run.counts.wpm()))
+        ]
+    );
+    assert!(leaderboard(&updated, "Q11982/de/short").await.is_empty());
+    let missing = get(&updated, "/api/leaderboard/Q48235/en/short").await;
+    assert_eq!(missing.status, StatusCode::NOT_FOUND);
+}
+
+async fn resume_of(router: &Router, player: PlayerId, lang: &str) -> Vec<Resume> {
+    let response = get(router, &format!("/api/players/{player}/resume?lang={lang}")).await;
+    assert_eq!(
+        response.status,
+        StatusCode::OK,
+        "{}",
+        String::from_utf8_lossy(&response.body)
+    );
+    response.json()
+}
+
+async fn marathon_run(
+    router: &Router,
+    player: PlayerId,
+    from: u32,
+    end: Option<u32>,
+) -> NewAttempt {
+    let response = get(
+        router,
+        &format!("/api/passages/Q11982/en/marathon?from={from}"),
+    )
+    .await;
+    assert_eq!(response.status, StatusCode::OK, "from {from}");
+    let passage: PassageResponse = response.json();
+    let paragraphs = u32::try_from(passage.passage.paragraph_starts().len())
+        .expect("a fixture passage fits u32");
+    let typable = u32::try_from(passage.passage.typable_len()).expect("a fixture passage fits u32");
+    NewAttempt {
+        player,
+        passage: passage.id,
+        revision: passage.revision,
+        counts: Counts {
+            typed: if end.is_some() { 10 } else { typable },
+            errors: 1,
+            elapsed: Duration::from_secs(30),
+        },
+        completed: end.is_none(),
+        start_paragraph: ParagraphIdx::from(from),
+        end_paragraph: ParagraphIdx::from(end.unwrap_or(from + paragraphs - 1)),
+    }
+}
+
+#[tokio::test]
+async fn resume_point() {
+    let (store, router) = fresh();
+    let player = new_player(&router, "User").await.id;
+    let other = new_player(&router, "Ada").await.id;
+    assert!(resume_of(&router, player, "en").await.is_empty());
+
+    record(&router, &marathon_run(&router, player, 0, Some(1)).await).await;
+    let qid = "Q11982".parse().unwrap();
+    let at = |from: u32| Resume {
+        qid,
+        lang: api::Lang::En,
+        from: ParagraphIdx::from(from),
+        total: 4,
+    };
+    assert_eq!(resume_of(&router, player, "en").await, [at(1)]);
+    assert!(resume_of(&router, player, "de").await.is_empty());
+    assert!(resume_of(&router, other, "en").await.is_empty());
+
+    record(&router, &marathon_run(&router, player, 1, Some(2)).await).await;
+    assert_eq!(
+        resume_of(&router, player, "en").await,
+        [at(2)],
+        "the newest stopped attempt decides"
+    );
+
+    record(&router, &marathon_run(&router, player, 2, None).await).await;
+    assert!(
+        resume_of(&router, player, "en").await.is_empty(),
+        "a newer completed marathon leaves no resume point"
+    );
+
+    record(&router, &marathon_run(&router, other, 0, Some(3)).await).await;
+    assert_eq!(resume_of(&router, other, "en").await, [at(3)]);
+    let updated = app(&store, &updated_corpus("resume_point"));
+    assert!(
+        resume_of(&updated, other, "en").await.is_empty(),
+        "an attempt on an older revision gives none"
+    );
+
+    let unknown = get(&router, "/api/players/999/resume?lang=en").await;
+    assert_eq!(unknown.status, StatusCode::NOT_FOUND);
+    let bad_lang = get(&router, &format!("/api/players/{player}/resume?lang=fr")).await;
+    assert_eq!(bad_lang.status, StatusCode::NOT_FOUND);
+}
+
+#[tokio::test]
+async fn marathon_from_paragraph() {
+    let (_, router) = fresh();
+    let full = passage(&router, "Q11982/en/marathon").await.passage;
+    let starts = full.paragraph_starts().to_vec();
+    assert_eq!(starts.len(), 4);
+    for from in 0..4_u32 {
+        let response = get(
+            &router,
+            &format!("/api/passages/Q11982/en/marathon?from={from}"),
+        )
+        .await;
+        assert_eq!(response.status, StatusCode::OK, "from {from}");
+        let tail: PassageResponse = response.json();
+        assert_eq!(tail.id.to_string(), "Q11982/en/marathon");
+        assert_eq!(tail.passage.first_paragraph(), ParagraphIdx::from(from));
+        let skipped = from as usize;
+        assert_eq!(tail.passage.paragraph_starts().len(), 4 - skipped);
+        assert!(
+            full.tokens().ends_with(tail.passage.tokens()),
+            "from {from}"
+        );
+        assert_eq!(
+            tail.passage.tokens().len(),
+            full.tokens().len() - starts[skipped],
+            "from {from} starts at the start of paragraph {from}"
+        );
+    }
+    for missing in [
+        "Q11982/en/marathon?from=4",
+        "Q11982/en/marathon?from=-1",
+        "Q11982/en/marathon?from=x",
+        "Q11982/en/short?from=0",
+        "Q11982/en/short?from=1",
+    ] {
+        let response = get(&router, &format!("/api/passages/{missing}")).await;
+        assert_eq!(response.status, StatusCode::NOT_FOUND, "{missing}");
+        assert_eq!(response.error(), ErrorCode::NotFound, "{missing}");
+    }
+}
+
+#[tokio::test]
+async fn static_fallback() {
+    let (_, router) = fresh();
+    let index = fs::read(fixture("site").join("index.html")).unwrap();
+    for uri in ["/", "/index.html", "/library/Q11982", "/no/such/file.js"] {
+        let response = get(&router, uri).await;
+        assert_eq!(response.status, StatusCode::OK, "{uri}");
+        assert_eq!(response.body, index, "{uri}");
+    }
+    let api = get(&router, "/api/no-such-route").await;
+    assert_eq!(api.status, StatusCode::NOT_FOUND);
+    assert_eq!(api.error(), ErrorCode::NotFound);
+}
+
+#[tokio::test]
+async fn migration_from_empty() {
+    let dir = Path::new(env!("CARGO_TARGET_TMPDIR")).join("migration_from_empty");
+    let _ = fs::remove_dir_all(&dir);
+    fs::create_dir_all(&dir).unwrap();
+    let path = dir.join("typologym.db");
+    let version = |path: &Path| -> u32 {
+        let connection = rusqlite::Connection::open(path).unwrap();
+        connection
+            .query_row("PRAGMA user_version", [], |row| row.get(0))
+            .unwrap()
+    };
+
+    let store = Store::open(&path).unwrap();
+    let first = new_player(&app(&store, &fixture("corpus")), "User").await;
+    drop(store);
+    assert_eq!(version(&path), 1);
+
+    let store = Store::open(&path).unwrap();
+    assert_eq!(version(&path), 1);
+    let players: Vec<Player> = get(&app(&store, &fixture("corpus")), "/api/players")
+        .await
+        .json();
+    assert_eq!(players, vec![first]);
+    let journal: String = rusqlite::Connection::open(&path)
+        .unwrap()
+        .query_row("PRAGMA journal_mode", [], |row| row.get(0))
+        .unwrap();
+    assert_eq!(journal, "wal");
+}

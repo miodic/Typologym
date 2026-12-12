@@ -1,0 +1,381 @@
+title: Primzahl
+qid: Q49008
+lang: de
+topic: mathematics
+revision: 271137642
+url: https://de.wikipedia.org/wiki/Primzahl
+license: CC BY-SA 4.0
+
+Eine Primzahl (von lateinisch numerus primus 'erste Zahl') ist eine natürliche Zahl, die genau zwei Teiler hat (und somit größer als 1 ist). Diese zwei Teiler sind 1 und die Zahl selbst. Deshalb kann man sie nicht als Produkt zweier kleinerer natürlicher Zahlen darstellen.
+
+Dabei bedeutet primus speziell "Anfang, das Erste (der Dinge)", sodass eine "Anfangszahl" gemeint ist, die aus keiner anderen natürlichen Zahl multiplikativ konstruiert werden kann.
+
+# Grundlagen
+
+Die Menge der Primzahlen wird in der Regel mit dem Symbol $\mathbb P$ bezeichnet. Man weiß durch den Satz des Euklid seit der Antike, dass es unendlich viele Primzahlen gibt. Mit $\mathbb P$ verknüpft ist die Folge $\left(p_n \right)_{n \in \N}$ der nach ihrer Größe geordneten Primzahlen, die man auch Primzahlfolge nennt.
+
+Die Primzahlen lassen sich unter anderem mit Hilfe der Teileranzahlfunktion $d(n)$ definieren:
+
+~~~
+\mathbb P = \{n\in\N \mid d(n)=2\}
+~~~
+
+Es ist demnach
+
+~~~
+\mathbb P = \{p_n \mid n \in \N\} \subset \N
+~~~
+
+mit
+
+~~~
+\left(p_n \right)_{n \in \N} = (2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97, \dotsc) \qquad
+~~~
+
+Die Bedeutung der Primzahlen für viele Bereiche der Mathematik beruht auf direkten Folgerungen aus ihrer Definition. Vor allem ist hier der Fundamentalsatz der Arithmetik zu nennen, der die Existenz und Eindeutigkeit der Primfaktorzerlegung einer natürlichen Zahl sichert. Denn danach lässt sich jede natürliche Zahl, die größer als 1 und selbst keine Primzahl ist, auf genau eine Art und Weise - von der Reihenfolge der Faktoren abgesehen - als Produkt von mindestens zwei Primzahlen schreiben.
+
+Der Beweis des Fundamentalsatzes beruht auf dem Lemma von Euklid: Eine Primzahl, die ein Produkt zweier natürlicher Zahlen teilt, ist schon Teiler von mindestens einer dieser beiden Zahlen. Dies bedeutet insbesondere, dass Primzahlen sich nicht als Produkt zweier natürlicher Zahlen, die beide größer als 1 sind, darstellen lassen.
+
+Die genannten Eigenschaften werden in der Algebra für Verallgemeinerungen des Primzahlbegriffs genutzt.
+
+Eine Zahl, die das Produkt von zwei oder mehr Primfaktoren ist, nennt man zusammengesetzte Zahl. Die Zahlen 0 und 1 sind weder prim noch zusammengesetzt. Alle anderen natürlichen Zahlen sind eines von beiden, entweder prim (also Primzahl) oder zusammengesetzt.
+
+Schon im antiken Griechenland interessierte man sich für die Primzahlen und entdeckte einige ihrer Eigenschaften. Obwohl Primzahlen seit damals stets einen großen Reiz auf die Menschen ausübten, sind viele die Primzahlen betreffenden Fragen bis heute ungeklärt, darunter solche, die mehr als hundert Jahre alt und leicht verständlich formulierbar sind. Dazu gehören die Goldbachsche Vermutung, wonach außer 2 jede gerade Zahl als Summe zweier Primzahlen darstellbar ist, und die Vermutung, dass es unendlich viele Primzahlzwillinge gibt (das sind Paare von Primzahlen, deren Differenz gleich 2 ist).
+
+Primzahlen spielen wegen ihrer Eigenschaften in der modernen Kryptographie eine bedeutende Rolle. Denn trotz der Verfügbarkeit leistungsstarker elektronischer Rechenanlagen können große natürliche Zahlen auch weiterhin nicht effizient in Primfaktoren zerlegt werden. Dies wird für sichere Verschlüsselungsverfahren genutzt.
+
+# Eigenschaften von Primzahlen
+
+Die Primzahlen sind innerhalb der Menge $\N$ der natürlichen Zahlen dadurch charakterisiert, dass jede von ihnen genau zwei natürliche Zahlen als Teiler hat, nämlich 1 und die Zahl selbst.
+
+Mit Ausnahme der Zahl 2 sind alle Primzahlen $p$ ungerade, denn alle größeren geraden Zahlen lassen sich auch noch (mindestens) durch 2 teilen. Damit hat jede Primzahl außer 2 die Form $2k+1$ mit einer natürlichen Zahl $k$.
+
+Jede Primzahl $p \neq 2$ lässt sich einer der beiden Klassen "Primzahl der Form $4k+1$" oder "Primzahl der Form $4k+3$" zuordnen, wobei $k$ eine natürliche Zahl ist. Von den ersten $1000$ Primzahlen $p \neq 2$ haben $495$ die Form $4n+1$ und $505$ die Form $4n+3$. Setzt man die Primzahlfolge fort, so nähern sich die Anteile beider Formen dem Wert $0{,}5$.
+
+Jede Primzahl $p \neq 3$ lässt sich zudem einer der beiden Klassen "Primzahl der Form $3k+1$" oder "Primzahl der Form $3k+2$" zuordnen, wobei $k$ eine natürliche Zahl ist.
+
+Darüber hinaus hat jede Primzahl $p > 3$ die Form $p = 6k+1$ oder $p = 6k-1$, wobei $k$ eine natürliche Zahl ist. Ferner endet jede Primzahl $p > 5$ auf eine der vier Dezimalziffern $1,3,7$ oder $9$. Nach dem Dirichletschen Primzahlsatz gibt es in jeder dieser Klassen unendlich viele Primzahlen.
+
+Jede natürliche Zahl der Form $4m+3$ mit einer nichtnegativen ganzen Zahl $m$ enthält mindestens einen Primfaktor der Form $4k+3$. Eine entsprechende Aussage über Zahlen der Form $4m+1$ oder Primfaktoren der Form $4k+1$ ist nicht möglich.
+
+Eine Primzahl $p > 2$ lässt sich genau dann in der Form $a^2+b^2$ mit ganzen Zahlen $a,b$ schreiben, wenn $p$ die Form $4k+1$ hat (Zwei-Quadrate-Satz). In diesem Fall ist die Darstellung im Wesentlichen eindeutig, d. h. bis auf Reihenfolge und Vorzeichen von $a, b$. Diese Darstellung entspricht der Primfaktorzerlegung
+
+~~~
+p = (a+b\mathrm i)(a-b\mathrm i)
+~~~
+
+im Ring der ganzen Gaußschen Zahlen.
+
+Die Zahl $-1$ ist quadratischer Rest modulo jeder Primzahl der Form $4k+1$ und quadratischer Nichtrest modulo jeder Primzahl der Form $4k+3$.
+
+Eine Primzahl $p > 3$ lässt sich genau dann in der Form $a^2+3b^2$ mit ganzen Zahlen $a, b$ schreiben, wenn $p$ die Form $3k+1$ hat. In diesem Fall ist die Darstellung im Wesentlichen eindeutig.
+
+Ist eine Zahl $n > 1$ durch keine Primzahl $1 < p \le \sqrt{n}$ teilbar, so ist $n$ eine Primzahl. Gäbe es nämlich einen Primteiler $q$ von $n$ mit $\sqrt{n} < q < n$, so wäre $\tfrac{n}{q}$ eine natürliche Zahl mit $1 < \tfrac{n}{q} < \sqrt{n}$ und hätte als solche auch (mindestens) einen Primteiler $p$ mit $1 < p < \sqrt{n}$, den man bis dahin gefunden haben müsste (siehe Abschnitt Primzahltests und Artikel Probedivision).
+
+## Der kleine Satz von Fermat
+
+Es sei $p$ eine Primzahl. Für jede ganze Zahl $a$, die nicht durch $p$ teilbar ist, gilt (für die Notation siehe Kongruenz):
+
+~~~
+a^{p-1} \equiv 1 \mod p
+~~~
+
+Für nicht durch $p$ teilbare Zahlen $a$ ist die folgende Formulierung äquivalent:
+
+~~~
+a^p \equiv a\mod p
+~~~
+
+Es gibt Zahlen $n$, die keine Primzahlen sind, sich aber dennoch zu einer Basis $a$ wie Primzahlen verhalten, d. h., es ist $a^{n-1} \equiv 1\bmod n$. Solche $n$ nennt man Fermatsche Pseudoprimzahlen zur Basis $a$. Ein $n$, das Fermatsche Pseudoprimzahl bezüglich aller zu ihm teilerfremden Basen $a$ ist, nennt man Carmichael-Zahl.
+
+In diesem Zusammenhang zeigt sich die Problematik Fermatscher Pseudoprimzahlen: Sie werden von einem Primzahltest, der den kleinen Satz von Fermat nutzt (Fermatscher Primzahltest), fälschlicherweise für Primzahlen gehalten. Wenn allerdings ein Verschlüsselungsverfahren wie RSA eine zusammengesetzte Zahl statt einer Primzahl verwendet, ist die Verschlüsselung nicht mehr sicher. Deshalb müssen bei solchen Verfahren bessere Primzahltests verwendet werden.
+
+## Euler und das Legendre-Symbol
+
+Eine einfache Folge aus dem kleinen Satz von Fermat ist: Für jede ungerade Primzahl $p$ und jede ganze Zahl $a$, die nicht durch $p$ teilbar ist, gilt entweder
+
+~~~
+a^{\frac{p-1}{2}} \equiv +1 \mod p \quad
+~~~
+
+~~~
+a^{\frac{p-1}{2}} \equiv -1 \mod p.
+~~~
+
+Der erste Fall tritt genau dann ein, wenn es eine Quadratzahl gibt, die kongruent zu $a$ modulo $p$ ist, siehe Legendre-Symbol.
+
+## Binomialkoeffizient
+
+Eine Primzahl $p$ ist für jede ganze Zahl $k$ mit $1 \leq k \leq (p-1)$ stets ein Teiler des Binomialkoeffizienten ${p\choose k}$. Zusammen mit dem binomischen Satz folgt daraus
+
+~~~
+(a+b)^p \equiv a^p+b^p \mod p.
+~~~
+
+Für ganze Zahlen $a, b$ folgt diese Aussage auch direkt aus dem kleinen Fermatschen Satz, aber sie ist beispielsweise auch für Polynome mit ganzzahligen Koeffizienten anwendbar; im allgemeinen Kontext entspricht sie der Tatsache, dass die Abbildung $x \mapsto x^p$ in Ringen der Charakteristik $p$ ein Homomorphismus ist, der sogenannte Frobenius-Homomorphismus.
+
+Aus dem Satz von Wilson ($p$ ist genau dann eine Primzahl, wenn $(p-1)! \equiv -1 \pmod p$ ist) folgt, dass für jede Primzahl $p$ und jede natürliche Zahl $n$ die Kongruenz
+
+~~~
+{{np-1}\choose{p-1}} \equiv 1 \pmod p
+~~~
+
+erfüllt ist.
+
+Charles Babbage (1791-1871) bewies 1819, dass für jede Primzahl $p > 2$ diese Kongruenz gilt:
+
+~~~
+{{2p-1}\choose{p-1}} \equiv 1 \pmod {p^2}
+~~~
+
+Der Mathematiker Joseph Wolstenholme (1829-1891) bewies dann 1862, dass für jede Primzahl $p > 3$ die folgende Kongruenz gilt:
+
+~~~
+{{2p-1}\choose{p-1}} \equiv 1 \pmod {p^3}
+~~~
+
+## Giuga
+
+Aus dem kleinen Satz von Fermat folgt, dass für eine Primzahl $p$ gilt:
+
+~~~
+\sum_{k=1}^{p-1} k^{p-1} \ =\ 1^{p-1} + 2^{p-1} + \dotsb + (p-1)^{p-1} \equiv -1 \pmod p
+~~~
+
+Beispiel $p = 5$:
+
+~~~
+1^4 + 2^4 + 3^4 + 4^4 \ =\ 1 + 16 + 81 + 256 \ =\ 354 \ =\ 71 \cdot 5 - 1 \equiv -1 \pmod 5
+~~~
+
+Giuseppe Giuga vermutete, dass auch die umgekehrte Schlussrichtung gilt, dass also eine Zahl mit dieser Eigenschaft stets prim ist. Es ist nicht geklärt, ob diese Vermutung richtig ist. Bekannt ist aber, dass ein Gegenbeispiel mehr als 10.000 Dezimalziffern haben müsste. Im Zusammenhang mit Giugas Vermutung werden die Giuga-Zahlen untersucht.
+
+## Lineare Rekursionen
+
+Den kleinen Fermatschen Satz kann man auch in der Form lesen: In der Folge $a^n-a$ ist für eine Primzahl $p$ das $p$-te Folgenglied stets durch $p$ teilbar. Ähnliche Eigenschaften besitzen auch andere Folgen von exponentiellem Charakter, wie die Lucas-Folge ($p \mid L_p-1$) und die Perrin-Folge ($p \mid P_p$). Für andere lineare Rekursionen gelten analoge, aber kompliziertere Aussagen, beispielsweise für die Fibonacci-Folge $(f_n)_{n=0, 1, 2, \dotsc} = 0, 1, 1, 2, 3, 5 \dotsc$: Ist $p$ eine Primzahl, so ist $f_p-\left(\frac p5\right)$ durch $p$ teilbar. Dabei ist
+
+~~~
+\left(\frac p5\right) = \begin{cases} 1 &p \equiv 1, 4 \mod 5\\-1 &p \equiv 2, 3 \mod 5\\0 &p = 5 \end{cases}
+~~~
+
+das Legendre-Symbol.
+
+## Divergenz der Summe der Kehrwerte
+
+Die Reihe der Kehrwerte der Primzahlen ist bestimmt divergent. Somit gilt:
+
+~~~
+\lim_{n \to \infty} \sum_{k=1}^{n} \frac{1}{p_k} = \frac{1}{2} + \frac{1}{3} + \frac{1}{5} + \frac{1}{7} + \frac{1}{11} + \dotsb = \infty
+~~~
+
+Das ist gleichbedeutend mit der Aussage, dass die durch $\textstyle a_n = \sum_{k=1}^{n} \frac{1}{p_k}$ definierte Folge keinen endlichen Grenzwert besitzt, was wiederum bedeutet, dass $a_n$ jede reelle Zahl übertreffen kann, indem man $n$ groß genug wählt. Dies ist zunächst einmal verblüffend, da die Primzahllücken im Schnitt immer weiter zunehmen. Der Satz von Mertens trifft eine Aussage über das genaue Wachstumsverhalten dieser divergenten Reihe.
+
+# Primzahlformeln
+
+Es sind verschiedene Primzahlformeln bekannt, von denen einige in der bekannten Monographie The New Book of Prime Number Records von Paulo Ribenboim aus dem Jahre 1996 dargestellt werden. Dazu zählen nicht zuletzt eine Formel von Waclaw Sierpinski aus dem Jahre 1952, eine Formel von C. P. Willans aus dem Jahre 1964 und eine Formel von J. M. Gandhi aus dem Jahre 1971.
+
+## Formel von Sierpinski
+
+Die für jede natürliche Zahl $n \geq 1$ gültige Sierpinski'sche Formel geht von der konvergenten Reihe
+
+~~~
+\alpha = \sum_{k=1}^\infty \frac{p_k}{ 10^{2^k}}
+~~~
+
+aus. Damit erhält man:
+
+~~~
+p_n = \lfloor 10^{2^n} {\cdot}\; \alpha \rfloor \;-\; 10^{2^{n-1}} {\cdot}\; \lfloor 10^{2^{n-1}} {\cdot}\; \alpha \rfloor
+~~~
+
+## Formel von Willans
+
+Die für natürlichzahliges $n \geq 1$ gültige Formel von Willans zeigt, wie man die Primzahlen aus der Primzahlfunktion zurückgewinnen kann. Es gilt nämlich:
+
+~~~
+p_n \;=\; 1 + \sum_{k=1}^{2^n} { \Bigg\lfloor { \bigg\lfloor \frac{n}{1+\pi(k)} \bigg\rfloor }^{\frac{1}{n}} \Bigg\rfloor}
+~~~
+
+## Formel von Gandhi
+
+Die für alle natürlichen Zahlen $n \geq 1$ gültige Gandhi'sche Formel zeigt, wie man die Primzahlen mit Hilfe der Möbiusfunktion $\mu$ und dem natürlichen Logarithmus $\ln$ darstellen kann. Hier gilt nämlich, wenn $P_{n-1} = p_1 \cdot p_2 \cdot \dotsb \cdot p_{n-1}$ bedeutet:
+
+~~~
+p_n = \Bigg\lfloor { 1 - \frac{1}{\ln 2} \cdot \ln \bigg(\!\! -\frac{1}{ 2} + \sum_{d \mid P_{n-1} } { \frac{\mu (d)}{2^d - 1} } \bigg) \Bigg\rfloor }
+~~~
+
+# Primzahltests
+
+Ob eine beliebige natürliche Zahl prim ist, kann mit einem Primzahltest herausgefunden werden. Es gibt mehrere solcher Verfahren, die sich auf besondere Eigenschaften von Primzahlen stützen. In der Praxis wird der Miller-Rabin-Test am häufigsten verwendet, der eine extrem kurze Laufzeit hat, allerdings mit kleiner Wahrscheinlichkeit falsch-positive Ergebnisse liefert. Mit dem AKS-Primzahltest ist es möglich, über die Primalität ohne Gefahr eines Irrtums in polynomieller Laufzeit zu entscheiden. Allerdings ist er in der Praxis deutlich langsamer als der Miller-Rabin-Test.
+
+# Primzahlzertifikat
+
+Herauszufinden, ob eine natürliche Zahl prim ist oder nicht, kann sehr aufwändig sein. Zu jeder Primzahl lässt sich aber eine Kette von Behauptungen angeben, die alle unmittelbar nachvollziehbar sind, zusammen die Primalität belegen und deren Gesamtlänge höchstens proportional ist zum Quadrat der Länge der Primzahl. Ein solcher Beleg wird Zertifikat (englisch primality certificate) genannt.
+
+Bei der Zusammengesetztheit (Nichtprimalität) einer Zahl ist der Unterschied zwischen Beleg und Finden eines Belegs noch augenfälliger: Als Beleg genügen zwei Faktoren, deren Produkt die zusammengesetzte Zahl ergibt; das Finden eines echten Teilers kann aber sehr viel Aufwand bedeuten.
+
+# Größte bekannte Primzahl
+
+Der Grieche Euklid hat im 4. Jahrhundert v. Chr. logisch gefolgert, dass es unendlich viele Primzahlen gibt. Diese Aussage wird als Satz von Euklid bezeichnet. Euklid führte einen Widerspruchsbeweis für die Richtigkeit dieses Satzes (Elemente, Buch IX, {§} 20): Ausgehend von der Annahme, dass es nur endlich viele Primzahlen gibt, lässt sich eine weitere Zahl konstruieren, die eine bisher nicht bekannte Primzahl als Teiler hat oder selbst eine Primzahl ist, was einen Widerspruch zur Annahme darstellt. Somit kann eine endliche Menge niemals alle Primzahlen enthalten, also gibt es unendlich viele. Heute kennt man eine ganze Reihe von Beweisen für den Satz von Euklid.
+
+Der Satz von Euklid besagt, dass es keine größte Primzahl gibt. Es ist jedoch kein Verfahren bekannt, das effizient beliebig große Primzahlen generiert - deshalb gab es stets eine jeweils größte bekannte Primzahl, seitdem sich die Menschen mit Primzahlen befassen. Im Dezember 2018 war es $2^{82.589.933}\! - 1$, eine Zahl mit 24.862.048 Dezimalziffern, die am 7. Dezember 2018 berechnet wurde. Für den Entdecker Patrick Laroche gab es für den Fund 3000 US-Dollar vom Projekt Great Internet Mersenne Prime Search, das Mersenne-Primzahlen mittels verteiltem Rechnen sucht. Luke Durant fand am 12. Oktober 2024 mit $2^{136.279.841} \! - 1$ eine noch größere Primzahl mit 41.024.320 Dezimalziffern.
+
+Die größte bekannte Primzahl war fast immer eine Mersenne-Primzahl, also von der Form $2^p - 1$, da in diesem Spezialfall der Lucas-Lehmer-Test angewendet werden kann, ein im Vergleich zur allgemeinen Situation sehr schneller Primzahltest. Bei der Suche nach großen Primzahlen werden deshalb nur Zahlen dieses oder eines ähnlich geeigneten Typs auf Primalität untersucht.
+
+# Liste der Rekorde von Primzahlen mit besonderen Eigenschaften
+
+Zusätzlich zur Primalität besitzen viele Primzahlen noch weitere spezielle Merkmale. Die nachfolgende Liste stellt eine Auswahl von Rekorden solcher Primzahlen dar.
+
+# Verteilung und Wachstum
+
+## Pi-Funktion und Primzahlsatz
+
+Zur Untersuchung der Verteilung der Primzahlen betrachtet man unter anderem die Funktion
+
+~~~
+\pi \colon \mathbb N \to \mathbb N,\;n \mapsto \pi(n)
+~~~
+
+die die Anzahl der Primzahlen $\leq n$ angibt und auch Primzahlzählfunktion genannt wird. Zum Beispiel ist
+
+~~~
+\pi(1) = 0,\ 
+\pi(10) = 4,\ 
+\pi(100) = 25,\ 
+\pi(1000) = 168
+\pi(10^6) = 78498
+~~~
+
+Diese Funktion und ihr Wachstumsverhalten bilden einen zentralen Forschungsgegenstand der Analytischen Zahlentheorie, in deren Entwicklung schrittweise immer bessere Näherungsformeln entwickelt wurden.
+
+Der Primzahlsatz besagt, dass
+
+~~~
+\pi(x) \sim \frac{x}{\ln x}
+~~~
+
+gilt, das heißt, dass der Quotient von linker und rechter Seite für $x\to\infty$ gegen 1 strebt:
+
+~~~
+\lim_{x \to \infty} \frac{\pi(x)}{\frac{x}{\ln x}} = 1
+~~~
+
+Der Dirichletsche Primzahlsatz dagegen schränkt die Betrachtung auf Restklassen ein: Es sei $m$ eine natürliche Zahl. Ist $a$ eine ganze Zahl, die zu $m$ nicht teilerfremd ist, so kann die arithmetische Folge
+
+~~~
+a, a+m, a+2m, a+3m, \dotsc
+~~~
+
+höchstens eine Primzahl enthalten, weil alle Folgenglieder durch den größten gemeinsamen Teiler von $a$ und $m$ teilbar sind. Ist $a$ aber teilerfremd zu $m$, so besagt der Dirichletsche Primzahlsatz, dass die Folge unendlich viele Primzahlen enthält. Beispielsweise gibt es unendlich viele Primzahlen der Form $4k+1$ und unendlich viele der Form $4k+3$ ($k$ durchläuft jeweils die nichtnegativen natürlichen Zahlen).
+
+Diese Aussage kann noch in der folgenden Form präzisiert werden. Es gilt:
+
+~~~
+\lim_{x\to\infty}\frac{\#\{p \ \mid \ \mathrm{prim},\ p \leq x \ \mathrm{\; und\; } \ p\equiv a \pmod m\}}{\#\{p \ \mid \ \mathrm{prim}, \ p \leq x\}} = \frac1{\varphi(m)}
+~~~
+
+Dabei ist $\varphi(m)$ die Eulersche Phi-Funktion. In diesem Sinne liegen also für ein festes $m$ in den Restklassen $a+m\mathbb Z$ mit $\mathrm{ggT}(a,m)=1$ jeweils "gleich viele" Primzahlen.
+
+## Schranken
+
+Die (bewiesene) Bonsesche Ungleichung garantiert, dass das Quadrat einer Primzahl kleiner ist als das Produkt aller kleineren Primzahlen (ab der fünften Primzahl).
+
+Nach der (unbewiesenen) Andricaschen Vermutung ist die Differenz der Wurzeln der $n$-ten und der $(n+1)$-ten Primzahl kleiner als 1.
+
+## Abschätzungen zu Primzahlen und Folgerungen aus dem Primzahlsatz
+
+Im Folgenden sei die Folge der Primzahlen mit $(p_n)_{n \in \N}$ bezeichnet.
+
+Für Indizes $n \in \N$ gelten folgende Abschätzungen:
+
+Mit dem Primzahlsatz ergeben sich folgende Resultate:
+
+Für jede positive reelle Zahl $x$ existiert eine Folge $(q_n)_{n \in \N}$ von Primzahlen mit
+
+~~~
+\lim_{n \rightarrow \infty} \frac{q_n}{n} = x
+~~~
+
+Die Menge der aus allen Primzahlen gebildeten Quotienten ist eine dichte Teilmenge der Menge aller positiven reellen Zahlen. D. h.: Für beliebige positive reelle Zahlen $a, b$ mit $0 < a < b$ existieren stets Primzahlen $p, q$, sodass
+
+~~~
+a < \frac{p}{q} < b
+~~~
+
+erfüllt ist.
+
+## Primzahllücken
+
+Die Differenz zwischen zwei benachbarten Primzahlen heißt Primzahllücke. Diese Differenz schwankt, und es gibt Primzahllücken beliebiger Größe. Es gibt aber auch Beschränkungen für die Lückengröße in Abhängigkeit von ihrer Lage.
+
+## Weitere Aussagen über Primzahl-Verteilungen
+
+Die Legendresche Vermutung stellt eine notwendige Bedingung für die nachfolgende (ebenfalls unbewiesene) Vermutung dar:
+
+Siehe dazu die Abbildung rechts, in der das für die ersten fünf Primzahlen $p = 2,\, 3,\, 5,\, 7$ und $11$ durchgeführt wurde.
+
+Dann gibt es für jede solche quadratischen Anordnung eine Auswahl von $p$ Primzahlen, so dass sich in jeder Zeile und jeder Spalte genau eine Primzahl befindet.
+
+Daraus, dass sich in der letzten Zeile einer jeden quadratischen Anordnung mindestens eine Primzahl befinden muss, lässt sich die Legendresche Vermutung folgern.
+
+# Generierung von Primzahlen
+
+Einer der ältesten Algorithmen zur Bestimmung von Primzahlen ist das Sieb des Eratosthenes. Bis heute ist kein effizienter Primzahlgenerator bekannt. Es gibt allerdings Formeln, bei denen eine gewisse Wahrscheinlichkeit besteht, dass die erzeugten Zahlen prim sind. Solche Zahlen müssen nachträglich noch auf ihre Primalität getestet werden.
+
+# Primzahlen mit identischen Ziffern 1
+
+Seit Beginn des 20. Jahrhunderts beschäftigten sich Experten mit der Frage, unter welchen Bedingungen Zahlen, deren Ziffern ausschließlich Einsen sind (sog. Repunit-Zahlen), Primzahlen sind.
+
+1907 verfasste Henry Ernest Dudeney sein erstes Rätselbuch mit dem Titel The Canterbury Puzzles, in dem er behauptete, dass 11 die einzige Repunit-Primzahl sei. Er konnte zwar nachweisen, dass alle aus 3 bis 18 Ziffern bestehende Repunit-Zahlen keine Primzahlen sind, jedoch gelang ihm dies nicht für Repunit-Zahlen mit mehr als 18 Ziffern.
+
+Nach der Lektüre von Dudeneys Buch bewies 1918 der New Yorker Oscar Hope, dass die 19-stellige Zahl 1.111.111.111.111.111.111 eine Primzahl ist. Später wurde auch die 23-stellige Repunit-Zahl als Primzahl nachgewiesen. Bis 1970 wurden bis zu 373-stellige Repunit-Zahlen untersucht, ohne jedoch eine vierte solche Primzahl zu finden.
+
+Das Problem, ob es mehr als drei oder sogar unendlich viele Repunit-Primzahlen gibt, ist bis heute nicht gelöst.
+
+Weitere spezielle Arten von Primzahlen finden sich in der Kategorie:Primzahl.
+
+# Verallgemeinerung
+
+In der Ringtheorie wird das Konzept der Primzahl auf gewisse Elemente eines beliebigen kommutativen unitären Rings verallgemeinert. Die entsprechenden Begriffe sind Primelement und irreduzibles Element.
+
+Die Primzahlen und deren Negative sind dann genau die Primelemente und auch genau die irreduziblen Elemente des Rings der ganzen Zahlen. In faktoriellen Ringen, das sind Ringe mit eindeutiger Primfaktorisierung, fallen die Begriffe Primelement und irreduzibles Element zusammen; im Allgemeinen ist die Menge der Primelemente jedoch nur eine Teilmenge der Menge der irreduziblen Elemente.
+
+Insbesondere im zahlentheoretisch bedeutsamen Fall der Dedekindringe übernehmen Primideale die Rolle der Primzahlen.
+
+# Primfaktorzerlegung
+
+Es gilt der Fundamentalsatz der Arithmetik: Jede ganze Zahl größer als 1 lässt sich als Produkt von Primzahlen darstellen, und diese Darstellung ist bis auf die Reihenfolge der Faktoren eindeutig. Man nennt sie die Primfaktoren der Zahl.
+
+Weil sich jede natürliche Zahl größer als 0 durch Multiplikation von Primzahlen darstellen lässt, nehmen die Primzahlen eine besondere atomare Stellung in der Mathematik ein, sie "erzeugen" gewissermaßen alle anderen natürlichen Zahlen - die Eins als leeres Produkt. Alexander K. Dewdney bezeichnete sie als den Elementen der Chemie weitgehend ähnlich.
+
+Daraus wird auch klar, warum es unzweckmäßig ist, die Eins als Primzahl zu definieren: Sie ist das neutrale Element der Multiplikation und kann somit multiplikativ keine weiteren Zahlen erzeugen. Sie wird für die Darstellung der Zahlen als Produkt von Primfaktoren nicht benötigt. Würde man die 1 zu den Primzahlen zählen, verlöre sich darüber hinaus die Eindeutigkeit der Primfaktorzerlegung, weil man an jede Zerlegung beliebig viele Einsen anhängen kann, ohne den Wert der Zahl zu ändern.
+
+Man hat eine Reihe von Faktorisierungsverfahren entwickelt, um die Primfaktoren von allgemeinen Zahlen oder auch solchen von spezieller Form möglichst schnell zu bestimmen. Man kennt aber bisher keine Methode, um beliebige Zahlen effizient zu faktorisieren, d. h. in einer Zeit, die höchstens polynomiell mit der Länge der gegebenen Zahl wächst. Die Faktorisierungsannahme besagt, dass es eine solche Methode auch nicht gibt.
+
+# Anwendung und Auftreten von Primzahlen
+
+## Primzahlen in der Natur
+
+Manche Tier- und Pflanzenarten (z. B. bestimmte Zikaden oder Fichten) vermehren sich in Zyklen von Primzahlen (etwa alle 11, 13 oder 17 Jahre) besonders stark, um es Fressfeinden zu erschweren, sich auf das massenhafte Auftreten einzustellen.
+
+## Primzahlen in der Informatik
+
+Bei der Informationssicherheit und insbesondere bei der Verschlüsselung von Nachrichten (siehe Kryptographie) spielen Primzahlen eine wichtige Rolle. Sie werden oft in asymmetrischen Kryptosystemen wie etwa Public-Key-Verschlüsselungsverfahren eingesetzt. Wichtige Beispiele sind der Diffie-Hellman-Schlüsselaustausch, das RSA-Kryptosystem, das unter anderem bei OpenPGP zum Einsatz kommt, das Elgamal-Kryptosystem und das Rabin-Kryptosystem. Dabei werden die Schlüssel aus großen, zufällig erzeugten Primzahlen berechnet, die geheim bleiben müssen.
+
+Solche Algorithmen basieren auf Einwegfunktionen, die schnell ausführbar sind, deren Umkehrung aber mit der aktuell bekannten Technologie praktisch unmöglich zu berechnen ist. Neue Informationstechnologien, zum Beispiel Quantencomputer, könnten das aber ändern. Das ungelöste P-NP-Problem steht damit in Zusammenhang.
+
+# Warum die Zahl 1 keine Primzahl ist
+
+Seit hunderten von Jahren diskutieren Mathematiker, ob die Zahl 1 als Primzahl anzusehen ist. Bei dieser Frage handelt es sich nicht um eine mathematische Aussage oder Feststellung, sondern um eine Definition. Definitionen werden intuitiv und/oder pragmatisch begründet; sie sind subjektiv, können aber hinsichtlich ihrer Nützlichkeit durchaus objektiv bewertet werden. Eine gute Definition ist an sich leicht und intuitiv verständlich (d. h. naheliegend) und macht auch die Formulierung von Theoremen leicht und intuitiv verständlich (d. h., sie ist nützlich).
+
+Die Frage, ob 1 eine Primzahl ist, hängt also davon ab, was wir unter dem Begriff Primzahl intuitiv verstehen wollen und wie nützlich die Definition des Begriffs dann für die Formulierung von Theoremen ist.
+
+Der bedeutende Mathematiker Godfrey Harold Hardy bezeichnete zum Beispiel noch im Jahr 1908 die Zahl 1 als Primzahl, aber spätestens im Jahr 1929 nicht mehr. Generell gilt seit dem 20. Jahrhundert unter den meisten Mathematikern die Übereinkunft, die Zahl 1 nicht zu den Primzahlen zu zählen.
+
+Das Argument dafür, dass 1 in der Tat eine Primzahl sein sollte, ist:
+
+Argumente dafür, dass 1 keine Primzahl sein sollte, sind:
+
+Damit hätte jede Zahl unendlich viele verschiedene Primfaktorzerlegungen und man müsste die Voraussetzungen für diesen Satz anders formulieren, damit die Eindeutigkeit wieder gegeben ist. Die Vieldeutigkeit ergibt sich speziell in diesem Zusammenhang daraus, dass die Zahl 1 das neutrale Element der Multiplikation ist, wodurch ihre Nutzung deswegen hierbei unsinnig wird.
+
+Die Beispiele zeigen, dass man auf jeden Fall für die (so definierten) Primzahlen und die 1 verschiedene Begriffe braucht, und nun - warum soll man nicht diese Primzahlen unter dem Begriff "Primzahl" verstehen und für die 1 einen anderen Begriff, nämlich den der "Einheit" einführen, um nachher die Zahlenmenge auch besser erweitern zu können, bspw. auf die der ganzen Zahlen, wo sich eine weitere Zahl als Einheit herausstellt, nämlich die -1?

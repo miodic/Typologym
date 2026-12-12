@@ -1,0 +1,465 @@
+title: Entropie
+qid: Q45003
+lang: de
+topic: physics
+revision: 270851842
+url: https://de.wikipedia.org/wiki/Entropie
+license: CC BY-SA 4.0
+
+Die Entropie $S$ ist in der Thermodynamik eine extensive Zustandsgröße mit der Dimension Energie pro Temperatur und der SI-Einheit Joule pro Kelvin. Nach Rudolf Clausius ist die Entropieänderung $\Delta S$ eines thermodynamischen Systems bei konstanter Temperatur $T$ gleich der Wärme $Q$, die dem thermodynamischen System zugeführt wird, dividiert durch $T$:
+
+~~~
+\Delta S = Q/T
+~~~
+
+Ludwig Boltzmann formulierte Ende des 19. Jahrhunderts einen Ausdruck für den Absolutwert der Entropie:
+
+~~~
+S = k_{\mathrm B} \ln \Omega
+~~~
+
+Hierbei sind $k_{\mathrm B}$ die Boltzmann-Konstante, $\Omega$ ist eine Zustandssumme und $\ln$ steht für den Natürlichen Logarithmus. Die Entropie eines perfekten Kristalls bei einer Temperatur von null Kelvin hat den Wert null. Die Entropie eines thermodynamischen Systems kann damit als Maß für die Wahrscheinlichkeit von dessen Zustand interpretiert werden.
+
+# Eigenschaften der Entropie
+
+Die Entropie hat unter anderem folgende Eigenschaften:
+
+Eine nähere Deutung der Entropie wird in der statistischen Mechanik gegeben, wo Systeme aus sehr vielen einzelnen Teilchen betrachtet werden. Ein Makrozustand eines solchen Systems, der durch bestimmte Werte der makroskopischen thermodynamischen Größen definiert ist, kann durch eine hohe Anzahl verschiedener Mikrozustände realisiert sein, die durch innere Prozesse ständig ineinander übergehen, ohne dass sich die makroskopischen Werte dabei ändern. Die Entropie ist ein logarithmisches Maß für die Anzahl der verschiedenen Mikrozustände, die das System in dem gegebenen Makrozustand haben könnte. Das Anwachsen der Entropie in einem System, das von einem beliebigen Anfangszustand aus sich selbst überlassen bleibt und sich folglich dem Gleichgewichtszustand nähert, erklärt sich dadurch, dass der Makrozustand des Systems mittels dieser inneren Prozesse sich mit größter Wahrscheinlichkeit demjenigen Makrozustand annähert, der bei gleicher Energie durch die größte Anzahl verschiedener Mikrozustände zu realisieren ist. Dieser Makrozustand besitzt also die größtmögliche Wahrscheinlichkeit, mithin die größte Entropie, und stellt den - bis auf mikroskopische Fluktuation - stabilen (makroskopischen) Gleichgewichtszustand des Systems dar. Während dieser spontan ablaufenden Annäherung an den Gleichgewichtszustand, die als Relaxation bezeichnet wird, wächst die Entropie an.
+
+Im Rahmen dieser Deutung wird umgangssprachlich die Entropie häufig als ein "Maß für die Unordnung" bezeichnet. Allerdings ist Unordnung kein definierter physikalischer Begriff und hat daher kein physikalisches Maß. Richtiger ist es, die Entropie als ein wohldefiniertes objektives Maß für die Menge an Information zu begreifen, die benötigt würde, um aus der Kenntnis des vorliegenden Makrozustandes des Systems den tatsächlich vorliegenden Mikrozustand bestimmen zu können. Je größer die Anzahl infrage kommender Mikrozustände ist, desto mehr Information wird benötigt. Dies ist gemeint, wenn die Entropie auch als "Maß für die Unkenntnis der Zustände aller einzelnen Teilchen" umschrieben wird.
+
+# Geschichtlicher Überblick
+
+In der Geschichte der Physik gab es lange Zeit eine Auseinandersetzung über die Bedeutung von Wärme: Die eine Seite vertrat die Theorie, dass die Wärmeerscheinungen allein in der vis viva ("lebendige Kraft" = kinetische Energie) der Atome begründet seien; die andere behauptete, dass die Wärme eine Substanz sei, und gab ihr den Namen Caloricum.
+
+Antoine Laurent de Lavoisier unterschied 1789 chaleur (Wärme) von calorique (Caloricum). Das Caloricum sollte unter anderem eine abstoßende Kraft zwischen den Atomen eines Festkörpers bewirken, so dass dieser bei Zufuhr einer ausreichenden Menge von Caloricum erst flüssig und dann gasförmig würde. Lavoisier wollte sich aber nicht festlegen, ob die vis viva oder die Caloricum-Substanz die Ursache für die Wärmeerscheinungen ist. Joseph Black unterschied temperature von der quantity of heat, u. a. anhand der latenten Wärme beim Schmelzen. Er bemerkte, dass die Wärmemenge mit dem aus einem Kessel entweichenden Dampf mittransportiert werden müsse.
+
+Benjamin Thompson, Reichsgraf von Rumford, untersuchte in seiner Münchner Zeit 1798 die Temperatur von Spänen, die beim Bohren von Kanonenrohren entstehen. Aufgrund der beliebig großen Wärmemenge, die dabei aus der mechanischen Bohrarbeit entstehen konnte, zweifelte er daran, dass das Caloricum eine (erhaltene) Substanz sein könnte, wodurch er den Vertretern der vis-viva-Theorie Auftrieb gab.
+
+Der Namensgeber des Carnot-Prozesses, Nicolas Leonard Sadi Carnot, schrieb 1824, dass die Kraft einer Dampfmaschine nicht am Verbrauch von calorique liegt, sondern an dem Wärmetransport von einem warmen Körper auf einen kalten, und bereitete damit den Entropiebegriff vor. Mit den Experimenten von Robert Mayer und James Prescott Joule wurde Anfang der 1840er Jahre gezeigt, dass die mechanisch erzeugte Wärme in einem festen Verhältnis zur aufgewendeten mechanischen Arbeit steht. Dies war die Grundlage für den 1847 von Hermann von Helmholtz allgemein formulierten Energieerhaltungssatz, also den Ersten Hauptsatz der Thermodynamik. Seitdem hat der physikalische Begriff Wärme die Bedeutung einer Energie.
+
+Ab 1854 stellte dann Rudolf Clausius fest, dass bei einer Übertragung der Energieform Wärme auch eine zweite mengenartige Größe fließen muss. Diese Größe, die er auch quantitativ durch $Q/T$ definierte, nannte er "Äquivalenzwert" und sah sie auch als die Ursache für die "Disgregation" eines festen Körpers beim Schmelzen an. Am 24. April 1865 veröffentlichte Clausius im Rahmen eines Vortrags vor der Naturforschenden Gesellschaft in Zürich erstmalig den Zweiten Hauptsatz in der heute noch gültigen Form und gab darin der von ihm gefundenen Zustandsgröße S den Namen Entropie, ein Kunstwort aus altgriechisch {ἐντροπία} entropia, von {ἐν} en 'an', 'in' und {τροπή} trop{ḗ} 'Wendung', 'Änderung'.
+
+Wie von Wilhelm Ostwald 1908 sowie Hugh Longbourne Callendar 1911 herausgearbeitet, entspricht die Entropie bei Clausius dem calorique bei Lavoisier und Carnot.
+
+Mit Arbeiten von Ludwig Boltzmann und Willard Gibbs gelang es um 1875, der Entropie eine über die formale Definition hinausgehende statistische Deutung zu geben, welche die von Clausius makroskopisch definierte Größe mikroskopisch erklärt. Die Entropie $S$ eines Makrozustands wird dabei durch seine Wahrscheinlichkeit gegeben, die sich aus den Wahrscheinlichkeiten $p_i$ aller passenden Mikrozustände $i$ berechnet:
+
+~~~
+S = - k_\mathrm{B}\sum_i p_i \ln(p_i)
+~~~
+
+Den Wert des Proportionalitätsfaktors $k_\mathrm{B}$ hat Boltzmann selbst nie bestimmt. Er erhielt nach seinem Tod den Namen Boltzmann-Konstante. Die so auf statistische Weise definierte Entropie kann in vielen Kontexten sinnvoll verwendet werden.
+
+Zusammenhänge zwischen Entropie und Information ergaben sich schon im 19. Jahrhundert durch die Diskussion über den maxwellschen Dämon, ein Gedankenexperiment, das im Rahmen der Miniaturisierung im Computerzeitalter wieder aktuell wurde. Die Informationstheorie nutzt die Shannonsche Informationsentropie, die der statistischen Interpretation entspricht, als abstraktes Maß der Information ohne direkten Bezug zur physikalischen Realisierung. Auch Norbert Wiener nutzte den Begriff der Entropie zur Beschreibung von Informationsphänomenen, allerdings mit entgegengesetztem Vorzeichen. Dass sich die Konvention von Shannon durchgesetzt hat, ist vor allem der besseren technischen Verwertbarkeit seiner Arbeiten zuzuschreiben.
+
+# Klassische Thermodynamik
+
+In der Thermodynamik kann ein System auf zwei Arten mit seiner Umgebung Energie austauschen: als Wärme oder als Arbeit, wobei je nach System und Prozessführung verschiedene Varianten der Arbeit existieren, u. a. Volumenarbeit, Hubarbeit und magnetische Arbeit. Im Zuge eines solchen Energieaustauschs kann sich die Entropie sowohl des Systems als auch der Umgebung ändern. Nur wenn die Summe aller Entropieänderungen positiv ist, erfolgt die Änderung spontan.
+
+## Axiomatische Herleitung der Entropie
+
+Die Entropie lässt sich im Rahmen der axiomatischen Grundlegung der klassischen Thermodynamik mit Hilfe des Konzepts der adiabatischen Erreichbarkeit streng logisch und mathematisch exakt definieren.
+
+## Traditionelle Herleitung der Entropie
+
+Die Entropie $S$ (Einheit J/K) ist eine extensive Zustandsgröße eines physikalischen Systems und verhält sich bei Vereinigung mehrerer Systeme additiv wie auch das Volumen, die elektrische Ladung oder die Stoffmenge. Der Physiker Rudolf Clausius führte diesen Begriff 1865 zur Beschreibung von Kreisprozessen ein. Dividiert man $S$ durch die Masse des Systems, erhält man die spezifische Entropie $s$ mit der Einheit J/(kg{·}K) als intensive Zustandsgröße.
+
+Das Differential $\mathrm{d}S$ ist nach Clausius bei reversiblen Vorgängen zwischen Systemen im Gleichgewicht das Verhältnis von übertragener Wärme $\delta Q_{\mathrm{rev}}$ und absoluter Temperatur $T$:
+
+~~~
+\mathrm{d}S = \frac{\delta Q_{\mathrm{rev}}}{T} \qquad (1)
+~~~
+
+Diese Entropieänderung ist bei Wärmezufuhr positiv, bei Wärmeabfuhr negativ. In dieser Schreibweise wird bei $S$ ein nicht-kursives $\mathrm d$ benutzt, um hervorzuheben, dass es sich um ein vollständiges Differential handelt, im Gegensatz zu $\delta Q$, das kein vollständiges Differential sein kann, weil $Q$ eine Prozessgröße ist. In diesem Zusammenhang spielt also die reziproke absolute Temperatur die Rolle eines "integrierenden Bewertungsfaktors", der aus der reversibel zu- oder abgeführten Wärme, einem - mathematisch gesehen - unvollständigen Differential, ein zugehöriges vollständiges Differential $\mathrm{d}S$ macht. Dadurch ist die Änderung der Entropie bei reversiblen Prozessen - im Gegensatz zur zu- oder abgeführten Wärme - wegunabhängig. Mit der Festlegung eines beliebigen Werts für einen Bezugszustand wird die Entropie damit zu einer allein durch den jeweiligen Zustand gegebenen Zustandsgröße.
+
+Insofern kann man die Entropie bei reversibler Prozessführung auch als die "mit $\tfrac 1 T$ bewertete Wärmeenergie" definieren. Weiter unten wird das Problem behandelt, wie weit die Energie eines Systems in Arbeit umgewandelt werden kann.
+
+Benutzt man den Ersten Hauptsatz der Thermodynamik, $\mathrm{d}U = \delta W + \delta Q$, also dass die Energieänderung $\mathrm{d}U$ sich zusammensetzt aus zugeführter Arbeit und Wärme, und setzt für die Arbeit $\delta W = -p\,\mathrm{d}V + \mu\,\mathrm{d}N + \dots$ alle dem Experimentator mittels Änderung der Systemgrößen möglichen Prozesse, erhält man aus (1) für die Änderung der Entropie als Funktion der thermodynamischen Variablen (immer noch im reversiblen Fall)
+
+~~~
+\mathrm{d}S = \frac{1}{T}( \mathrm{d}U + p\,\mathrm{d}V - \mu\,\mathrm{d}N - \dots)
+~~~
+
+Clausius behandelte auch irreversible Prozesse und zeigte, dass in einem isolierten thermodynamischen System die Entropie dabei nie abnehmen kann:
+
+~~~
+\Delta S \ge 0 \qquad (2),
+~~~
+
+wobei das Gleichheitszeichen nur bei reversiblen Prozessen gilt. $\Delta S = S_e - S_a$ ist die Entropieänderung des Systems mit $S_a$ für die Entropie des Zustandes am Anfang der Zustandsänderung und $S_e$ für den Zustand am Ende des Prozesses.
+
+Aus (2) folgt für geschlossene Systeme, bei denen Wärmeenergie die Systemgrenzen passieren kann, die Ungleichung:
+
+~~~
+\Delta S \ge \Delta S_{Q} = \int \frac{\delta Q}{T} \qquad (3a)
+~~~
+
+$\Delta S_{Q}$ ist der Entropie-Anteil, der sich aus der Zufuhr von Wärme über die Systemgrenze hinweg ergibt. Die Formel gilt auch für die Abfuhr von Wärme aus dem System, in diesem Falle ist $\Delta S_{Q}$ negativ. Die Ungleichung (3a) wird nur für rein reversible Prozesse zu einer Gleichung.
+
+Bei der Analyse thermodynamischer Systeme in der Technik führt man oft eine Bilanzanalyse durch. Hierzu schreibt man die Ungleichung (3a) in der folgenden Form:
+
+~~~
+\Delta S = \Delta S_{Q} + \Delta S_\mathrm{irr} \qquad (3)
+~~~
+
+Dabei ist $\Delta S_\mathrm{irr} \ge 0$ der Entropieanteil der durch irreversible Vorgänge im Inneren des Systems entsteht. Hierzu gehören etwa Vermischungsvorgänge nach dem Entfernen einer inneren Trennwand, thermische Ausgleichsvorgänge, die Umwandlung von elektrischer oder mechanischer Energie (ohmscher Widerstand, Rührwerk) in Wärme und chemische Reaktionen. Beschränken sich die irreversiblen Vorgänge ausschließlich auf die Dissipation von mechanischer oder elektrischer Arbeit $\delta W_\mathrm{diss}$, dann kann $\Delta S_\mathrm{irr}$ durch die Arbeit bzw. die dissipierte Leistung $P_\mathrm{diss}$ ausgedrückt werden.
+
+~~~
+\Delta S_\mathrm{irr} = \int \frac{\delta W_\mathrm{diss}}{T} = \int \frac{P_\mathrm{diss}}{T} \mathrm dt
+~~~
+
+Läuft der irreversible Prozess quasistatisch ab, so dass das System immer nahe einem Gleichgewichtszustand ist, so kann (3) auch mit zeitlichen Ableitungen geschrieben werden.
+
+~~~
+\dot S = \dot S_{Q} + \dot S_\text{irr} \qquad
+~~~
+
+Dabei wird $\dot S_{Q}$ als Entropietransportstrom und $\dot S_\text{irr}$ als Entropieproduktionsstrom bezeichnet.
+
+Eine Konsequenz des Zweiten Hauptsatzes der Thermodynamik ist die Unmöglichkeit eines Perpetuum Mobile 2. Art. Clausius formulierte:
+
+Offenbar hätte man sonst eine unerschöpfliche Energiequelle konstruiert. Wäre es nämlich möglich, einen solchen Kreisprozess zu konstruieren, könnte man dem warmen Reservoir unentwegt Energie entnehmen und damit Arbeit verrichten. Die dissipierte Arbeit würde dann dem kalten Reservoir zugeführt und käme über den erwähnten Kreisprozess wieder dem warmen Reservoir zugute. Äquivalent dazu ist die Formulierung von William Thomson, dem späteren Lord Kelvin:
+
+Ein idealer, jederzeit umkehrbarer Prozess ohne Reibungsverluste wird auch reversibel genannt. Oft bleibt die Entropie während eines Prozesses unverändert, $\Delta S = 0$, bekanntes Beispiel ist die adiabate Kompression und Expansion im Zyklus einer Carnot-Maschine. Man nennt Zustandsänderungen mit konstanter Entropie auch isentrop, allerdings sind nicht alle isentropen Zustandsänderungen adiabatisch. Ist ein Prozess adiabatisch und reversibel, folgt jedoch stets, dass er auch isentrop ist.
+
+Wird in einem Kreisprozess bei der Temperatur $T_\text{h}$ die Wärme $Q_\text{h}$ aufgenommen und die Wärmemenge $Q_\text{l}$ bei $T_\text{l}$ wieder abgegeben und erfolgen Wärmeaufnahme und Abgabe reversibel, so gilt, dass sich die Entropie dabei nicht ändert:
+
+~~~
+\oint \mathrm{d} S = 0
+\frac{Q_\text{h}}{T_\text{h}} = \frac{Q_\text{l}}{T_\text{l}}\,
+~~~
+
+Daraus lassen sich die maximale verrichtete Arbeit $W = Q_\text{h} - Q_\text{l}$ und der maximale Wirkungsgrad $\eta$, der so genannte Carnot-Wirkungsgrad, ableiten:
+
+~~~
+\eta = \frac {W}{Q_\text{h}} = \frac{T_\text{h} - T_\text{l} }{T_\text{h}}\,.
+~~~
+
+Der carnotsche Wirkungsgrad stellt für alle Wärmekraftmaschinen das Maximum an Arbeitsausbeute dar. Reale Maschinen haben meistens einen erheblich geringeren Wirkungsgrad. Bei ihnen wird ein Teil der theoretisch verfügbaren Arbeit dissipiert, z. B. durch Reibung. Folglich entsteht in einer realen Maschine Entropie und es wird mehr Wärme an das kalte Reservoir abgeführt als notwendig. Sie arbeitet also irreversibel.
+
+Der Dritte Hauptsatz (der so genannte "Nernstsche Wärmesatz") legt die Entropie einer perfekt kristallinen Substanz, bei der beispielsweise keine Spinentartung auftritt, am absoluten Nullpunkt als Null fest:
+
+~~~
+S(T=0) \equiv 0\,.
+~~~
+
+Eine Folgerung ist beispielsweise, dass die Wärmekapazität eines Systems bei tiefen Temperaturen verschwindet, und vor allem, dass der absolute Temperaturnullpunkt nicht erreichbar ist (das gilt auch bei Spinentartung).
+
+Erfüllt eine Substanz nicht die Bedingung perfekt kristallin (wenn z. B. mehrere Konfigurationen vorliegen oder es sich um ein Glas handelt), kann ihr auch am absoluten Nullpunkt eine Entropie zugeschrieben werden (Nullpunktsentropie).
+
+## Partielle Ableitungen der Entropie
+
+Aus dem 2. Hauptsatz folgen Aussagen über die partiellen Ableitungen der Entropie, z. B. nach der Temperatur $T$ oder dem Volumen $V$. Mit dem Zweiten Hauptsatz gilt zunächst, dass bei reversiblen Zustandsänderungen $\mathrm dS=\tfrac{\delta Q_{\mathrm{reversibel}}}{T}$ ist. Zusammen mit dem ersten Hauptsatz folgt daraus $\mathrm dS=\tfrac{\mathrm dU -\delta W}{T}$, weil nach dem Ersten Hauptsatz für die Innere Energie $U$ gilt, dass die Summe der dem betrachteten System zugeführten Arbeit $\delta W$ und der zugeführten Wärme $\delta Q$ (einzeln keine Zustandsfunktionen!) eine Zustandsfunktion ergibt, eben die "Innere Energie" des Systems. Dabei wurde vorausgesetzt, dass die Änderungen von Volumen und Temperatur adiabatisch-langsam erfolgen, sodass keine irreversiblen Prozesse erzeugt werden.
+
+Also
+
+~~~
+\mathrm dS=\frac{1}{T}{\frac{\partial U(T,V)}{\partial V} }\,{\mathrm d V}+\frac{1}{T}\frac{\partial (U(T,V)+p\cdot V(T))}{\partial T} \,\mathrm d T,
+~~~
+
+wobei $\delta W=-p\,\mathrm dV$ eingesetzt wurde.
+
+~~~
+\Rightarrow\frac{\partial S}{\partial V}=\frac{1}{T}{\frac{\partial U(T,V)}{\partial V} }
+~~~
+
+~~~
+\frac{\partial S}{\partial T}=\frac{1}{T}\frac{\partial (U(T,V)+p\cdot V(T))}{\partial T}
+~~~
+
+Ähnliche Beziehungen ergeben sich, wenn das System außer von der Dichte bzw. vom Volumen noch von weiteren Variablen abhängt, z. B. von elektrischen oder magnetischen Momenten.
+
+Aus dem 3. Hauptsatz folgt, dass sowohl $\tfrac{\partial S}{\partial T}$ als auch $\tfrac{\partial S}{\partial V}$ für $T\to 0$ verschwinden müssen, und zwar hinreichend rasch, was (wie man zeigen kann) nur erfüllt ist, wenn für tiefe Temperaturen nicht die klassische Physik, sondern die Quantenphysik gilt.
+
+# Statistische Physik
+
+In der u. a. von James Maxwell begründeten statistischen Mechanik wird das Verhalten makroskopischer thermodynamischer Systeme durch das mikroskopische Verhalten seiner Komponenten, also Elementarteilchen und daraus zusammengesetzter Systeme wie Atome und Moleküle, erklärt. Bezüglich der Entropie stellen sich die Fragen, wie sie hier gedeutet werden kann und ob der zeitlich gerichtete Zweite Hauptsatz aus einer mikroskopischen Theorie hergeleitet werden kann, die von ausnahmslos zeitumkehrinvarianten Gleichungen ausgeht.
+
+Ein Mikrozustand ist klassisch gegeben durch Angabe aller Orte $(\vec{q})$ und Impulse $(\vec{p})$ der $N$ zum System zählenden Teilchen. Ein solcher Mikrozustand $(\vec{q},\vec{p})$ ist demnach ein Punkt in einem 6N-dimensionalen Raum, der in diesem Zusammenhang Phasenraum genannt wird. Die kanonischen Gleichungen der klassischen Mechanik beschreiben die zeitliche Evolution des Systems, die Phasentrajektorie. Alle unter gegebenen makroskopischen Randbedingungen, z. B. Gesamtenergie $E$, Volumen $V$ und Teilchenzahl $N$, erreichbaren Phasenpunkte bilden ein zusammenhängendes Phasenraumvolumen $\Omega$.
+
+Um 1880 konnte Ludwig Boltzmann auf mikroskopischer Ebene eine Größe finden, die alle Eigenschaften der thermodynamischen Entropie besitzt:
+
+~~~
+S = k_\mathrm{B} \ln\,\Omega
+~~~
+
+Die Konstante $k_\mathrm{B}$ ist die Boltzmannkonstante. Die Entropie ist also proportional zum Logarithmus des zu den Werten der thermodynamischen Variablen gehörigen Phasenraumvolumens.
+
+Eine äquivalente Formel lautet
+
+~~~
+S = - k_\mathrm B \int w \ln(w) \, \mathrm d \Omega
+~~~
+
+(mit $w$ der Wahrscheinlichkeit für den Mikrozustand bei Kenntnis der zum thermodynamischen System gehörigen Variablen, und dem Integral über den Phasenraum). Sie führt - wenn man mit $\mathrm d^{3N} q\, \mathrm d^{3N}p$ das natürliche Maß auf dem Phasenraum benutzt und die Wahrscheinlichkeit in Abwesenheit anderer Information als konstant ansieht ($w = 1 / \Omega$ mit dem Phasenraumvolumen $\Omega$, das zu den Werten der thermodynamischen Variablen gehört) - sofort auf die "Boltzmann-Formel" (da die Integration unabhängig von $w$ ist: $\textstyle S = - k_\mathrm B w \ln(w) \mathrm \int d\Omega= k_\mathrm{B} \ln\Omega$ und $w = 1 / \Omega=\text{const}$). Ihre Ähnlichkeit mit Shannons Ausdruck für die Information legt nahe, die Entropie als das Informationsdefizit über den Mikrozustand zu interpretieren, das mit der Kenntnis der makroskopischen Variablen verbunden ist. Je größer die Entropie ist, desto weniger weiß man über den mikroskopischen Zustand und desto weniger Informationen sind über das System bekannt.
+
+Letzteres wurde von E. T. Jaynes unter dem Stichwort "informationstheoretische Entropie" zu einem Konzept ausgearbeitet, die Entropie als epistemische (er nannte es "anthropomorphe") Größe zu verstehen, etwa in folgendem Zitat:
+
+Es wird deutlich, dass die Entropie - wie überhaupt ein thermodynamisches System - erst durch eine Auswahl an Variablen definiert und von diesen abhängig ist. Einem Mikrozustand kann sie nicht zugeordnet werden. Kritisiert wird daran, dass hier die Entropie den Rang einer subjektiven Größe zu haben scheint, was in einer objektiven Naturbeschreibung nicht angemessen ist.
+
+## Beweis des Zweiten Hauptsatzes
+
+Vor allem Boltzmann versuchte, den 2. Hauptsatz (dass die Entropie nur zunehmen kann) statistisch herzuleiten. Die anschauliche Vorstellung ist die, dass etwa bei einem Mischungsvorgang etwas sehr Wahrscheinliches passiert, während der umgekehrte Vorgang einer Entmischung sehr unwahrscheinlich wäre. Dies galt es mathematisch zu präzisieren; mit seinem H-Theorem hatte er hier einen Teilerfolg. Allerdings wird mit dem Loschmidt-Paradoxon verdeutlicht, dass mikroskopisch jeder Vorgang genauso rückwärts laufen könnte und daher ein zeitgerichtetes Gesetz mikroskopisch grundsätzlich nicht hergeleitet werden kann. Auch der Wiederkehrsatz stellt die Möglichkeit eines solchen Gesetzes in Frage.
+
+Im informationstheoretischen Konzept verstanden bedeutet der 2. Hauptsatz, dass die Information über den Mikrozustand bei Beobachtung der makroskopischen Variablen nur abnehmen kann. Hier ist der Beweis viel einfacher möglich:
+
+Nach dem Satz von Liouville bleibt das Phasenraumvolumen der mit einem Anfangswert der thermodynamischen Variablen verbundenen Mikrozustände bei der Zeitentwicklung konstant. Wenn man noch voraussetzt, dass die Beschreibung durch die thermodynamischen Variablen eindeutig ist, das heißt, alle Mikrozustände makroskopisch gesehen beim selben Endzustand landen, kann also das Phasenraumvolumen der mit diesem Endwert der thermodynamischen Variablen verbundenen Mikrozustände nicht kleiner sein als das anfängliche Phasenraumvolumen. Es kann aber größer sein, da nicht notwendigerweise alle Mikrozustände "angesteuert" werden. Die Entropie kann also nur zunehmen.
+
+Man kann das anders formulieren. Man unterscheidet zwischen Von-Neumann- oder "fine-grained"- oder "entanglement"-Entropie (also der von Mikrophysik, d. h. wellenmechanisch korrelierten Systemen) und thermischer Entropie (also der Entropie in klassischer, makroskopischer Thermodynamik, auch genannt "coarse-grained"-Entropie). Ohne Korrelation ist die Entanglement-Entropie ($S= k_\mathrm{B} \ln N$) null (jeweils nur ein Zustand, $N=1$, der "reine Zustand"). Mit entanglement (Korrelation) stehen mehr Zustände zur Verfügung, und die Entanglement-Entropie ist größer als null. In der Makrophysik betrachtet man Phasenraumbereiche wie das Kugelvolumen ("coarse-graining") um einen Punkt, also nicht einzelne Punkte bzw. Mikrozustände. Der mit Anfangsbedingungen definierte Bereich des Phasenraums eines Systems wird demzufolge von Kugelvolumina bedeckt, die mehr Phasenraumpunkte umfassen als im mikroskopischen Anfangszustand. Damit ist die Fine-grained-Entropie immer kleiner als die Coarse-grained-Entropie. Dies ist die Aussage des 2. Hauptsatzes. Als Information bezeichnet man die Differenz zwischen Coarse-grained-Entropie und Fine-grained-Entropie. Details findet man im Buch von Susskind und Lindesay.
+
+Die zeitliche Asymmetrie des Zweiten Hauptsatzes betrifft hier also die Kenntnis des Systems, nicht die Ontologie des Systems selbst. Dadurch werden die Schwierigkeiten, aus einer bezüglich Zeitumkehr symmetrischen Theorie ein asymmetrisches Gesetz zu erhalten, vermieden. Allerdings geht in den Beweis auch die Eindeutigkeit der thermodynamischen Beschreibung ein, die auf stochastischen Argumenten beruht. Um die zeitliche Asymmetrie des Weltgeschehens zu verstehen, ist weiterhin ein Bezug zum Anfangszustand des Universums nötig.
+
+## Entropie als "Maß der Unordnung"
+
+Eine anschauliche, aber wissenschaftlich nicht exakte Deutung der Entropie ist es, sie als "Maß der Unordnung" zu verstehen. Insbesondere in der Fotografie des Bechers im Beispiel zur Mischentropie sieht das rechte Bild der Abbildung 1 der vollständigen Durchmischung für die meisten Betrachter "ordentlicher" aus als das linke mit den Schlieren, weshalb es dann unverständlich erscheint, es als den "unordentlicheren" Zustand mit höherer Entropie zu bezeichnen.
+
+Diese Definition lässt sich allerdings anhand der schematischen Abbildung 2 mit den bisherigen Definitionen in Einklang bringen. Abbildung 2 stellt die 16 Zustände in einem Behälter dar, in dem sich jedes der vier enthaltenen Atome entweder auf der rechten oder auf der linken Seite des Behälters befinden kann. Die erste Spalte enthält den einen Zustand mit $N = 4$ Atomen links, die zweite die vier Zustände mit $N = 3$ Atomen links usw. Wenn man annimmt, dass alle 16 Zustände gleich wahrscheinlich sind, sind die Wahrscheinlichkeiten für die einzelnen Spalten gerade mit $\textstyle p=\frac{W}{16}$ gegeben, wobei das $W$ aus Abbildung 2 gerade die Anzahl der Zustände in den jeweiligen Spalten bezeichnet.
+
+Nehmen wir nun an, dass wir makroskopisch unterscheiden könnten, wie viele Atome sich auf der linken Seite befinden. Die Wahrscheinlichkeit, dass sich alle vier Atome auf der linken Seite befinden, wäre als Beispiel daher gerade $\textstyle p=\frac{1}{16}$, während die mittlere Spalte eine höhere Wahrscheinlichkeit von $\textstyle p=\frac{6}{16}$ besitzt. Mit der Formel $S = k_\mathrm{B} \ln W$ hat der makroskopische Zustand mit $N = 2$ also die höchste Entropie.
+
+In Abbildung 2 erkennt man nun aber auch deutlich, dass die erste und letzte Spalte "ordentlicher" sind als die dazwischenliegenden Fälle mit höherer Entropie. Es können nun folgende Feststellungen gemacht werden: Wenn alle 16 Zustände gleich wahrscheinlich sind und man mit dem Zustand $N = 4$ beginnt, ist es sehr wahrscheinlich, bei der nächsten Betrachtung einen der Zustände höherer Entropie vorzufinden. Allerdings kann das System auch von der mittleren Spalte in die erste oder letzte übergehen; es ist nur unwahrscheinlicher, den Zustand $N = 4$ vorzufinden als den Zustand mit $N = 2$. In diesem rein statistischen Sinne kann das System also auch spontan in einen Zustand niedrigerer Entropie wechseln, es ist nur unwahrscheinlicher als der Wechsel in Richtung höherer Entropie.
+
+Dies ist immer noch der Fall, wenn man $10^{23}$ Atome in einem Behälter betrachtet. Die Möglichkeit, dass diese spontan in den Zustand niedrigerer Entropie wechseln, bei dem sich alle Atome links befinden, ist nicht auszuschließen, aber sehr unwahrscheinlich.
+
+# Entropie als mengenartige Größe
+
+In manchen Lehrwerken zur Physik, insbesondere denen des Karlsruher Physikkurses, wird eine Vorstellung der Entropie als eine extensive und "mengenartige Größe" vertreten. Nach Ideen von Wilhelm Ostwald und Hugh Longbourne Callendar zu Beginn des 20. Jahrhunderts sei die Entropie (und nicht die Energie) mit dem carnotschen Caloricum zu identifizieren. Für die Entropie kann eine lokale Bilanzgleichung (Kontinuitätsgleichung) formuliert werden:
+
+~~~
+\frac{\partial \rho_S}{\partial t} + \vec \nabla \cdot \vec\jmath_S = \sigma
+~~~
+
+Hier ist $\rho_S$ die Dichte der Entropie, $\vec\jmath_S$ die Stromdichte und $\sigma$ die Erzeugungsrate pro Volumen.
+
+Zum Vergleich wird der elektrische Strom herangezogen: Eine elektrische Potentialdifferenz $\Delta\varphi$ an einem Kondensator treibt einen Strom von Ladung $q$, dabei wird Arbeit $\delta W = \Delta\varphi \,\mathrm d q$ verrichtet und das Potential des Kondensators verringert. Analog verursache eine Temperaturdifferenz $\Delta T$ einen Entropiestrom, wodurch die Wärme $\delta Q = T \,\mathrm d S$ übertragen wird und - außer bei Phasenumwandlung - die Temperatur steigt.
+
+Diese Analogie hat jedoch erhebliche Mängel: Die Entropie ist, anders als die Ladung, keine erhaltene Größe, sondern eine Zustandsgröße: Beim irreversiblen Wärmeübertrag entsteht notwendigerweise zusätzliche Entropie, wobei diese Entropiezunahme keineswegs ein kleiner zusätzlicher Effekt ist, sondern der eigentliche Antrieb für diesen Prozess. Ferner kann sich die Entropie als Zustandsgröße auch ohne Wärmezufuhr ändern, z. B. bei der Ausdehnung eines Gases in ein größeres Volumen. Die Aussage, die Entropie könne als Maß für die (umgangssprachliche) Wärme verstanden werden, ist ebenfalls sehr umstritten.
+
+# Anwendungsbeispiele
+
+## Mischung von warmem und kaltem Wasser
+
+Die Zunahme der Entropie wird an einem System, das mit der Umgebung weder Masse noch Energie austauscht (abgeschlossenes System), durch die Vermischung von zwei Wassermengen unterschiedlicher Temperatur gezeigt. Da es sich um einen isobaren Vorgang handelt, wird für die Energiebilanz die Zustandsgröße Enthalpie verwendet.
+
+Zustandsgrößen für Wasser nach den Gleichungen aus: Properties of Water and Steam Industrie-Standard IAPWS-IF97
+
+System10: Masse m10 = 1 kg, Druck = 1 bar, Temperatur = 10 {°}C, Enthalpie h10 = 42,12 kJ/kg, Entropie s10 = 151,1 J/kg K; System30: Masse m30 = 1 kg, Druck = 1 bar, Temperatur = 30 {°}C, Enthalpie h30 = 125,83 kJ/kg, Entropie s30 = 436,8 J/kg K
+
+Der thermodynamische Zustand der irreversiblen Mischung (adiabat, keine Abgabe von Arbeit) ergibt sich aus dem Energieerhaltungssatz:
+
+Mit den Zustandsgrößen Enthalpie und Druck ergeben sich weitere Zustandsgrößen des Mischungszustandes:
+
+Bei einer reversiblen Vermischung (dSirr = 0) nimmt die Entropie des Gesamtsystems nicht zu, sie ergibt sich aus der Summe der Entropien der Teilsysteme:
+
+Mit den Zustandsgrößen Entropie und Druck ergeben sich weitere Zustandsgrößen des Mischungszustandes:
+
+Das Gesamtsystem ist in diesem Fall nicht mehr abgeschlossen, sondern tauscht mit der Umgebung Arbeit aus.
+
+Differenzen zwischen irreversibler und reversibler Mischung: Entropie: 2,4 J/kg K, Enthalpie: 0,71 kJ/kg, Temperatur: 0,17 K, spez. Volumen: 3,52{·}10^-8 m{³}/kg
+
+Nach der irreversiblen Mischung ist die Entropie des Gesamtsystems um 2,4 J/kg K größer als beim reversiblen Vorgang. Die reversible Mischung könnte durch den Einsatz einer Carnot-Maschine erreicht werden. Dabei würde dem Teilsystem mit der höheren Temperatur eine unendlich kleine Menge Energie entnommen. In Form von Wärme wird diese Energie an der Systemgrenze bei einer unendlich kleinen Temperaturdifferenz an die Carnot-Maschine übertragen. Auf entsprechende Weise wird die Energie dem Teilsystem mit der tieferen Temperatur zugeführt. Die Temperaturen der beiden Teilsysteme würden sich dadurch immer weiter angleichen und der Carnot-Faktor der Maschine von anfänglich 0,066 gegen Null streben. Die Carnot-Maschine würde dabei dem Gesamtsystem die sonst entwertete Enthalpiedifferenz von 0,71 kJ/kg als mechanische Arbeit entnehmen. Im irreversiblen Fall entspricht diese Energie der innerhalb des Systems dissipierten Arbeit. Durch die dissipierte Arbeit wird die produzierte Entropie vom absoluten Nullpunkt auf die Temperatur von 19,90 {°}C (Mittelwert, berechnet mit dem Integral unter der Isobaren) angehoben.
+
+## Mischungsentropie
+
+Abbildung 3 zeigt die Mischung einer braunen Farbe in Wasser. Zu Beginn ist die Farbe ungleichmäßig verteilt. Nach längerem Warten nimmt das Wasser eine gleichmäßige Färbung an.
+
+Die Entropie ist ein Maß für die Menge an Information, die erforderlich ist ("Unkenntnis"), um den mikroskopischen Zustand des betrachteten Systems vollständig zu beschreiben. Als Maß der Unordnung muss man auf die Begrifflichkeit achten. So ist im Bildbeispiel (Abbildung 3) die Flüssigkeit im rechten Glas zwar "ordentlicher" verrührt, aber durch die große Durchmischung von Wasser- und Farbteilchen herrscht dort eine größere Unordnung. Es gibt dort mehr mikroskopisch mögliche Zustände, in denen das Glas sein könnte. Mithin ist dort die Entropie höher als im linken Glas. Von der Farbe wissen wir, dass sie im rechten Glas überall im Wasser verteilt ist. Das linke Bild in Abbildung 3 sagt uns mehr. Wir können Bereiche ausmachen, in denen Farbe in hoher Konzentration anzutreffen ist, oder Bereiche, die frei sind von Farbe.
+
+Josiah Willard Gibbs wies auf den Widerspruch hin, dass der Entropiezuwachs auch auftreten sollte, wenn statt der Tinte Wasser ins Wasserglas gegossen wird (Gibbssches Paradoxon).
+
+Die Zahl der Anordnungen der Farbmoleküle am Anfang ist deutlich geringer als die, wenn sich die Farbe im gesamten Volumen verteilen kann. Denn die Farbmoleküle sind nur auf wenige Bereiche konzentriert. Im rechten Bild von Abbildung 3 können sie sich im gesamten Glas aufhalten. Die Entropie ist hier größer, weshalb das System im Laufe der Zeit dieser Gleichverteilung zustrebt.
+
+## Entropiezunahme bei irreversibler und reversibler isothermer Expansion
+
+Die spontane Expansion eines Gases in ein leeres Volumen ist irreversibel, daher ist zur Berechnung der Entropieänderung eine direkte Anwendung der Definition von Clausius nicht möglich. Hierfür wird ein reversibler Ersatzprozess benötigt, der vom gleichen Anfangszustand zum gleichen Endzustand führt. Für einen Prozess bei konstanter Temperatur $T$ erhält man die Entropieänderung $\Delta S = Q / T$. Diese Methode beruht darauf, dass die Entropie eine Zustandsgröße ist, ihre Wertänderung also nicht davon abhängen kann, durch welchen Prozess man vom Anfangs- zum Endzustand kommt.
+
+Seien zwei Behälter durch einen Absperrhahn getrennt, siehe Abbildung. Der eine Behälter hat das Volumen $V_A$ und ist mit einem Gas gefüllt, im anderen Behälter herrscht Vakuum. Dann wird der Absperrhahn geöffnet und das Gas verteilt sich gleichmäßig auf das Gesamtvolumen $V_B$ beider Behälter zusammen. Anfangs bilden die $N$ Teilchen des Gases den Anfangszustand mit der Entropie $S_A$. Im Endzustand, wenn nach dem Öffnen sich wieder ein Gleichgewicht eingestellt hat, haben die $N$ Teilchen die Entropie $S_B$. Für ein ideales Gas, so zeigt der Gay-Lussac-Versuch, bleibt dabei die Temperatur konstant, ohne dass Wärme mit der Umgebung ausgetauscht wird. Da die Expansion ohne Gegendruck erfolgt, wird auch keine Arbeit geleistet.
+
+Ein für die Berechnung der Entropieänderung $\Delta S = S_B - S_A$ geeigneter Ersatzprozess ist die reversible isotherme Expansion, wie sie z. B. im Carnot-Zyklus eingesetzt wird. Bei diesem Prozess befindet sich das Gas in einem Zylinder mit Kolben und in Kontakt mit einem Wärmebad gleicher Temperatur. Dann drückt das Gas den Kolben nach außen, während ihm gleichzeitig soviel Wärme zugeführt wird, dass die Temperatur gehalten wird. Ist das Gasvolumen von $V_A$ auf $V_B$ angewachsen, wurde bei einem idealen Gas die Arbeit
+
+~~~
+- W = \int_A^B p \,\mathrm d V = \int_A^B \frac{N k_\mathrm B T}{V} \mathrm d V = N\, k_\mathrm B\, T \, \ln \frac{V_B}{V_A}
+~~~
+
+geleistet, wobei der Druck $p$ nach der Zustandsgleichung des idealen Gases eingesetzt wurde. Da mit der Temperatur auch die innere Energie des idealen Gases unverändert bleibt, ist nach dem 1. Hauptsatz die zugeführte Wärme $Q$ gleich dem negativen der geleisteten Arbeit, also $Q=-W$. Daraus folgt für die Entropieänderung:
+
+~~~
+\Delta S = S_B - S_A = \frac{Q}{T} = \frac{- W}{T} = k_\mathrm B \, N \,\ln \frac{V_B}{V_A}
+~~~
+
+Wegen $V_B > V_A$ ist dies eine Entropiezunahme.
+
+Zum gleichen Ergebnis kommt man auch über die statistische Deutung der Entropie
+
+~~~
+\Delta S = k_\mathrm{B}\,\Delta (\ln \Omega) = k_\mathrm{B}\,\ln \frac{\Omega_B}{\Omega_A}
+~~~
+
+Darin sind $\Omega_A \, ,\ \Omega_B$ die Phasenraumvolumen für Anfangs- bzw. Endzustand.
+
+Da sich die Temperatur nicht ändert, bleibt das Phasenraumvolumen im Impulsraum konstant und kann herausgekürzt werden. Es bleibt zu berechnen, um welchen Faktor der Ortsanteil des Phasenraumvolumens sich vergrößert. Diesen Faktor kann man einfach verstehen: er ist der Kehrwert der Wahrscheinlichkeit, die $N$ Teilchen zufällig im kleineren Volumen $V_A$ zu finden statt im größeren $V_B$. Bei einem Teilchen ist die Wahrscheinlichkeit, im Endzustand das Teilchen im Volumen $V_A$ zu finden, gleich ${V_A}/{V_B}$. Im Falle von zwei Teilchen wäre diese Wahrscheinlichkeit $({V_A}/{V_B})^2$ und bei N Teilchen $({V_A}/{V_B})^N$. Also gilt für die Wahrscheinlichkeit, spontan den Ausgangszustand wieder anzutreffen
+
+~~~
+\left(\frac{V_A}{V_B}\right)^N = \exp\left( - N \,\ln\left( \frac{V_B}{V_A} \right) \right)
+~~~
+
+Diese Wahrscheinlichkeit ist für $V_B = 2\,V_A$ typischerweise von der Größenordnung $2^{-10^{23}}$.
+
+So ergibt auch die Definition aus der statistischen Physik für den Entropieunterschied den gleichen Wert wie oben, nämlich:
+
+~~~
+S_B - S_A = k_\mathrm B \ln\left( \frac{V_B^N}{V_A^N} \right) = k_\mathrm B\, N\, \ln \frac{V_B}{V_A}
+~~~
+
+## Biomembranen
+
+Gibt man Lipide, bei Lebewesen beispielsweise als Bausteine der Biomembranen vorkommend, in Wasser, so bilden sich spontan geschlossene Membranstrukturen, sogenannte Vesikel. Da hier Temperatur und Druck gegeben sind (Wärmebad und Druckensemble), ist das thermodynamische Potential, das ein Minimum anstrebt, die freie Enthalpie $\Delta G = \Delta H - T\Delta S$. Die Enthalpie $\Delta H$ lässt sich experimentell kalorimetrisch nachweisen, ist also messbar, und sie ist positiv. Da der Prozess spontan abläuft, muss aber $\Delta G$ negativ sein; d. h., die Entropie muss steigen. Dies ist auf den ersten Blick verwirrend, da die Entropie meistens die Ursache dafür ist, dass sich Stoffe vermischen (Mischungsentropie). Die Entropiezunahme liegt in einer besonderen Eigenschaft des Wassers begründet. Es bildet zwischen den einzelnen Wassermolekülen Wasserstoffbrückenbindungen aus, die ständig fluktuieren und somit einen hohen Beitrag zur Entropie des Wassers leisten. Um die langen Fettsäureketten der Lipide herum entsteht bei deren Lösung in Wasser ein größerer Bereich, in dem keine Wasserstoffbrückenbindungen mehr gebildet werden können. In den Bereichen um die Fettsäureketten herum fehlt der Entropiebeitrag der Wasserstoffbrücken, so dass die Entropie insgesamt abnimmt. Diese Abnahme ist erheblich größer als die durch das bloße Vermischen des Wassers und des Lipids zu erwartende Zunahme. Wenn sich die Fettsäureketten zusammenlagern, können mehr Wasserstoffbrücken gebildet werden, und die Entropie steigt. Man könnte dies auch so formulieren, dass die Fähigkeit des Wassers, fluktuierende Wasserstoffbrücken zu bilden, die Lipide aus der Lösung treibt. Letztlich ist diese Eigenschaft auch mit die Ursache für die schlechte Löslichkeit vieler unpolarer Stoffe, die die Bildung von Wasserstoffbrückenbindungen stören, und für die Senkung der Oberflächenspannung des Wassers durch Tenside.
+
+## Berechnung und Verwendung tabellierter Entropiewerte
+
+Die molare Entropie Smol bei einer bestimmten Temperatur T2 und bei konstantem Druck p erhält man mit Hilfe der molaren Wärmekapazität cp(T) durch Integration vom absoluten Nullpunkt bis zur aktuellen Temperatur:
+
+~~~
+S_{\mathrm{mol}} = \int_{0}^{T_2}
+\frac {c_p}{T}\ \mathrm dT = \int_{0}^{T_2} c_p\ \mathrm d(\ln\,T)
+~~~
+
+Dazu kommen noch Entropieanteile bei Phasenübergängen. Nach Planck wird die Entropie ideal kristallisierter, reiner Festkörper am absoluten Nullpunkt gleich null gesetzt (Gemische oder frustrierte Kristalle behalten dagegen eine Restentropie). Unter Standardbedingungen spricht man von der Standardentropie S^0. Auch nach der statistischen Betrachtungsweise hängen Entropiewert und Wärmekapazität miteinander zusammen: Eine hohe Wärmekapazität bedeutet, dass ein Molekül viel Energie speichern kann, und das kann z. B. auf einer großen Zahl niedrig liegender und daher leicht erreichbarer Energieniveaus beruhen. Entsprechend viele unterschiedliche Verteilungsmöglichkeiten auf diese Niveaus gibt es dann auch für die Moleküle und das führt auch auf einen hohen Entropiewert für den wahrscheinlichsten Zustand.
+
+In elektrochemischen Reaktionen ergibt sich die Reaktionsentropie {∆}S aus der gemessene Änderung von dE (elektromotorische Kraft) mit der Temperatur:
+
+~~~
+\Delta S = z \cdot F\cdot \bigg (\frac{\mathrm dE}{\mathrm dT} \bigg)_p
+~~~
+
+Die Entropieänderung bei idealen Mischungen erhält man mit Hilfe der Molenbrüche xi der beteiligten Substanzen:
+
+~~~
+\Delta S_{\mathrm{id}}\ =\ -R\cdot \sum_{i=1}^k x_i\cdot \ln\,x_i
+~~~
+
+wobei sich in realen Mischungen noch eine Zusatzentropie durch die Veränderung der zwischenmolekularen Kräfte beim Mischen ergibt.
+
+Entstehen bei einer chemischen Reaktion neue Moleküle, dann tritt die höchste Entropie in einem ganz bestimmten Gleichgewichtszustand auf, bei dem sich die Moleküle sowohl auf die Edukt- wie auch auf die Produktniveaus verteilen können. Über die folgende Beziehung, in der die Differenzen der Standard-Entropiewerte {∆}S^0 der beteiligten Substanzen eine wesentliche Rolle spielen, kann die Gleichgewichtskonstante K berechnet werden:
+
+~~~
+\ln\,K = - \frac{\Delta H^0 -T \cdot \Delta S^0}{RT}
+~~~
+
+(das {∆} bedeutet in diesem Fall die Änderung der Größe bei vollständigem Reaktionsablauf). Woran man bei einem spontanen Vorgang (z. B. chemischen Reaktionen, Lösungs- und Mischungsvorgängen, Einstellung von Phasengleichgewichten und deren Temperaturabhängigkeit, Osmose u. a.) die Intensität dieses Vorgangs abschätzen kann, das ist die Zunahme der gesamten Entropie zwischen Anfangs- und Gleichgewichtszustand, die der Reaktanten und die der Umgebung zusammengenommen ({→} chemisches Gleichgewicht). Die spontane Zunahme der Entropie wiederum ist eine Folge der ständigen Bewegung der Moleküle.
+
+Kurz: Die Standard-Entropie von Stoffen kann aus dem Verlauf der Wärmekapazität mit der Temperatur berechnet werden. Die Kenntnis tabellierter Entropiewerte ermöglicht (zusammen mit den Reaktionsenthalpien) die Voraussage des chemischen Gleichgewichts.
+
+## Entropiebilanz des Lebens auf der Erde
+
+Beim Stoffwechsel von Organismen nimmt die Entropie zu (während die Energiebilanz ausgeglichen ist): Es werden Stoffe mit niedriger Entropie (Nahrung) aufgenommen und hoher Entropie abgegeben (Ausscheidungen, Wärme). Dass sich überhaupt Organismen und Nährstoffe mit vergleichsweise niedriger Entropie bilden können, ist der Sonne zu verdanken. Die Strahlungsleistung, die die Erdoberfläche von der Sonne erhält, wird vollständig wieder ins Weltall abgestrahlt. Da aber die Sonnenstrahlung eine Temperatur von 5778 K hat, die Erdoberfläche hingegen nur eine mittlere Temperatur von 288 K, emittiert die Erde zwanzigmal so viel Entropie, wie sie von der Sonne enthält. Eine solche negative Entropiebilanz hat im Kleinen auch jedes grüne Blatt, in dem Photosynthese stattfindet. Nur dadurch können Nahrungsmittel mit vergleichsweise niedriger Entropie entstehen.
+
+# Quantenmechanik
+
+In der Quantenstatistik ist ein Mikrozustand ein reiner Zustand, der durch einen Vektor $|n\rangle$ im Hilbertraum $\mathcal{H}$ des Vielteilchensystems gegeben ist. Wie in der klassischen statistischen Mechanik ist dies ein Raum mit außerordentlich vielen Dimensionen, selbst wenn dem einzelnen Teilchen nur wenige verschiedene Energieeigenzustände zur Verfügung stehen. Zum Beispiel gibt es bei der magnetischen Kernresonanz für jeden Protonenspin nur zwei Energieeigenzustände, damit aber einen Hilbertraum mit doppelt so vielen Dimensionen, wie Protonen in der Probe sind (etwa $10^{20}$ in einem kleinen Wassertröpfchen). Der zugehörige Makrozustand ist ein gemischter Zustand, der durch einen statistischen Operator oder auch Dichteoperator beschrieben wird.
+
+Dieser enthält alle Informationen über das System, die durch eine ideale Messung zugänglich sind (das ist viel weniger als bei dem reinen Zustand $|n\rangle$, dem Mikrozustand). Der Makrozustand ist klassisch gegeben durch ein Ensemble von denjenigen Mikrozuständen, die mit $|n\rangle$ bestimmte "typische makroskopische Größen" gemein haben, wie z. B. Energie, Volumen und Teilchenzahl. Die Verteilung der Mikrozustände im Phasenraum ist klassisch durch eine Verteilungsfunktion gegeben. An deren Stelle tritt in der quantenmechanischen Beschreibung der Dichteoperator:
+
+~~~
+\rho = \sum_i p_i |i\rangle\langle i|
+~~~
+
+Falls die Zustände $|i\rangle$ alle orthogonal sind, ist $p_i$ die Wahrscheinlichkeit, dass sich das betrachtete System im "reinen" quantenmechanischen Zustand $|i\rangle$ befindet.
+
+Der Erwartungswert einer Observablen auf dem durch den Dichteoperator beschriebenen Zustandsgemisch ist gegeben durch eine Spurbildung:
+
+~~~
+\langle A \rangle = \operatorname{Tr}\,\left(\rho A\right)
+~~~
+
+Die Spur eines Operators ist folgendermaßen definiert: $\operatorname{Tr}\,(A)=\sum\nolimits_{m}\langle m|A|m\rangle$ für eine beliebige (vollständige) Basis $\left\{ |m\rangle\right\}$.
+
+## Von-Neumann-Entropie
+
+Die Von-Neumann Entropie (nach John von Neumann) ist definiert als Erwartungswert des logarithmierten Dichteoperators:
+
+~~~
+S = - \operatorname{Tr} \left(\rho\ln\,\rho\right) = - \langle \ln\, \rho \rangle
+~~~
+
+Multipliziert man diese dimensionslose Von-Neumann-Entropie mit der Boltzmann-Konstanten $k_\mathrm{B}$, so erhält man eine Entropie mit der gewöhnlichen Einheit.
+
+Die Entropie ist über die Wahrscheinlichkeiten der einzelnen reinen quantenmechanischen Zustände $|i\rangle$ im Makrozustand gegeben durch
+
+~~~
+S = - k_\mathrm{B} \operatorname{Tr} \left(\rho \ln\, \rho\right) = - k_\mathrm{B} \sum_{i} p_i \ln\,p_i \qquad (*)
+~~~
+
+wobei $p_i$ die Wahrscheinlichkeit ist, im i-ten Mikrozustand zu sein. Die Wahrscheinlichkeiten $p_i$ können Werte zwischen $0$ und $1$ annehmen. (Die Singularität des Logarithmus im Falle $p_i=0$ ist unerheblich, weil $\lim_{x\rightarrow 0} x\ln\,x = 0$.) Somit ist $p_i \ln\,p_i\leq 0$ und die Entropie $S=-k_{\mathrm{B}} \sum\nolimits_{i}p_{i} \ln\,p_{i}\geq0$ positiv semidefinit. Liegt das Gemisch in einem reinen Zustand vor, hat eine dieser Wahrscheinlichkeiten den Wert $1$, während alle anderen den Wert Null annehmen. In diesem Fall ist die Entropie Null, hat also den Minimalwert. Positive Werte der Entropie erhält man, wenn mehr als ein Mikrozustand eine von Null verschiedene Wahrscheinlichkeit haben.
+
+Als Beispiel nehmen wir ein Spinsystem mit vier Elektronen. Spin und magnetisches Moment sind antiparallel. Das heißt, das magnetische Moment $\mu$ eines nach unten zeigenden Spins besitzt im äußeren Magnetfeld $B$ die Energie $-\mu B$. Die Energie $E_0$ des Systems soll insgesamt $-2\mu B$ sein. Dies führt zu den vier Mikrozuständen:
+
+~~~
+[\uparrow \downarrow \downarrow \downarrow]\ , \quad [\downarrow \uparrow \downarrow \downarrow]\ , \quad [\downarrow \downarrow \uparrow \downarrow]\ , \quad [\downarrow \downarrow \downarrow \uparrow]\,.
+~~~
+
+Daraus folgt, dass die Spinentartung $\Omega = 4$ ist mit $p_1=p_2=p_3=p_4=\frac{1}{4}$ und wie oben auch hier $S=k_{\mathrm{B}} \cdot\ln\,\Omega$ gilt.
+
+Die obige allgemeine Formel, (*), ist bis auf einen konstanten Faktor identisch mit der Formel für die Shannon'sche Informationsentropie. Das bedeutet, die physikalische Entropie ist auch ein Maß für die Information, die einem durch Kenntnis des Makrozustands zum Mikrozustand fehlt.
+
+~~~
+S=-k_{\mathrm{B}} \sum_{i}p_{i} \ln\,p_{i} = -k_\mathrm{B}\sum_{i} p_{i}\frac{\log_{2} p_{i}}{\log_{2} e}=\frac{k_\mathrm{B}}{\log_{2} e}S_{\text{Shannon}}
+~~~
+
+## Eigenschaften der statistischen Entropie eines quantenmechanischen Zustandes
+
+Seien $\rho$ und $\tilde{\rho}$ Dichteoperatoren auf dem Hilbertraum $\mathcal{H}$.
+
+~~~
+S(\rho) = -k_\mathrm{B} \operatorname{Tr}\left(\rho \ln\,\rho\right) \leq -k_\mathrm{B} \operatorname{Tr}\left(\rho \ln\,\tilde{\rho}\right)
+~~~
+
+~~~
+S(U \rho U^\dagger)=S(\rho)
+~~~
+
+~~~
+S(\rho)\geq 0
+~~~
+
+~~~
+\rho = |\Psi\rangle\langle \Psi|
+~~~
+
+~~~
+S(\rho)\leq k_\mathrm{B} \ln\,(\operatorname{dim}\mathcal{H})
+~~~
+
+~~~
+1/\operatorname{dim} \mathcal{H}
+~~~
+
+~~~
+S\left(\lambda\rho+(1-\lambda)\tilde{\rho}\right)\geq\lambda S(\rho)+\left(1-\lambda\right)S\left(\tilde{\rho}\right)
+0 \leq \lambda \leq 1
+~~~
+
+~~~
+\rho
+\mathcal{H}=\mathcal{H}_{a}\otimes\mathcal{H}_{b}
+\rho_a
+\rho_b
+\mathcal{H}_{a}
+\mathcal{H}_{b}
+~~~
+
+~~~
+|S(\rho_{a})-S(\rho_{b})|\leq S(\rho)\leq S(\rho_{a})+S(\rho_{b})
+~~~
+
+# Bekenstein-Hawking-Entropie von Schwarzen Löchern
+
+Jacob Bekenstein stellte in seiner Doktorarbeit Ähnlichkeiten zwischen der Physik Schwarzer Löcher und der Thermodynamik heraus. Unter anderem verglich er den Zweiten Hauptsatz der Thermodynamik $\Delta S \geq 0$ damit, dass die Oberfläche von Schwarzen Löchern mit einfallender Materie anscheinend immer anwächst und keine Materie entweichen kann. Es ergab sich als Formel für die Entropie
+
+~~~
+S_\mathrm{SL} = \frac{k_\mathrm{B} c^3 A}{4 \hbar G}
+~~~
+
+Hier ist $A$ die Oberfläche des Ereignishorizonts, $k_\mathrm{B}$ die Boltzmannkonstante, $c$ die Lichtgeschwindigkeit, $\hbar$ die reduzierte Planck-Konstante und $G$ die Gravitationskonstante.
+
+Stephen Hawking kritisierte daran, dass damit das Schwarze Loch auch eine Temperatur besitzen müsse. Ein Körper mit einer nicht verschwindenden Temperatur emittiert jedoch eine Schwarzkörperstrahlung, die der Annahme widerspricht, dass aus dem Schwarzen Loch nichts mehr entweicht. Hawking löste dieses Paradoxon durch die Postulierung der nach ihm benannten Hawking-Strahlung auf: In der quantenmechanischen Beschreibung des Vakuums sind ständig Vakuumfluktuationen aus Teilchen-Antiteilchen-Paaren vorhanden. Wenn bei einer Paarbildung knapp außerhalb des Ereignishorizonts eines der beiden Partnerteilchen vom Schwarzen Loch "eingefangen" wird, das andere aber entkommt, entspricht dies physikalisch einer thermischen Strahlung des Schwarzen Lochs.
