@@ -381,7 +381,6 @@ pub struct Submission {
     pub problem: ProblemId,
     pub code: String,
     pub elapsed_ms: u64,
-    pub first_submission: bool,
 }
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]

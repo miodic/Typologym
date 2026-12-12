@@ -82,14 +82,13 @@ fn code_app(store: &Store, judge: Judge) -> Router {
     ))
 }
 
-fn submission(player: PlayerId, domain: &str, problem: &str, first: bool) -> Submission {
+fn submission(player: PlayerId, domain: &str, problem: &str) -> Submission {
     Submission {
         player,
         domain: domain.parse().expect("a fixture domain id"),
         problem: problem.parse().expect("a fixture problem id"),
         code: "def f():\n    pass\n".to_string(),
         elapsed_ms: 42_000,
-        first_submission: first,
     }
 }
 
@@ -208,8 +207,19 @@ async fn problems_load() {
     assert!(message.contains("divisor.toml"), "{message}");
     assert!(message.contains("`gcd`"), "{message}");
 
-    let missing = load_error(&fixture("no-such-problems"));
-    assert!(missing.contains("no-such-problems"), "{missing}");
+    let empty = copy("problems_load_empty");
+    let reverse = empty.join("strings").join("reverse.toml");
+    let text = fs::read_to_string(&reverse).unwrap();
+    let head = text.split("[[tests]]").next().unwrap();
+    fs::write(&reverse, format!("{head}tests = []\n")).unwrap();
+    let message = load_error(&empty);
+    assert!(message.contains("reverse.toml"), "{message}");
+    assert!(message.contains("no tests"), "{message}");
+
+    let missing = ProblemSet::load(&fixture("no-such-problems"))
+        .expect("a missing problems directory loads as an empty set");
+    assert!(missing.is_empty());
+    assert_eq!(missing.domains().count(), 0);
 }
 
 #[tokio::test]
@@ -224,7 +234,7 @@ async fn submission_accepted() {
     let store = Store::open_in_memory().unwrap();
     let router = code_app(&store, Judge::new(socket));
     let ada = new_player(&router, "Ada").await.id;
-    let first = submit(&router, &submission(ada, "math", "gcd", false)).await;
+    let first = submit(&router, &submission(ada, "math", "gcd")).await;
     assert_eq!(first.verdict, Verdict::Accepted { instructions: 900 });
     let solve = first.solved.expect("an accepted submission solves");
     assert_eq!(solve.elapsed_ms, 42_000);
@@ -233,7 +243,7 @@ async fn submission_accepted() {
     assert_eq!(solve.previous, None);
     assert_eq!(first.failing, None);
 
-    let mut faster = submission(ada, "math", "gcd", false);
+    let mut faster = submission(ada, "math", "gcd");
     faster.elapsed_ms = 50_000;
     let second = submit(&router, &faster).await;
     let solve = second.solved.expect("an accepted submission solves");
@@ -301,7 +311,7 @@ async fn submission_wrong() {
     let store = Store::open(&path).unwrap();
     let router = code_app(&store, Judge::new(socket));
     let ada = new_player(&router, "Ada").await.id;
-    let wrong = submit(&router, &submission(ada, "strings", "reverse", true)).await;
+    let wrong = submit(&router, &submission(ada, "strings", "reverse")).await;
     assert!(matches!(
         wrong.verdict,
         Verdict::WrongAnswer { test: 1, .. }
@@ -311,7 +321,7 @@ async fn submission_wrong() {
     let failing = wrong.failing.expect("a wrong answer names its test");
     assert_eq!(failing.args, [Value::Str("Straße".into())]);
     assert_eq!(failing.expected, Value::Str("eßartS".into()));
-    let broken = submit(&router, &submission(ada, "strings", "reverse", false)).await;
+    let broken = submit(&router, &submission(ada, "strings", "reverse")).await;
     assert!(matches!(broken.verdict, Verdict::CompileError { .. }));
     assert_eq!(broken.failing, None);
 
@@ -329,11 +339,11 @@ async fn submission_wrong() {
     for (name, body) in [
         (
             "unknown problem",
-            serde_json::to_value(submission(ada, "strings", "palindrome", false)).unwrap(),
+            serde_json::to_value(submission(ada, "strings", "palindrome")).unwrap(),
         ),
         (
             "unknown domain",
-            serde_json::to_value(submission(ada, "poetry", "reverse", false)).unwrap(),
+            serde_json::to_value(submission(ada, "poetry", "reverse")).unwrap(),
         ),
     ] {
         let response = post(&router, SUBMISSIONS, &body).await;
@@ -342,7 +352,7 @@ async fn submission_wrong() {
     let nobody = post(
         &router,
         SUBMISSIONS,
-        &submission(PlayerId::from(999), "strings", "reverse", false),
+        &submission(PlayerId::from(999), "strings", "reverse"),
     )
     .await;
     assert_eq!(nobody.status, StatusCode::BAD_REQUEST);
@@ -350,6 +360,90 @@ async fn submission_wrong() {
     let malformed = send(&router, "POST", SUBMISSIONS, Some("{".to_string())).await;
     assert_eq!(malformed.status, StatusCode::BAD_REQUEST);
     assert_eq!(malformed.error(), ErrorCode::InvalidSubmission);
+}
+
+#[tokio::test]
+async fn first_try_is_derived() {
+    let wrong = Verdict::WrongAnswer {
+        test: 0,
+        got: Value::Str(String::new()),
+    };
+    let accepted = Verdict::Accepted { instructions: 10 };
+    let (socket, _) = fake_judge(
+        "first_try_is_derived",
+        vec![wrong, accepted.clone(), accepted.clone(), accepted],
+    );
+    let dir = Path::new(env!("CARGO_TARGET_TMPDIR")).join("first_try_is_derived");
+    let _ = fs::remove_dir_all(&dir);
+    fs::create_dir_all(&dir).unwrap();
+    let path = dir.join("typologym.db");
+    let store = Store::open(&path).unwrap();
+    let router = code_app(&store, Judge::new(socket));
+    let ada = new_player(&router, "Ada").await.id;
+    let bob = new_player(&router, "Bob").await.id;
+    let wrong = submit(&router, &submission(ada, "strings", "reverse")).await;
+    assert!(matches!(wrong.verdict, Verdict::WrongAnswer { .. }));
+    let late = submit(&router, &submission(ada, "strings", "reverse")).await;
+    assert!(
+        !ids(&late.earned).contains(&"first-try"),
+        "{:?}",
+        late.earned
+    );
+    let again = submit(&router, &submission(ada, "strings", "reverse")).await;
+    assert!(
+        ids(&again.earned).contains(&"first-try"),
+        "{:?}",
+        again.earned
+    );
+    let fresh = submit(&router, &submission(bob, "strings", "reverse")).await;
+    assert!(
+        ids(&fresh.earned).contains(&"first-try"),
+        "{:?}",
+        fresh.earned
+    );
+    let column = |sql: &str| -> Vec<bool> {
+        let connection = rusqlite::Connection::open(&path).expect("the test database opens");
+        let mut statement = connection.prepare(sql).expect("the query compiles");
+        statement
+            .query_map([], |row| row.get(0))
+            .expect("the query runs")
+            .collect::<Result<_, _>>()
+            .expect("the rows read")
+    };
+    assert_eq!(
+        column("SELECT first_submission FROM code_runs ORDER BY id"),
+        [true, false, true, true]
+    );
+    assert_eq!(
+        column("SELECT first_try FROM code_solves ORDER BY id"),
+        [false, true, true]
+    );
+}
+
+#[tokio::test]
+async fn elapsed_is_bounded() {
+    let (socket, requests) = fake_judge(
+        "elapsed_is_bounded",
+        vec![Verdict::Accepted { instructions: 10 }],
+    );
+    let store = Store::open_in_memory().unwrap();
+    let router = code_app(&store, Judge::new(socket));
+    let ada = new_player(&router, "Ada").await.id;
+    let mut day = submission(ada, "math", "gcd");
+    day.elapsed_ms = 24 * 60 * 60 * 1000;
+    let mut longer = day.clone();
+    longer.elapsed_ms += 1;
+    let response = post(&router, SUBMISSIONS, &longer).await;
+    assert_eq!(response.status, StatusCode::BAD_REQUEST);
+    assert_eq!(response.error(), ErrorCode::InvalidSubmission);
+    assert!(requests.taken().is_empty(), "the judge never ran");
+    let mut huge = day.clone();
+    huge.elapsed_ms = u64::MAX;
+    let response = post(&router, SUBMISSIONS, &huge).await;
+    assert_eq!(response.status, StatusCode::BAD_REQUEST);
+    assert!(requests.taken().is_empty(), "the judge never ran");
+    let result = submit(&router, &day).await;
+    assert!(matches!(result.verdict, Verdict::Accepted { .. }));
 }
 
 fn count(path: &Path, table: &str) -> i64 {
@@ -366,7 +460,7 @@ async fn judge_down() {
     let store = Store::open_in_memory().unwrap();
     let router = code_app(&store, Judge::new(socket_path("judge_down")));
     let ada = new_player(&router, "Ada").await.id;
-    let result = submit(&router, &submission(ada, "math", "gcd", true)).await;
+    let result = submit(&router, &submission(ada, "math", "gcd")).await;
     let Verdict::JudgeError { reason } = result.verdict else {
         panic!("{:?}", result.verdict);
     };
@@ -392,7 +486,7 @@ async fn judge_timeout() {
     let judge = Judge::new(socket).with_answer_timeout(Duration::from_millis(300));
     let router = code_app(&store, judge);
     let ada = new_player(&router, "Ada").await.id;
-    let result = submit(&router, &submission(ada, "math", "gcd", true)).await;
+    let result = submit(&router, &submission(ada, "math", "gcd")).await;
     let Verdict::JudgeError { reason } = result.verdict else {
         panic!("{:?}", result.verdict);
     };
@@ -409,7 +503,7 @@ async fn code_achievements() {
     let store = Store::open_in_memory().unwrap();
     let router = code_app(&store, Judge::new(socket));
     let ada = new_player(&router, "Ada").await.id;
-    let first = submit(&router, &submission(ada, "math", "factorial", true)).await;
+    let first = submit(&router, &submission(ada, "math", "factorial")).await;
     let earned = ids(&first.earned);
     let solve = first
         .earned
@@ -421,9 +515,9 @@ async fn code_achievements() {
         assert!(earned.contains(&id), "{id} in {earned:?}");
     }
     assert!(!earned.contains(&"math-master"), "{earned:?}");
-    let again = submit(&router, &submission(ada, "math", "factorial", true)).await;
+    let again = submit(&router, &submission(ada, "math", "factorial")).await;
     assert!(again.earned.is_empty(), "{:?}", again.earned);
-    let gcd = submit(&router, &submission(ada, "math", "gcd", false)).await;
+    let gcd = submit(&router, &submission(ada, "math", "gcd")).await;
     let earned = ids(&gcd.earned);
     assert!(earned.contains(&"math-master"), "{earned:?}");
     assert!(earned.contains(&"math-efficient"), "{earned:?}");

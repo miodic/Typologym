@@ -184,7 +184,6 @@ where
     let started = RwSignal::new(None::<f64>);
     let elapsed = RwSignal::new(0_u64);
     let ticker = StoredValue::new(None::<IntervalHandle>);
-    let submissions = StoredValue::new(0_u32);
     let panel = RwSignal::new(Panel::Empty);
     let solved = RwSignal::new(None::<api::CodeSolve>);
     let source = StoredValue::new(None::<StoredValue<String>>);
@@ -224,7 +223,6 @@ where
         stop_clock();
         started.set(None);
         elapsed.set(0);
-        submissions.set_value(0);
         panel.set(Panel::Empty);
         solved.set(None);
         run.update(|n| *n += 1);
@@ -244,17 +242,10 @@ where
         };
         start_clock();
         let elapsed_ms = started.get_untracked().map_or(0, ms_since);
-        let first_submission = submissions.get_value() == 0;
-        submissions.update_value(|n| *n += 1);
         panel.set(Panel::Checking);
         let log_id = log_id.get_value();
         spawn_local(async move {
-            let answer = submit(Attempt {
-                code,
-                elapsed_ms,
-                first_submission,
-            })
-            .await;
+            let answer = submit(Attempt { code, elapsed_ms }).await;
             // Why: the player can leave the problem screen while the judge runs.
             if panel.is_disposed() {
                 return;
@@ -262,7 +253,7 @@ where
             match answer {
                 Ok(result) => {
                     leptos::logging::log!(
-                        "code submission problem={log_id} elapsed_ms={elapsed_ms} first={first_submission} verdict={:?}",
+                        "code submission problem={log_id} elapsed_ms={elapsed_ms} verdict={:?}",
                         result.verdict
                     );
                     if let Some(solve) = result.solved {
@@ -660,7 +651,6 @@ pub(crate) fn problem_page(ctx: Ctx, domain: CodeDomainId, problem: ProblemId) -
                 problem,
                 code: attempt.code,
                 elapsed_ms: attempt.elapsed_ms,
-                first_submission: attempt.first_submission,
             })
             .await
         }

@@ -476,6 +476,7 @@ async fn leaderboard(
 }
 
 const MAX_CODE_BYTES: usize = 64 * 1024;
+const MAX_ELAPSED_MS: u64 = 24 * 60 * 60 * 1000;
 
 #[derive(Debug, Deserialize)]
 struct PlayerQuery {
@@ -539,6 +540,12 @@ async fn submit(
             submission.code.len()
         )));
     }
+    if submission.elapsed_ms > MAX_ELAPSED_MS {
+        return Err(invalid(format!(
+            "the elapsed time is {} ms and a submission takes at most {MAX_ELAPSED_MS} ms",
+            submission.elapsed_ms
+        )));
+    }
     let problems = Arc::clone(&state.problems);
     let problem = problems
         .problem(&submission.domain, &submission.problem)
@@ -562,7 +569,7 @@ async fn submit(
         | Verdict::MemoryLimit
         | Verdict::JudgeError { .. } => None,
     };
-    let kind = code::kind(&verdict);
+    let kind = verdict.kind();
     let target = problem.target_instructions;
     eprintln!(
         "submission judged player={player} problem={}/{} verdict={kind}",
@@ -575,7 +582,6 @@ async fn submit(
             problem: &submission.problem,
             verdict: kind,
             elapsed_ms: submission.elapsed_ms,
-            first_submission: submission.first_submission,
             instructions,
         };
         let recorded = state
