@@ -32,7 +32,6 @@ A domain may offer only one language.
     name = { de = "Balladen", en = "Ballads" }
 
 The library lists the topics in file order.
-The license must allow redistribution in this repository.
 
 ## Text files
 
@@ -72,7 +71,28 @@ Inside a paragraph:
 Only use characters a player can type outside `{...}`: printable ASCII, plus `ä ö ü Ä Ö Ü ß` in German texts.
 The game cuts passages from the blocks: short is the first paragraph, medium is everything before the first heading, long continues to a section end, and marathon is the whole text.
 
-## Where it is implemented
+## Copyright
+
+Every text in the corpus is published with this repository, so you may only add texts whose license allows that.
+The texts keep their own license, separate from the MIT/Apache license of the code.
+
+Acceptable:
+
+- Public domain texts, for example works whose authors died more than 70 years ago. Check the rule of the country, because the term differs between countries.
+- Texts under CC0, CC BY, or CC BY-SA, such as Wikipedia articles (CC BY-SA 4.0).
+- Texts you wrote yourself, contributed under CC0 or CC BY 4.0.
+
+Not acceptable:
+
+- Copyrighted texts without such a license: books, news articles, song lyrics, and text copied from other websites.
+- Licenses with NC (non-commercial only) or ND (no derivatives). The corpus adapts every text, for example dashes and quotes become typable characters, and that is a derivative.
+- Translations of a text you may not use yourself, because a translation is a derivative too.
+
+Each file's header names the source in `url` and the license in `license`, which also gives the attribution that CC BY and CC BY-SA require.
+A domain with a license other than CC BY-SA 4.0 adds the license text as `corpus/<domain>/LICENSE`.
+When in doubt, open an issue before you add the texts.
+
+## Where to find the code
 
 - Text format, parser, and writer: `crates/corpus/src/format.rs`, with the data types in `crates/corpus/src/article.rs`.
 - Domain and topic ids and the manifest types: `crates/corpus/src/domain.rs`.
