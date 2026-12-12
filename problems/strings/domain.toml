@@ -1,0 +1,7 @@
+id = "strings"
+name.de = "Zeichenketten"
+name.en = "Strings"
+description.de = "Aufgaben mit Text: umdrehen, zählen, vergleichen und verschlüsseln."
+description.en = "Tasks with text: reverse, count, compare, and encrypt."
+license = "MIT OR Apache-2.0"
+license_url = "https://opensource.org/licenses/MIT"

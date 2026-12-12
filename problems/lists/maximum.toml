@@ -1,0 +1,32 @@
+id = "maximum"
+domain = "lists"
+title.de = "Größte Zahl"
+title.en = "Largest number"
+task.de = "Gib die größte Zahl in `numbers` zurück, ohne `max`. Die Liste ist nie leer."
+task.en = "Return the largest number in `numbers`, without `max`. The list is never empty."
+difficulty = 1
+function = "maximum"
+params = ["numbers"]
+starter = '''
+def maximum(numbers):
+    pass
+'''
+target_instructions = 150
+
+[[tests]]
+args = [[3, 1, 2]]
+expected = 3
+
+[[tests]]
+args = [[1.5, 2.5, 0]]
+expected = 2.5
+
+[[tests]]
+args = [[-5, -2, -9]]
+expected = -2
+edge = true
+
+[[tests]]
+args = [[7]]
+expected = 7
+edge = true

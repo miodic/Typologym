@@ -1,0 +1,37 @@
+id = "word-count"
+domain = "strings"
+title.de = "Wörter zählen"
+title.en = "Count words"
+task.de = "Gib zurück, wie viele Wörter `text` enthält. Wörter sind durch Leerzeichen getrennt, auch durch mehrere."
+task.en = "Return how many words `text` holds. Words are separated by spaces, also by several."
+difficulty = 1
+function = "word_count"
+params = ["text"]
+starter = '''
+def word_count(text):
+    pass
+'''
+target_instructions = 50
+
+[[tests]]
+args = ["Hallo Welt"]
+expected = 2
+
+[[tests]]
+args = ["eins"]
+expected = 1
+
+[[tests]]
+args = ["  zwei   Wörter "]
+expected = 2
+edge = true
+
+[[tests]]
+args = [""]
+expected = 0
+edge = true
+
+[[tests]]
+args = ["   "]
+expected = 0
+edge = true

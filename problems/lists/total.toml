@@ -1,0 +1,32 @@
+id = "total"
+domain = "lists"
+title.de = "Summe"
+title.en = "Sum"
+task.de = "Gib die Summe aller Zahlen in `numbers` zurück, ohne `sum`. Die Summe einer leeren Liste ist 0."
+task.en = "Return the sum of all numbers in `numbers`, without `sum`. The sum of an empty list is 0."
+difficulty = 1
+function = "total"
+params = ["numbers"]
+starter = '''
+def total(numbers):
+    pass
+'''
+target_instructions = 150
+
+[[tests]]
+args = [[1, 2, 3]]
+expected = 6
+
+[[tests]]
+args = [[10, -3, 5]]
+expected = 12
+
+[[tests]]
+args = [[-1, 1]]
+expected = 0
+edge = true
+
+[[tests]]
+args = [[]]
+expected = 0
+edge = true

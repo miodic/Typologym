@@ -1,0 +1,41 @@
+id = "caesar"
+domain = "strings"
+title.de = "Caesar-Verschiebung"
+title.en = "Caesar shift"
+task.de = "Verschiebe jeden Buchstaben von a bis z und von A bis Z in `text` um `shift` Stellen im Alphabet, nach z geht es bei a weiter. Alle anderen Zeichen bleiben gleich. `shift` kann negativ sein."
+task.en = "Shift every letter from a to z and from A to Z in `text` by `shift` places in the alphabet, wrapping from z to a. Every other character stays the same. `shift` can be negative."
+difficulty = 3
+function = "caesar"
+params = ["text", "shift"]
+starter = '''
+def caesar(text, shift):
+    pass
+'''
+target_instructions = 1400
+
+[[tests]]
+args = ["abc", 1]
+expected = "bcd"
+
+[[tests]]
+args = ["xyz", 3]
+expected = "abc"
+
+[[tests]]
+args = ["Hallo, Welt!", 13]
+expected = "Unyyb, Jryg!"
+
+[[tests]]
+args = ["abc", -1]
+expected = "zab"
+edge = true
+
+[[tests]]
+args = ["Grüße", 1]
+expected = "Hsüßf"
+edge = true
+
+[[tests]]
+args = ["", 5]
+expected = ""
+edge = true

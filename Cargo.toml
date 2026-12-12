@@ -2,6 +2,7 @@
 resolver = "3"
 members = [
     "crates/api",
+    "crates/coding",
     "crates/corpus",
     "crates/fetch",
     "crates/server",
@@ -22,6 +23,7 @@ publish = false
 [workspace.dependencies]
 api = { path = "crates/api" }
 axum = { version = "0.8", default-features = false, features = ["http1", "json", "query", "tokio"] }
+coding = { path = "crates/coding" }
 corpus = { path = "crates/corpus" }
 ego-tree = "0.11"
 gloo-net = { version = "0.6", default-features = false, features = ["http", "json"] }
@@ -31,6 +33,7 @@ scraper = { version = "0.29", default-features = false }
 serde = { version = "1", default-features = false, features = ["derive", "alloc"] }
 serde_json = "1"
 tokio = { version = "1", default-features = false, features = ["rt", "net", "signal", "time"] }
+toml = "1"
 tower = { version = "0.5", default-features = false }
 tower-http = { version = "0.6", default-features = false, features = ["fs"] }
 typing = { path = "crates/typing" }

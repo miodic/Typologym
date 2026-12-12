@@ -1,0 +1,36 @@
+id = "count-vowels"
+domain = "strings"
+title.de = "Vokale zählen"
+title.en = "Count vowels"
+task.de = "Gib zurück, wie viele Vokale `text` enthält. Vokale sind a, e, i, o, u und die Umlaute ä, ö, ü, groß oder klein geschrieben."
+task.en = "Return how many vowels `text` holds. Vowels are a, e, i, o, u and the umlauts ä, ö, ü, in upper or lower case."
+difficulty = 1
+function = "count_vowels"
+params = ["text"]
+starter = '''
+def count_vowels(text):
+    pass
+'''
+target_instructions = 450
+
+[[tests]]
+args = ["Hello"]
+expected = 2
+
+[[tests]]
+args = ["AEIOU"]
+expected = 5
+
+[[tests]]
+args = ["Rhythm"]
+expected = 0
+
+[[tests]]
+args = ["Äpfel über Öl"]
+expected = 5
+edge = true
+
+[[tests]]
+args = [""]
+expected = 0
+edge = true
