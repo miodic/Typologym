@@ -5,7 +5,17 @@ edition.workspace = true
 license.workspace = true
 publish.workspace = true
 
+[[bin]]
+name = "corpus-fetch"
+path = "src/main.rs"
+
 [dependencies]
+corpus.workspace = true
+ego-tree.workspace = true
+scraper.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+ureq.workspace = true
 
 [lints]
 workspace = true
