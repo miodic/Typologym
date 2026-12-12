@@ -2,7 +2,10 @@
 
 use alloc::string::{String, ToString};
 
-use api::{AttemptResult, NewAttempt, PassageId, PassageResponse, Player, PlayerId};
+use api::{
+    AttemptResult, CodeDomainId, NewAttempt, PassageId, PassageResponse, Player, PlayerId,
+    ProblemId,
+};
 use corpus::{CC_BY_SA_4_0, Category, Lang, ParagraphIdx, Revision};
 use leptos::either::{Either, EitherOf3};
 use leptos::prelude::*;
@@ -24,6 +27,23 @@ pub(crate) enum Screen {
     },
     Result(AttemptResult),
     Profile,
+    Code,
+    CodeProblem {
+        domain: CodeDomainId,
+        problem: ProblemId,
+    },
+}
+
+impl Screen {
+    /// Whether the screen belongs to the code section.
+    const fn is_code(&self) -> bool {
+        matches!(self, Self::Code | Self::CodeProblem { .. })
+    }
+
+    /// Whether the screen belongs to the typing section.
+    const fn is_typing(&self) -> bool {
+        matches!(self, Self::Library | Self::Typing { .. } | Self::Result(_))
+    }
 }
 
 #[derive(Debug, Clone, PartialEq)]
@@ -181,6 +201,14 @@ pub(crate) fn header(ctx: Ctx) -> impl IntoView {
     view! {
         <header class="top">
             <button class="brand" on:click=move |_| ctx.exit(Exit::To(Screen::Library))>"Typologym"</button>
+            <div class="lang mode" role="group">
+                <button class="lang-option" aria-pressed=move || ctx.screen.with(Screen::is_typing).to_string() on:click=move |_| ctx.exit(Exit::To(Screen::Library))>
+                    {move || ctx.text(Msg::Typing)}
+                </button>
+                <button class="lang-option" aria-pressed=move || ctx.screen.with(Screen::is_code).to_string() on:click=move |_| ctx.exit(Exit::To(Screen::Code))>
+                    {move || ctx.text(Msg::Code)}
+                </button>
+            </div>
             <nav class="nav">
                 <button class="nav-link" aria-current=move || current(Screen::Library).then_some("page") on:click=move |_| ctx.exit(Exit::To(Screen::Library))>
                     {move || ctx.text(Msg::Library)}

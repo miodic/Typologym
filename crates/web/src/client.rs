@@ -23,11 +23,11 @@ pub(crate) enum Failure {
 
 pub(crate) type Result<T> = core::result::Result<T, Failure>;
 
-async fn send<T: DeserializeOwned>(request: RequestBuilder) -> Result<T> {
+pub(crate) async fn send<T: DeserializeOwned>(request: RequestBuilder) -> Result<T> {
     fetch(request.build().map_err(|_| Failure::Network)?).await
 }
 
-async fn send_json<T: DeserializeOwned>(
+pub(crate) async fn send_json<T: DeserializeOwned>(
     request: RequestBuilder,
     body: &(impl Serialize + ?Sized),
 ) -> Result<T> {

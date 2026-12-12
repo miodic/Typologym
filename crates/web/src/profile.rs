@@ -76,6 +76,7 @@ pub(crate) fn screen(ctx: Ctx) -> impl IntoView {
         <main class="page profile">
             <h1>{name}</h1>
             {content}
+            {crate::code::profile_section(ctx)}
             <section class="card">
                 <h2>{move || ctx.text(Msg::Language)}</h2>
                 <div class="lang large" role="group">
