@@ -34,6 +34,10 @@ impl Entry {
             .any(|&(offered, _)| offered == category)
     }
 
+    pub(crate) fn categories(&self) -> &[(Category, u32)] {
+        &self.categories
+    }
+
     pub(crate) const fn paragraphs(&self) -> u32 {
         self.paragraphs
     }
@@ -109,6 +113,24 @@ impl CorpusIndex {
 
     pub(crate) fn get(&self, domain: DomainId, qid: Qid, lang: Lang) -> Option<&Entry> {
         self.articles.get(&(domain, qid, lang))
+    }
+
+    pub(crate) fn domain(&self, id: DomainId) -> Option<&Domain> {
+        self.domains.iter().find(|domain| domain.id == id)
+    }
+
+    pub(crate) fn entries_of(&self, domain: DomainId) -> impl Iterator<Item = &Entry> {
+        self.articles
+            .iter()
+            .filter(move |((of, _, _), _)| *of == domain)
+            .map(|(_, entry)| entry)
+    }
+
+    pub(crate) fn topic_of(&self, domain: DomainId, qid: Qid) -> Option<api::TopicId> {
+        Lang::ALL
+            .into_iter()
+            .find_map(|lang| self.get(domain, qid, lang))
+            .map(|entry| entry.header.topic)
     }
 
     pub(crate) fn title(&self, domain: DomainId, qid: Qid, lang: Lang) -> Option<&str> {

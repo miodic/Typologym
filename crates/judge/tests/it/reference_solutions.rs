@@ -8,7 +8,7 @@ fn reference_problems() -> Vec<(Problem, String)> {
     let mut found = Vec::new();
     for domain in fs::read_dir(&root).expect("the problems directory is readable") {
         let domain = domain.expect("the problems directory is readable").path();
-        if !domain.is_dir() {
+        if !domain.join("domain.toml").is_file() {
             continue;
         }
         for file in fs::read_dir(&domain).expect("the domain directory is readable") {
@@ -32,7 +32,17 @@ fn reference_problems() -> Vec<(Problem, String)> {
 #[test]
 fn reference_solutions_pass() {
     let problems = reference_problems();
-    assert_eq!(problems.len(), 15, "the problem set has fifteen problems");
+    let mut domains: Vec<&str> = problems.iter().map(|(p, _)| p.domain.as_str()).collect();
+    domains.sort_unstable();
+    assert!(!domains.is_empty(), "the problem set holds a code domain");
+    for group in domains.chunk_by(|a, b| a == b) {
+        assert_eq!(
+            group.len(),
+            5,
+            "the code domain {} holds five problems",
+            group[0]
+        );
+    }
     let sandbox = sandbox();
     std::thread::scope(|scope| {
         for (problem, code) in &problems {

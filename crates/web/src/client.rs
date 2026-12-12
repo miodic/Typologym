@@ -7,7 +7,7 @@ use alloc::vec::Vec;
 
 use api::{
     ArticleSummary, AttemptResult, Domain, ErrorCode, LeaderboardEntry, NewAttempt, NewPlayer,
-    ParagraphIdx, PassageId, PassageResponse, Player, PlayerId, Resume, SetLang, Stats,
+    ParagraphIdx, PassageId, PassageResponse, Player, PlayerId, Profile, Resume, SetLang,
 };
 use corpus::Lang;
 use gloo_net::http::{Request, RequestBuilder};
@@ -83,7 +83,7 @@ pub(crate) async fn record(attempt: NewAttempt) -> Result<AttemptResult> {
     send_json(Request::post("/api/attempts"), &attempt).await
 }
 
-pub(crate) async fn stats(player: PlayerId) -> Result<Stats> {
+pub(crate) async fn stats(player: PlayerId) -> Result<Profile> {
     send(Request::get(&alloc::format!("/api/players/{player}/stats"))).await
 }
 
