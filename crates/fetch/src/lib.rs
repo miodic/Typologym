@@ -4,22 +4,33 @@
 //! Every request goes through one `Client`, so the spacing between requests and the retry on a rate limit hold for the whole run.
 //! `extract` and `render` touch no network and no file, so the tests and a run over cached HTML share them with the fetcher.
 
+extern crate alloc;
+
 mod client;
 mod extract;
+pub mod geography;
+mod queue;
+mod run;
 mod sources;
+mod store;
 mod update;
+pub mod vital;
+mod wikidata;
 
 use core::fmt;
 use core::num::NonZeroU32;
 use std::io;
 use std::path::PathBuf;
 
-use corpus::{Domain, InvalidValue, Lang, TopicId};
+use corpus::{Domain, InvalidValue, Lang, Qid, TopicId};
 
-pub use client::Client;
+pub use client::{Cadence, CadenceChange, Client};
 pub use extract::extract;
+pub use queue::{ATTEMPTS, Failure, Moved, Queue};
+pub use run::{Options, Summary, Verified, run, verify};
 pub use sources::{Source, parse_sources, slug};
-pub use update::{BATCH, Found, Written, lookup, update};
+pub use store::{MANIFEST, Manifest};
+pub use update::{BATCH, Found, Remote, fetch_html, header, lookup, render};
 
 pub type Result<T> = core::result::Result<T, Error>;
 
@@ -57,6 +68,42 @@ pub enum Error {
         path: PathBuf,
         source: Box<toml::de::Error>,
     },
+    WrongItem {
+        title: String,
+        expected: Qid,
+        found: Qid,
+    },
+    Corrupt {
+        path: PathBuf,
+        problem: String,
+    },
+    Index {
+        problem: String,
+    },
+}
+
+impl Error {
+    #[must_use]
+    pub const fn failure(&self) -> Failure {
+        match self {
+            Self::Network { .. }
+            | Self::Response { .. }
+            | Self::Io { .. }
+            | Self::Corrupt { .. } => Failure::Transient,
+            Self::Status { status, .. } => {
+                if matches!(*status, 408 | 425 | 429) || *status >= 500 {
+                    Failure::Transient
+                } else {
+                    Failure::Permanent
+                }
+            }
+            Self::MissingArticle { .. }
+            | Self::Source { .. }
+            | Self::Manifest { .. }
+            | Self::WrongItem { .. }
+            | Self::Index { .. } => Failure::Permanent,
+        }
+    }
 }
 
 #[derive(Debug)]
@@ -64,6 +111,9 @@ pub enum SourceProblem {
     Shape,
     Topic(InvalidValue),
     UnknownTopic(TopicId),
+    Qid(InvalidValue),
+    SameFile { first: NonZeroU32, slug: String },
+    NoFileName,
 }
 
 impl fmt::Display for Error {
@@ -87,11 +137,34 @@ impl fmt::Display for Error {
                     f,
                     "line {line} of the source list names the topic `{topic}`, which domain.toml does not declare"
                 ),
+                SourceProblem::Qid(invalid) => {
+                    write!(f, "line {line} of the source list: {invalid} after `|`")
+                }
+                SourceProblem::SameFile { first, slug } => write!(
+                    f,
+                    "line {line} of the source list repeats the file name `{slug}` of line {first}"
+                ),
+                SourceProblem::NoFileName => write!(
+                    f,
+                    "line {line} of the source list has a title with no ASCII letter or digit"
+                ),
             },
             Self::Io { path, .. } => write!(f, "{} could not be accessed", path.display()),
             Self::Manifest { path, .. } => {
                 write!(f, "{} is not a valid domain manifest", path.display())
             }
+            Self::WrongItem {
+                title,
+                expected,
+                found,
+            } => write!(
+                f,
+                "the English article `{title}` belongs to {found} and not to {expected}"
+            ),
+            Self::Corrupt { path, problem } => {
+                write!(f, "{} {problem}", path.display())
+            }
+            Self::Index { problem } => write!(f, "the index could not be built: {problem}"),
         }
     }
 }
@@ -105,7 +178,10 @@ impl core::error::Error for Error {
             Self::Status { .. }
             | Self::Response { .. }
             | Self::MissingArticle { .. }
-            | Self::Source { .. } => None,
+            | Self::Source { .. }
+            | Self::WrongItem { .. }
+            | Self::Corrupt { .. }
+            | Self::Index { .. } => None,
         }
     }
 }

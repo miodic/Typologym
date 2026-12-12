@@ -1,0 +1,2546 @@
+# Candidates for the wikipedia domain from the lists of vital articles, one per line: `topic: English Wikipedia title | Wikidata id`.
+# `corpus-fetch vital-index` writes this file, and leaves out every article of sources.txt.
+# The German article comes through the language link of the English one.
+
+biology: Aardvark | Q46212
+biology: Abdomen | Q9597
+biology: Acanthodii | Q130955
+biology: Actinopterygii | Q127282
+biology: Adansonia | Q157991
+biology: Adaptation | Q483921
+biology: Adder | Q192056
+biology: Adrenal gland | Q712294
+biology: Adrenaline | Q132621
+biology: African buffalo | Q160042
+biology: Africanized bee | Q387728
+biology: Agaricus | Q390456
+biology: Agave | Q155874
+biology: Agkistrodon piscivorus | Q905354
+biology: Agnatha | Q161095
+biology: Alaska pollock | Q846231
+biology: Albatross | Q55805
+biology: Alder | Q25239
+biology: Alkaloid | Q70702
+biology: Alligator | Q530397
+biology: Alligator snapping turtle | Q457872
+biology: Allosaurus | Q14400
+biology: Almond | Q15545507
+biology: Aloe | Q127134
+biology: Alstroemeria | Q917833
+biology: Alternation of generations | Q1227183
+biology: Alveolate | Q448746
+biology: Amanita muscaria | Q131227
+biology: Amanita phalloides | Q188643
+biology: Amaranth | Q156344
+biology: Amaryllis | Q161577
+biology: American Brahman | Q897314
+biology: American bison | Q82728
+biology: American bullfrog | Q159404
+biology: American robin | Q460967
+biology: Amoeba | Q506524
+biology: Amoebozoa | Q473809
+biology: Amphibian | Q10908
+biology: Anatomy | Q514
+biology: Anchovy | Q192662
+biology: Andalusian horse | Q489798
+biology: Anglerfish | Q206948
+biology: Animal locomotion | Q925958
+biology: Animal migration | Q193145
+biology: Anise | Q28692
+biology: Annelid | Q25522
+biology: Ant | Q7386
+biology: Antbird | Q427512
+biology: Anteater | Q972452
+biology: Antelope | Q25894
+biology: Anthurium | Q239835
+biology: Antibody | Q79460
+biology: Ape | Q102470
+biology: Aphid | Q183350
+biology: Apiaceae | Q145794
+biology: Apicomplexa | Q193030
+biology: Apocynaceae | Q173756
+biology: Apple | Q89
+biology: Ara (bird) | Q213984
+biology: Arabian horse | Q184138
+biology: Arabidopsis thaliana | Q158695
+biology: Araceae | Q48227
+biology: Arachnid | Q1358
+biology: Arapaima | Q9948893
+biology: Archaeopteryx | Q100196
+biology: Arecaceae | Q14080
+biology: Artery | Q9655
+biology: Arthropod | Q1360
+biology: Artichoke | Q23041430
+biology: Artiodactyla | Q25329
+biology: Ascomycota | Q174726
+biology: Asexual reproduction | Q173432
+biology: Asparagus | Q28367
+biology: Asteraceae | Q25400
+biology: Auk | Q28294
+biology: Aurochs | Q168903
+biology: Australopithecus | Q103237
+biology: Avocado | Q37153
+biology: Azalea | Q118353099
+biology: Baboon | Q159429
+biology: Bactrian camel | Q132922
+biology: Bamboo | Q670887
+biology: Banana | Q503
+biology: Bark (botany) | Q184453
+biology: Barley | Q11577
+biology: Barracuda | Q193921
+biology: Basidiomycota | Q174698
+biology: Basil | Q38859
+biology: Bat | Q28425
+biology: Batomorphi | Q6495741
+biology: Bean | Q379813
+biology: Bear | Q11788
+biology: Beaver | Q47542
+biology: Bee | Q7391
+biology: Beech | Q25403
+biology: Beetle | Q22671
+biology: Beetroot | Q165437
+biology: Bell pepper | Q1548030
+biology: Bellis perennis | Q26158
+biology: Berry (botany) | Q13184
+biology: Bichir | Q271792
+biology: Bilateria | Q5173
+biology: Binomial nomenclature | Q36642
+biology: Biochemistry | Q7094
+biology: Biological pigment | Q910979
+biology: Biological sex | Q290
+biology: Biology | Q420
+biology: Biomechanics | Q193378
+biology: Biomolecule | Q206229
+biology: Biosphere | Q42762
+biology: Bipedalism | Q372949
+biology: Birch | Q25243
+biology: Bird | Q5113
+biology: Bird of prey | Q48428
+biology: Bird-of-paradise | Q179333
+biology: Bivalvia | Q25368
+biology: Black fly | Q720467
+biology: Black pepper | Q43084
+biology: Blackberry | Q19842373
+biology: Blackcurrant | Q146604
+biology: Bladder | Q9382
+biology: Blood | Q7873
+biology: Blood sugar level | Q275157
+biology: Blue whale | Q42196
+biology: Body louse | Q549378
+biology: Boidae | Q45556
+biology: Boletus edulis | Q19740
+biology: Bombyx mori | Q134747
+biology: Bone | Q265868
+biology: Bonobo | Q19537
+biology: Botany | Q441
+biology: Botfly | Q27485
+biology: Bovidae | Q25497
+biology: Brachyura | Q40802
+biology: Brain | Q1073
+biology: Brainstem | Q182228
+biology: Brassicaceae | Q156888
+biology: Brazil nut | Q81671
+biology: Breadfruit | Q14677
+biology: Breast | Q9103
+biology: Breathing | Q9530
+biology: Broccoli | Q47722
+biology: Bromeliaceae | Q156529
+biology: Brown algae | Q184573
+biology: Brown bear | Q36341
+biology: Brown rat | Q184224
+biology: Bryophyte | Q29993
+biology: Bryozoa | Q148134
+biology: Buckwheat | Q132734
+biology: Budgerigar | Q121221
+biology: Bulbul | Q188854
+biology: Bumblebee | Q25407
+biology: Bustard | Q21755
+biology: Butterfly | Q11946202
+biology: Buttocks | Q42165
+biology: Cabbage | Q35051
+biology: Cactus | Q14560
+biology: Caecilian | Q4758
+biology: Caenorhabditis elegans | Q91703
+biology: Caffeine | Q60235
+biology: Caiman | Q478759
+biology: Calliphoridae | Q28404
+biology: Camel | Q7375
+biology: Camellia | Q212815
+biology: Camouflage | Q196113
+biology: Campanulaceae | Q155802
+biology: Canidae | Q25324
+biology: Canna (plant) | Q161182
+biology: Cannabis | Q79817
+biology: Capillary | Q103142
+biology: Capra (genus) | Q172923
+biology: Capuchin monkey | Q326260
+biology: Capybara | Q131538
+biology: Cardamom | Q14625808
+biology: Cardinalidae | Q223402
+biology: Carnivora | Q25306
+biology: Carnivore | Q81875
+biology: Carnivorous plant | Q18240
+biology: Carotenoid | Q191907
+biology: Carpenter ant | Q157875
+biology: Carrot | Q81
+biology: Cartilage | Q502730
+biology: Cashew | Q34007
+biology: Cassava | Q83124
+biology: Cassowary | Q201231
+biology: Cat | Q146
+biology: Catfish | Q59576
+biology: Cattle | Q830
+biology: Cauliflower | Q7537
+biology: Cedrus | Q128550
+biology: Cell cycle | Q188941
+biology: Cell wall | Q128700
+biology: Cellulose | Q80294
+biology: Centipede | Q43447
+biology: Central nervous system | Q47273
+biology: Centriole | Q178355
+biology: Cerebellum | Q130983
+biology: Cerebral cortex | Q75839
+biology: Cerebrum | Q75855
+biology: Cestoda | Q159715
+biology: Cetacean | Q160
+biology: Chameleon | Q37686
+biology: Characiformes | Q217458
+biology: Chard | Q157954
+biology: Charophyta | Q133219
+biology: Cheetah | Q23907
+biology: Chelicerata | Q1359
+biology: Chemical biology | Q731154
+biology: Chestnut | Q129324
+biology: Chicken | Q780
+biology: Chickpea | Q81375
+biology: Chicory | Q2544599
+biology: Childbirth | Q34581
+biology: Chili pepper | Q165199
+biology: Chimaera | Q5290058
+biology: Chimpanzee | Q4126704
+biology: Chitin | Q161219
+biology: Chlorophyll | Q43177
+biology: Chlorophyta | Q264543
+biology: Cholesterol | Q43656
+biology: Chondrichthyes | Q25371
+biology: Chordate | Q10915
+biology: Chrysanthemum | Q59882
+biology: Cichlid | Q3406
+biology: Ciliate | Q106345
+biology: Cinnamon | Q28165
+biology: Circadian rhythm | Q208353
+biology: Circulatory system | Q11068
+biology: Cirsium | Q1638558
+biology: Citrus | Q81513
+biology: Clitoris | Q873072
+biology: Clove | Q26736
+biology: Cnidaria | Q25441
+biology: Cocaine | Q41576
+biology: Coccinellidae | Q25327
+biology: Cockatoo | Q31448
+biology: Cockroach | Q1661828
+biology: Coelacanth | Q59166
+biology: Colchicum | Q157411
+biology: Collard (plant) | Q14879985
+biology: Color vision | Q374259
+biology: Columbidae | Q10856
+biology: Common myna | Q116667
+biology: Common nightingale | Q25393
+biology: Common ostrich | Q17592
+biology: Common pheasant | Q25432
+biology: Common quail | Q28358
+biology: Common raven | Q25357
+biology: Common snapping turtle | Q289435
+biology: Common starling | Q25469
+biology: Common wheat | Q161098
+biology: Competition (biology) | Q45767
+biology: Compound eye | Q942537
+biology: Connective tissue | Q25615
+biology: Cooking banana | Q165449
+biology: Coral | Q171446
+biology: Coral reef fish | Q1784207
+biology: Cormorant | Q3901247
+biology: Cornus | Q159545
+biology: Corvidae | Q25565
+biology: Corvus | Q43365
+biology: Cougar | Q35255
+biology: Coyote | Q44299
+biology: Cranberry | Q13181
+biology: Crane (bird) | Q25365
+biology: Crane fly | Q1228564
+biology: Cro-Magnon | Q179234
+biology: Crocodile | Q43169
+biology: Crocodylia | Q25363
+biology: Crustacean | Q25364
+biology: Cuckoo | Q26381
+biology: Cucumber | Q23425
+biology: Cucumis melo | Q81602
+biology: Cucurbita | Q5339301
+biology: Cucurbitaceae | Q8314
+biology: Cumin | Q132624
+biology: Cupressus | Q146911
+biology: Cuticle | Q1403158
+biology: Cyanobacteria | Q25577567
+biology: Cycad | Q157114
+biology: Cyperaceae | Q155843
+biology: Cypriniformes | Q177879
+biology: Cyprinodontiformes | Q143748
+biology: Cytoplasm | Q79899
+biology: Cytoskeleton | Q154626
+biology: DNA replication | Q130996
+biology: Dahlia | Q130918
+biology: Daikon | Q7224757
+biology: Damselfly | Q230502
+biology: Darter | Q13168473
+biology: Dasyuromorphia | Q213333
+biology: Date palm | Q25292
+biology: Death | Q4
+biology: Decapod | Q4610
+biology: Decomposition | Q339062
+biology: Deep-sea fish | Q252880
+biology: Deer | Q23390
+biology: Defecation | Q204015
+biology: Denisovan | Q151055
+biology: Developmental biology | Q213713
+biology: Diatom | Q162678
+biology: Digestion | Q11978
+biology: Dimetrodon | Q130869
+biology: Dingo | Q38584
+biology: Dinoflagellate | Q120490
+biology: Dinosaur | Q430
+biology: Diospyros | Q165258
+biology: Diplodocus | Q14330
+biology: Diprotodontia | Q26332
+biology: Dodo | Q43502
+biology: Dog | Q144
+biology: Dolphin | Q7369
+biology: Domain (taxonomy) | Q146481
+biology: Domestic turkey | Q848706
+biology: Donkey | Q19707
+biology: Dopamine | Q170304
+biology: Dormouse | Q108235
+biology: Douglas fir | Q156687
+biology: Dragonfly | Q80066
+biology: Dromedary | Q71516
+biology: Drosophila melanogaster | Q130888
+biology: Duck | Q3736439
+biology: Durian | Q134185
+biology: Eagle | Q2092297
+biology: Ear | Q7362
+biology: Eared seal | Q26700
+biology: Earless seal | Q25587
+biology: Earthworm | Q124378
+biology: Earwig | Q13676
+biology: Eastern copperhead | Q1248772
+biology: Echidna | Q21824
+biology: Echinoderm | Q44631
+biology: Ecological niche | Q172861
+biology: Eel | Q128685
+biology: Egg | Q17147
+biology: Egg cell | Q1321695
+biology: Eggplant | Q7540
+biology: Electric eel | Q18926800
+biology: Electric ray | Q41317
+biology: Elephant | Q7378
+biology: Elk | Q180404
+biology: Elm | Q131113
+biology: Embryo | Q33196
+biology: Emu | Q93208
+biology: Endangered species | Q11394
+biology: Endocrine system | Q11078
+biology: Endoplasmic reticulum | Q79927
+biology: Epidermis (botany) | Q796482
+biology: Epigenetics | Q26939
+biology: Epithelium | Q41301
+biology: Equidae | Q165115
+biology: Equisetum | Q28114
+biology: Ericaceae | Q975872
+biology: Eruca sativa | Q156884
+biology: Escherichia coli | Q25419
+biology: Esophagus | Q173710
+biology: Estrogen | Q277954
+biology: Ethology | Q7155
+biology: Eucalyptus | Q45669
+biology: Eudicots | Q165468
+biology: Euglenozoa | Q25834462
+biology: Euphorbiaceae | Q156584
+biology: Eurasian eagle-owl | Q130933
+biology: Eurasian magpie | Q25307
+biology: European badger | Q27066
+biology: European bison | Q81091
+biology: European robin | Q25334
+biology: European seabass | Q217129
+biology: Eurypterid | Q19436
+biology: Excavata | Q691551
+biology: Excretion | Q185557
+biology: Extinction | Q123509
+biology: Extremophile | Q206912
+biology: Eye | Q7364
+biology: Fabaceae | Q44448
+biology: Falcon | Q43489
+biology: Fat | Q127980
+biology: Fatty acid | Q61476
+biology: Feather | Q81025
+biology: Felidae | Q25265
+biology: Female | Q43445
+biology: Fennel | Q43511
+biology: Fermentation | Q41760
+biology: Fern | Q80005
+biology: Fertilisation | Q14890574
+biology: Fetus | Q26513
+biology: Ficus sycomorus | Q750217
+biology: Fig | Q36146
+biology: Finch | Q160835
+biology: Fingerprint | Q178022
+biology: Fir | Q25350
+biology: Fire ant | Q1075697
+biology: Firefly | Q25420
+biology: Fish | Q152
+biology: Fission (biology) | Q929080
+biology: Flagellate | Q240433
+biology: Flagellum | Q189998
+biology: Flamingo | Q3901583
+biology: Flatfish | Q59577
+biology: Flatworm | Q124900
+biology: Flax | Q45108
+biology: Flea | Q388162
+biology: Flowering plant | Q25314
+biology: Fly | Q25312
+biology: Flying fish | Q183686
+biology: Foraminifera | Q107027
+biology: Fox | Q8331
+biology: Fraxinus | Q128887
+biology: Friesian horse | Q388952
+biology: Frigatebird | Q203472
+biology: Frog | Q53636
+biology: Fructose | Q122043
+biology: Fruit | Q3314483
+biology: Fur | Q197204
+biology: Galago | Q185239
+biology: Galaxiidae | Q768424
+biology: Galliformes | Q21659
+biology: Galápagos tortoise | Q20014035
+biology: Gametophyte | Q189951
+biology: Ganglion | Q108158
+biology: Gardenia | Q740887
+biology: Garlic | Q23400
+biology: Garter snake | Q1149509
+biology: Gastropod | Q4867740
+biology: Gaur | Q174296
+biology: Gazelle | Q29001815
+biology: Gene expression | Q26972
+biology: Genetic drift | Q486420
+biology: Geometer moth | Q45559
+biology: Giant panda | Q33602
+biology: Gibbon | Q185939
+biology: Gila monster | Q207058
+biology: Gill | Q132390
+biology: Ginger | Q35625
+biology: Ginkgo biloba | Q43284
+biology: Giraffe | Q862089
+biology: Gladiolus | Q156207
+biology: Gland | Q9647
+biology: Glucose | Q37525
+biology: Glycogen | Q174936
+biology: Glycolysis | Q162643
+biology: Gnathostomata | Q26214
+biology: Goat | Q2934
+biology: Golden eagle | Q41181
+biology: Goldfish | Q123141
+biology: Golgi apparatus | Q83181
+biology: Gorilla | Q36611
+biology: Grape | Q10978
+biology: Grapefruit | Q41350
+biology: Great white shark | Q129026
+biology: Green algae | Q271844
+biology: Green iguana | Q215376
+biology: Grouper | Q5559352
+biology: Grouse | Q201240
+biology: Gruiformes | Q25557
+biology: Guanaco | Q172886
+biology: Guinea fowl | Q171953
+biology: Guinea pig | Q79803
+biology: Gull | Q2699803
+biology: Guppy | Q178202
+biology: Gymnosperm | Q133712
+biology: Habitat | Q52105
+biology: Haddock | Q202406
+biology: Hagfish | Q75713
+biology: Hair | Q28472
+biology: Hammerhead shark | Q208490
+biology: Hamster | Q6573
+biology: Haptophyte | Q500531
+biology: Hare | Q46076
+biology: Head | Q23640
+biology: Hearing | Q160289
+biology: Heart | Q1072
+biology: Hedera | Q26771
+biology: Hedgehog | Q6120
+biology: Helianthus | Q26949
+biology: Heliconia | Q624242
+biology: Hemiptera | Q26371
+biology: Hemoglobin | Q43041
+biology: Herbivore | Q59099
+biology: Herd | Q209542
+biology: Herding dog | Q38967
+biology: Heredity | Q178694
+biology: Hereford cattle | Q737173
+biology: Heron | Q18789
+biology: Hexapoda | Q105146
+biology: Hibernation | Q159408
+biology: Hickory | Q142788
+biology: Hippopotamus | Q34505
+biology: History of life | Q1098275
+biology: Hoatzin | Q188660
+biology: Holstein Friesian | Q58910
+biology: Homo | Q171283
+biology: Homo erectus | Q101362
+biology: Homo habilis | Q101373
+biology: Honey badger | Q173128
+biology: Honeyeater | Q211670
+biology: Honeyguide | Q214137
+biology: Hoopoe | Q20977
+biology: Hormone | Q11364
+biology: Hornbill | Q26773
+biology: Horned lizard | Q288720
+biology: Hornet | Q334422
+biology: Hornwort | Q191156
+biology: Horse | Q726
+biology: Horseradish | Q26545
+biology: Hound | Q38923
+biology: House sparrow | Q14683
+biology: Housefly | Q166111
+biology: Human | Q5
+biology: Human evolution | Q83944
+biology: Hummingbird | Q43624
+biology: Humpback whale | Q132905
+biology: Hybrid (biology) | Q42621
+biology: Hyena | Q42046
+biology: Hylidae | Q53696
+biology: Hymenoptera | Q22651
+biology: Hypericum | Q156935
+biology: Hypha | Q193129
+biology: Ibis | Q193833
+biology: Icterid | Q748159
+biology: Iguanodon | Q130980
+biology: Imago | Q207254
+biology: Immune system | Q1059
+biology: Impala | Q132576
+biology: Impatiens | Q141672
+biology: Instinct | Q18237
+biology: Insulin | Q50265665
+biology: Integumentary system | Q483213
+biology: Intelligence | Q83500
+biology: Invertebrate | Q43806
+biology: Iridaceae | Q155941
+biology: Iris (plant) | Q156901
+biology: Jackal | Q125525
+biology: Jackfruit | Q45757
+biology: Jaguar | Q35694
+biology: Jaw | Q180284
+biology: Jellyfish | Q30178
+biology: Joint | Q9644
+biology: Jumping spider | Q11687
+biology: Juncus | Q158480
+biology: Juniper | Q25662
+biology: Kale | Q45989
+biology: Kangaroo | Q5070208
+biology: Kelp | Q1055316
+biology: Kingdom (taxonomy) | Q36732
+biology: Kingfisher | Q8154335
+biology: Kiwi (bird) | Q43642
+biology: Kiwifruit | Q13194
+biology: Koala | Q36101
+biology: Kohlrabi | Q147202
+biology: Koi | Q378846
+biology: Komodo dragon | Q4504
+biology: Krill | Q29498
+biology: Kumquat | Q5122903
+biology: Lactose | Q127900
+biology: Lagomorpha | Q25401
+biology: Lamiaceae | Q53476
+biology: Lamprey | Q261485
+biology: Large intestine | Q11083
+biology: Lark | Q29858
+biology: Larva | Q129270
+biology: Lavandula | Q171892
+biology: Leaf | Q33971
+biology: Leafhopper | Q244452
+biology: Leech | Q43012
+biology: Leek | Q1807269
+biology: Lemon | Q500
+biology: Lemur | Q1192405
+biology: Lentil | Q131226
+biology: Leopard | Q34706
+biology: Lepidoptera | Q28319
+biology: Leptodactylidae | Q55475
+biology: Lettuce | Q83193
+biology: Lichen | Q43142
+biology: Life | Q3
+biology: Ligament | Q39888
+biology: Liliaceae | Q53480
+biology: Lilium | Q5194627
+biology: Lily of the valley | Q101711
+biology: Lima bean | Q1166136
+biology: Lime (fruit) | Q13195
+biology: Lion | Q140
+biology: Liquorice | Q257106
+biology: Liver | Q9368
+biology: Liverwort | Q189808
+biology: Lizard | Q15879
+biology: Llama | Q42569
+biology: Lobster | Q1038113
+biology: Locust | Q83931
+biology: Longevity | Q1066907
+biology: Loricariidae | Q663380
+biology: Louse | Q6481228
+biology: Lung | Q7886
+biology: Lungfish | Q168422
+biology: Lychee | Q13182
+biology: Lymphatic system | Q712604
+biology: Lynx | Q677014
+biology: Lyrebird | Q214096
+biology: Lysosome | Q83330
+biology: Macadamia | Q310041
+biology: Macaque | Q177601
+biology: Magnoliids | Q846071
+biology: Mahi-mahi | Q14443
+biology: Maize | Q11575
+biology: Malacostraca | Q182978
+biology: Male | Q44148
+biology: Mallard | Q25348
+biology: Malvaceae | Q156551
+biology: Mamba | Q194425
+biology: Mammoth | Q36715
+biology: Mandarin orange | Q125337
+biology: Mango | Q169
+biology: Manta ray | Q1536199
+biology: Mantis | Q131250
+biology: Maple | Q42292
+biology: Marmot | Q131567
+biology: Marsupial | Q25336
+biology: Marten | Q26533
+biology: Mastiff | Q1907935
+biology: Melanin | Q187526
+biology: Mendelian inheritance | Q185055
+biology: Menopause | Q177708
+biology: Menstrual cycle | Q83864
+biology: Mentha | Q47859
+biology: Merino | Q651765
+biology: Meristem | Q207604
+biology: Metamorphosis | Q33753
+biology: Microbat | Q971343
+biology: Microbial cyst | Q245998
+biology: Microbiology | Q7193
+biology: Microorganism | Q39833
+biology: Milkfish | Q465261
+biology: Millet | Q259438
+biology: Millipede | Q167367
+biology: Mimosa | Q160110
+biology: Moa | Q452969
+biology: Model organism | Q213907
+biology: Mole cricket | Q199765
+biology: Molecular biology | Q7202
+biology: Mollusca | Q25326
+biology: Mongoose | Q80479
+biology: Monkey | Q1367
+biology: Monocotyledon | Q78961
+biology: Monotreme | Q21790
+biology: Moose | Q35517
+biology: Moraceae | Q156579
+biology: Morphine | Q81225
+biology: Morus (plant) | Q44789
+biology: Mosquito | Q7367
+biology: Moss | Q25347
+biology: Moth | Q1725788
+biology: Mouth | Q9635
+biology: Mule | Q41692
+biology: Mullet (fish) | Q42237
+biology: Muridae | Q25916
+biology: Muscle | Q7365
+biology: Muscle cell | Q428914
+biology: Muscle contraction | Q127006
+biology: Muscular system | Q7060553
+biology: Mushroom | Q83093
+biology: Muskox | Q184004
+biology: Muskrat | Q26283
+biology: Mustelidae | Q25437
+biology: Mycelium | Q326228
+biology: Mycology | Q7175
+biology: Myriapoda | Q25823
+biology: Myrtaceae | Q156563
+biology: Nail (anatomy) | Q36864
+biology: Naja | Q220475
+biology: Narcissus (plant) | Q29465
+biology: Neanderthal | Q40171
+biology: Nelumbo | Q207427
+biology: Nematode | Q5185
+biology: Nervous system | Q9404
+biology: Nervous tissue | Q203850
+biology: Neuroscience | Q207011
+biology: Neurotransmitter | Q162657
+biology: New World monkey | Q237157
+biology: New World vulture | Q184858
+biology: New World warbler | Q739200
+biology: Newt | Q10980893
+biology: Nicotine | Q28086552
+biology: Nightjar | Q27244
+biology: Northern pike | Q165278
+biology: Nose | Q7363
+biology: Nucleic acid | Q123619
+biology: Nurse shark | Q756859
+biology: Nut (fruit) | Q11009
+biology: Nutmeg | Q83165
+biology: Nutria | Q187704
+biology: Nymph (biology) | Q258362
+biology: Oak | Q12004
+biology: Oarfish | Q1078201
+biology: Oat | Q12104
+biology: Ocean sunfish | Q192285
+biology: Octopus | Q40152
+biology: Odonata | Q25375
+biology: Odor | Q485537
+biology: Okra | Q80531
+biology: Old World flycatcher | Q200989
+biology: Old World monkey | Q182968
+biology: Old World sparrow | Q28922
+biology: Oleaceae | Q155966
+biology: Olfactory system | Q1054094
+biology: Onion | Q23485
+biology: Ontogeny | Q193603
+biology: Oomycete | Q223597
+biology: Ophidiiformes | Q574457
+biology: Opossum | Q21834
+biology: Orange (fruit) | Q13191
+biology: Orangutan | Q41050
+biology: Orca | Q26843
+biology: Orchid | Q25308
+biology: Organ (biology) | Q712378
+biology: Organelle | Q45948
+biology: Organism | Q7239
+biology: Ornithischia | Q191488
+biology: Orthoptera | Q167810
+biology: Osprey | Q25332
+biology: Osteichthyes | Q27207
+biology: Ostracod | Q276412
+biology: Ostracoderm | Q74083
+biology: Otter | Q200184
+biology: Ovary | Q9631
+biology: Ovenbird (family) | Q839859
+biology: Owl | Q25222
+biology: Oxytocin | Q169960
+biology: Oyster | Q107411
+biology: Pain | Q81938
+biology: Painted turtle | Q199203
+biology: Palaeognathae | Q19166
+biology: Paleontology | Q7205
+biology: Pancreas | Q9618
+biology: Pandanus | Q471914
+biology: Pangolin | Q2191516
+biology: Papaya | Q34887
+biology: Paramecium | Q199456
+biology: Paranthropus | Q111463
+biology: Parasitism | Q186517
+biology: Parrot | Q31431
+biology: Parsley | Q25284
+biology: Parsnip | Q188614
+biology: Passenger pigeon | Q191968
+biology: Passerine | Q25341
+biology: Pea | Q25237
+biology: Peach | Q13189
+biology: Peanut | Q37383
+biology: Pear | Q434
+biology: Pecan | Q333877
+biology: Peccary | Q232866
+biology: Pelican | Q19413
+biology: Pelvis | Q713102
+biology: Penguin | Q9147
+biology: Penis | Q58
+biology: Peramelemorphia | Q244587
+biology: Perciformes | Q127595
+biology: Peregrine falcon | Q30535
+biology: Peripheral nervous system | Q169953
+biology: Perissodactyla | Q25374
+biology: Phaseolus vulgaris | Q42339
+biology: Phasmatodea | Q188029
+biology: Pheromone | Q167377
+biology: Philodendron | Q131880
+biology: Phylogenetics | Q171184
+biology: Physiology | Q521
+biology: Pieris brassicae | Q26764
+biology: Pig | Q787
+biology: Pine | Q12024
+biology: Pineapple | Q1493
+biology: Pinniped | Q30263
+biology: Piranha | Q185215
+biology: Placenta | Q1212935
+biology: Placoderm | Q130932
+biology: Plankton | Q25367
+biology: Plant anatomy | Q4021
+biology: Plant hormone | Q192949
+biology: Plant morphology | Q655362
+biology: Plant stem | Q134267
+biology: Plasmid | Q172778
+biology: Plastid | Q165963
+biology: Platanus | Q163025
+biology: Platypus | Q15343
+biology: Plesiosaur | Q269195
+biology: Pleurotus ostreatus | Q186451
+biology: Ploceidae | Q211601
+biology: Poaceae | Q43238
+biology: Podocarpus | Q157524
+biology: Poinsettia | Q208253
+biology: Polar bear | Q33609
+biology: Pollen | Q79932
+biology: Pollination | Q134624
+biology: Polychaete | Q18952
+biology: Pomegranate | Q13188
+biology: Pony | Q188828
+biology: Population (biology) | Q2625603
+biology: Porpoise | Q10867
+biology: Potato | Q10998
+biology: Predation | Q170430
+biology: Pregnancy | Q11995
+biology: Primate | Q7380
+biology: Primulaceae | Q157115
+biology: Proboscidea | Q26308
+biology: Procellariiformes | Q21685
+biology: Procyonidae | Q147114
+biology: Programmed cell death | Q304484
+biology: Prokaryote | Q19081
+biology: Pronghorn | Q187943
+biology: Proteaceae | Q157228
+biology: Protist | Q10892
+biology: Protozoa | Q101274
+biology: Pseudoscorpion | Q19119
+biology: Pteridophyte | Q178249
+biology: Pteropodidae | Q185230
+biology: Pteropus | Q1241332
+biology: Pterosaur | Q179204
+biology: Pterygota | Q22708
+biology: Puberty | Q101065
+biology: Pumpkin | Q165308
+biology: Pupa | Q170595
+biology: Puya (plant) | Q133814
+biology: Quinoa | Q139925
+biology: Rabbit | Q9394
+biology: Radiolaria | Q107920
+biology: Radish | Q7224565
+biology: Rail (bird) | Q26623
+biology: Ranidae | Q6408
+biology: Rapeseed | Q177932
+biology: Red algae | Q103169
+biology: Red blood cell | Q37187
+biology: Red deer | Q79794
+biology: Red-eared slider | Q207839
+biology: Red-winged blackbird | Q754043
+biology: Reindeer | Q39624
+biology: Remora | Q239771
+biology: Reproduction | Q11990
+biology: Reproductive system | Q7895
+biology: Reptile | Q10811
+biology: Respiration (physiology) | Q472287
+biology: Respiratory system | Q7891
+biology: Resplendent quetzal | Q459267
+biology: Rhea (bird) | Q19171
+biology: Rhesus macaque | Q156606
+biology: Rhinoceros | Q34718
+biology: Rhizaria | Q855740
+biology: Rhododendron | Q189393
+biology: Rice | Q5090
+biology: Rock dove | Q42326
+biology: Rodent | Q10850
+biology: Root | Q41500
+biology: Rosaceae | Q46299
+biology: Rose | Q34687
+biology: Rubiaceae | Q156569
+biology: Ruminant | Q192164
+biology: Rutabaga | Q158464
+biology: Rye | Q12099
+biology: Saccharomyces cerevisiae | Q719725
+biology: Salamander | Q53663
+biology: Salmon | Q2796766
+biology: Salmonella | Q150839
+biology: Salmonidae | Q184238
+biology: Salvia | Q157151
+biology: Sandpiper | Q26626
+biology: Sarcomere | Q1337087
+biology: Sarcopterygii | Q160830
+biology: Sauropoda | Q14416
+biology: Sawfish | Q190736
+biology: Scale (zoology) | Q188488
+biology: Scale insect | Q209602
+biology: Scallop | Q1311395
+biology: Scavenger | Q172867
+biology: Scorpaeniformes | Q208777
+biology: Scorpion | Q19125
+biology: Sea cucumber | Q127470
+biology: Sea otter | Q41407
+biology: Sea urchin | Q83483
+biology: Seabird | Q55808
+biology: Seahorse | Q74363
+biology: Seaweed | Q237169
+biology: Secretarybird | Q168748
+biology: Semen | Q9715
+biology: Sense | Q173253
+biology: Sense of smell | Q1541064
+biology: Sensory nervous system | Q11101
+biology: Sequoioideae | Q149335
+biology: Serranidae | Q207941
+biology: Sesame | Q2763698
+biology: Sex organ | Q4620674
+biology: Sexual dimorphism | Q181497
+biology: Sexual reproduction | Q182353
+biology: Shark | Q7372
+biology: Sheep | Q7368
+biology: Shiitake | Q320999
+biology: Shoebill | Q18700
+biology: Shrew | Q41631
+biology: Shrimp | Q1517781
+biology: Shrub | Q42295
+biology: Siamese cat | Q42604
+biology: Siamese fighting fish | Q549
+biology: Sirenia | Q25431
+biology: Skate (fish) | Q837104
+biology: Skeletal muscle | Q1048687
+biology: Skeleton | Q7881
+biology: Skin | Q1074
+biology: Skink | Q272206
+biology: Skull | Q13147
+biology: Sleep | Q35831
+biology: Slime mold | Q949817
+biology: Sloth | Q2274076
+biology: Slow loris | Q74941
+biology: Small intestine | Q11090
+biology: Smelt (fish) | Q166316
+biology: Snake | Q2102
+biology: Snow leopard | Q30197
+biology: Sociality | Q3307505
+biology: Solanaceae | Q134172
+biology: Solidago | Q212939
+biology: Somatosensory system | Q328835
+biology: Sonchus | Q830049
+biology: Songbird | Q194240
+biology: Sorghum | Q332062
+biology: Soybean | Q11006
+biology: Spanish moss | Q311524
+biology: Sperm whale | Q81214
+biology: Sphagnum | Q30019
+biology: Spider | Q1357
+biology: Spider monkey | Q258244
+biology: Spinach | Q81464
+biology: Spinal column | Q482853
+biology: Spinal cord | Q9606
+biology: Spitz | Q854787
+biology: Spleen | Q9371
+biology: Sponge | Q18960
+biology: Spore | Q177332
+biology: Sporophyte | Q647173
+biology: Springtail | Q190701
+biology: Spruce | Q26782
+biology: Squid | Q81900
+biology: Squirrel | Q9482
+biology: Staphylococcus aureus | Q188121
+biology: Starch | Q41534
+biology: Starfish | Q25349
+biology: Starling | Q185237
+biology: Stegosaurus | Q14388
+biology: Stem cell | Q48196
+biology: Steroid | Q177911
+biology: Stickleback | Q215420
+biology: Stoat | Q25345
+biology: Stoma | Q216635
+biology: Stomach | Q1029907
+biology: Stork | Q28507
+biology: Stramenopile | Q461622
+biology: Strawberry | Q13158
+biology: Strepsirrhini | Q82265
+biology: Sturgeon | Q181871
+biology: Sugar beet | Q151964
+biology: Sugarcane | Q36940
+biology: Suicide | Q10737
+biology: Sulidae | Q208492
+biology: Sunbird | Q208221
+biology: Sustainability | Q219416
+biology: Swallow | Q39861
+biology: Swallowtail butterfly | Q59905
+biology: Swan | Q29564928
+biology: Sweet potato | Q37937
+biology: Swift (bird) | Q26617
+biology: Swordfish | Q164327
+biology: Symbiogenesis | Q2030494
+biology: Synapsida | Q189069
+biology: Tabanidae | Q228241
+biology: Tadpole | Q168525
+biology: Tagetes | Q147552
+biology: Tamarind | Q80235
+biology: Tarantula | Q213383
+biology: Taraxacum | Q30024
+biology: Tardigrade | Q5194
+biology: Taro | Q227997
+biology: Tarsier | Q1114471
+biology: Tasmanian devil | Q134964
+biology: Taste | Q124794
+biology: Tendon | Q232358
+biology: Termite | Q546583
+biology: Tern | Q33140745
+biology: Terrier | Q38984
+biology: Testicle | Q9384
+biology: Testosterone | Q1318776
+biology: Tetraodontidae | Q201701
+biology: Tetrapod | Q19159
+biology: Tettigoniidae | Q727919
+biology: Theaceae | Q156574
+biology: Thermoregulation | Q190259
+biology: Theropoda | Q188438
+biology: Thorax | Q9645
+biology: Thoroughbred | Q210826
+biology: Thrush (bird) | Q26050
+biology: Thyroid | Q16399
+biology: Tick | Q10304508
+biology: Tiger | Q19939
+biology: Tiger shark | Q188212
+biology: Tinamou | Q19172
+biology: Tissue (biology) | Q40397
+biology: Tit (bird) | Q168473
+biology: Tomato | Q23501
+biology: Tongue | Q9614
+biology: Tooth | Q553
+biology: Tortoise | Q46360
+biology: Toucan | Q1325045
+biology: Transpiration | Q167980
+biology: Tree | Q10884
+biology: Triceratops | Q14384
+biology: Trilobite | Q17170
+biology: Trogon | Q191469
+biology: Tropaeolum | Q158271
+biology: Trout | Q2258881
+biology: True toad | Q55372
+biology: Truffle | Q2690965
+biology: Tsetse fly | Q205256
+biology: Tuatara | Q163283
+biology: Tulip | Q93201
+biology: Turaco | Q213827
+biology: Turbot | Q217329
+biology: Turnip | Q3916957
+biology: Turtle | Q223044
+biology: Typha | Q145707
+biology: Tyrannosaurus | Q14332
+biology: Tyrant flycatcher | Q217478
+biology: Tyto | Q375716
+biology: Urinary system | Q181100
+biology: Urination | Q105726
+biology: Uterus | Q9612
+biology: Vacuole | Q127702
+biology: Vagina | Q5880
+biology: Vampire bat | Q190691
+biology: Vanilla | Q13241
+biology: Vascular cambium | Q369429
+biology: Vascular tissue | Q968604
+biology: Vein | Q9609
+biology: Velociraptor | Q14403
+biology: Venom | Q3386847
+biology: Verbena | Q165290
+biology: Vicia faba | Q131342
+biology: Vicuña | Q167797
+biology: Viola (plant) | Q146095
+biology: Visual perception | Q162668
+biology: Visual system | Q558363
+biology: Walrus | Q40994
+biology: Wasp | Q9458574
+biology: Water buffalo | Q42710
+biology: Watermelon | Q17507129
+biology: Weasel | Q28521
+biology: Weevil | Q383963
+biology: Western honey bee | Q30034
+biology: Whale | Q1865281
+biology: Whale shark | Q80378
+biology: Wheat | Q15645384
+biology: Whiskers | Q913572
+biology: White blood cell | Q42395
+biology: Wild boar | Q58697
+biology: Wildebeest | Q7609
+biology: Wildlife conservation | Q766328
+biology: Willow | Q36050
+biology: Wolf | Q18498
+biology: Wolverine | Q14334
+biology: Woodlouse | Q216191
+biology: Woodpecker | Q25439
+biology: Wrasse | Q208722
+biology: Wren | Q208304
+biology: Yak | Q13408062
+biology: Yeast | Q45422
+biology: Yucca | Q156317
+biology: Zebra | Q32789
+biology: Zoology | Q431
+biology: Zucchini | Q7533
+biology: Zygomycota | Q215384
+
+physics: 3C 273 | Q229318
+physics: Absolute zero | Q81182
+physics: Accuracy and precision | Q272035
+physics: Acoustics | Q82811
+physics: Acre | Q81292
+physics: Active galactic nucleus | Q46587
+physics: Aerodynamics | Q8424
+physics: Albedo | Q101038
+physics: Alpha Centauri | Q12176
+physics: Alpha particle | Q103517
+physics: Alternating current | Q124164
+physics: Amorphous solid | Q103382
+physics: Ampere | Q25272
+physics: Amplitude | Q159190
+physics: Andromeda Galaxy | Q2469
+physics: Angular momentum | Q161254
+physics: Antimatter | Q83197
+physics: Antiparticle | Q182717
+physics: Arcturus | Q12985
+physics: Asteroid | Q3863
+physics: Asteroid belt | Q2179
+physics: Astrometry | Q181505
+physics: Astronomical coordinate systems | Q86394
+physics: Astronomical object | Q6999
+physics: Astronomical unit | Q1811
+physics: Astronomy | Q333
+physics: Astrophysics | Q37547
+physics: Atmosphere | Q8104
+physics: Atomic physics | Q26383
+physics: Ballistics | Q184631
+physics: Barred spiral galaxy | Q2490
+physics: Barycenter | Q809690
+physics: Baryon | Q159731
+physics: Becquerel | Q102573
+physics: Bernoulli's principle | Q181328
+physics: Beta particle | Q103531
+physics: Betelgeuse | Q12124
+physics: Binary star | Q50053
+physics: Binding energy | Q420754
+physics: Black | Q23445
+physics: Black-body radiation | Q900097
+physics: Blazar | Q221221
+physics: Blue | Q1088
+physics: Bohr model | Q172948
+physics: Boiling | Q41716
+physics: Bose–Einstein condensate | Q46202
+physics: Boson | Q43101
+physics: Bremsstrahlung | Q655904
+physics: Brown | Q47071
+physics: Brown dwarf | Q101600
+physics: Buoyancy | Q6497624
+physics: Byte | Q8799
+physics: CMYK color model | Q166432
+physics: Callisto (moon) | Q3134
+physics: Calorie | Q130964
+physics: Candela | Q83216
+physics: Canis Major | Q10538
+physics: Canopus | Q12189
+physics: Capacitance | Q164399
+physics: Capella | Q12970
+physics: Carina Nebula | Q50042
+physics: Cassiopeia (constellation) | Q10464
+physics: Celestial mechanics | Q184274
+physics: Celestial sphere | Q12134
+physics: Celsius | Q25267
+physics: Centaurus | Q8844
+physics: Centaurus A | Q487255
+physics: Centripetal force | Q172881
+physics: Cepheid variable | Q188593
+physics: Ceres (dwarf planet) | Q596
+physics: Classical mechanics | Q11397
+physics: Cloud chamber | Q214634
+physics: Color | Q1075
+physics: Color theory | Q1520130
+physics: Comet | Q3559
+physics: Condensation | Q166583
+physics: Condensed matter physics | Q214781
+physics: Conservation of energy | Q11382
+physics: Constellation | Q8928
+physics: Continuum mechanics | Q193463
+physics: Convection | Q160329
+physics: Coriolis force | Q169973
+physics: Cosmic distance ladder | Q618164
+physics: Cosmic inflation | Q273508
+physics: Cosmic microwave background | Q15605
+physics: Cosmic ray | Q11547
+physics: Cosmological constant | Q59151
+physics: Coulomb | Q25406
+physics: Coulomb's law | Q83152
+physics: Crab Nebula | Q10934
+physics: Critical point (thermodynamics) | Q111059
+physics: Crux | Q10542
+physics: Crystallization | Q284256
+physics: Crystallography | Q160398
+physics: Cubit | Q6502030
+physics: Cygnus X-1 | Q332674
+physics: Dalton (unit) | Q483261
+physics: Dark energy | Q18343
+physics: Dark nebula | Q204194
+physics: Day | Q573
+physics: Decibel | Q5329
+physics: Degenerate matter | Q51368
+physics: Degree (angle) | Q28390
+physics: Density | Q29539
+physics: Dielectric | Q184996
+physics: Diffraction | Q133900
+physics: Diffusion | Q163214
+physics: Dipole | Q215589
+physics: Direct current | Q159241
+physics: Doppler effect | Q76436
+physics: Drag (physics) | Q206621
+physics: Dwarf galaxy | Q190438
+physics: Dwarf planet | Q2199
+physics: Eagle Nebula | Q11349
+physics: Eclipse | Q141022
+physics: Ecliptic | Q79852
+physics: Eddy current | Q208598
+physics: Elasticity (physics) | Q62932
+physics: Electric field | Q46221
+physics: Electric potential | Q55451
+physics: Electrical impedance | Q179043
+physics: Electrical network | Q132629
+physics: Electricity | Q12725
+physics: Electromagnet | Q178032
+physics: Electromagnetic field | Q177625
+physics: Electromagnetic induction | Q988780
+physics: Electromagnetic radiation | Q12969754
+physics: Electromagnetic spectrum | Q133139
+physics: Electromotive force | Q185329
+physics: Electron configuration | Q53859
+physics: Electron shell | Q193793
+physics: Electronvolt | Q83327
+physics: Electrostatics | Q26336
+physics: Elliptical galaxy | Q184348
+physics: Enceladus | Q3303
+physics: Energy level | Q669532
+physics: Enthalpy | Q161064
+physics: Equations of motion | Q215007
+physics: Equatorial coordinate system | Q208617
+physics: Equinox | Q1315
+physics: Equivalence principle | Q210546
+physics: Eris (dwarf planet) | Q611
+physics: Europa (moon) | Q3143
+physics: Evaporation | Q132814
+physics: Event horizon | Q181741
+physics: Exoplanet | Q44559
+physics: Explosion | Q179057
+physics: Extinction (astronomy) | Q943247
+physics: Extraterrestrial life | Q181508
+physics: Fahrenheit | Q42289
+physics: Farad | Q131255
+physics: Fatigue (material) | Q507234
+physics: Fermion | Q44363
+physics: Ferromagnetism | Q184207
+physics: Field (physics) | Q185674
+physics: Flight | Q206021
+physics: Fluid dynamics | Q216320
+physics: Fluid mechanics | Q172145
+physics: Fluorescence | Q191807
+physics: Flux | Q6485344
+physics: Focal length | Q193540
+physics: Focus (optics) | Q190909
+physics: Foot (unit) | Q3710
+physics: Formation and evolution of the Solar System | Q3535
+physics: Frame of reference | Q184876
+physics: Freezing | Q108000
+physics: Fundamental interaction | Q104934
+physics: Gain (electronics) | Q854659
+physics: Galactic Center | Q649112
+physics: Galaxy groups and clusters | Q14515149
+physics: Galaxy morphological classification | Q1648748
+physics: Gallon | Q178413
+physics: Gamma ray | Q11523
+physics: Gamma-ray burst | Q22247
+physics: Ganymede (moon) | Q3169
+physics: Gas | Q11432
+physics: Gauge boson | Q105580
+physics: Gauge theory | Q214850
+physics: General relativity | Q11452
+physics: Geosynchronous orbit | Q472251
+physics: Giant planet | Q21857994
+physics: Giant star | Q5875
+physics: Gloss (optics) | Q900581
+physics: Gluon | Q3299
+physics: Gravitational acceleration | Q30006
+physics: Gravitational singularity | Q201721
+physics: Gravitational wave | Q190035
+physics: Gravity assist | Q223776
+physics: Gray (unit) | Q190095
+physics: Great Attractor | Q656857
+physics: Green | Q3133
+physics: Grey | Q42519
+physics: H II region | Q11282
+physics: Hadron | Q101667
+physics: Halley's Comet | Q23054
+physics: Hamiltonian mechanics | Q477921
+physics: Harmonic oscillator | Q190070
+physics: Heat capacity | Q179388
+physics: Heat transfer | Q179635
+physics: Hectare | Q35852
+physics: Hertz | Q39369
+physics: Hertzsprung–Russell diagram | Q3270143
+physics: Higgs boson | Q402
+physics: History of atomic theory | Q210553
+physics: Hooke's law | Q170282
+physics: Horizon | Q43261
+physics: Horsehead Nebula | Q14271
+physics: Hour | Q25235
+physics: Hyades (star cluster) | Q13511
+physics: Ideal gas law | Q191785
+physics: Impact event | Q463796
+physics: Imperial units | Q641227
+physics: Inch | Q218593
+physics: Inductance | Q177897
+physics: Inertia | Q122508
+physics: Infrared | Q11388
+physics: Internal energy | Q180241
+physics: International System of Units | Q12457
+physics: Interplanetary medium | Q1118875
+physics: Interstellar medium | Q41872
+physics: Io (moon) | Q3123
+physics: Ionization | Q190382
+physics: Ionizing radiation | Q186161
+physics: Irregular galaxy | Q190397
+physics: Joule | Q25269
+physics: Jupiter | Q319
+physics: Kelvin | Q11579
+physics: Kepler's laws of planetary motion | Q83219
+physics: Kilogram | Q11570
+physics: Kinematics | Q11476
+physics: Kinetic energy | Q46276
+physics: Kirchhoff's circuit laws | Q187672
+physics: Kuiper belt | Q427
+physics: Lagrange point | Q190463
+physics: Lagrangian mechanics | Q324669
+physics: Large Hadron Collider | Q40605
+physics: Large Magellanic Cloud | Q49957
+physics: Lenticular galaxy | Q192078
+physics: Lepton | Q82586
+physics: Lift (force) | Q194433
+physics: Light-year | Q531
+physics: Liquid | Q11435
+physics: Litre | Q11582
+physics: Local Group | Q3944
+physics: Lorentz force | Q172137
+physics: Lorentz transformation | Q217255
+physics: Low Earth orbit | Q663611
+physics: Luminosity | Q105902
+physics: Lunar eclipse | Q44235
+physics: Magnet | Q11421
+physics: Magnetic field | Q11408
+physics: Magnetism | Q3294789
+physics: Magnetostatics | Q665093
+physics: Main sequence | Q3450
+physics: Mars | Q111
+physics: Mass–energy equivalence | Q35875
+physics: Matter | Q35758
+physics: Maxwell's equations | Q51501
+physics: Measurement | Q12453
+physics: Mechanics | Q41217
+physics: Melting | Q106080
+physics: Mercury (planet) | Q308
+physics: Meson | Q102742
+physics: Messier 87 | Q14041
+physics: Metallicity | Q217030
+physics: Metamaterial | Q497166
+physics: Meteor shower | Q105000
+physics: Meteoroid | Q7012
+physics: Metre | Q11573
+physics: Metric system | Q232405
+physics: Metrology | Q394
+physics: Michelson–Morley experiment | Q154844
+physics: Microwave | Q127995
+physics: Mile | Q253276
+physics: Milky Way | Q321
+physics: Minor planet | Q1022867
+physics: Minute | Q7727
+physics: Molecular cloud | Q272447
+physics: Molecular orbital | Q725417
+physics: Molecular orbital theory | Q898432
+physics: Moment of inertia | Q165618
+physics: Month | Q5151
+physics: Motion | Q79782
+physics: Muon | Q3151
+physics: Natural satellite | Q2537
+physics: Natural units | Q3962243
+physics: Nautical mile | Q93318
+physics: Navier–Stokes equations | Q201321
+physics: Nebula | Q42372
+physics: Nebular hypothesis | Q13599969
+physics: Neptune | Q332
+physics: Neutron star | Q4202
+physics: Newton (unit) | Q12438
+physics: Newton's law of universal gravitation | Q134465
+physics: Night | Q575
+physics: Noise | Q179448
+physics: Nova | Q6458
+physics: Nuclear physics | Q81197
+physics: Nucleosynthesis | Q471702
+physics: Observable universe | Q221392
+physics: Observatory | Q62832
+physics: Ohm | Q47083
+physics: Ohm's law | Q41591
+physics: Oil drop experiment | Q649803
+physics: Omega Centauri | Q14275
+physics: Oort cloud | Q40864
+physics: Orange (colour) | Q39338
+physics: Orbit | Q4130
+physics: Orbital mechanics | Q842433
+physics: Orion (constellation) | Q8860
+physics: Orion Nebula | Q13903
+physics: Oscillation | Q170475
+physics: Osmosis | Q54237
+physics: Outer space | Q4169
+physics: Parallax | Q165074
+physics: Parsec | Q12129
+physics: Particle | Q1621273
+physics: Particle accelerator | Q130825
+physics: Particle detector | Q736634
+physics: Particle physics | Q18334
+physics: Pascal (unit) | Q44395
+physics: Pauli exclusion principle | Q131594
+physics: Phase (matter) | Q104837
+physics: Phase transition | Q185357
+physics: Photoelectric effect | Q83213
+physics: Photometry (astronomy) | Q1073340
+physics: Physics | Q413
+physics: Pink | Q429220
+physics: Pinwheel Galaxy | Q14371
+physics: Planck units | Q468999
+physics: Planetary nebula | Q13632
+physics: Planetary system | Q206717
+physics: Plasma (physics) | Q10251
+physics: Plasticity (physics) | Q472074
+physics: Pleiades | Q13423
+physics: Pluto | Q339
+physics: Polaris | Q12980
+physics: Polarization (waves) | Q193760
+physics: Positron | Q3229
+physics: Potential energy | Q155640
+physics: Pound (mass) | Q100995
+physics: Power (physics) | Q25342
+physics: Primary color | Q166902
+physics: Principle of relativity | Q945995
+physics: Procyon | Q13034
+physics: Protostar | Q204903
+physics: Pulsar | Q4360
+physics: Purple | Q3257809
+physics: Quantum chromodynamics | Q238170
+physics: Quantum electrodynamics | Q234881
+physics: Quantum entanglement | Q215675
+physics: Quantum field theory | Q54505
+physics: Quantum gravity | Q234181
+physics: Quantum tunnelling | Q175751
+physics: Quasar | Q83373
+physics: Radian | Q33680
+physics: Radiation | Q18335
+physics: Radio galaxy | Q217012
+physics: Radio wave | Q4262
+physics: Red | Q3142
+physics: Red giant | Q50081
+physics: Redshift | Q76250
+physics: Reflection (physics) | Q165939
+physics: Refractive index | Q174102
+physics: Resonance | Q172858
+physics: Reynolds number | Q178932
+physics: Rigel | Q12126
+physics: Ring Nebula | Q13969
+physics: Rotation | Q107617
+physics: Rutherford scattering experiments | Q1648751
+physics: Sagittarius A* | Q237284
+physics: Saturn | Q193
+physics: Scattering | Q210028
+physics: Schrödinger equation | Q165498
+physics: Second | Q11574
+physics: Semiconductor | Q11456
+physics: Seyfert galaxy | Q213930
+physics: Siemens (unit) | Q169893
+physics: Sievert | Q103246
+physics: Sirius | Q3409
+physics: Small Magellanic Cloud | Q49984
+physics: Solar eclipse | Q3887
+physics: Solar wind | Q79833
+physics: Solid | Q11438
+physics: Solid mechanics | Q1080293
+physics: Solid-state physics | Q715396
+physics: Solstice | Q123524
+physics: Space | Q107
+physics: Spacetime | Q133327
+physics: Special relativity | Q11455
+physics: Speed of sound | Q124003
+physics: Spin (physics) | Q133673
+physics: Spiral galaxy | Q2488
+physics: Standard atmosphere (unit) | Q177974
+physics: Star cluster | Q168845
+physics: Star formation | Q16744
+physics: Starburst galaxy | Q726611
+physics: Statics | Q169019
+physics: Statistical mechanics | Q188715
+physics: Stellar black hole | Q1047034
+physics: Stellar classification | Q25377588
+physics: Stellar structure | Q6495
+physics: Stiffness | Q569057
+physics: Strength of materials | Q240553
+physics: Stress (mechanics) | Q206175
+physics: String theory | Q33198
+physics: Strong interaction | Q11415
+physics: Subatomic particle | Q177013
+physics: Supercluster | Q27521
+physics: Superconductivity | Q124131
+physics: Supermassive black hole | Q40392
+physics: Superposition principle | Q284885
+physics: Supersymmetry | Q193442
+physics: Surface tension | Q170749
+physics: Symmetry (physics) | Q1455736
+physics: Tau (particle) | Q188392
+physics: Terrestrial planet | Q128207
+physics: Tesla (unit) | Q163343
+physics: Tevatron | Q944533
+physics: Theoretical physics | Q18362
+physics: Thermodynamic cycle | Q75920
+physics: Tidal locking | Q109144
+physics: Time | Q11471
+physics: Titan (moon) | Q2565
+physics: Torque | Q48103
+physics: Transparency and translucency | Q487623
+physics: Triangulum Galaxy | Q13724
+physics: Triple point | Q106410
+physics: Triton (moon) | Q3359
+physics: Ultrasound | Q162564
+physics: Ultraviolet | Q11391
+physics: Uncertainty principle | Q44746
+physics: Unit of measurement | Q47574
+physics: United States customary units | Q1116609
+physics: Uranus | Q324
+physics: Ursa Major | Q8918
+physics: Ursa Minor | Q10478
+physics: Vacuum | Q11475
+physics: Vapor | Q255722
+physics: Variable star | Q6243
+physics: Vega | Q3427
+physics: Venus | Q313
+physics: Virgo Cluster | Q271818
+physics: Virgo Supercluster | Q175760
+physics: Viscosity | Q128709
+physics: Visible spectrum | Q76299
+physics: Void (astronomy) | Q845371
+physics: Volt | Q25250
+physics: Watt | Q25236
+physics: Wave equation | Q193846
+physics: Wave function | Q2362761
+physics: Wave interference | Q136980
+physics: Wavelength | Q41364
+physics: Wave–particle duality | Q193068
+physics: Weak interaction | Q11418
+physics: Week | Q23387
+physics: Weighing scale | Q134566
+physics: Weight | Q25288
+physics: Whirlpool Galaxy | Q13957
+physics: White | Q23444
+physics: White dwarf | Q5871
+physics: Wolf–Rayet star | Q6251
+physics: Work (physics) | Q42213
+physics: X-ray | Q34777
+physics: Year | Q577
+physics: Yellow | Q943
+physics: Zodiac | Q40540
+
+chemistry: Acetic acid | Q47512
+chemistry: Acetone | Q49546
+chemistry: Acid–base reaction | Q378751
+chemistry: Actinide | Q19577
+chemistry: Actinium | Q1121
+chemistry: Aerosol | Q104541
+chemistry: Alchemy | Q39689
+chemistry: Aldehyde | Q101497
+chemistry: Alkaline earth metal | Q19563
+chemistry: Alkane | Q41581
+chemistry: Alkene | Q81406
+chemistry: Alkyne | Q159226
+chemistry: Allotropy | Q81915
+chemistry: Alloy | Q37756
+chemistry: Alum | Q190527
+chemistry: Aluminium | Q663
+chemistry: Amalgam (chemistry) | Q182574
+chemistry: Americium | Q1872
+chemistry: Amide | Q188777
+chemistry: Amine | Q167198
+chemistry: Ammonium nitrate | Q182329
+chemistry: Ammonium sulfate | Q191831
+chemistry: Amount of substance | Q104946
+chemistry: Analytical chemistry | Q2346
+chemistry: Antimony | Q1099
+chemistry: Argon | Q696
+chemistry: Aromatic compound | Q19834818
+chemistry: Arsenic | Q871
+chemistry: Astatine | Q999
+chemistry: Atomic mass | Q3840065
+chemistry: Atomic number | Q23809
+chemistry: Barium | Q1112
+chemistry: Beryllium | Q569
+chemistry: Bismuth | Q942
+chemistry: Boric acid | Q187045
+chemistry: Boron | Q618
+chemistry: Brass | Q39782
+chemistry: Bromine | Q879
+chemistry: Bronze | Q34095
+chemistry: Butane | Q134192
+chemistry: Cadmium | Q1091
+chemistry: Caesium | Q1108
+chemistry: Calcium | Q706
+chemistry: Calcium carbonate | Q23767
+chemistry: Calcium chloride | Q208451
+chemistry: Carbon monoxide | Q2025
+chemistry: Carbon nanotube | Q1778729
+chemistry: Carbonate | Q181699
+chemistry: Carboxylic acid | Q134856
+chemistry: Cast iron | Q483269
+chemistry: Cerium | Q1385
+chemistry: Chemical equation | Q182527
+chemistry: Chemical kinetics | Q209082
+chemistry: Chemical synthesis | Q273499
+chemistry: Chemistry | Q2329
+chemistry: Chloride | Q44791900
+chemistry: Chlorine | Q688
+chemistry: Chromatography | Q170050
+chemistry: Chromium | Q725
+chemistry: Citric acid | Q159683
+chemistry: Cobalt | Q740
+chemistry: Colloid | Q181780
+chemistry: Conservation of mass | Q483948
+chemistry: Copper | Q753
+chemistry: Corrosion | Q137056
+chemistry: Cyanide | Q55076544
+chemistry: Diamond | Q5283
+chemistry: Dispersion (chemistry) | Q178697
+chemistry: Dysprosium | Q1843
+chemistry: Electrochemistry | Q7877
+chemistry: Emulsion | Q187634
+chemistry: Environmental chemistry | Q321355
+chemistry: Erbium | Q1849
+chemistry: Ester | Q101487
+chemistry: Ethane | Q52858
+chemistry: Ethanol | Q153
+chemistry: Ether | Q103230
+chemistry: Ethylene | Q151313
+chemistry: Europium | Q1396
+chemistry: Filtration | Q244772
+chemistry: Fire | Q3196
+chemistry: Fluorine | Q650
+chemistry: Foam | Q215414
+chemistry: Formaldehyde | Q161210
+chemistry: Francium | Q671
+chemistry: Gadolinium | Q1832
+chemistry: Gallium | Q861
+chemistry: Gel | Q185744
+chemistry: Germanium | Q867
+chemistry: Gold | Q897
+chemistry: Graphite | Q5309
+chemistry: Haber–Bosch process | Q213669
+chemistry: Hafnium | Q1119
+chemistry: Helium | Q560
+chemistry: Holmium | Q1846
+chemistry: Hydrochloric acid | Q2409
+chemistry: Hydrofluoric acid | Q209569
+chemistry: Hydrogen peroxide | Q171877
+chemistry: Ice | Q23392
+chemistry: Indium | Q1094
+chemistry: Inorganic compound | Q190065
+chemistry: Intermolecular force | Q245031
+chemistry: Iodine | Q1103
+chemistry: Iridium | Q877
+chemistry: Ketone | Q170744
+chemistry: Krypton | Q888
+chemistry: Lactic acid | Q161249
+chemistry: Lanthanide | Q19569
+chemistry: Lanthanum | Q1801
+chemistry: Lead | Q708
+chemistry: Lithium | Q568
+chemistry: Lutetium | Q1857
+chemistry: Magnesium | Q660
+chemistry: Magnesium sulfate | Q288266
+chemistry: Manganese | Q731
+chemistry: Mass spectrometry | Q180809
+chemistry: Materials science | Q228736
+chemistry: Medicinal chemistry | Q243455
+chemistry: Mercury (element) | Q925
+chemistry: Metallic bonding | Q191390
+chemistry: Metalloid | Q19596
+chemistry: Methane | Q37129
+chemistry: Methanol | Q14982
+chemistry: Molybdenum | Q1053
+chemistry: Neodymium | Q1388
+chemistry: Neon | Q654
+chemistry: Neptunium | Q1105
+chemistry: Nickel | Q744
+chemistry: Niobium | Q1046
+chemistry: Nitrate | Q49916468
+chemistry: Nitric acid | Q83320
+chemistry: Nitrous oxide | Q905750
+chemistry: Nuclear chemistry | Q243545
+chemistry: Nuclide | Q108149
+chemistry: Nylon | Q177941
+chemistry: Oil | Q42962
+chemistry: Organic compound | Q174211
+chemistry: Organometallic chemistry | Q237200
+chemistry: Organosilicon chemistry | Q422789
+chemistry: Organosulfur chemistry | Q422785
+chemistry: Osmium | Q751
+chemistry: Oxide | Q50690
+chemistry: Ozone | Q36933
+chemistry: Palladium | Q1089
+chemistry: Phase diagram | Q186693
+chemistry: Phenol | Q130336
+chemistry: Phosphoric acid | Q184782
+chemistry: Phosphorus | Q674
+chemistry: Photochemistry | Q188651
+chemistry: Physical chemistry | Q11372
+chemistry: Platinum | Q880
+chemistry: Plutonium | Q1102
+chemistry: Polonium | Q979
+chemistry: Polyester | Q188245
+chemistry: Polyethylene | Q143429
+chemistry: Polymer chemistry | Q750446
+chemistry: Polypropylene | Q146174
+chemistry: Polyvinyl chloride | Q146368
+chemistry: Potassium | Q703
+chemistry: Potassium hydroxide | Q132298
+chemistry: Potassium nitrate | Q177836
+chemistry: Praseodymium | Q1386
+chemistry: Promethium | Q1809
+chemistry: Propane | Q131189
+chemistry: Properties of water | Q6478447
+chemistry: Propylene | Q151324
+chemistry: Protactinium | Q1109
+chemistry: Quantum chemistry | Q188403
+chemistry: Radical (chemistry) | Q185056
+chemistry: Radium | Q1128
+chemistry: Radon | Q1133
+chemistry: Reaction mechanism | Q373406
+chemistry: Rhenium | Q737
+chemistry: Rhodium | Q1087
+chemistry: Rubidium | Q895
+chemistry: Ruthenium | Q1086
+chemistry: Samarium | Q1819
+chemistry: Scandium | Q713
+chemistry: Selenium | Q876
+chemistry: Silicon | Q670
+chemistry: Silicone | Q146439
+chemistry: Silver | Q1090
+chemistry: Sodium | Q658
+chemistry: Sodium bicarbonate | Q179731
+chemistry: Sodium carbonate | Q190227
+chemistry: Sodium chloride | Q2314
+chemistry: Sodium hydroxide | Q102769
+chemistry: Sodium nitrate | Q184373
+chemistry: Sodium silicate | Q54910469
+chemistry: Sodium sulfate | Q211737
+chemistry: Spectroscopy | Q483666
+chemistry: Stainless steel | Q172587
+chemistry: Steel | Q11427
+chemistry: Strontium | Q938
+chemistry: Substance (chemistry) | Q79529
+chemistry: Substitution reaction | Q503396
+chemistry: Sulfate | Q25997675
+chemistry: Sulfur | Q682
+chemistry: Sulfuric acid | Q4118
+chemistry: Suspension (chemistry) | Q26100
+chemistry: Syngas | Q3273339
+chemistry: Tannin | Q187607
+chemistry: Tantalum | Q1123
+chemistry: Technetium | Q1054
+chemistry: Tellurium | Q1100
+chemistry: Terbium | Q1838
+chemistry: Thallium | Q932
+chemistry: Thiol | Q220410
+chemistry: Thorium | Q1115
+chemistry: Thulium | Q1853
+chemistry: Tin | Q1096
+chemistry: Titanium | Q716
+chemistry: Titanium dioxide | Q193521
+chemistry: Transition metal | Q19588
+chemistry: Tungsten | Q743
+chemistry: Uranium | Q1098
+chemistry: Urea | Q48318
+chemistry: Valence bond theory | Q517973
+chemistry: Vanadium | Q722
+chemistry: Water vapor | Q190120
+chemistry: Wrought iron | Q860451
+chemistry: Xenon | Q1106
+chemistry: Ytterbium | Q1855
+chemistry: Yttrium | Q941
+chemistry: Zinc | Q758
+chemistry: Zirconium | Q1038
+
+earth-science: Abyssal plain | Q570554
+earth-science: Acid rain | Q40178
+earth-science: Air mass | Q216823
+earth-science: Alluvial fan | Q465088
+earth-science: Amber | Q25381
+earth-science: Archipelago | Q33837
+earth-science: Artificial island | Q13691
+earth-science: Asbestos | Q104085
+earth-science: Atmospheric circulation | Q2615451
+earth-science: Atmospheric pressure | Q81809
+earth-science: Atmospheric science | Q757520
+earth-science: Atoll | Q42523
+earth-science: Aurora | Q40609
+earth-science: Autumn | Q1314
+earth-science: Avalanche | Q7935
+earth-science: Basalt | Q43338
+earth-science: Bauxite | Q102078
+earth-science: Bay | Q39594
+earth-science: Beach | Q40080
+earth-science: Blizzard | Q205418
+earth-science: Body of water | Q15324
+earth-science: Bog | Q1681353
+earth-science: Breccia | Q191250
+earth-science: Cambrian | Q79064
+earth-science: Cambrian explosion | Q32919
+earth-science: Canyon | Q150784
+earth-science: Cenozoic | Q102416
+earth-science: Cirrus cloud | Q185638
+earth-science: Clay | Q42302
+earth-science: Cliff | Q107679
+earth-science: Climate science | Q52139
+earth-science: Coast | Q93352
+earth-science: Conglomerate (geology) | Q191704
+earth-science: Continental shelf | Q134851
+earth-science: Coral reef | Q11292
+earth-science: Cretaceous | Q44626
+earth-science: Cretaceous–Paleogene extinction event | Q55811
+earth-science: Cryosphere | Q493109
+earth-science: Cumulonimbus cloud | Q182311
+earth-science: Cumulus cloud | Q14189
+earth-science: Cyclone | Q79602
+earth-science: Dew | Q41097
+earth-science: Drainage basin | Q166620
+earth-science: Drought | Q43059
+earth-science: Dry season | Q146575
+earth-science: Dune | Q25391
+earth-science: Dust | Q165632
+earth-science: Dust storm | Q182878
+earth-science: Earth science | Q8008
+earth-science: Earth's crust | Q15316
+earth-science: Earth's inner core | Q394352
+earth-science: Earth's magnetic field | Q6500960
+earth-science: Earth's mantle | Q101949
+earth-science: Earth's outer core | Q857867
+earth-science: El Niño–Southern Oscillation | Q14524818
+earth-science: Emerald | Q43513
+earth-science: Estuary | Q47053
+earth-science: Extinction event | Q55814
+earth-science: Extratropical cyclone | Q1063457
+earth-science: Feldspar | Q170258
+earth-science: Fjord | Q45776
+earth-science: Flood | Q8068
+earth-science: Floodplain | Q193110
+earth-science: Fog | Q37477
+earth-science: Fold (geology) | Q81659
+earth-science: Forest | Q4421
+earth-science: Frost | Q4590598
+earth-science: Gemstone | Q83437
+earth-science: Geochronology | Q213891
+earth-science: Geodesy | Q131089
+earth-science: Geomorphology | Q52109
+earth-science: Geophysics | Q46255
+earth-science: Geyser | Q83471
+earth-science: Gneiss | Q166409
+earth-science: Granite | Q41177
+earth-science: Grassland | Q1006733
+earth-science: Gravel | Q133833
+earth-science: Great Oxidation Event | Q837561
+earth-science: Gypsum | Q82658
+earth-science: Hadley cell | Q338589
+earth-science: Hail | Q37602
+earth-science: Hill | Q54050
+earth-science: History of Earth | Q156312
+earth-science: Holocene | Q25445
+earth-science: Hot spring | Q177380
+earth-science: Hotspot (geology) | Q105131
+earth-science: Humidity | Q180600
+earth-science: Hydrography | Q182468
+earth-science: Hydrology | Q42250
+earth-science: Hydrosphere | Q83169
+earth-science: Ice sheet | Q12599
+earth-science: Ice shelf | Q46966
+earth-science: Iceberg | Q47568
+earth-science: Impact crater | Q55818
+earth-science: Internal structure of Earth | Q1664027
+earth-science: Ivory | Q82001
+earth-science: Jade | Q175089
+earth-science: Jet stream | Q202325
+earth-science: Jungle | Q191086
+earth-science: Jurassic | Q45805
+earth-science: Kaolinite | Q223197
+earth-science: Karst | Q16817
+earth-science: Köppen climate classification | Q124095
+earth-science: Lagoon | Q187223
+earth-science: Land reclamation | Q1130322
+earth-science: Landform | Q271669
+earth-science: Landslide | Q167903
+earth-science: Late Ordovician mass extinction | Q1065985
+earth-science: Lava | Q40157
+earth-science: Lightning | Q33741
+earth-science: Limestone | Q23757
+earth-science: Limnology | Q165838
+earth-science: Lithosphere | Q83296
+earth-science: Low-pressure area | Q209190
+earth-science: Mangrove | Q19756
+earth-science: Marble | Q40861
+earth-science: Marsh | Q30198
+earth-science: Meadow | Q7777019
+earth-science: Meander | Q180537
+earth-science: Mesa | Q623319
+earth-science: Mesozoic | Q83222
+earth-science: Meteorite | Q60186
+earth-science: Mica | Q114675
+earth-science: Mid-ocean ridge | Q104698
+earth-science: Mineralogy | Q83353
+earth-science: Monsoon | Q42967
+earth-science: Moraine | Q2610088
+earth-science: Mountain pass | Q133056
+earth-science: Mountain range | Q46831
+earth-science: Natural disaster | Q8065
+earth-science: Natural environment | Q43619
+earth-science: Natural resource | Q188460
+earth-science: Neogene | Q103924
+earth-science: Oasis | Q43742
+earth-science: Oceanic trench | Q119253
+earth-science: Oceanography | Q43518
+earth-science: Oil shale | Q221378
+earth-science: Ore | Q102798
+earth-science: Ozone depletion | Q183140
+earth-science: Paleogene | Q55810
+earth-science: Paleozoic | Q75507
+earth-science: Pearl | Q43436
+earth-science: Peat | Q184624
+earth-science: Pedosphere | Q941094
+earth-science: Peninsula | Q34763
+earth-science: Permafrost | Q179918
+earth-science: Permian | Q76402
+earth-science: Permian–Triassic extinction event | Q141118
+earth-science: Petrology | Q163082
+earth-science: Phanerozoic | Q101313
+earth-science: Plain | Q160091
+earth-science: Plateau | Q75520
+earth-science: Polar vortex | Q1197111
+earth-science: Polder | Q106259
+earth-science: Pond | Q12719646
+earth-science: Prairie | Q194281
+earth-science: Precambrian | Q103910
+earth-science: Pyroxene | Q192880
+earth-science: Quartz | Q43010
+earth-science: Quaternary | Q26185
+earth-science: Rain | Q7925
+earth-science: Rainbow | Q1052
+earth-science: Rainforest | Q9444
+earth-science: Rapids | Q695793
+earth-science: River delta | Q43197
+earth-science: Ruby | Q43088
+earth-science: Sand | Q34679
+earth-science: Sandstone | Q13085
+earth-science: Sapphire | Q127583
+earth-science: Savanna | Q42320
+earth-science: Schist | Q15315
+earth-science: Sea | Q165
+earth-science: Sea ice | Q213926
+earth-science: Sea level | Q125465
+earth-science: Seabed | Q468469
+earth-science: Seamount | Q503269
+earth-science: Season | Q24384
+earth-science: Sedimentary basin | Q785020
+earth-science: Seismology | Q83371
+earth-science: Sky | Q527
+earth-science: Slate | Q207079
+earth-science: Snow | Q7561
+earth-science: Soil fertility | Q202080
+earth-science: Soil formation | Q282070
+earth-science: Soil science | Q9161265
+earth-science: Spring (hydrology) | Q124714
+earth-science: Spring (season) | Q1312
+earth-science: Steppe | Q123991
+earth-science: Storm | Q81054
+earth-science: Strait | Q37901
+earth-science: Stratigraphy | Q134783
+earth-science: Summer | Q1313
+earth-science: Swamp | Q166735
+earth-science: Taiga | Q69564
+earth-science: Talc | Q134583
+earth-science: Temperate broadleaf and mixed forests | Q622896
+earth-science: Temperate climate | Q167466
+earth-science: Thermohaline circulation | Q463223
+earth-science: Thrust fault | Q496325
+earth-science: Trade winds | Q160603
+earth-science: Triassic | Q47158
+earth-science: Triassic–Jurassic extinction | Q835034
+earth-science: Tropical climate | Q135712
+earth-science: Tropical rainforest | Q199403
+earth-science: Tuff | Q484924
+earth-science: Tundra | Q43262
+earth-science: Walker circulation | Q2142205
+earth-science: Waterfall | Q34038
+earth-science: Weather forecasting | Q182868
+earth-science: Weather front | Q189796
+earth-science: Wet season | Q3117517
+earth-science: Wetland | Q170321
+earth-science: Wildfire | Q169950
+earth-science: Winter | Q1311
+
+mathematics: 1 | Q199
+mathematics: Abelian group | Q181296
+mathematics: Abstract algebra | Q159943
+mathematics: Abstract machine | Q787114
+mathematics: Algebraic geometry | Q180969
+mathematics: Algebraic number field | Q616608
+mathematics: Algebraic number theory | Q613048
+mathematics: Algebraic structure | Q205464
+mathematics: Algebraic topology | Q212803
+mathematics: Algebraic variety | Q648995
+mathematics: Analytic geometry | Q134787
+mathematics: Analytic number theory | Q10843274
+mathematics: Applied mathematics | Q33521
+mathematics: Arabic numerals | Q29961325
+mathematics: Area | Q11500
+mathematics: Associative property | Q177251
+mathematics: Average | Q202785
+mathematics: Axiom of choice | Q179692
+mathematics: Bayes' theorem | Q182505
+mathematics: Bayesian inference | Q812535
+mathematics: Binary number | Q3913
+mathematics: Binomial distribution | Q185547
+mathematics: Calculus | Q149972
+mathematics: Calculus of variations | Q216861
+mathematics: Cardinality | Q4049983
+mathematics: Category theory | Q217413
+mathematics: Cauchy's integral formula | Q913764
+mathematics: Central limit theorem | Q190391
+mathematics: Chaos theory | Q166314
+mathematics: Chi-squared test | Q1071004
+mathematics: Class field theory | Q1744580
+mathematics: Coding theory | Q602136
+mathematics: Combination | Q202805
+mathematics: Commutative algebra | Q727659
+mathematics: Commutative property | Q165474
+mathematics: Commutative ring | Q858656
+mathematics: Compact space | Q381892
+mathematics: Complex analysis | Q193756
+mathematics: Computability theory | Q818930
+mathematics: Conic section | Q124255
+mathematics: Conjecture | Q319141
+mathematics: Continuous function | Q170058
+mathematics: Control theory | Q6501221
+mathematics: Convex set | Q193657
+mathematics: Coordinate system | Q11210
+mathematics: Correlation | Q186290
+mathematics: Covariance | Q201984
+mathematics: Cross product | Q178192
+mathematics: Cube | Q812880
+mathematics: Curve | Q161973
+mathematics: Data compression | Q2493
+mathematics: Decimal | Q81365
+mathematics: Del | Q334508
+mathematics: Design of experiments | Q2334061
+mathematics: Determinant | Q178546
+mathematics: Differential calculus | Q149999
+mathematics: Differential geometry | Q188444
+mathematics: Dimension | Q4440864
+mathematics: Diophantine equation | Q905896
+mathematics: Discrete mathematics | Q121416
+mathematics: Discrete uniform distribution | Q3574718
+mathematics: Distance | Q126017
+mathematics: Distributive property | Q187959
+mathematics: Division (mathematics) | Q1226939
+mathematics: Dot product | Q181365
+mathematics: Dynamical system | Q638328
+mathematics: Dynamical systems theory | Q3174497
+mathematics: Eigenvalues and eigenvectors | Q190524
+mathematics: Elementary algebra | Q211294
+mathematics: Ellipse | Q40112
+mathematics: Empty set | Q226183
+mathematics: Equality (mathematics) | Q842346
+mathematics: Equation solving | Q1879820
+mathematics: Equivalence relation | Q130998
+mathematics: Error detection and correction | Q1062839
+mathematics: Euclid's theorem | Q1506253
+mathematics: Euclidean algorithm | Q230848
+mathematics: Euclidean geometry | Q162886
+mathematics: Euclidean plane | Q17285
+mathematics: Euclidean vector | Q44528
+mathematics: Euler characteristic | Q852973
+mathematics: Euler's formula | Q184871
+mathematics: Euler's identity | Q204819
+mathematics: Expected value | Q200125
+mathematics: Exponential distribution | Q237193
+mathematics: Exponential function | Q168698
+mathematics: Factorial | Q120976
+mathematics: Fermat's Last Theorem | Q132469
+mathematics: Fibonacci sequence | Q23835349
+mathematics: Field (mathematics) | Q190109
+mathematics: First-order logic | Q4055684
+mathematics: Formula | Q976981
+mathematics: Fourier analysis | Q1365258
+mathematics: Fourier series | Q179467
+mathematics: Fourier transform | Q6520159
+mathematics: Function composition | Q244761
+mathematics: Functional analysis | Q190549
+mathematics: Fundamental group | Q662830
+mathematics: Fundamental theorem of algebra | Q192760
+mathematics: Fundamental theorem of arithmetic | Q670235
+mathematics: Fundamental theorem of calculus | Q1217677
+mathematics: Galois theory | Q92552
+mathematics: Game theory | Q44455
+mathematics: Gamma function | Q190573
+mathematics: Gaussian elimination | Q2658
+mathematics: General topology | Q621550
+mathematics: Golden ratio | Q41690
+mathematics: Graph (discrete mathematics) | Q141488
+mathematics: Graph of a function | Q182598
+mathematics: Group representation | Q1055807
+mathematics: Group theory | Q874429
+mathematics: Gödel's incompleteness theorems | Q200787
+mathematics: Harmonic analysis | Q876215
+mathematics: Hilbert space | Q190056
+mathematics: Hilbert's problems | Q273167
+mathematics: Holomorphic function | Q207476
+mathematics: Homological algebra | Q579978
+mathematics: Homology (mathematics) | Q1144780
+mathematics: Homotopy | Q746083
+mathematics: Hyperbola | Q165301
+mathematics: Hyperbolic functions | Q204034
+mathematics: Imaginary number | Q9165172
+mathematics: Imaginary unit | Q193796
+mathematics: Inequality (mathematics) | Q28113351
+mathematics: Intersection (set theory) | Q185837
+mathematics: Inverse function | Q191884
+mathematics: Irrational number | Q607728
+mathematics: Isomorphism | Q189112
+mathematics: Knot theory | Q849798
+mathematics: Laplace transform | Q199691
+mathematics: Laplace's equation | Q339444
+mathematics: Law of large numbers | Q207952
+mathematics: Length | Q36253
+mathematics: Limit of a function | Q33540
+mathematics: Limit of a sequence | Q847204
+mathematics: Line (geometry) | Q37105
+mathematics: Linear equation | Q484637
+mathematics: Linear programming | Q202843
+mathematics: Manifold | Q203920
+mathematics: Markov chain | Q176645
+mathematics: Mathematical analysis | Q7754
+mathematics: Mathematical constant | Q186509
+mathematics: Mathematical induction | Q178377
+mathematics: Mathematical optimization | Q141495
+mathematics: Mathematics | Q395
+mathematics: Median | Q226995
+mathematics: Meta-analysis | Q815382
+mathematics: Metric space | Q180953
+mathematics: Mode (statistics) | Q188224
+mathematics: Modular arithmetic | Q319400
+mathematics: Module (mathematics) | Q18848
+mathematics: Multiple integral | Q844937
+mathematics: Naive set theory | Q903783
+mathematics: Negative number | Q200227
+mathematics: Non-Euclidean geometry | Q233858
+mathematics: Nonlinear programming | Q769909
+mathematics: Nth root | Q601053
+mathematics: Number | Q11563
+mathematics: Numeral system | Q122653
+mathematics: Numerical analysis | Q11216
+mathematics: Numerical digit | Q82990
+mathematics: Numerical integration | Q753445
+mathematics: Open set | Q213363
+mathematics: Operations research | Q194292
+mathematics: Order of operations | Q845118
+mathematics: Ordinary differential equation | Q465274
+mathematics: P versus NP problem | Q746242
+mathematics: P-value | Q253255
+mathematics: Parabola | Q48297
+mathematics: Parametric equation | Q35889
+mathematics: Parity (mathematics) | Q230967
+mathematics: Partial derivative | Q186475
+mathematics: Partial differential equation | Q271977
+mathematics: Percentage | Q11229
+mathematics: Permutation | Q161519
+mathematics: Poincaré conjecture | Q203586
+mathematics: Point (geometry) | Q44946
+mathematics: Poisson distribution | Q205692
+mathematics: Polar coordinate system | Q62494
+mathematics: Polyhedron | Q172937
+mathematics: Positional notation | Q1747853
+mathematics: Prime number theorem | Q386292
+mathematics: Probability density function | Q207522
+mathematics: Probability distribution | Q200726
+mathematics: Probability theory | Q5862903
+mathematics: Propositional logic | Q200694
+mathematics: Quadratic equation | Q41299
+mathematics: Quadrilateral | Q36810
+mathematics: Random variable | Q176623
+mathematics: Randomized controlled trial | Q1436668
+mathematics: Regression analysis | Q208042
+mathematics: Representation theory | Q13220368
+mathematics: Riemann hypothesis | Q205966
+mathematics: Riemann surface | Q753035
+mathematics: Riemannian geometry | Q761383
+mathematics: Riemannian manifold | Q632814
+mathematics: Right angle | Q210
+mathematics: Ring (mathematics) | Q161172
+mathematics: Ring theory | Q1208658
+mathematics: Roman numerals | Q38918
+mathematics: Russell's paradox | Q33401
+mathematics: Scientific notation | Q219142
+mathematics: Series (mathematics) | Q170198
+mathematics: Set theory | Q12482
+mathematics: Sheaf (mathematics) | Q595298
+mathematics: Solid angle | Q208476
+mathematics: Square | Q164
+mathematics: Standard deviation | Q159375
+mathematics: Standard error | Q620994
+mathematics: Statistical hypothesis test | Q210832
+mathematics: Statistical population | Q49918
+mathematics: Stochastic process | Q176737
+mathematics: Student's t-test | Q309479
+mathematics: Subset | Q177646
+mathematics: Subtraction | Q40754
+mathematics: Survey methodology | Q814232
+mathematics: Taylor series | Q131187
+mathematics: Tensor | Q188524
+mathematics: Tessellation | Q214856
+mathematics: Theorem | Q65943
+mathematics: Theoretical computer science | Q2878974
+mathematics: Three-dimensional space | Q34929
+mathematics: Topological space | Q179899
+mathematics: Trigonometric functions | Q93344
+mathematics: Union (set theory) | Q185359
+mathematics: Variable (mathematics) | Q50701
+mathematics: Variance | Q175199
+mathematics: Vector calculus | Q200802
+mathematics: Venn diagram | Q190763
+mathematics: Volume | Q39297
+
+computer-science: 16-bit computing | Q194368
+computer-science: 32-bit computing | Q225147
+computer-science: 64-bit computing | Q252132
+computer-science: 8-bit computing | Q270159
+computer-science: AI alignment | Q24882728
+computer-science: AI art | Q65066631
+computer-science: AND gate | Q560370
+computer-science: API | Q165194
+computer-science: ARM architecture family | Q16980
+computer-science: ARPANET | Q177524
+computer-science: ASCII | Q8815
+computer-science: Abacus | Q12806
+computer-science: Abstract data type | Q827335
+computer-science: Abstraction (computer science) | Q224055
+computer-science: Adder (electronics) | Q376953
+computer-science: Analog computer | Q63759
+computer-science: Arithmetic logic unit | Q192903
+computer-science: Artificial general intelligence | Q2264109
+computer-science: Associative array | Q80585
+computer-science: Asynchronous circuit | Q629971
+computer-science: Augmented reality | Q254183
+computer-science: Automata theory | Q214526
+computer-science: B-tree | Q677051
+computer-science: BIOS | Q226264
+computer-science: Backup | Q194274
+computer-science: Barcode | Q856
+computer-science: Binary file | Q218013
+computer-science: Binary multiplier | Q1377144
+computer-science: Binary search tree | Q623818
+computer-science: Biometrics | Q177765
+computer-science: BitTorrent | Q133862
+computer-science: Blog | Q30849
+computer-science: Blu-ray | Q47770
+computer-science: Bluetooth | Q39531
+computer-science: Boolean satisfiability problem | Q875276
+computer-science: Booting | Q180256
+computer-science: Breadth-first search | Q325904
+computer-science: Brute-force search | Q850362
+computer-science: Bubble sort | Q60864
+computer-science: Bulletin board system | Q210499
+computer-science: Bus (computing) | Q178048
+computer-science: Bytecode | Q837330
+computer-science: Cache (computing) | Q165596
+computer-science: Cache replacement policies | Q13404475
+computer-science: Calculator | Q31087
+computer-science: Calling convention | Q759895
+computer-science: Carbon (API) | Q1035519
+computer-science: Cellular automaton | Q189156
+computer-science: Cellular network | Q535695
+computer-science: Character encoding | Q184759
+computer-science: Chinese room | Q304726
+computer-science: Chomsky hierarchy | Q190913
+computer-science: Client–server model | Q146813
+computer-science: Clock rate | Q911691
+computer-science: Cloud computing | Q483639
+computer-science: Cocoa (API) | Q1051988
+computer-science: Collation | Q1601543
+computer-science: Color management | Q166760
+computer-science: Common Gateway Interface | Q264364
+computer-science: Communication protocol | Q132364
+computer-science: Compact disc | Q34467
+computer-science: CompactFlash | Q678615
+computer-science: Complexity class | Q908207
+computer-science: Computational complexity | Q5157286
+computer-science: Computer architecture | Q173212
+computer-science: Computer chess | Q1122588
+computer-science: Computer cluster | Q206637
+computer-science: Computer engineering | Q428691
+computer-science: Computer file | Q82753
+computer-science: Computer graphics (computer science) | Q150971
+computer-science: Computer hardware | Q3966
+computer-science: Computer memory | Q5830907
+computer-science: Computer simulation | Q925667
+computer-science: Computer vision | Q844240
+computer-science: Computing | Q179310
+computer-science: Content delivery network | Q72588
+computer-science: Control flow | Q868299
+computer-science: Conway's Game of Life | Q244615
+computer-science: Coprocessor | Q859595
+computer-science: DVD | Q5294
+computer-science: Data communication | Q389772
+computer-science: Data model | Q1172480
+computer-science: Data storage | Q57515336
+computer-science: Debugging | Q845566
+computer-science: Declarative programming | Q531152
+computer-science: Deep learning | Q197536
+computer-science: Deep web | Q221989
+computer-science: Depth-first search | Q816319
+computer-science: Desktop computer | Q56155
+computer-science: Deterministic algorithm | Q1064349
+computer-science: Device driver | Q1033951
+computer-science: Digital data | Q173285
+computer-science: Digital signal processor | Q106370
+computer-science: Direct3D | Q939208
+computer-science: DirectX | Q188695
+computer-science: Distributed computing | Q180634
+computer-science: Divide-and-conquer algorithm | Q671298
+computer-science: Domain name | Q32635
+computer-science: Download | Q7126717
+computer-science: Dynamic random-access memory | Q189396
+computer-science: Email | Q9158
+computer-science: Embedded system | Q193040
+computer-science: Encapsulation (computer programming) | Q1305241
+computer-science: Endianness | Q339338
+computer-science: Error correction code | Q55611017
+computer-science: Ethernet | Q79984
+computer-science: Exception handling | Q471748
+computer-science: Executable | Q778586
+computer-science: Existential risk from artificial intelligence | Q21715237
+computer-science: Expansion card | Q216158
+computer-science: ExpressCard | Q1142441
+computer-science: File Allocation Table | Q190167
+computer-science: File Transfer Protocol | Q42283
+computer-science: File sharing | Q22666
+computer-science: Filename extension | Q186157
+computer-science: Flash memory | Q174077
+computer-science: Flip-flop (electronics) | Q183406
+computer-science: Floating-point arithmetic | Q117879
+computer-science: Floating-point unit | Q733507
+computer-science: Floppy disk | Q5293
+computer-science: Flowchart | Q185092
+computer-science: Formal specification | Q1437424
+computer-science: Front-side bus | Q272695
+computer-science: Function (computer programming) | Q190686
+computer-science: GSM | Q46904
+computer-science: General-purpose computing on graphics processing units | Q971505
+computer-science: Generative AI | Q117246174
+computer-science: Graphics card | Q4308
+computer-science: Graphics processing unit | Q183484
+computer-science: Grid computing | Q249999
+computer-science: HFS Plus | Q1071337
+computer-science: HTTP | Q8777
+computer-science: HTTPS | Q44484
+computer-science: Hard disk drive | Q4439
+computer-science: Hardware acceleration | Q600158
+computer-science: Hash table | Q207440
+computer-science: Hashtag | Q278485
+computer-science: Heap (data structure) | Q274089
+computer-science: Heapsort | Q474095
+computer-science: Home computer | Q473708
+computer-science: Home page | Q11439
+computer-science: Human–computer interaction | Q207434
+computer-science: Hyperlink | Q102014
+computer-science: IBM PC compatible | Q751046
+computer-science: IP address | Q11135
+computer-science: IPv4 | Q11103
+computer-science: IPv6 | Q2551624
+computer-science: IRC | Q73
+computer-science: ISO 9660 | Q815645
+computer-science: Imperative programming | Q275596
+computer-science: Industry Standard Architecture | Q273326
+computer-science: Information retrieval | Q816826
+computer-science: Information system | Q121182
+computer-science: Information technology | Q11661
+computer-science: Inheritance (object-oriented programming) | Q212542
+computer-science: Input device | Q864114
+computer-science: Input/output | Q219320
+computer-science: Instant messaging | Q58199
+computer-science: Instruction set architecture | Q272683
+computer-science: Interface (computing) | Q23808
+computer-science: Internet Message Access Protocol | Q166936
+computer-science: Internet Protocol | Q8795
+computer-science: Internet access | Q1472399
+computer-science: Internet forum | Q168210
+computer-science: Internet of things | Q251212
+computer-science: Internet service provider | Q11371
+computer-science: Interpreter (computing) | Q183065
+computer-science: Intranet | Q483426
+computer-science: Inverter (logic gate) | Q664575
+computer-science: Iteration | Q651022
+computer-science: Kolmogorov complexity | Q1456811
+computer-science: Laptop | Q3962
+computer-science: Large language model | Q115305900
+computer-science: LaserDisc | Q273309
+computer-science: Library (computing) | Q188860
+computer-science: Logic programming | Q275603
+computer-science: MIPS architecture | Q527464
+computer-science: Machine translation | Q79798
+computer-science: Macro (computer science) | Q629579
+computer-science: Mainframe computer | Q177234
+computer-science: Memory card | Q183731
+computer-science: Memory management | Q2308807
+computer-science: Merge sort | Q189057
+computer-science: Metadata | Q180160
+computer-science: Microcomputer | Q32738
+computer-science: Microprocessor | Q5297
+computer-science: Mobile device | Q5082128
+computer-science: Modem | Q5607
+computer-science: Modular programming | Q6453666
+computer-science: Monitor (synchronization) | Q1062162
+computer-science: Moore's law | Q178655
+computer-science: Motherboard | Q4321
+computer-science: Multi-core processor | Q555032
+computer-science: MultiMediaCard | Q646104
+computer-science: Multithreading (computer architecture) | Q1064412
+computer-science: NAND gate | Q575178
+computer-science: NOR gate | Q8065380
+computer-science: NP (complexity) | Q628036
+computer-science: NP-hardness | Q1137554
+computer-science: NTFS | Q183205
+computer-science: Napster | Q275141
+computer-science: Natural language processing | Q30642
+computer-science: Network interface controller | Q165233
+computer-science: Network packet | Q214111
+computer-science: Network switch | Q4503
+computer-science: Network topology | Q145490
+computer-science: Node (computer networking) | Q173106
+computer-science: Non-volatile memory | Q10997658
+computer-science: Nondeterministic Turing machine | Q1190223
+computer-science: OR gate | Q560398
+computer-science: Object code | Q157965
+computer-science: Online chat | Q287198
+computer-science: Online dating | Q612825
+computer-science: Open Database Connectivity | Q212606
+computer-science: Open source | Q39162
+computer-science: OpenGL | Q178570
+computer-science: Optical computing | Q176541
+computer-science: Output device | Q778637
+computer-science: P (complexity) | Q846354
+computer-science: PC Card | Q932506
+computer-science: PCI Express | Q206924
+computer-science: Packet switching | Q193446
+computer-science: Parallel ATA | Q230360
+computer-science: Parallel computing | Q232661
+computer-science: Parameter (computer programming) | Q1410440
+computer-science: Patch (computing) | Q208218
+computer-science: Peer-to-peer | Q161410
+computer-science: Peripheral Component Interconnect | Q191012
+computer-science: Personal computer | Q16338
+computer-science: Plain text | Q1145976
+computer-science: Plug and play | Q857815
+computer-science: Pointer (computer programming) | Q118155
+computer-science: Polymorphism (computer science) | Q3240252
+computer-science: Private network | Q11186
+computer-science: Processor (computing) | Q1466064
+computer-science: Processor register | Q187466
+computer-science: Programming paradigm | Q188267
+computer-science: Proxy server | Q11189
+computer-science: Punched card | Q183414
+computer-science: Pushdown automaton | Q751443
+computer-science: QR code | Q12203
+computer-science: Quantum computing | Q17995793
+computer-science: RAID | Q179299
+computer-science: Read-only memory | Q160710
+computer-science: Real-time clock | Q862594
+computer-science: Real-time computing | Q3988
+computer-science: Reboot | Q1709148
+computer-science: Red–black tree | Q506496
+computer-science: Reinforcement learning | Q830687
+computer-science: Rendering (computer graphics) | Q176953
+computer-science: Reusability | Q1369184
+computer-science: Reverse proxy | Q1192309
+computer-science: Router (computing) | Q5318
+computer-science: Routing | Q22725
+computer-science: SATA | Q188639
+computer-science: SD card | Q466977
+computer-science: Search algorithm | Q755673
+computer-science: Server (computing) | Q44127
+computer-science: Shader | Q633182
+computer-science: Simple Mail Transfer Protocol | Q160453
+computer-science: Slide rule | Q190667
+computer-science: Smartphone | Q22645
+computer-science: Smartwatch | Q5362345
+computer-science: Social media | Q202833
+computer-science: Social networking service | Q3220391
+computer-science: Software bug | Q179550
+computer-science: Software design | Q857102
+computer-science: Software development | Q638608
+computer-science: Software documentation | Q181702
+computer-science: Software engineering | Q80993
+computer-science: Software maintenance | Q940053
+computer-science: Software prototyping | Q576460
+computer-science: Software testing | Q188522
+computer-science: Solid-state drive | Q487343
+computer-science: Sound card | Q4343
+computer-science: Space complexity | Q2098905
+computer-science: Spamming | Q83058
+computer-science: Speech recognition | Q189436
+computer-science: Static random-access memory | Q267416
+computer-science: String-searching algorithm | Q374040
+computer-science: Structured programming | Q223335
+computer-science: Subnet | Q11414
+computer-science: Supercomputer | Q121117
+computer-science: Supervised learning | Q334384
+computer-science: Synchronous circuit | Q1186179
+computer-science: Tablet computer | Q155972
+computer-science: Technological singularity | Q237525
+computer-science: Text file | Q86920
+computer-science: Time complexity | Q2393193
+computer-science: Tor (network) | Q202044
+computer-science: Transmission Control Protocol | Q8803
+computer-science: Tree (abstract data type) | Q223655
+computer-science: Tunneling protocol | Q957589
+computer-science: Turing Award | Q185667
+computer-science: Turing test | Q189223
+computer-science: UEFI | Q859398
+computer-science: URL | Q42253
+computer-science: USB flash drive | Q1647694
+computer-science: UTF-8 | Q193537
+computer-science: Universal Disk Format | Q853645
+computer-science: Universal Flash Storage | Q826138
+computer-science: Universal Product Code | Q1193047
+computer-science: Unix time | Q14654
+computer-science: Unsupervised learning | Q1152135
+computer-science: Usenet | Q193162
+computer-science: Variable (high-level programming language) | Q877977
+computer-science: Version control | Q189439
+computer-science: Very long instruction word | Q249743
+computer-science: Virtual memory | Q189401
+computer-science: Virtual reality | Q170519
+computer-science: Volatile memory | Q496533
+computer-science: Von Neumann architecture | Q189088
+computer-science: Vulkan | Q19407678
+computer-science: Weak artificial intelligence | Q17097955
+computer-science: Web 2.0 | Q131164
+computer-science: Web development | Q386275
+computer-science: Web page | Q36774
+computer-science: Web server | Q11288
+computer-science: Website | Q35127
+computer-science: Wi-Fi | Q29643
+computer-science: Wiki | Q171
+computer-science: Windows API | Q828191
+computer-science: Wireless mesh network | Q6453712
+computer-science: Wireless network | Q11375
+computer-science: Workstation | Q192525
+computer-science: XNOR gate | Q1336142
+computer-science: XOR gate | Q155516

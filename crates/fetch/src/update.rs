@@ -1,22 +1,13 @@
-use std::fs;
-use std::path::{Path, PathBuf};
-
 use corpus::{Article, CC_BY_SA_4_0, Header, Lang, Qid, Revision};
 use serde::Deserialize;
 
 use crate::{Client, Error, Result, Source, extract};
 
 #[derive(Debug, Clone, PartialEq, Eq)]
-struct Remote {
-    lang: Lang,
-    title: String,
-    revision: Revision,
-}
-
-#[derive(Debug, Clone, Copy, PartialEq, Eq)]
-pub enum Written {
-    Unchanged,
-    Written,
+pub struct Remote {
+    pub lang: Lang,
+    pub title: String,
+    pub revision: Revision,
 }
 
 // Why: the Action API takes at most 50 titles per request from a client without the bot right.
@@ -24,12 +15,22 @@ pub const BATCH: usize = 50;
 
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct Found {
-    qid: Qid,
+    pub qid: Qid,
     de: Remote,
     en: Remote,
 }
 
-pub fn lookup(client: &mut Client, sources: &[Source]) -> Result<Vec<Result<Found>>> {
+impl Found {
+    #[must_use]
+    pub const fn remote(&self, lang: Lang) -> &Remote {
+        match lang {
+            Lang::De => &self.de,
+            Lang::En => &self.en,
+        }
+    }
+}
+
+pub fn lookup(client: &mut Client, sources: &[&Source]) -> Result<Vec<Result<Found>>> {
     let en_api = api_url(Lang::En);
     let titles = join_titles(sources.iter().map(|source| source.title.as_str()));
     let body = client.get(
@@ -45,7 +46,7 @@ pub fn lookup(client: &mut Client, sources: &[Source]) -> Result<Vec<Result<Foun
     let en_batch = parse_query(&en_api, &body)?;
     let english: Vec<Result<(Qid, String, Remote)>> = sources
         .iter()
-        .map(|source| english(&en_api, &en_batch, &source.title))
+        .map(|source| english(&en_api, &en_batch, source))
         .collect();
 
     let de_api = api_url(Lang::De);
@@ -80,7 +81,8 @@ pub fn lookup(client: &mut Client, sources: &[Source]) -> Result<Vec<Result<Foun
         .collect())
 }
 
-fn english(url: &str, batch: &Query, title: &str) -> Result<(Qid, String, Remote)> {
+fn english(url: &str, batch: &Query, source: &Source) -> Result<(Qid, String, Remote)> {
+    let title = source.title.as_str();
     let page = batch.page(title).ok_or_else(|| Error::MissingArticle {
         lang: Lang::En,
         title: title.to_string(),
@@ -94,6 +96,15 @@ fn english(url: &str, batch: &Query, title: &str) -> Result<(Qid, String, Remote
             url: url.to_string(),
             problem: format!("no Wikidata id for `{title}`"),
         })?;
+    if let Some(expected) = source.qid
+        && expected != qid
+    {
+        return Err(Error::WrongItem {
+            title: title.to_string(),
+            expected,
+            found: qid,
+        });
+    }
     let de_title = page
         .langlinks
         .iter()
@@ -117,27 +128,8 @@ fn join_titles<'a>(titles: impl IntoIterator<Item = &'a str>) -> String {
     joined
 }
 
-pub fn update(
-    client: &mut Client,
-    domain_dir: &Path,
-    source: &Source,
-    found: &Found,
-    force: bool,
-) -> Result<[(Lang, Written); 2]> {
-    let mut written = [
-        (Lang::De, Written::Unchanged),
-        (Lang::En, Written::Unchanged),
-    ];
-    for (remote, slot) in [&found.de, &found.en].into_iter().zip(&mut written) {
-        *slot = (
-            remote.lang,
-            sync(client, domain_dir, source, found.qid, remote, force)?,
-        );
-    }
-    Ok(written)
-}
-
-fn header(source: &Source, qid: Qid, remote: &Remote) -> Header {
+#[must_use]
+pub fn header(source: &Source, qid: Qid, remote: &Remote) -> Header {
     Header {
         title: remote.title.clone(),
         qid,
@@ -149,7 +141,48 @@ fn header(source: &Source, qid: Qid, remote: &Remote) -> Header {
     }
 }
 
-fn render(header: Header, html: &str) -> String {
+pub fn fetch_html(client: &mut Client, remote: &Remote) -> Result<String> {
+    let url = format!(
+        "https://{}.wikipedia.org/w/rest.php/v1/revision/{}/html",
+        remote.lang, remote.revision
+    );
+    let html = client.get(&url, &[])?;
+    check_html(&html, remote.lang, remote.revision)
+        .map_err(|problem| Error::Response { url, problem })?;
+    Ok(html)
+}
+
+fn check_html(html: &str, lang: Lang, revision: Revision) -> core::result::Result<(), String> {
+    if html.trim().is_empty() {
+        return Err("an empty body".to_string());
+    }
+    let root = html
+        .find("<html")
+        .and_then(|start| html[start..].find('>').map(|end| &html[start..start + end]))
+        .ok_or_else(|| "a body without an <html> element".to_string())?;
+    let names_revision = root
+        .split_once(" about=\"")
+        .and_then(|(_, about)| about.split_once('"'))
+        .is_some_and(|(about, _)| {
+            about.starts_with(&format!("//{lang}.wikipedia.org/wiki/"))
+                && about.ends_with(&format!("/revision/{revision}"))
+        });
+    if !names_revision {
+        return Err(format!(
+            "HTML whose root does not name revision {revision} of {lang}.wikipedia.org"
+        ));
+    }
+    if !html.contains("parsoid-body") {
+        return Err("HTML without the Parsoid body".to_string());
+    }
+    if !html.trim_end().ends_with("</html>") {
+        return Err("HTML that ends before </html>".to_string());
+    }
+    Ok(())
+}
+
+#[must_use]
+pub fn render(header: Header, html: &str) -> String {
     let article = Article {
         blocks: extract(header.lang, html),
         header,
@@ -157,61 +190,6 @@ fn render(header: Header, html: &str) -> String {
     let mut text = String::with_capacity(html.len() / 4);
     corpus::write(&article, &mut text).expect("writing to a String cannot fail");
     text
-}
-
-fn sync(
-    client: &mut Client,
-    corpus_dir: &Path,
-    source: &Source,
-    qid: Qid,
-    remote: &Remote,
-    force: bool,
-) -> Result<Written> {
-    let dir = corpus_dir.join(remote.lang.as_str());
-    let path = dir.join(format!("{}.txt", source.slug()));
-    let committed = committed_revision(&path)?;
-    if !force && committed == Some(remote.revision) {
-        eprintln!(
-            "article lang={} path={} revision={} status=unchanged",
-            remote.lang,
-            path.display(),
-            remote.revision
-        );
-        return Ok(Written::Unchanged);
-    }
-    let url = format!(
-        "https://{}.wikipedia.org/w/rest.php/v1/revision/{}/html",
-        remote.lang, remote.revision
-    );
-    let html = client.get(&url, &[])?;
-    let text = render(header(source, qid, remote), &html);
-    fs::create_dir_all(&dir).map_err(|source| io_error(&dir, source))?;
-    fs::write(&path, &text).map_err(|source| io_error(&path, source))?;
-    eprintln!(
-        "article lang={} path={} revision={} bytes={} status=written",
-        remote.lang,
-        path.display(),
-        remote.revision,
-        text.len()
-    );
-    Ok(Written::Written)
-}
-
-fn committed_revision(path: &Path) -> Result<Option<Revision>> {
-    match fs::read_to_string(path) {
-        Ok(text) => Ok(corpus::parse_header(&text)
-            .ok()
-            .map(|header| header.revision)),
-        Err(err) if err.kind() == std::io::ErrorKind::NotFound => Ok(None),
-        Err(source) => Err(io_error(path, source)),
-    }
-}
-
-fn io_error(path: &Path, source: std::io::Error) -> Error {
-    Error::Io {
-        path: PathBuf::from(path),
-        source,
-    }
 }
 
 fn api_url(lang: Lang) -> String {
@@ -360,6 +338,62 @@ mod tests {
             super::article_url(Lang::En, "Evolution (biology)"),
             "https://en.wikipedia.org/wiki/Evolution_(biology)"
         );
+    }
+
+    #[test]
+    fn html_is_checked_before_extraction() {
+        let revision = Revision::from(1_390_718_261);
+        let good = r#"<!DOCTYPE html>
+<html prefix="dc: http://purl.org/dc/terms/" about="//en.wikipedia.org/wiki/Special:Redirect/revision/1390718261"><head><title>Andorra</title></head>
+<body class="mw-content-ltr mw-parser-output parsoid-body" lang="en"><section data-mw-section-id="0"><p>Andorra.</p></section></body></html>
+"#;
+        assert_eq!(check_html(good, Lang::En, revision), Ok(()));
+        let german = good
+            .replace("//en.", "//de.")
+            .replace("Special:Redirect", "Spezial:Weiterleitung");
+        assert_eq!(check_html(&german, Lang::De, revision), Ok(()));
+        let cases = [
+            ("", "empty"),
+            ("  \n", "empty"),
+            ("<p>Rate limited</p>", "<html>"),
+            (&good.replace("1390718261", "1390718234"), "revision"),
+            (&good.replace("1390718261", "13907182610"), "revision"),
+            (&good.replace("//en.", "//de."), "revision"),
+            (&good.replace("parsoid-body", "x"), "Parsoid"),
+            (&good[..good.len() - 20], "ends"),
+        ];
+        for (html, problem) in cases {
+            let found = check_html(html, Lang::En, revision).unwrap_err();
+            assert!(found.contains(problem), "{html:?}: {found}");
+        }
+        let elsewhere = good
+            .replace(
+                "about=\"//en.wikipedia.org/wiki/Special:Redirect/revision/1390718261\"",
+                "",
+            )
+            .replace(
+                "<p>Andorra.</p>",
+                "<p>//en.wikipedia.org/wiki/Special:Redirect/revision/1390718261\"</p>",
+            );
+        assert!(check_html(&elsewhere, Lang::En, revision).is_err());
+    }
+
+    #[test]
+    fn lookup_rejects_a_title_of_another_item() {
+        let body = r#"{"query":{"pages":[
+            {"title":"Georgia","revisions":[{"revid":5}],"pageprops":{"wikibase_item":"Q1428"},"langlinks":[{"lang":"de","title":"Georgia"}]}
+        ]}}"#;
+        let batch = parse_query("u", body).unwrap();
+        let source = |qid: &str| Source {
+            topic: "europe-countries".parse().unwrap(),
+            title: "Georgia".to_string(),
+            qid: Some(qid.parse().unwrap()),
+        };
+        assert!(english("u", &batch, &source("Q1428")).is_ok());
+        assert!(matches!(
+            english("u", &batch, &source("Q230")),
+            Err(Error::WrongItem { .. })
+        ));
     }
 
     #[test]
