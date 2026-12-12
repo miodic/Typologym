@@ -3,8 +3,8 @@
 use alloc::string::String;
 use alloc::vec::Vec;
 
-use api::{ArticleSummary, PassageId, Resume, Stats};
-use corpus::{Category, Topic};
+use api::{ArticleSummary, Domain, DomainId, PassageId, Resume, Stats};
+use corpus::Category;
 use leptos::either::EitherOf3;
 use leptos::prelude::*;
 
@@ -35,7 +35,14 @@ struct Offer {
 }
 
 pub(crate) fn screen(ctx: Ctx) -> impl IntoView {
-    let articles = LocalResource::new(move || client::articles(ctx.lang.get()));
+    let articles = LocalResource::new(move || {
+        let lang = ctx.lang.get();
+        async move {
+            let domains = client::domains().await?;
+            let articles = client::articles(lang).await?;
+            Ok((domains, articles))
+        }
+    });
     let player = Memo::new(move |_| ctx.player.with(|p| p.as_ref().map(|p| p.id)));
     let stats = LocalResource::new(move || {
         let id = player.get();
@@ -70,7 +77,9 @@ pub(crate) fn screen(ctx: Ctx) -> impl IntoView {
             Some(Err(f)) => {
                 EitherOf3::B(view! { <p class="error">{move || ctx.failure_text(f)}</p> })
             }
-            Some(Ok(list)) => EitherOf3::C(topics(ctx, &list, stats.as_ref(), &resume)),
+            Some(Ok((domains, list))) => {
+                EitherOf3::C(topics(ctx, domains.first(), &list, stats.as_ref(), &resume))
+            }
         };
         (notice, list)
     };
@@ -85,6 +94,7 @@ pub(crate) fn screen(ctx: Ctx) -> impl IntoView {
 
 fn topics(
     ctx: Ctx,
+    domain: Option<&Domain>,
     list: &[ArticleSummary],
     stats: Option<&Stats>,
     resume: &[Resume],
@@ -92,18 +102,20 @@ fn topics(
     let wpm = estimate_wpm(stats.map_or(&[], |s| s.category_bests.as_slice()));
     let best_of =
         |id: PassageId| stats.and_then(|s| s.bests.iter().find(|b| b.passage == id).map(|b| b.wpm));
-    Topic::ALL
-        .into_iter()
+    let topics = domain.map_or(&[][..], |domain| domain.topics.as_slice());
+    topics
+        .iter()
         .filter_map(|topic| {
             let rows: Vec<_> = list
                 .iter()
-                .filter(|a| a.topic == topic)
+                .filter(|a| domain.is_some_and(|d| d.id == a.domain) && a.topic == topic.id)
                 .map(|a| {
                     let offers: Vec<Offer> = a
                         .categories
                         .iter()
                         .map(|&(category, chars)| {
                             let id = PassageId {
+                                domain: a.domain,
                                 qid: a.qid,
                                 lang: a.lang,
                                 category,
@@ -118,14 +130,15 @@ fn topics(
                     let resume = resume
                         .iter()
                         .find(|r| r.qid == a.qid && r.lang == a.lang)
-                        .copied();
+                        .map(|&r| (a.domain, r));
                     article_row(ctx, a.title.clone(), offers, resume, wpm)
                 })
                 .collect();
+            let name = topic.name.clone();
             (!rows.is_empty()).then(|| {
                 view! {
                     <section class="topic">
-                        <h2>{move || ctx.text(i18n::topic(topic))}</h2>
+                        <h2>{move || String::from(i18n::localized(ctx.lang.get(), &name))}</h2>
                         <ul class="articles">{rows}</ul>
                     </section>
                 }
@@ -138,7 +151,7 @@ fn article_row(
     ctx: Ctx,
     title: String,
     offers: Vec<Offer>,
-    resume: Option<Resume>,
+    resume: Option<(DomainId, Resume)>,
     wpm: f64,
 ) -> impl IntoView {
     let buttons = offers
@@ -169,8 +182,9 @@ fn article_row(
             }
         })
         .collect_view();
-    let resume_button = resume.map(|resume| {
+    let resume_button = resume.map(|(domain, resume)| {
         let id = PassageId {
+            domain,
             qid: resume.qid,
             lang: resume.lang,
             category: Category::Marathon,

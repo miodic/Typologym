@@ -1,5 +1,8 @@
-use api::{Category, NewAttempt, ParagraphIdx, PassageId, PlayerId, Revision};
+use core::time::Duration;
+
+use api::{Category, Counts, NewAttempt, ParagraphIdx, PassageId, PlayerId, Revision};
 use corpus::Article;
+use typing::Score;
 
 #[derive(Debug, Clone, Copy, PartialEq)]
 pub(crate) struct ValidAttempt {
@@ -146,6 +149,14 @@ impl ValidAttempt {
 
     pub(crate) const fn end_paragraph(&self) -> ParagraphIdx {
         self.end_paragraph
+    }
+
+    pub(crate) fn score(&self) -> Score {
+        Score::of(&Counts {
+            typed: self.typed,
+            errors: self.errors,
+            elapsed: Duration::from_millis(self.elapsed_ms.unsigned_abs()),
+        })
     }
 
     pub(crate) fn counts_for_best(&self) -> bool {

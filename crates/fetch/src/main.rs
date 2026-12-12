@@ -1,36 +1,36 @@
 use core::error::Error as _;
 use std::fs;
-use std::path::PathBuf;
+use std::path::{Path, PathBuf};
 use std::process::ExitCode;
 
-use fetch::{Client, Error, Written, parse_sources, update};
+use fetch::{BATCH, Client, Error, Written, lookup, parse_domain, parse_sources, update};
 
-const USAGE: &str = "usage: corpus-fetch [--force] [--corpus-dir DIR]
+const USAGE: &str = "usage: corpus-fetch [--force] [--domain-dir DIR]
 
-Reads DIR/sources.txt and writes DIR/<lang>/<slug>.txt for each source.
+Reads DIR/domain.toml and DIR/sources.txt, and writes DIR/<lang>/<slug>.txt for each source.
 A file whose header names the current revision is skipped.
 
   --force           fetch and rewrite every file
-  --corpus-dir DIR  the corpus directory, `corpus` by default";
+  --domain-dir DIR  the domain directory, `corpus/wikipedia` by default";
 
 struct Args {
-    corpus_dir: PathBuf,
+    domain_dir: PathBuf,
     force: bool,
 }
 
 fn parse_args(mut args: impl Iterator<Item = String>) -> Result<Option<Args>, String> {
     let mut parsed = Args {
-        corpus_dir: PathBuf::from("corpus"),
+        domain_dir: PathBuf::from("corpus/wikipedia"),
         force: false,
     };
     while let Some(arg) = args.next() {
         match arg.as_str() {
             "--force" => parsed.force = true,
-            "--corpus-dir" => {
+            "--domain-dir" => {
                 let dir = args
                     .next()
-                    .ok_or_else(|| "`--corpus-dir` needs a directory".to_string())?;
-                parsed.corpus_dir = PathBuf::from(dir);
+                    .ok_or_else(|| "`--domain-dir` needs a directory".to_string())?;
+                parsed.domain_dir = PathBuf::from(dir);
             }
             "-h" | "--help" => return Ok(None),
             other => return Err(format!("`{other}` is not an argument of corpus-fetch")),
@@ -50,6 +50,16 @@ fn report(err: &Error) {
     eprintln!("error: {line}");
 }
 
+fn read(path: &Path) -> Result<(PathBuf, String), Error> {
+    match fs::read_to_string(path) {
+        Ok(text) => Ok((path.to_path_buf(), text)),
+        Err(source) => Err(Error::Io {
+            path: path.to_path_buf(),
+            source,
+        }),
+    }
+}
+
 fn main() -> ExitCode {
     let args = match parse_args(std::env::args().skip(1)) {
         Ok(Some(args)) => args,
@@ -62,11 +72,14 @@ fn main() -> ExitCode {
             return ExitCode::from(2);
         }
     };
-    let list = args.corpus_dir.join("sources.txt");
-    let sources = match fs::read_to_string(&list) {
-        Ok(text) => parse_sources(&text),
-        Err(source) => Err(Error::Io { path: list, source }),
-    };
+    let sources = read(&args.domain_dir.join("domain.toml")).and_then(|(path, text)| {
+        let domain = parse_domain(&text).map_err(|source| Error::Manifest {
+            path,
+            source: Box::new(source),
+        })?;
+        let (_, text) = read(&args.domain_dir.join("sources.txt"))?;
+        parse_sources(&text, &domain)
+    });
     let sources = match sources {
         Ok(sources) => sources,
         Err(err) => {
@@ -77,19 +90,32 @@ fn main() -> ExitCode {
 
     let mut client = Client::new();
     let (mut written, mut unchanged, mut failed) = (0_usize, 0_usize, 0_usize);
-    for source in &sources {
-        match update(&mut client, &args.corpus_dir, source, args.force) {
-            Ok(articles) => {
-                for (_, state) in articles {
-                    match state {
-                        Written::Written => written += 1,
-                        Written::Unchanged => unchanged += 1,
-                    }
-                }
-            }
+    for batch in sources.chunks(BATCH) {
+        let found = match lookup(&mut client, batch) {
+            Ok(found) => found,
             Err(err) => {
                 report(&err);
-                failed += 1;
+                failed += batch.len();
+                continue;
+            }
+        };
+        for (source, found) in batch.iter().zip(found) {
+            let result = found.and_then(|found| {
+                update(&mut client, &args.domain_dir, source, &found, args.force)
+            });
+            match result {
+                Ok(articles) => {
+                    for (_, state) in articles {
+                        match state {
+                            Written::Written => written += 1,
+                            Written::Unchanged => unchanged += 1,
+                        }
+                    }
+                }
+                Err(err) => {
+                    report(&err);
+                    failed += 1;
+                }
             }
         }
     }

@@ -32,18 +32,25 @@ fn fresh() -> (Store, Router) {
     (store, router)
 }
 
+fn wikipedia() -> PathBuf {
+    fixture("corpus").join("wikipedia")
+}
+
 fn updated_corpus(test: &str) -> PathBuf {
     let dir = Path::new(env!("CARGO_TARGET_TMPDIR")).join(test);
     let _ = fs::remove_dir_all(&dir);
+    let domain = dir.join("wikipedia");
+    fs::create_dir_all(&domain).expect("the target tmpdir is writable");
+    fs::copy(wikipedia().join("domain.toml"), domain.join("domain.toml"))
+        .expect("the fixture manifest copies");
     for lang in ["de", "en"] {
-        fs::create_dir_all(dir.join(lang)).expect("the target tmpdir is writable");
-        for entry in fs::read_dir(fixture("corpus").join(lang)).expect("the fixture corpus exists")
-        {
+        fs::create_dir_all(domain.join(lang)).expect("the target tmpdir is writable");
+        for entry in fs::read_dir(wikipedia().join(lang)).expect("the fixture corpus exists") {
             let path = entry.expect("the fixture corpus is readable").path();
             let text = fs::read_to_string(&path).expect("a fixture file is UTF-8");
             let text = text.replace("revision: 1000\n", "revision: 1001\n");
             let name = path.file_name().expect("a directory entry has a name");
-            fs::write(dir.join(lang).join(name), text).expect("the target tmpdir is writable");
+            fs::write(domain.join(lang).join(name), text).expect("the target tmpdir is writable");
         }
     }
     dir
@@ -276,12 +283,13 @@ async fn articles_by_language() {
     let article = &de[0];
     assert_eq!(article.qid.to_string(), "Q11982");
     assert_eq!(article.lang, api::Lang::De);
-    assert_eq!(article.topic, api::Topic::Biology);
+    assert_eq!(article.domain.as_str(), "wikipedia");
+    assert_eq!(article.topic.as_str(), "biology");
     assert_eq!(article.title, "Fotosynthese");
     let offered: Vec<Category> = article.categories.iter().map(|(c, _)| *c).collect();
     assert_eq!(offered, Category::ALL);
     for (category, len) in &article.categories {
-        let passage = passage(&router, &format!("Q11982/de/{category}")).await;
+        let passage = passage(&router, &format!("wikipedia/Q11982/de/{category}")).await;
         assert_eq!(passage.passage.typable_len(), *len as usize, "{category}");
     }
     let en: Vec<ArticleSummary> = get(&router, "/api/articles?lang=en").await.json();
@@ -297,8 +305,8 @@ async fn articles_by_language() {
 #[tokio::test]
 async fn passage_by_id() {
     let (_, router) = fresh();
-    let short = passage(&router, "Q11982/en/short").await;
-    assert_eq!(short.id.to_string(), "Q11982/en/short");
+    let short = passage(&router, "wikipedia/Q11982/en/short").await;
+    assert_eq!(short.id.to_string(), "wikipedia/Q11982/en/short");
     assert_eq!(short.title, "Photosynthesis");
     assert_eq!(
         short.url,
@@ -308,15 +316,18 @@ async fn passage_by_id() {
     assert_eq!(short.license, "CC BY-SA 4.0");
     assert!(short.passage.typable_len() >= 200);
     assert_eq!(short.passage.paragraph_starts(), &[0]);
-    let marathon = passage(&router, "Q11982/en/marathon").await;
+    let marathon = passage(&router, "wikipedia/Q11982/en/marathon").await;
     assert_eq!(marathon.passage.paragraph_starts().len(), 4);
     for missing in [
-        "Q48235/en/short",
-        "Q48235/de/medium",
-        "Q999/en/short",
-        "Q11982/en/tiny",
-        "Q11982/fr/short",
+        "wikipedia/Q48235/en/short",
+        "wikipedia/Q48235/de/medium",
+        "wikipedia/Q999/en/short",
+        "wikipedia/Q11982/en/tiny",
+        "wikipedia/Q11982/fr/short",
         "11982/en/short",
+        "Q11982/en/short",
+        "poetry/Q11982/en/short",
+        "Wikipedia/Q11982/en/short",
     ] {
         let response = get(&router, &format!("/api/passages/{missing}")).await;
         assert_eq!(response.status, StatusCode::NOT_FOUND, "{missing}");
@@ -328,7 +339,7 @@ async fn passage_by_id() {
 async fn record_attempt_and_best() {
     let (store, router) = fresh();
     let player = new_player(&router, "User").await.id;
-    let first = finished(&router, player, "Q11982/en/short", 60).await;
+    let first = finished(&router, player, "wikipedia/Q11982/en/short", 60).await;
     let result = record(&router, &first).await;
     assert!(result.personal_best);
     assert_eq!(result.previous_best_wpm, None);
@@ -342,18 +353,18 @@ async fn record_attempt_and_best() {
     assert!(result.attempt.ended_ms > 1_700_000_000_000);
     let first_wpm = result.attempt.wpm;
 
-    let slower = finished(&router, player, "Q11982/en/short", 120).await;
+    let slower = finished(&router, player, "wikipedia/Q11982/en/short", 120).await;
     let result = record(&router, &slower).await;
     assert!(!result.personal_best);
     assert_eq!(result.previous_best_wpm, Some(first_wpm));
 
-    let faster = finished(&router, player, "Q11982/en/short", 30).await;
+    let faster = finished(&router, player, "wikipedia/Q11982/en/short", 30).await;
     let result = record(&router, &faster).await;
     assert!(result.personal_best);
     assert_eq!(result.previous_best_wpm, Some(first_wpm));
 
     let updated = app(&store, &updated_corpus("record_attempt_and_best"));
-    let newer = finished(&updated, player, "Q11982/en/short", 600).await;
+    let newer = finished(&updated, player, "wikipedia/Q11982/en/short", 600).await;
     assert_eq!(newer.revision, Revision::from(1001));
     let result = record(&updated, &newer).await;
     assert!(result.personal_best);
@@ -364,8 +375,8 @@ async fn record_attempt_and_best() {
 async fn attempt_validation() {
     let (_, router) = fresh();
     let player = new_player(&router, "User").await.id;
-    let short = finished(&router, player, "Q11982/en/short", 60).await;
-    let marathon = finished(&router, player, "Q11982/en/marathon", 6000).await;
+    let short = finished(&router, player, "wikipedia/Q11982/en/short", 60).await;
+    let marathon = finished(&router, player, "wikipedia/Q11982/en/marathon", 6000).await;
     let stopped = NewAttempt {
         completed: false,
         counts: Counts {
@@ -493,14 +504,16 @@ async fn attempt_validation() {
 }
 
 fn entropy_id() -> PassageId {
-    "Q48235/en/medium".parse().expect("the id is well formed")
+    "wikipedia/Q48235/en/medium"
+        .parse()
+        .expect("the id is well formed")
 }
 
 #[tokio::test]
 async fn marathon_outside_bests() {
     let (_, router) = fresh();
     let player = new_player(&router, "User").await.id;
-    let marathon = finished(&router, player, "Q11982/en/marathon", 6000).await;
+    let marathon = finished(&router, player, "wikipedia/Q11982/en/marathon", 6000).await;
     let stopped = NewAttempt {
         completed: false,
         counts: Counts {
@@ -529,7 +542,11 @@ async fn marathon_outside_bests() {
     assert!(stats.category_bests.is_empty());
     assert_eq!(stats.collection.len(), 1);
     assert_eq!(stats.collection[0].longest, Category::Marathon);
-    assert!(leaderboard(&router, "Q11982/en/marathon").await.is_empty());
+    assert!(
+        leaderboard(&router, "wikipedia/Q11982/en/marathon")
+            .await
+            .is_empty()
+    );
 }
 
 #[tokio::test]
@@ -537,18 +554,18 @@ async fn stats() {
     let (_, router) = fresh();
     let player = new_player(&router, "User").await.id;
     let other = new_player(&router, "Ada").await.id;
-    let en_short = finished(&router, player, "Q11982/en/short", 60).await;
-    let en_short_fast = finished(&router, player, "Q11982/en/short", 30).await;
-    let en_medium = finished(&router, player, "Q11982/en/medium", 50).await;
-    let de_short = finished(&router, player, "Q11982/de/short", 20).await;
-    let entropy = finished(&router, player, "Q48235/en/medium", 10).await;
+    let en_short = finished(&router, player, "wikipedia/Q11982/en/short", 60).await;
+    let en_short_fast = finished(&router, player, "wikipedia/Q11982/en/short", 30).await;
+    let en_medium = finished(&router, player, "wikipedia/Q11982/en/medium", 50).await;
+    let de_short = finished(&router, player, "wikipedia/Q11982/de/short", 20).await;
+    let entropy = finished(&router, player, "wikipedia/Q48235/en/medium", 10).await;
     let posted = [en_short, en_short_fast, en_medium, de_short, entropy];
     for attempt in &posted {
         record(&router, attempt).await;
     }
     record(
         &router,
-        &finished(&router, other, "Q11982/en/long", 600).await,
+        &finished(&router, other, "wikipedia/Q11982/en/long", 600).await,
     )
     .await;
 
@@ -567,16 +584,22 @@ async fn stats() {
     assert_eq!(
         bests,
         [
-            ("Q11982/de/short".to_string(), Close(de_short.counts.wpm())),
             (
-                "Q11982/en/medium".to_string(),
+                "wikipedia/Q11982/de/short".to_string(),
+                Close(de_short.counts.wpm())
+            ),
+            (
+                "wikipedia/Q11982/en/medium".to_string(),
                 Close(en_medium.counts.wpm())
             ),
             (
-                "Q11982/en/short".to_string(),
+                "wikipedia/Q11982/en/short".to_string(),
                 Close(en_short_fast.counts.wpm())
             ),
-            ("Q48235/en/medium".to_string(), Close(entropy.counts.wpm())),
+            (
+                "wikipedia/Q48235/en/medium".to_string(),
+                Close(entropy.counts.wpm())
+            ),
         ]
     );
     let en_best = stats
@@ -616,7 +639,7 @@ async fn stats() {
             ("Q48235".to_string(), "Entropy", Category::Medium),
         ]
     );
-    assert_eq!(stats.collection[0].topic, api::Topic::Biology);
+    assert_eq!(stats.collection[0].topic.as_str(), "biology");
 
     let unknown = get(&router, "/api/players/999/stats").await;
     assert_eq!(unknown.status, StatusCode::NOT_FOUND);
@@ -630,20 +653,20 @@ async fn leaderboard_current_revision() {
     let bob = new_player(&router, "Bob").await.id;
     record(
         &router,
-        &finished(&router, old, "Q11982/en/short", 10).await,
+        &finished(&router, old, "wikipedia/Q11982/en/short", 10).await,
     )
     .await;
-    let before = leaderboard(&router, "Q11982/en/short").await;
+    let before = leaderboard(&router, "wikipedia/Q11982/en/short").await;
     assert_eq!(before.len(), 1);
 
     let updated = app(&store, &updated_corpus("leaderboard_current_revision"));
-    let ada_slow = finished(&updated, ada, "Q11982/en/short", 90).await;
-    let ada_fast = finished(&updated, ada, "Q11982/en/short", 40).await;
-    let bob_run = finished(&updated, bob, "Q11982/en/short", 60).await;
+    let ada_slow = finished(&updated, ada, "wikipedia/Q11982/en/short", 90).await;
+    let ada_fast = finished(&updated, ada, "wikipedia/Q11982/en/short", 40).await;
+    let bob_run = finished(&updated, bob, "wikipedia/Q11982/en/short", 60).await;
     for attempt in [&ada_slow, &ada_fast, &bob_run] {
         record(&updated, attempt).await;
     }
-    let board = leaderboard(&updated, "Q11982/en/short").await;
+    let board = leaderboard(&updated, "wikipedia/Q11982/en/short").await;
     let rows: Vec<(&str, Close)> = board
         .iter()
         .map(|e| (e.name.as_str(), Close(e.wpm)))
@@ -655,8 +678,12 @@ async fn leaderboard_current_revision() {
             ("Bob", Close(bob_run.counts.wpm()))
         ]
     );
-    assert!(leaderboard(&updated, "Q11982/de/short").await.is_empty());
-    let missing = get(&updated, "/api/leaderboard/Q48235/en/short").await;
+    assert!(
+        leaderboard(&updated, "wikipedia/Q11982/de/short")
+            .await
+            .is_empty()
+    );
+    let missing = get(&updated, "/api/leaderboard/wikipedia/Q48235/en/short").await;
     assert_eq!(missing.status, StatusCode::NOT_FOUND);
 }
 
@@ -679,7 +706,7 @@ async fn marathon_run(
 ) -> NewAttempt {
     let response = get(
         router,
-        &format!("/api/passages/Q11982/en/marathon?from={from}"),
+        &format!("/api/passages/wikipedia/Q11982/en/marathon?from={from}"),
     )
     .await;
     assert_eq!(response.status, StatusCode::OK, "from {from}");
@@ -751,18 +778,20 @@ async fn resume_point() {
 #[tokio::test]
 async fn marathon_from_paragraph() {
     let (_, router) = fresh();
-    let full = passage(&router, "Q11982/en/marathon").await.passage;
+    let full = passage(&router, "wikipedia/Q11982/en/marathon")
+        .await
+        .passage;
     let starts = full.paragraph_starts().to_vec();
     assert_eq!(starts.len(), 4);
     for from in 0..4_u32 {
         let response = get(
             &router,
-            &format!("/api/passages/Q11982/en/marathon?from={from}"),
+            &format!("/api/passages/wikipedia/Q11982/en/marathon?from={from}"),
         )
         .await;
         assert_eq!(response.status, StatusCode::OK, "from {from}");
         let tail: PassageResponse = response.json();
-        assert_eq!(tail.id.to_string(), "Q11982/en/marathon");
+        assert_eq!(tail.id.to_string(), "wikipedia/Q11982/en/marathon");
         assert_eq!(tail.passage.first_paragraph(), ParagraphIdx::from(from));
         let skipped = from as usize;
         assert_eq!(tail.passage.paragraph_starts().len(), 4 - skipped);
@@ -777,11 +806,11 @@ async fn marathon_from_paragraph() {
         );
     }
     for missing in [
-        "Q11982/en/marathon?from=4",
-        "Q11982/en/marathon?from=-1",
-        "Q11982/en/marathon?from=x",
-        "Q11982/en/short?from=0",
-        "Q11982/en/short?from=1",
+        "wikipedia/Q11982/en/marathon?from=4",
+        "wikipedia/Q11982/en/marathon?from=-1",
+        "wikipedia/Q11982/en/marathon?from=x",
+        "wikipedia/Q11982/en/short?from=0",
+        "wikipedia/Q11982/en/short?from=1",
     ] {
         let response = get(&router, &format!("/api/passages/{missing}")).await;
         assert_eq!(response.status, StatusCode::NOT_FOUND, "{missing}");
@@ -832,4 +861,179 @@ async fn migration_from_empty() {
         .query_row("PRAGMA journal_mode", [], |row| row.get(0))
         .unwrap();
     assert_eq!(journal, "wal");
+}
+
+const POETRY: &str = r#"
+id = "poetry"
+license = "CC0 1.0"
+license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
+name = { de = "Gedichte", en = "Poems" }
+description = { de = "Alte Gedichte", en = "Old poems" }
+
+[[topics]]
+id = "ballads"
+name = { de = "Balladen", en = "Ballads" }
+"#;
+
+const BALLAD: &str = "title: Der Erlkönig\nqid: Q1\nlang: de\ntopic: ballads\nrevision: 1\nurl: https://example.org/erlkoenig\nlicense: CC0 1.0\n\nWer reitet so spät durch Nacht und Wind? Es ist der Vater mit seinem Kind. Er hat den Knaben wohl in dem Arm, er fasst ihn sicher, er hält ihn warm. Mein Sohn, was birgst du so bang dein Gesicht? Siehst, Vater, du den Erlkönig nicht?\n";
+
+fn two_domains(test: &str) -> PathBuf {
+    let dir = updated_corpus(test);
+    let poetry = dir.join("poetry");
+    fs::create_dir_all(poetry.join("de")).expect("the target tmpdir is writable");
+    fs::write(poetry.join("domain.toml"), POETRY).expect("the target tmpdir is writable");
+    fs::write(poetry.join("de").join("erlkoenig.txt"), BALLAD)
+        .expect("the target tmpdir is writable");
+    fs::write(poetry.join("de").join("notes.md"), "not a text")
+        .expect("the target tmpdir is writable");
+    fs::write(dir.join("README.md"), "outside every domain")
+        .expect("the target tmpdir is writable");
+    fs::create_dir_all(dir.join("en")).expect("the target tmpdir is writable");
+    fs::write(dir.join("en").join("stray.txt"), "not an article")
+        .expect("the target tmpdir is writable");
+    dir
+}
+
+fn load_error(dir: &Path) -> String {
+    let error = CorpusIndex::load(dir).expect_err("the corpus is invalid");
+    let mut message = error.to_string();
+    let mut source = core::error::Error::source(&error);
+    while let Some(cause) = source {
+        message.push_str(": ");
+        message.push_str(&cause.to_string());
+        source = cause.source();
+    }
+    message
+}
+
+#[tokio::test]
+async fn domain_layout() {
+    let dir = two_domains("domain_layout");
+    let index = CorpusIndex::load(&dir).expect("two domains load");
+    assert_eq!(index.len(), 4);
+    let ids: Vec<&str> = index.domains().iter().map(|d| d.id.as_str()).collect();
+    assert_eq!(ids, ["poetry", "wikipedia"]);
+    assert_eq!(index.skipped(), [dir.join("en")]);
+
+    let store = Store::open_in_memory().unwrap();
+    let router = app(&store, &dir);
+    let domains: Vec<api::Domain> = get(&router, "/api/domains").await.json();
+    assert_eq!(domains[0].name.en, "Poems");
+    let topics: Vec<&str> = domains[1].topics.iter().map(|t| t.id.as_str()).collect();
+    assert_eq!(
+        topics,
+        [
+            "biology",
+            "physics",
+            "chemistry",
+            "earth-science",
+            "mathematics",
+            "computer-science"
+        ]
+    );
+    let de: Vec<ArticleSummary> = get(&router, "/api/articles?lang=de").await.json();
+    let listed: Vec<(&str, &str, &str)> = de
+        .iter()
+        .map(|a| (a.domain.as_str(), a.topic.as_str(), a.title.as_str()))
+        .collect();
+    assert_eq!(
+        listed,
+        [
+            ("poetry", "ballads", "Der Erlkönig"),
+            ("wikipedia", "biology", "Fotosynthese")
+        ]
+    );
+    let ballad = passage(&router, "poetry/Q1/de/short").await;
+    assert_eq!(ballad.id.to_string(), "poetry/Q1/de/short");
+    assert_eq!(ballad.title, "Der Erlkönig");
+    assert_eq!(
+        get(&router, "/api/passages/poetry/Q11982/de/short")
+            .await
+            .status,
+        StatusCode::NOT_FOUND
+    );
+
+    let player = new_player(&router, "User").await.id;
+    let attempt = finished(&router, player, "poetry/Q1/de/short", 60).await;
+    let response = post(&router, "/api/attempts", &attempt).await;
+    assert_eq!(response.status, StatusCode::BAD_REQUEST);
+    assert_eq!(response.error(), ErrorCode::InvalidAttempt);
+
+    let undeclared = two_domains("domain_layout_undeclared");
+    fs::write(
+        undeclared.join("poetry").join("de").join("erlkoenig.txt"),
+        BALLAD.replace("topic: ballads", "topic: biology"),
+    )
+    .unwrap();
+    let message = load_error(&undeclared);
+    assert!(message.contains("erlkoenig.txt"), "{message}");
+    assert!(message.contains("`biology`"), "{message}");
+    assert!(message.contains("`poetry`"), "{message}");
+
+    let renamed = two_domains("domain_layout_renamed");
+    fs::write(
+        renamed.join("poetry").join("domain.toml"),
+        POETRY.replace("id = \"poetry\"", "id = \"poems\""),
+    )
+    .unwrap();
+    let message = load_error(&renamed);
+    assert!(message.contains("`poems`"), "{message}");
+
+    let broken = two_domains("domain_layout_broken");
+    fs::write(
+        broken.join("poetry").join("domain.toml"),
+        POETRY.replace("license_url", "licence_url"),
+    )
+    .unwrap();
+    let message = load_error(&broken);
+    assert!(message.contains("domain.toml"), "{message}");
+    assert!(message.contains("licence_url"), "{message}");
+}
+
+#[tokio::test]
+async fn score_ranking() {
+    let (_, router) = fresh();
+    let ada = new_player(&router, "Ada").await.id;
+    let bob = new_player(&router, "Bob").await.id;
+    let id = "wikipedia/Q11982/en/short";
+    let fast = finished(&router, ada, id, 30).await;
+    assert!(record(&router, &fast).await.personal_best);
+    let mut flawless = finished(&router, ada, id, 120).await;
+    flawless.counts.errors = 0;
+    let result = record(&router, &flawless).await;
+    assert!(result.personal_best, "accuracy ranks before WPM");
+    assert_eq!(
+        result.previous_best_wpm.map(Close),
+        Some(Close(fast.counts.wpm()))
+    );
+    let faster = finished(&router, ada, id, 20).await;
+    assert!(!record(&router, &faster).await.personal_best);
+    let mut flawless_slower = finished(&router, ada, id, 240).await;
+    flawless_slower.counts.errors = 0;
+    assert!(!record(&router, &flawless_slower).await.personal_best);
+
+    record(&router, &finished(&router, bob, id, 10).await).await;
+    let board = leaderboard(&router, id).await;
+    let rows: Vec<(&str, Close)> = board
+        .iter()
+        .map(|e| (e.name.as_str(), Close(e.wpm)))
+        .collect();
+    assert_eq!(
+        rows,
+        [
+            ("Ada", Close(flawless.counts.wpm())),
+            (
+                "Bob",
+                Close(finished(&router, bob, id, 10).await.counts.wpm())
+            )
+        ]
+    );
+    let stats = stats_of(&router, ada).await;
+    let best = stats
+        .bests
+        .iter()
+        .find(|b| b.passage.to_string() == id)
+        .expect("the passage has a best");
+    assert_eq!(Close(best.wpm), Close(flawless.counts.wpm()));
+    assert_eq!(Close(best.accuracy), Close(1.0));
 }

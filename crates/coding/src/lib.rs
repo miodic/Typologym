@@ -11,6 +11,7 @@ use core::str::FromStr;
 
 use serde::{Deserialize, Serialize};
 
+pub use corpus::LocalizedText;
 pub use problem::{Difficulty, InvalidDifficulty, Problem, TestCase, Value};
 pub use verdict::{HarnessReport, JudgeRequest, TestOutcome, Verdict, judge_compare};
 
@@ -103,13 +104,6 @@ macro_rules! slug {
 
 slug!(DomainId, "code domain id");
 slug!(ProblemId, "problem id");
-
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
-#[serde(deny_unknown_fields)]
-pub struct LocalizedText {
-    pub de: String,
-    pub en: String,
-}
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]

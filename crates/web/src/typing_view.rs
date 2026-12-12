@@ -43,7 +43,7 @@ impl TokenState {
         let base = match style {
             Style::Math => 0,
             Style::Break => 1,
-            Style::Text | Style::Skipped | Style::Section | Style::Subsection => 2,
+            Style::Text | Style::Shown | Style::Skipped | Style::Section | Style::Subsection => 2,
         };
         if self.current {
             let odd = self.flash % 2 == 1;
@@ -270,9 +270,13 @@ pub(crate) fn typing_view(
                         Style::Subsection => {
                             Either::Right(Either::Left(view! { <h3>{shown}</h3> }))
                         }
-                        Style::Text | Style::Math | Style::Skipped | Style::Break => Either::Right(
-                            Either::Right(view! { <pre class="skip-block">{shown}</pre> }),
-                        ),
+                        Style::Text
+                        | Style::Math
+                        | Style::Shown
+                        | Style::Skipped
+                        | Style::Break => Either::Right(Either::Right(
+                            view! { <pre class="skip-block">{shown}</pre> },
+                        )),
                     })
                 }
                 Some(Block::Paragraph(_)) => {

@@ -11,7 +11,10 @@ use core::str::FromStr;
 
 use serde::{Deserialize, Serialize};
 
-pub use corpus::{Category, InvalidValue, Lang, ParagraphIdx, Passage, Qid, Revision, Topic};
+pub use corpus::{
+    Category, Domain, DomainId, InvalidValue, Lang, LocalizedText, ParagraphIdx, Passage, Qid,
+    Revision, TopicId, TopicInfo,
+};
 pub use typing::Counts;
 
 pub const NAME_MAX_CHARS: usize = 32;
@@ -137,6 +140,7 @@ pub struct SetLang {
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize, Deserialize)]
 pub struct PassageId {
+    pub domain: DomainId,
     pub qid: Qid,
     pub lang: Lang,
     pub category: Category,
@@ -147,12 +151,17 @@ impl FromStr for PassageId {
 
     fn from_str(s: &str) -> Result<Self, Self::Err> {
         let mut parts = s.split('/');
-        let (Some(qid), Some(lang), Some(category), None) =
-            (parts.next(), parts.next(), parts.next(), parts.next())
-        else {
+        let (Some(domain), Some(qid), Some(lang), Some(category), None) = (
+            parts.next(),
+            parts.next(),
+            parts.next(),
+            parts.next(),
+            parts.next(),
+        ) else {
             return Err(InvalidValue::new("passage id", s));
         };
         Ok(Self {
+            domain: domain.parse()?,
             qid: qid.parse()?,
             lang: lang.parse()?,
             category: category.parse()?,
@@ -162,15 +171,20 @@ impl FromStr for PassageId {
 
 impl fmt::Display for PassageId {
     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
-        write!(f, "{}/{}/{}", self.qid, self.lang, self.category)
+        write!(
+            f,
+            "{}/{}/{}/{}",
+            self.domain, self.qid, self.lang, self.category
+        )
     }
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct ArticleSummary {
+    pub domain: DomainId,
     pub qid: Qid,
     pub lang: Lang,
-    pub topic: Topic,
+    pub topic: TopicId,
     pub title: String,
     pub categories: Vec<(Category, u32)>,
 }
@@ -227,7 +241,7 @@ pub struct Best {
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct Collected {
     pub qid: Qid,
-    pub topic: Topic,
+    pub topic: TopicId,
     pub title: String,
     pub longest: Category,
 }
@@ -321,23 +335,31 @@ mod tests {
 
     #[test]
     fn passage_id() {
-        let id: PassageId = "Q11982/de/short".parse().unwrap();
+        let id: PassageId = "wikipedia/Q11982/de/short".parse().unwrap();
+        assert_eq!(id.domain.as_str(), "wikipedia");
         assert_eq!(id.qid.to_string(), "Q11982");
         assert_eq!(id.lang, Lang::De);
         assert_eq!(id.category, Category::Short);
-        assert_eq!(id.to_string(), "Q11982/de/short");
+        assert_eq!(id.to_string(), "wikipedia/Q11982/de/short");
         for bad in [
             "",
-            "Q11982/de",
-            "Q11982/de/short/x",
-            "11982/de/short",
-            "Q11982/fr/short",
-            "Q11982/de/tiny",
-            "Q11982//short",
+            "Q11982/de/short",
+            "wikipedia/Q11982/de",
+            "wikipedia/Q11982/de/short/x",
+            "wikipedia/11982/de/short",
+            "wikipedia/Q11982/fr/short",
+            "wikipedia/Q11982/de/tiny",
+            "wikipedia/Q11982//short",
+            "Wikipedia/Q11982/de/short",
+            "/Q11982/de/short",
         ] {
             assert!(bad.parse::<PassageId>().is_err(), "{bad}");
         }
         let json = serde_json::to_string(&id).unwrap();
-        assert_eq!(json, r#"{"qid":11982,"lang":"de","category":"short"}"#);
+        assert_eq!(
+            json,
+            r#"{"domain":"wikipedia","qid":11982,"lang":"de","category":"short"}"#
+        );
+        assert_eq!(serde_json::from_str::<PassageId>(&json).unwrap(), id);
     }
 }

@@ -1,45 +1,54 @@
 use alloc::collections::{BTreeMap, BTreeSet};
 
-use api::{Attempt, Best, Category, Collected, Lang, PassageId, Player, Qid, Resume, Stats};
+use api::{
+    Attempt, Best, Category, Collected, DomainId, Lang, PassageId, Player, Qid, Resume, Stats,
+};
+
+use typing::Score;
 
 use crate::CorpusIndex;
 use crate::store::StoredAttempt;
 
 pub(crate) fn build(player: &Player, attempts: &[StoredAttempt], corpus: &CorpusIndex) -> Stats {
-    let title = |qid: Qid, lang: Lang| {
+    let title = |id: PassageId| {
         corpus
-            .title(qid, lang)
-            .map_or_else(|| qid.to_string(), str::to_string)
+            .title(id.domain, id.qid, id.lang)
+            .map_or_else(|| id.qid.to_string(), str::to_string)
     };
-    let mut bests: BTreeMap<PassageId, (f64, f64)> = BTreeMap::new();
-    let mut longest: BTreeMap<Qid, Category> = BTreeMap::new();
+    let mut bests: BTreeMap<PassageId, (Score, f64, f64)> = BTreeMap::new();
+    let mut longest: BTreeMap<(DomainId, Qid), Category> = BTreeMap::new();
     for attempt in attempts.iter().filter(|attempt| attempt.completed) {
         let id = attempt.passage;
         let current = corpus
-            .get(id.qid, id.lang)
+            .get(id.domain, id.qid, id.lang)
             .is_some_and(|entry| entry.header().revision == attempt.revision);
         if current && id.category != Category::Marathon {
-            let best = bests.entry(id).or_insert((attempt.wpm, attempt.accuracy));
-            if attempt.wpm > best.0 {
-                *best = (attempt.wpm, attempt.accuracy);
+            let score = Score::of(&attempt.counts);
+            let best = bests
+                .entry(id)
+                .or_insert((score, attempt.wpm, attempt.accuracy));
+            if score > best.0 {
+                *best = (score, attempt.wpm, attempt.accuracy);
             }
         }
         longest
-            .entry(id.qid)
+            .entry((id.domain, id.qid))
             .and_modify(|category| *category = (*category).max(id.category))
             .or_insert(id.category);
     }
     let mut category_bests: BTreeMap<Category, f64> = BTreeMap::new();
-    for (id, &(wpm, _)) in &bests {
+    for (id, &(_, wpm, _)) in &bests {
         let best = category_bests.entry(id.category).or_insert(wpm);
         *best = best.max(wpm);
     }
     let collection = longest
         .into_iter()
-        .filter_map(|(qid, longest)| {
-            let entry = corpus
-                .get(qid, player.lang)
-                .or_else(|| Lang::ALL.into_iter().find_map(|lang| corpus.get(qid, lang)))?;
+        .filter_map(|((domain, qid), longest)| {
+            let entry = corpus.get(domain, qid, player.lang).or_else(|| {
+                Lang::ALL
+                    .into_iter()
+                    .find_map(|lang| corpus.get(domain, qid, lang))
+            })?;
             let header = entry.header();
             Some(Collected {
                 qid,
@@ -54,7 +63,7 @@ pub(crate) fn build(player: &Player, attempts: &[StoredAttempt], corpus: &Corpus
             .iter()
             .map(|attempt| Attempt {
                 passage: attempt.passage,
-                title: title(attempt.passage.qid, attempt.passage.lang),
+                title: title(attempt.passage),
                 counts: attempt.counts,
                 wpm: attempt.wpm,
                 accuracy: attempt.accuracy,
@@ -66,9 +75,9 @@ pub(crate) fn build(player: &Player, attempts: &[StoredAttempt], corpus: &Corpus
             .collect(),
         bests: bests
             .into_iter()
-            .map(|(passage, (wpm, accuracy))| Best {
+            .map(|(passage, (_, wpm, accuracy))| Best {
                 passage,
-                title: title(passage.qid, passage.lang),
+                title: title(passage),
                 wpm,
                 accuracy,
             })
@@ -87,7 +96,7 @@ pub(crate) fn resume(attempts: &[StoredAttempt], lang: Lang, corpus: &CorpusInde
         })
         .filter_map(|attempt| {
             let qid = attempt.passage.qid;
-            let entry = corpus.get(qid, lang)?;
+            let entry = corpus.get(attempt.passage.domain, qid, lang)?;
             if entry.header().revision != attempt.revision || !seen.insert(qid) {
                 return None;
             }

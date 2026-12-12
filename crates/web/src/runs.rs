@@ -24,7 +24,7 @@ impl Run {
             (Style::Text, true) => "err",
             (Style::Math, false) => "math",
             (Style::Math, true) => "math err",
-            (Style::Section | Style::Subsection | Style::Skipped, _) => "skip",
+            (Style::Section | Style::Subsection | Style::Shown | Style::Skipped, _) => "skip",
             (Style::Break, _) => "brk",
         }
     }
@@ -57,7 +57,7 @@ pub(crate) fn paragraph_runs(tokens: &[Token], error: impl Fn(usize) -> bool) ->
                 continue;
             }
             Token::Type { ch, style } => (*style, error(i), Piece::Char(*ch)),
-            Token::Show { text, .. } => (Style::Skipped, false, Piece::Str(text)),
+            Token::Show { text, style } => (*style, false, Piece::Str(text)),
         };
         let extend = runs
             .last()
@@ -102,7 +102,7 @@ mod tests {
     fn show(s: &str) -> Token {
         Token::Show {
             text: s.to_string(),
-            style: Style::Skipped,
+            style: Style::Shown,
         }
     }
 
@@ -166,7 +166,7 @@ mod tests {
             let (runs, _) = super::paragraph_runs(&tokens, error);
             let key = |i: usize, t: &Token| match t {
                 Token::Type { style, .. } => (*style, error(i)),
-                Token::Show { .. } => (Style::Skipped, false),
+                Token::Show { style, .. } => (*style, false),
             };
             let changes = tokens
                 .windows(2)

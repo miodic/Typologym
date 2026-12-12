@@ -3,7 +3,7 @@
 //! One `messages!` table defines `Msg`, `Msg::ALL`, `de`, and `en`, so a key without a text in both languages does not compile.
 
 use api::ErrorCode;
-use corpus::{Category, Lang, Topic};
+use corpus::{Category, Lang, LocalizedText};
 
 macro_rules! messages {
     ($($name:ident => $de:literal, $en:literal;)+) => {
@@ -41,12 +41,6 @@ messages! {
     SwitchPlayer => "Spieler wechseln", "Switch player";
     Loading => "Lädt …", "Loading …";
     Retry => "Erneut versuchen", "Try again";
-    TopicBiology => "Biologie", "Biology";
-    TopicPhysics => "Physik", "Physics";
-    TopicChemistry => "Chemie", "Chemistry";
-    TopicEarthScience => "Geowissenschaften", "Earth science";
-    TopicMathematics => "Mathematik", "Mathematics";
-    TopicComputerScience => "Informatik", "Computer science";
     Short => "Kurz", "Short";
     Medium => "Mittel", "Medium";
     Long => "Lang", "Long";
@@ -112,14 +106,10 @@ pub(crate) const fn error_text(lang: Lang, code: ErrorCode) -> &'static str {
     )
 }
 
-pub(crate) const fn topic(topic: Topic) -> Msg {
-    match topic {
-        Topic::Biology => Msg::TopicBiology,
-        Topic::Physics => Msg::TopicPhysics,
-        Topic::Chemistry => Msg::TopicChemistry,
-        Topic::EarthScience => Msg::TopicEarthScience,
-        Topic::Mathematics => Msg::TopicMathematics,
-        Topic::ComputerScience => Msg::TopicComputerScience,
+pub(crate) fn localized(lang: Lang, text: &LocalizedText) -> &str {
+    match lang {
+        Lang::De => &text.de,
+        Lang::En => &text.en,
     }
 }
 

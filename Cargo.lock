@@ -281,6 +281,7 @@ dependencies = [
 name = "coding"
 version = "0.1.0"
 dependencies = [
+ "corpus",
  "serde",
  "serde_json",
  "toml",
@@ -615,6 +616,7 @@ dependencies = [
  "scraper",
  "serde",
  "serde_json",
+ "toml",
  "ureq",
 ]
 
@@ -2018,6 +2020,7 @@ dependencies = [
  "serde",
  "serde_json",
  "tokio",
+ "toml",
  "tower",
  "tower-http",
  "typing",

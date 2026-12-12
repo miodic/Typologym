@@ -3,14 +3,14 @@ use alloc::vec::Vec;
 
 use serde::{Deserialize, Serialize};
 
-use crate::{Lang, Qid, Revision, Topic};
+use crate::{Lang, Qid, Revision, TopicId};
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct Header {
     pub title: String,
     pub qid: Qid,
     pub lang: Lang,
-    pub topic: Topic,
+    pub topic: TopicId,
     pub revision: Revision,
     pub url: String,
     pub license: String,
