@@ -38,7 +38,7 @@ pub(crate) fn ratio_permille(accuracy: f64) -> u32 {
     if accuracy >= 1.0 {
         return 1000;
     }
-    let permille = (accuracy * 1000.0 + 1e-9).floor() as u32;
+    let permille = (accuracy * 1000.0).floor() as u32;
     permille.min(999)
 }
 
@@ -190,6 +190,24 @@ mod tests {
         assert_eq!(ratio_permille(f64::NAN), 0);
         assert_eq!(percent(973, Lang::De), "97,3 %");
         assert_eq!(percent(1000, Lang::En), "100.0%");
+    }
+
+    #[test]
+    fn ratio_agrees_with_the_counts() {
+        for keystrokes in 1..=3_000_u32 {
+            for errors in 0..=keystrokes.min(60) {
+                let typed = keystrokes - errors;
+                let ratio = f64::from(typed) / f64::from(keystrokes);
+                assert_eq!(
+                    ratio_permille(ratio),
+                    accuracy_permille(typed, errors),
+                    "{typed} typed {errors} errors"
+                );
+            }
+        }
+        for permille in 0..=1000_u32 {
+            assert_eq!(ratio_permille(f64::from(permille) / 1000.0), permille);
+        }
     }
 
     #[test]

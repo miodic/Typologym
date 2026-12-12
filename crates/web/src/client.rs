@@ -18,6 +18,7 @@ use serde::de::DeserializeOwned;
 pub(crate) enum Failure {
     Api(ErrorCode),
     Network,
+    Unexpected,
 }
 
 pub(crate) type Result<T> = core::result::Result<T, Failure>;
@@ -35,10 +36,15 @@ async fn send_json<T: DeserializeOwned>(
 
 async fn fetch<T: DeserializeOwned>(request: Request) -> Result<T> {
     let response = request.send().await.map_err(|_| Failure::Network)?;
-    if response.ok() {
-        return response.json().await.map_err(|_| Failure::Network);
+    let body = response.text().await.map_err(|_| Failure::Network)?;
+    answer(response.ok(), &body)
+}
+
+fn answer<T: DeserializeOwned>(ok: bool, body: &str) -> Result<T> {
+    if ok {
+        return serde_json::from_str(body).map_err(|_| Failure::Unexpected);
     }
-    match response.json::<api::Error>().await {
+    match serde_json::from_str::<api::Error>(body) {
         Ok(error) => Err(Failure::Api(error.code)),
         Err(_) => Err(Failure::Network),
     }
@@ -84,4 +90,21 @@ pub(crate) async fn resume(player: PlayerId, lang: Lang) -> Result<Vec<Resume>> 
 
 pub(crate) async fn leaderboard(id: PassageId) -> Result<Vec<LeaderboardEntry>> {
     send(Request::get(&alloc::format!("/api/leaderboard/{id}"))).await
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn answer_maps_status_and_body() {
+        assert_eq!(answer::<u32>(true, "7"), Ok(7));
+        assert_eq!(answer::<u32>(true, "{}"), Err(Failure::Unexpected));
+        assert_eq!(answer::<u32>(true, ""), Err(Failure::Unexpected));
+        assert_eq!(
+            answer::<u32>(false, r#"{"code":"name_taken","detail":"x"}"#),
+            Err(Failure::Api(ErrorCode::NameTaken))
+        );
+        assert_eq!(answer::<u32>(false, "Bad Gateway"), Err(Failure::Network));
+    }
 }

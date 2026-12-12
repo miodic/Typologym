@@ -32,12 +32,6 @@ pub(crate) fn screen(ctx: Ctx, result: AttemptResult) -> impl IntoView {
     let me = ctx
         .player
         .with_untracked(|p| p.as_ref().map(|p| String::from(p.name.as_str())));
-    let again = NodeRef::<leptos::html::Button>::new();
-    Effect::new(move || {
-        if let Some(button) = again.get() {
-            _ = button.focus();
-        }
-    });
 
     let permille = figures::accuracy_permille(attempt.counts.typed, attempt.counts.errors);
     let elapsed = attempt.counts.elapsed;
@@ -48,16 +42,16 @@ pub(crate) fn screen(ctx: Ctx, result: AttemptResult) -> impl IntoView {
     let continue_from = (marathon && !completed).then_some(last);
 
     let best_line = move || {
-        let wpm_unit = ctx.t(Msg::Wpm);
+        let wpm_unit = ctx.text(Msg::Wpm);
         if marathon {
-            let state = ctx.t(if completed {
+            let state = ctx.text(if completed {
                 Msg::Completed
             } else {
                 Msg::Stopped
             });
             let covered = alloc::format!(
                 "{} {}–{}",
-                ctx.t(Msg::Paragraphs),
+                ctx.text(Msg::Paragraphs),
                 first.get().saturating_add(1),
                 last.get().saturating_add(1)
             );
@@ -68,15 +62,15 @@ pub(crate) fn screen(ctx: Ctx, result: AttemptResult) -> impl IntoView {
         }
         Either::Right(match (personal_best, previous_best_wpm) {
             (true, Some(prev)) => EitherOf3::A(view! {
-                <p class="pb">{ctx.t(Msg::PersonalBest)}</p>
-                <p class="muted">{alloc::format!("{} {} {wpm_unit}", ctx.t(Msg::PreviousBest), figures::wpm(prev))}</p>
+                <p class="pb">{ctx.text(Msg::PersonalBest)}</p>
+                <p class="muted">{alloc::format!("{} {} {wpm_unit}", ctx.text(Msg::PreviousBest), figures::wpm(prev))}</p>
             }),
             (true, None) => EitherOf3::B(view! {
-                <p class="pb">{ctx.t(Msg::PersonalBest)}</p>
-                <p class="muted">{ctx.t(Msg::FirstTry)}</p>
+                <p class="pb">{ctx.text(Msg::PersonalBest)}</p>
+                <p class="muted">{ctx.text(Msg::FirstTry)}</p>
             }),
             (false, prev) => EitherOf3::C(prev.map(|prev| view! {
-                <p class="muted">{alloc::format!("{} {} {wpm_unit}", ctx.t(Msg::Best), figures::wpm(prev))}</p>
+                <p class="muted">{alloc::format!("{} {} {wpm_unit}", ctx.text(Msg::Best), figures::wpm(prev))}</p>
             })),
         })
     };
@@ -98,7 +92,7 @@ pub(crate) fn screen(ctx: Ctx, result: AttemptResult) -> impl IntoView {
                             <li class:mine=mine>
                                 <span class="rank">{rank + 1}</span>
                                 <span class="board-name">{name}</span>
-                                <span class="board-wpm">{figures::wpm(entry.wpm)}" "{move || ctx.t(Msg::Wpm)}</span>
+                                <span class="board-wpm">{figures::wpm(entry.wpm)}" "{move || ctx.text(Msg::Wpm)}</span>
                                 <span class="board-acc">{move || figures::percent(permille, ctx.lang.get())}</span>
                             </li>
                         }
@@ -115,33 +109,33 @@ pub(crate) fn screen(ctx: Ctx, result: AttemptResult) -> impl IntoView {
             <div class="figures">
                 <div class="figure">
                     <b>{figures::wpm(wpm)}</b>
-                    <span>{move || ctx.t(Msg::Wpm)}</span>
+                    <span>{move || ctx.text(Msg::Wpm)}</span>
                 </div>
                 <div class="figure">
                     <b>{move || figures::percent(permille, ctx.lang.get())}</b>
-                    <span>{move || ctx.t(Msg::Accuracy)}</span>
+                    <span>{move || ctx.text(Msg::Accuracy)}</span>
                 </div>
                 <div class="figure">
                     <b>{figures::clock(elapsed)}</b>
-                    <span>{move || ctx.t(Msg::Time)}</span>
+                    <span>{move || ctx.text(Msg::Time)}</span>
                 </div>
             </div>
             <div class="best-line">{best_line}</div>
             {(!marathon).then(|| view! {
                 <section class="board-section">
-                    <h2>{move || ctx.t(Msg::Leaderboard)}</h2>
+                    <h2>{move || ctx.text(Msg::Leaderboard)}</h2>
                     {leaderboard}
                 </section>
             })}
             <div class="actions">
-                <button class="button primary" node_ref=again on:click=move |_| ctx.go(Screen::Typing { id, from: continue_from })>
+                <button class="button primary" on:click=move |_| ctx.go(Screen::Typing { id, from: continue_from })>
                     {move || match continue_from {
-                        Some(from) => alloc::format!("{} {}", ctx.t(Msg::ContinueFrom), from.get().saturating_add(1)),
-                        None => String::from(ctx.t(Msg::Again)),
+                        Some(from) => alloc::format!("{} {}", ctx.text(Msg::ContinueFrom), from.get().saturating_add(1)),
+                        None => String::from(ctx.text(Msg::Again)),
                     }}
                 </button>
-                <button class="button" on:click=move |_| ctx.go(Screen::Library)>{move || ctx.t(Msg::Library)}</button>
-                <button class="button" on:click=move |_| ctx.go(Screen::Profile)>{move || ctx.t(Msg::Profile)}</button>
+                <button class="button" on:click=move |_| ctx.go(Screen::Library)>{move || ctx.text(Msg::Library)}</button>
+                <button class="button" on:click=move |_| ctx.go(Screen::Profile)>{move || ctx.text(Msg::Profile)}</button>
             </div>
         </main>
     }

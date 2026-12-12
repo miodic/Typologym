@@ -2659,6 +2659,7 @@ dependencies = [
  "gloo-net",
  "leptos",
  "serde",
+ "serde_json",
  "typing",
  "web-sys",
 ]

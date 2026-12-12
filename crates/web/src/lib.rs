@@ -20,7 +20,6 @@ mod result;
 mod runs;
 mod typing_view;
 
-use corpus::Lang;
 use leptos::either::EitherOf5;
 use leptos::prelude::*;
 
@@ -28,11 +27,7 @@ use crate::app::{Ctx, Screen};
 
 #[component]
 pub fn App() -> impl IntoView {
-    let ctx = Ctx {
-        lang: RwSignal::new(Lang::De),
-        player: RwSignal::new(None),
-        screen: RwSignal::new(Screen::Players),
-    };
+    let ctx = Ctx::new();
     let auto_pick = StoredValue::new(app::remembered());
     Effect::new(move || {
         let lang = ctx.lang.get();

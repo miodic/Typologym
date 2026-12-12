@@ -41,8 +41,8 @@ pub(crate) fn screen(ctx: Ctx) -> impl IntoView {
         let id = player.get();
         async move {
             match id {
-                Some(id) => client::stats(id).await.ok(),
-                None => None,
+                Some(id) => client::stats(id).await.map(Some),
+                None => Ok(None),
             }
         }
     });
@@ -52,27 +52,32 @@ pub(crate) fn screen(ctx: Ctx) -> impl IntoView {
         let lang = ctx.lang.get();
         async move {
             match id {
-                Some(id) => client::resume(id, lang).await.unwrap_or_default(),
-                None => Vec::new(),
+                Some(id) => client::resume(id, lang).await,
+                None => Ok(Vec::new()),
             }
         }
     });
 
     let content = move || {
-        let stats: Option<Stats> = stats.get().flatten();
-        let resume = resume.get().unwrap_or_default();
-        match articles.get() {
+        let stats = stats.get();
+        let resume = resume.get();
+        let failed = matches!(stats, Some(Err(_))) || matches!(resume, Some(Err(_)));
+        let stats: Option<Stats> = stats.and_then(Result::ok).flatten();
+        let resume = resume.and_then(Result::ok).unwrap_or_default();
+        let notice = failed.then(|| view! { <p class="notice" role="status">{move || ctx.text(Msg::StatsUnavailable)}</p> });
+        let list = match articles.get() {
             None => EitherOf3::A(muted(ctx, Msg::Loading)),
             Some(Err(f)) => {
                 EitherOf3::B(view! { <p class="error">{move || ctx.failure_text(f)}</p> })
             }
             Some(Ok(list)) => EitherOf3::C(topics(ctx, &list, stats.as_ref(), &resume)),
-        }
+        };
+        (notice, list)
     };
 
     view! {
         <main class="page library">
-            <h1>{move || ctx.t(Msg::Library)}</h1>
+            <h1>{move || ctx.text(Msg::Library)}</h1>
             {content}
         </main>
     }
@@ -120,7 +125,7 @@ fn topics(
             (!rows.is_empty()).then(|| {
                 view! {
                     <section class="topic">
-                        <h2>{move || ctx.t(i18n::topic(topic))}</h2>
+                        <h2>{move || ctx.text(i18n::topic(topic))}</h2>
                         <ul class="articles">{rows}</ul>
                     </section>
                 }
@@ -156,9 +161,9 @@ fn article_row(
                             )
                         }}
                     </span>
-                    {restart.then(|| view! { <span class="offer-note">{move || ctx.t(Msg::FromStart)}</span> })}
+                    {restart.then(|| view! { <span class="offer-note">{move || ctx.text(Msg::FromStart)}</span> })}
                     {best.map(|wpm| view! {
-                        <span class="offer-best">{move || alloc::format!("{} {}", ctx.t(Msg::Best), figures::wpm(wpm))}" "{move || ctx.t(Msg::Wpm)}</span>
+                        <span class="offer-best">{move || alloc::format!("{} {}", ctx.text(Msg::Best), figures::wpm(wpm))}" "{move || ctx.text(Msg::Wpm)}</span>
                     })}
                 </button>
             }
@@ -175,8 +180,8 @@ fn article_row(
         let total = resume.total;
         view! {
             <button class="offer resume" on:click=move |_| ctx.go(Screen::Typing { id, from: Some(from) })>
-                <span class="offer-name">{move || alloc::format!("{} {shown}", ctx.t(Msg::ContinueFrom))}</span>
-                <span class="offer-meta">{move || alloc::format!("{} {total}", ctx.t(Msg::ParagraphOf))}</span>
+                <span class="offer-name">{move || alloc::format!("{} {shown}", ctx.text(Msg::ContinueFrom))}</span>
+                <span class="offer-meta">{move || alloc::format!("{} {total}", ctx.text(Msg::ParagraphOf))}</span>
             </button>
         }
     });

@@ -72,6 +72,23 @@ impl Layout {
         }
     }
 
+    /// The paragraph blocks after `from` and before `to`, where `to` of `None` means the end of the passage.
+    pub(crate) fn passed(
+        &self,
+        from: Option<usize>,
+        to: Option<usize>,
+    ) -> impl Iterator<Item = usize> + use<'_> {
+        let start = from.map_or(self.blocks.len(), |from| from + 1);
+        let end = to.unwrap_or(self.blocks.len()).max(start);
+        self.blocks
+            .get(start..end)
+            .unwrap_or_default()
+            .iter()
+            .enumerate()
+            .filter(|(_, block)| matches!(block, Block::Paragraph(_)))
+            .map(move |(offset, _)| start + offset)
+    }
+
     /// The token range of the paragraph block `block`.
     pub(crate) fn range(&self, block: usize) -> Option<Range<usize>> {
         match self.blocks.get(block)? {
@@ -113,7 +130,7 @@ pub(crate) mod tests {
                 topic: Topic::Physics,
                 revision: Revision::from(1),
                 url: "https://example.org".to_string(),
-                license: "CC BY-SA 4.0".to_string(),
+                license: corpus::CC_BY_SA_4_0.to_string(),
             },
             blocks,
         }
@@ -185,6 +202,29 @@ pub(crate) mod tests {
             let passage = article(blocks).passage(Category::Marathon).unwrap();
             check_partition(&passage);
         }
+    }
+
+    #[test]
+    fn passed_lists_the_paragraphs_between() {
+        let passage = article(vec![
+            para(&[text("a")]),
+            heading("H"),
+            para(&[text("b")]),
+            CBlock::Skip("code".to_string()),
+            para(&[text("c")]),
+            para(&[text("d")]),
+        ])
+        .passage(Category::Marathon)
+        .unwrap();
+        let layout = check_partition(&passage);
+        let passed = |from, to| layout.passed(from, to).collect::<Vec<_>>();
+        assert_eq!(passed(Some(0), Some(2)), [] as [usize; 0]);
+        assert_eq!(passed(Some(0), Some(4)), [2]);
+        assert_eq!(passed(Some(0), Some(5)), [2, 4]);
+        assert_eq!(passed(Some(2), None), [4, 5]);
+        assert_eq!(passed(Some(5), None), [] as [usize; 0]);
+        assert_eq!(passed(None, None), [] as [usize; 0]);
+        assert_eq!(passed(Some(4), Some(2)), [] as [usize; 0]);
     }
 
     #[test]
