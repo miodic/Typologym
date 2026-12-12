@@ -1,0 +1,83 @@
+id = "geography"
+license = "CC BY-SA 4.0"
+license_url = "https://creativecommons.org/licenses/by-sa/4.0/"
+
+[name]
+de = "Geografie"
+en = "Geography"
+
+[description]
+de = "Einleitungen und Abschnitte aus Artikeln der deutschen Wikipedia über die Staaten der Welt, ihre Hauptstädte und ihre Regionen."
+en = "Introductions and sections of English Wikipedia articles on the countries of the world, their capitals, and their regions."
+
+[[topics]]
+id = "europe-countries"
+name = { de = "Europa: Länder", en = "Europe: countries" }
+
+[[topics]]
+id = "europe-capitals"
+name = { de = "Europa: Hauptstädte", en = "Europe: capitals" }
+
+[[topics]]
+id = "europe-regions"
+name = { de = "Europa: Regionen", en = "Europe: regions" }
+
+[[topics]]
+id = "asia-countries"
+name = { de = "Asien: Länder", en = "Asia: countries" }
+
+[[topics]]
+id = "asia-capitals"
+name = { de = "Asien: Hauptstädte", en = "Asia: capitals" }
+
+[[topics]]
+id = "asia-regions"
+name = { de = "Asien: Regionen", en = "Asia: regions" }
+
+[[topics]]
+id = "africa-countries"
+name = { de = "Afrika: Länder", en = "Africa: countries" }
+
+[[topics]]
+id = "africa-capitals"
+name = { de = "Afrika: Hauptstädte", en = "Africa: capitals" }
+
+[[topics]]
+id = "africa-regions"
+name = { de = "Afrika: Regionen", en = "Africa: regions" }
+
+[[topics]]
+id = "north-america-countries"
+name = { de = "Nordamerika: Länder", en = "North America: countries" }
+
+[[topics]]
+id = "north-america-capitals"
+name = { de = "Nordamerika: Hauptstädte", en = "North America: capitals" }
+
+[[topics]]
+id = "north-america-regions"
+name = { de = "Nordamerika: Regionen", en = "North America: regions" }
+
+[[topics]]
+id = "south-america-countries"
+name = { de = "Südamerika: Länder", en = "South America: countries" }
+
+[[topics]]
+id = "south-america-capitals"
+name = { de = "Südamerika: Hauptstädte", en = "South America: capitals" }
+
+[[topics]]
+id = "south-america-regions"
+name = { de = "Südamerika: Regionen", en = "South America: regions" }
+
+[[topics]]
+id = "oceania-countries"
+name = { de = "Ozeanien: Länder", en = "Oceania: countries" }
+
+[[topics]]
+id = "oceania-capitals"
+name = { de = "Ozeanien: Hauptstädte", en = "Oceania: capitals" }
+
+[[topics]]
+id = "oceania-regions"
+name = { de = "Ozeanien: Regionen", en = "Oceania: regions" }

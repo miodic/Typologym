@@ -83,3 +83,10 @@ After a change to the extraction or the adaptation, run it with `--force`, which
 
 The fetcher reads `corpus/wikipedia` by default, and `--domain-dir DIR` names another directory in the same format.
 Review the diff and commit it.
+
+## The geography domain
+
+`geography/` holds every current sovereign state, its capitals, and its first-level subdivisions, in 18 topics: the countries, the capitals, and the regions of each continent.
+`cargo run -p fetch --release -- geography-index` writes `geography/sources.txt` and `geography/domain.toml` from Wikidata, with the Wikidata id at the end of each line as `topic: English title | Q123`, and keeps only items with an English and a German article.
+A country on several continents goes to the first of Europe, Africa, Asia, North America, South America, and Oceania that Wikidata gives for it, and its capitals and regions follow it; an item that is both a capital and a region is a capital.
+The texts come from a long run at one request per minute, `scripts/geography-scrape.sh`, whose `--help` says how to build the binary and how to start, watch, and stop the run.

@@ -1,6 +1,7 @@
 use core::num::NonZeroU32;
+use std::collections::HashMap;
 
-use corpus::{Domain, TopicId};
+use corpus::{Domain, Qid, TopicId};
 
 use crate::{Error, SourceProblem};
 
@@ -8,6 +9,7 @@ use crate::{Error, SourceProblem};
 pub struct Source {
     pub topic: TopicId,
     pub title: String,
+    pub qid: Option<Qid>,
 }
 
 impl Source {
@@ -19,6 +21,7 @@ impl Source {
 
 pub fn parse_sources(src: &str, domain: &Domain) -> Result<Vec<Source>, Error> {
     let mut sources = Vec::new();
+    let mut slugs: HashMap<String, NonZeroU32> = HashMap::new();
     for (line, number) in src.lines().zip(NonZeroU32::MIN..) {
         let line = line.trim();
         if line.is_empty() || line.starts_with('#') {
@@ -31,8 +34,17 @@ pub fn parse_sources(src: &str, domain: &Domain) -> Result<Vec<Source>, Error> {
         let Some((topic, title)) = line.split_once(':') else {
             return Err(error(SourceProblem::Shape));
         };
-        let title = title.trim();
-        if title.is_empty() {
+        let (title, qid) = match title.rsplit_once('|') {
+            Some((title, qid)) => {
+                let qid = qid
+                    .trim()
+                    .parse::<Qid>()
+                    .map_err(|invalid| error(SourceProblem::Qid(invalid)))?;
+                (title.trim(), Some(qid))
+            }
+            None => (title.trim(), None),
+        };
+        if title.is_empty() || title.contains('|') {
             return Err(error(SourceProblem::Shape));
         }
         let topic = topic
@@ -42,9 +54,18 @@ pub fn parse_sources(src: &str, domain: &Domain) -> Result<Vec<Source>, Error> {
         if domain.topic(topic).is_none() {
             return Err(error(SourceProblem::UnknownTopic(topic)));
         }
+        let slug = slug(title);
+        if slug.is_empty() {
+            return Err(error(SourceProblem::NoFileName));
+        }
+        if let Some(&first) = slugs.get(&slug) {
+            return Err(error(SourceProblem::SameFile { first, slug }));
+        }
+        slugs.insert(slug, number);
         sources.push(Source {
             topic,
             title: title.to_string(),
+            qid,
         });
     }
     Ok(sources)
@@ -128,14 +149,17 @@ name = { de = "Informatik", en = "Computer science" }
                 Source {
                     topic: topic("biology"),
                     title: "Photosynthesis".to_string(),
+                    qid: None,
                 },
                 Source {
                     topic: topic("physics"),
                     title: "Black hole".to_string(),
+                    qid: None,
                 },
                 Source {
                     topic: topic("computer-science"),
                     title: "Turing machine".to_string(),
+                    qid: None,
                 },
             ]
         );
@@ -148,6 +172,13 @@ name = { de = "Informatik", en = "Computer science" }
             ("Photosynthesis\n", 1, "shape"),
             ("\n\nbiology:   \n", 3, "shape"),
             ("biology: DNA\n:\n", 2, "shape"),
+            ("biology: DNA | Q\n", 1, "qid"),
+            ("biology: DNA | 7430\n", 1, "qid"),
+            ("biology: DNA | Q7430 | Q1\n", 1, "shape"),
+            ("biology: | Q7430\n", 1, "shape"),
+            ("biology: DNA\nphysics: Dna\n", 2, "same file"),
+            ("biology: DNA\nbiology: DNA | Q7430\n", 2, "same file"),
+            ("biology: \u{3b1}\u{3b2}\n", 1, "no file name"),
         ];
         for (src, line, kind) in cases {
             match parse_sources(src, &domain()) {
@@ -160,6 +191,9 @@ name = { de = "Informatik", en = "Computer science" }
                         SourceProblem::Shape => "shape",
                         SourceProblem::Topic(_) => "topic",
                         SourceProblem::UnknownTopic(_) => "unknown topic",
+                        SourceProblem::Qid(_) => "qid",
+                        SourceProblem::SameFile { .. } => "same file",
+                        SourceProblem::NoFileName => "no file name",
                     };
                     assert_eq!(found_kind, kind, "{src:?}");
                 }
@@ -171,6 +205,30 @@ name = { de = "Informatik", en = "Computer science" }
             .to_string();
         assert!(message.contains("line 1"), "{message}");
         assert!(message.contains("astrology"), "{message}");
+    }
+
+    #[test]
+    fn a_line_can_name_its_wikidata_item() {
+        let src = "biology: DNA | Q7430\nphysics:Black hole|Q589\nbiology: Gene\n";
+        let sources = parse_sources(src, &domain()).unwrap();
+        let found: Vec<(&str, Option<String>)> = sources
+            .iter()
+            .map(|source| (source.title.as_str(), source.qid.map(|qid| qid.to_string())))
+            .collect();
+        assert_eq!(
+            found,
+            [
+                ("DNA", Some("Q7430".to_string())),
+                ("Black hole", Some("Q589".to_string())),
+                ("Gene", None),
+            ]
+        );
+        let message = parse_sources("biology: DNA\nbiology: dna | Q1\n", &domain())
+            .unwrap_err()
+            .to_string();
+        assert!(message.contains("line 2"), "{message}");
+        assert!(message.contains("line 1"), "{message}");
+        assert!(message.contains("dna"), "{message}");
     }
 
     #[test]
