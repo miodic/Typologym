@@ -1,0 +1,3 @@
+# A test is slow after one period, and nextest terminates it after two.
+[profile.default]
+slow-timeout = { period = "5s", terminate-after = 2 }

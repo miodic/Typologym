@@ -1,0 +1,66 @@
+[workspace]
+resolver = "3"
+members = ["crates/app"]
+
+# Workspace members must specify `version.workspace = true`, etc.
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+publish = false
+
+# The tech stack. This table is authoritative: every dependency of this
+# workspace appears here, with its version. A member claims one with
+# `DEP.workspace = true`.
+[workspace.dependencies]
+
+# workspace members Cargo.toml must contain
+# [lints]
+# workspace = true
+[workspace.lints.clippy]
+all = { level = "warn", priority = -2 }
+correctness = { level = "deny", priority = -1 }
+allow_attributes = "warn"
+allow_attributes_without_reason = "warn"
+alloc_instead_of_core = "warn"
+clone_on_ref_ptr = "warn"
+dbg_macro = "warn"
+large_stack_arrays = "warn"
+large_types_passed_by_value = "warn"
+match_wildcard_for_single_variants = "warn"
+missing_safety_doc = "warn"
+multiple_unsafe_ops_per_block = "warn"
+needless_pass_by_value = "warn"
+rc_buffer = "warn"
+std_instead_of_alloc = "warn"
+std_instead_of_core = "warn"
+todo = "warn"
+trivially_copy_pass_by_ref = "warn"
+undocumented_unsafe_blocks = "warn"
+unimplemented = "warn"
+unwrap_used = "warn"
+
+[workspace.lints.rust]
+elided_lifetimes_in_paths = "warn"
+missing_debug_implementations = "warn"
+unreachable_pub = "warn"
+unsafe_op_in_unsafe_fn = "deny"
+unused_lifetimes = "warn"
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 3
+# Why: full debuginfo of the dependencies is most of every binary and most of the memory of every link.
+debug = "line-tables-only"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+
+# `cargo build --profile profiling` - release speed + debug symbols
+[profile.profiling]
+inherits = "release"
+debug = true
+strip = "none"
