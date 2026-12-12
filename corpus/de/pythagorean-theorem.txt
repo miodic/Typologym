@@ -1,0 +1,430 @@
+title: Satz des Pythagoras
+qid: Q11518
+lang: de
+topic: mathematics
+revision: 270455092
+url: https://de.wikipedia.org/wiki/Satz_des_Pythagoras
+license: CC BY-SA 4.0
+
+Der Satz des Pythagoras (auch als pythagoreischer Lehrsatz und als Hypotenusensatz bezeichnet) ist einer der fundamentalen Sätze der euklidischen Geometrie. Er besagt, dass in allen ebenen rechtwinkligen Dreiecken die Summe der Flächeninhalte der Kathetenquadrate gleich dem Flächeninhalt des Hypotenusenquadrates ist. Sind also $a$ und $b$ die Längen der am rechten Winkel anliegenden Seiten, der Katheten, und ist $c$ die Länge der dem rechten Winkel gegenüberliegenden Seite, der Hypotenuse, so besagt der Satz, dass die sogenannte pythagoreische Gleichung
+
+~~~
+a^2 + b^2 = c^2
+~~~
+
+gilt.
+
+Der Satz ist nach Pythagoras von Samos benannt, der als Erster dafür einen mathematischen Beweis gefunden haben soll, was allerdings in der Forschung umstritten ist. Die Aussage des Satzes war schon lange vor der Zeit des Pythagoras in Babylon und Indien bekannt, es gibt jedoch keinen Nachweis dafür, dass man dort auch einen Beweis hatte.
+
+# Mathematische Aussage
+
+Der Satz des Pythagoras lässt sich folgendermaßen formulieren:
+
+Sind $a$, $b$ und $c$ die Seitenlängen eines rechtwinkligen Dreiecks, wobei $a$ und $b$ die Längen der Katheten sind und $c$ die Länge der Hypotenuse ist, so gilt $a^2 + b^2 = c^2$.
+
+In geometrischer Deutung ist demnach in einem rechtwinkligen Dreieck die Summe der Flächen der beiden Quadrate über den Katheten gleich der Fläche des Quadrats über der Hypotenuse.
+
+Die Umkehrung des Satzes gilt ebenso:
+
+Gilt die Gleichung $a^2 + b^2 = c^2$ in einem Dreieck mit den Seitenlängen $a$, $b$ und $c$, so ist dieses Dreieck rechtwinklig, wobei der rechte Winkel der Seite $c$ gegenüberliegt.
+
+Eng verwandt mit dem Satz des Pythagoras sind der Höhensatz und der Kathetensatz. Diese beiden Sätze und der Satz des Pythagoras bilden zusammen die Satzgruppe des Pythagoras. Der unten beschriebene Kosinussatz ist eine Verallgemeinerung des pythagoreischen Satzes.
+
+# Anwendungen
+
+## Längen im rechtwinkligen Dreieck
+
+Aus dem Satz des Pythagoras folgt direkt, dass die Länge der Hypotenuse gleich der Quadratwurzel aus der Summe der Kathetenquadrate ist, also
+
+~~~
+c = \sqrt{a^2 + b^2}
+~~~
+
+Eine einfache und wichtige Anwendung des Satzes ist, aus zwei bekannten Seiten eines rechtwinkligen Dreiecks die dritte zu berechnen. Dies ist durch Umformung der Gleichung für alle Seiten möglich:
+
+~~~
+\begin{align} a & = \sqrt{c^2 - b^2} \\ b & = \sqrt{c^2 - a^2} \end{align}
+~~~
+
+Die Umkehrung des Satzes kann dazu verwendet werden, zu überprüfen, ob ein gegebenes Dreieck rechtwinklig ist. Dazu wird getestet, ob die Gleichung des Satzes für die Seiten bei dem gegebenen Dreieck zutrifft. Es reicht also allein die Kenntnis der Seitenlängen eines gegebenen Dreiecks, um daraus zu schließen, ob es rechtwinklig ist oder nicht:
+
+Aus dem Satz des Pythagoras folgt, dass in einem rechtwinkligen Dreieck die Hypotenuse länger als jede der Katheten und kürzer als deren Summe ist. Letzteres ergibt sich auch aus der Dreiecksungleichung.
+
+## Reziproke Längen im rechtwinkligen Dreieck
+
+Sind $a$ und $b$ die Längen der Katheten und $h$ die Länge der Höhe auf der Hypotenuse in einem rechtwinkligen Dreieck, dann folgt als direkte Anwendung des Satzes des Pythagoras der inverse Satz des Pythagoras:
+
+~~~
+\frac{1}{a^2}+\frac{1}{b^2}=\frac{1}{h^2}
+~~~
+
+Zur visuellen Ergänzung zeigt die Abbildung die Konstruktion eines zu ${\Delta _1}$ ähnlichen Dreiecks ${\Delta _2}$, dessen Seiten durch die reziproken Längen $\frac{1}{a}$ und $\frac{1}{b}$ gebildet werden. Für den Zusammenhang zwischen den beiden Dreiecksflächen gilt:
+
+~~~
+A_{\Delta_1} \cdot \frac{1}{a^2 b^2} = A_{\Delta_2}
+~~~
+
+## Pythagoreische Tripel
+
+Unter allen Dreiergruppen $(a,b,c)$, die die Gleichung $a^2 + b^2 = c^2$ erfüllen, gibt es unendlich viele, bei denen $a$, $b$ und $c$ jeweils ganze Zahlen sind. Diese Dreiergruppen werden pythagoreische Tripel genannt. Das einfachste dieser Tripel besteht aus den Zahlen $3$, $4$ und $5$. Die beiden kurzen Seiten bilden einen rechten Winkel.
+
+Der große fermatsche Satz besagt, dass die $n$-te Potenz einer Zahl, wenn $n>2$ ist, nicht als Summe zweier Potenzen des gleichen Grades dargestellt werden kann. Gemeint sind ganze Grundzahlen $\neq 0$ und natürliche Hochzahlen. Allgemein gesprochen bedeutet dies:
+
+Die Gleichung $a^n + b^n = c^n$ besitzt für ganzzahlige $a,b,c \neq 0$ und natürliche Zahlen $n>2$ keine Lösung.
+
+Das ist erstaunlich, weil es für $n\leq 2$ unendlich viele Lösungen gibt. Für $n = 2$ sind dies die pythagoreischen Zahlentripel.
+
+Trotz seiner einfachen Formulierung gilt der Beweis des großen fermatschen Satzes, der erst 1995 erbracht werden konnte, als außerordentlich schwierig.
+
+## Euklidischer Abstand
+
+Der Satz von Pythagoras liefert eine Formel für den Abstand zweier Punkte in einem kartesischen Koordinatensystem. Sind zwei Punkte $(x_0, y_0)$ und $(x_1, y_1)$ in einer Ebene gegeben, dann ist ihr Abstand $c$ durch
+
+~~~
+c = \sqrt{(x_1-x_0)^2 + (y_1-y_0)^2}
+~~~
+
+gegeben. Hierbei wird ausgenutzt, dass die Koordinatenachsen senkrecht zueinander liegen. Diese Formel kann auch auf mehr als zwei Dimensionen erweitert werden und liefert dann den euklidischen Abstand. Zum Beispiel gilt im dreidimensionalen euklidischen Raum
+
+~~~
+c = \sqrt{(x_1-x_0)^2 + (y_1-y_0)^2 + (z_1-z_0)^2}
+~~~
+
+Das entspricht auch dem Betrag bzw. der Länge des durch die beiden Punkte definierten Vektors.
+
+# Beweise
+
+Für den Satz sind mehrere hundert Beweise bekannt, womit er wohl der meistbewiesene mathematische Satz ist. Elisha Scott Loomis führt in einem zuerst 1927 erschienenen Buch 371 Beweise auf. Mario Gerwig führt in einer Überarbeitung und Ergänzung der Loomis-Sammlung rund 365 verschiedene Beweise auf, wobei er Loomis rund 360 Beweise zuordnet und eine ganze Reihe von Fehlern, darunter auch die Aufnahme offensichtlich falscher Beweise. Exemplarisch werden im Folgenden acht geometrische Beweise vorgestellt. Ein neunter Beweis aus dem Jahr 1875 von James A. Garfield findet sich unter Beweis des Satzes des Pythagoras nach Garfield, der dem Beweis durch Ergänzung stark ähnelt.
+
+## Beweis nach Euklid
+
+Euklid beschreibt den Satz des Pythagoras mit dem folgenden Beweis im ersten Buch seiner Elemente in der Proposition 47. Dort beweist er zunächst den Kathetensatz mit Hilfe kongruenter Dreiecke, aus welchem dann unmittelbar der Satz des Pythagoras folgt. Der Beweis benutzt nicht die Theorie der Proportionen, die Euklid im Buch 5 der Elemente entwickelt, sondern kommt allein mit den Sätzen des ersten Buches der Elemente aus und ist von konstruktiver Natur.
+
+Für ein Dreieck $ABC$ mit rechtem Winkel in $C$ sind $CBLF$ und $ACKD$ die Quadrate über den Katheten und $J$ der Fußpunkt der Höhe von $C$ auf $AB$. Des Weiteren sind $MNJA$ und $NHBJ$ Rechtecke über der Hypotenuse $AB$, deren längere Seite $JN$ die Länge der Seite $AB$ besitzt. Nun sind die Dreiecke $AMC$ und $ABD$ nach dem zweiten Kongruenzsatz (SWS) kongruent, da $\angle MAC=\angle BAC +90^\circ=\angle BAD$, $|AD|=|AC|$ und $|AB|=|AM|$ gilt. Zudem gilt, dass die Fläche des Dreiecks $AMC$ die Hälfte der Fläche des Rechtecks $MNJA$ beträgt, da die Grundseite $AB$ des Dreiecks $ABC$ und die Rechteckseite $AM$ gleich lang sind und die Länge seiner Höhe von $C$ der Länge der anderen Rechteckseite entspricht. Aufgrund eines entsprechenden Arguments folgt, dass die Fläche des Dreiecks $ABD$ der Hälfte der Fläche des Kathetenquadrates $ACKD$ entspricht. Wegen der Kongruenz der Dreiecke $AMC$ und $ABD$ bedeutet dies aber, dass dann auch das Kathetenquadrat $ACKD$ flächengleich mit dem Rechteck $MNJA$ ist. Analog lässt sich mit Hilfe der kongruenten Dreiecke $CHB$ und $ABL$ zeigen, dass das zweite Kathetenquadrat $CBLF$ flächengleich mit dem Rechteck $NHBJ$ ist. Damit hat man den Kathetensatz bewiesen. Der Satz des Pythagoras folgt dann sofort, da das Hypotenusenquadrat sich aus den Rechtecken $MNJA$ und $NHBJ$ zusammensetzt.
+
+Es gibt noch einen weiteren Beweis des Satzes von Pythagoras in den Elementen in Buch 6, Proposition 31 (siehe unten). Er benutzt statt Quadraten zueinander ähnliche Rechtecke auf den drei Seiten, ist formal einfacher als der Beweis im ersten Buch durch Verwendung der Theorie der Proportionen, die erst von Eudoxos von Knidos streng begründet wurde. Pythagoras kann beide Beweise aller Wahrscheinlichkeit nach nicht gekannt haben, da sie einem fortgeschritteneren Verständnis der Geometrie entsprechen Proklos schrieb die Beweise in seinem Kommentar zu den Elementen explizit Euklid zu und drückte seine Bewunderung für beide Beweise aus.
+
+Euklid gibt in der letzten Proposition 48 von Buch 1 zusätzlich eine Umkehrung des Satzes von Pythagoras, indem er zeigt, dass aus der Gleichheit der Fläche des Hypotenusenquadrats und der Summe der Flächen der Kathetenquadrate folgt, dass einer der Winkel des Dreiecks ein rechter Winkel ist.
+
+Der erste Beweis (I, 47) wird wegen der Form der Hilfslinien in der zugehörigen Figur im englischen Sprachraum gelegentlich auch windmill (Windmühle) genannt, Arthur Schopenhauer nahm den ersten Beweis von Euklid als Beispiel für dessen in seiner Sicht willkürliche und wenig anschauliche Vorgehensweise ("Oft werden, wie im Pythagoreischen Lehrsatze, Linien gezogen, ohne dass man weiss warum: hinterher zeigt sich, dass es Schlingen waren, die sich unerwartet zuziehen", und so die Zustimmung Lernenden erzwingen, "der nun verwundert zugeben muß, was ihm seinem inneren Zusammenhang nach völlig unbegreiflich bleibt") Felix Klein verteidigte den Beweis dagegen in einer Erwiderung auf Schopenhauers Kritik als besonders anschaulich und demonstrierte dies in seiner Elementarmathematik vom höheren Standpunkt.
+
+## Beweis durch Addition abgeleiteter Flächeninhalte
+
+Der in den beiden nebenstehenden Bildern auf unterschiedlicher Weise verdeutlichte Beweis durch Addition abgeleiteter Flächeninhalte, stammt aus dem chinesischen Werk Zhoubi suanjing, übersetzt Klassische Arithmetik des Gnomon und die Kreisbahnen des Himmels (es wird heute angenommen, das Werk "stamme frühestens aus dem späten 4. Jahrhundert v. Chr."). Darin kommt das allgemein bekannte rechtwinklige Dreieck mit den Seiten $3,\;4$ und $5$ zur Anwendung.
+
+Nach dem Zeichnen eines Quadrats (Bild 1) und dessen Unterteilung in $7\times 7 = 49$ Einheitsquadrate, wird das rechtwinklige Ausgangsdreieck (rot) mit den Katheten $a = 3$, $b = 4$ und mit der sich ergebenden Hypotenuse $c$ anhand des Gitters eingetragen. Darüber hinaus werden drei, dem Ausgangsdreieck gleichende Dreiecke so platziert, dass die Hypotenusen ein inneres Quadrat ergeben und demzufolge ein zentrales Einheitsquadrat (gelb) mit dem Flächeninhalt $=1^2$ umgrenzen. Ein auf das innere Quadrat eingezeichnetes Gitter, das dem äußeren gleicht und mit den Hypotenusen einen rechten Winkel einschließt, liefert $5 \times 5 = 25$ Einheitsquadrate.
+
+Der Flächeninhalt des inneren Quadrats mit den vier Dreiecken und dem zentralen Einheitsquadrat entspricht $4\cdot\tfrac{3\cdot 4}{2}+1=25$ Einheitsquadraten. Die gesamte Anzahl der (gelben) Einheitsquadrate ergibt sich aus den $49$ Einheitsquadraten des äußeren Quadrats abzüglich der vier Dreiecksflächen des inneren Quadrats; dies bringt ebenfalls $49-4\cdot\tfrac{3\cdot 4}{2} = 25$ Einheitsquadrate.
+
+Die Seitenlänge des inneren Quadrats ist die Hypotenuse $c,$ somit gilt als allgemeine Formel
+
+~~~
+c^2=4\cdot\frac{a\cdot b}{2}+\left(a-b\right)^2=a^2+b^2.
+~~~
+
+Werte für $a$ und $b$ eingesetzt:
+
+~~~
+c^2=4\cdot\frac{3\cdot 4}{2}+\left(3-4\right)^2=3^2+4^2 =25\;[\mathrm{FE}]
+\Rightarrow
+~~~
+
+~~~
+c=5\;[\mathrm{LE}]
+~~~
+
+Die Animation (Bild 2) verdeutlicht dies auf vergleichbarer Art und Weise.
+
+## Beweis durch Ergänzung
+
+In ein Quadrat mit der Seitenlänge $a + b$ werden vier kongruente rechtwinklige Dreiecke mit den Seiten $a$, $b$ und $c$ (Hypotenuse) eingelegt. Dies kann auf zwei Arten geschehen, wie im Diagramm dargestellt ist.
+
+Die Flächen des linken und des rechten Quadrates sind gleich (Seitenlänge $a + b$). Das linke besteht aus den vier rechtwinkligen Dreiecken und einem Quadrat mit Seitenlänge $c$, das rechte aus den gleichen Dreiecken sowie einem Quadrat mit Seitenlänge $a$ und einem mit Seitenlänge $b$. Die Fläche $c^2$ entspricht also der Summe der Fläche $a^2$ und der Fläche $b^2$, also
+
+~~~
+a^2 + b^2 = c^2
+~~~
+
+Eine algebraische Lösung ergibt sich aus dem linken Bild des Diagramms. Das große Quadrat hat die Seitenlänge $a+b$ und somit die Fläche $(a+b)^2$. Zieht man von dieser Fläche die vier Dreiecke ab, die jeweils eine Fläche von $\tfrac{ab}2$ (also insgesamt $2ab$) haben, so bleibt die Fläche $c^2$ übrig. Es ist also
+
+~~~
+(a+b)^2 = 2ab+c^2
+~~~
+
+Auflösen der Klammer liefert
+
+~~~
+a^2+2ab+b^2 = 2ab+c^2
+~~~
+
+Zieht man nun auf beiden Seiten $2ab$ ab, bleibt der Satz des Pythagoras übrig.
+
+## Beweis durch Scherung
+
+Eine Möglichkeit ist die Scherung der Kathetenquadrate in das Hypotenusenquadrat. Unter Scherung eines Rechtecks versteht man in der Geometrie die Überführung des Rechtecks in ein Parallelogramm unter Beibehaltung der Höhe. Bei der Scherung ist das sich ergebende Parallelogramm zu dem Ausgangsrechteck flächengleich. Über zwei Scherungen können die beiden kleineren Quadrate dann in zwei Rechtecke umgewandelt werden, die zusammen genau in das große Quadrat passen.
+
+Beim exakten Beweis muss dann noch über die Kongruenzsätze im Dreieck nachgewiesen werden, dass die kleinere Seite der sich ergebenden Rechtecke jeweils dem betreffenden Hypotenusenabschnitt entspricht. Wie üblich wurden in der Animation die Höhe mit $h$ und die Hypotenusenabschnitte mit $p, q$ bezeichnet.
+
+## Beweis durch Parkettierung
+
+Die gesamte Ebene lässt sich mit zwei verschiedenen Sorten von jeweils flächengleichen Quadraten parkettieren. Jedes der grünen Quadrate habe den Flächeninhalt $a^2$, jedes der gelben Quadrate den Flächeninhalt $b^2$ und jedes der rot umrandeten Quadrate den Flächeninhalt $c^2$.
+
+Da einerseits die grünen und die gelben Quadrate zusammen und andererseits die rot umrandeten Quadrate jeweils die gesamte Ebene parkettieren, muss $a^2+b^2=c^2$ gelten.
+
+Figur 1 zeigt die Parkettierung mit Kathetenquadraten (grün und gelb) bzw. mit Hypotenusenquadraten (rot umrandet). In Figur 2 ist in einem Parkettierungsausschnitt die Pythagorasfigur eingezeichnet. Das an der Kathete gespiegelte grüne Kathetenquadrat ist gestrichelt als Teil der Parkettierung eingezeichnet.
+
+## Beweis mit Ähnlichkeiten
+
+Es ist nicht unbedingt notwendig, zum Beweis des Satzes von Pythagoras (explizit) Flächen heranzuziehen. Geometrisch eleganter ist es, Ähnlichkeiten zu verwenden. Sobald man sich durch Berechnung der Winkelsummen im Dreieck überzeugt hat, dass die beiden Winkel $\delta$ im unteren Bild gleich groß sein müssen, sieht man, dass die Dreiecke $ABC$, $BCD$ und $ADC$ ähnlich sind. Der Beweis des Satzes von Pythagoras ergibt sich dann wie im Bild gezeigt, dabei beweist man auch den Kathetensatz und die Addition beider Varianten des Kathetensatzes ergibt den Satz des Pythagoras selbst. Diese Herleitung lässt sich anschaulich mit der Ähnlichkeit der Quadrate und der Ähnlichkeit deren angrenzenden Dreiecke erklären. Da deren Fläche proportional zur Fläche der jeweils anliegenden Quadrate ist, repräsentiert die Gleichung
+
+~~~
+CBD + ACD = ABC
+~~~
+
+den Satz: Die Flächen der Dreiecke $CBD, ACD$ und $ABC$ sind wegen Ähnlichkeit proportional zu den Quadraten über den Kanten und bestimmen sich daher zu $q a^2, q b^2$ und $q c^2$ mit einem unbekannten Faktor $q \neq 0$. Die beiden ersten ergänzen sich zum dritten vollen Dreieck, deshalb gilt
+
+~~~
+qa^2 + qb^2 = qc^2
+~~~
+
+Nach Division durch $q \neq 0$ erhält man die gewünschte Beziehung. Es ist also gar nicht nötig, $q$ zu berechnen, was die Beweisführung stark vereinfacht. Diesen bis dahin offenbar unbekannten Beweis soll Albert Einstein im Alter von zwölf Jahren gefunden haben.
+
+## Beweis mit Vektoren
+
+Die Seiten des Dreiecks $ABC$ mit rechtem Winkel in $C$ werden als Vektoren $\vec a, \vec b, \vec c$ aufgefasst, wobei $\vec{c}= \vec a + \vec b$. Mit den Rechengesetzen des Skalarprodukts erhält man für das Quadrat der Hypotenuse
+
+~~~
+|\vec c|^2 = |\vec a + \vec b |^2 = (\vec a + \vec b)\cdot (\vec a + \vec b) = \vec a \cdot \vec a + 2 \vec a \cdot \vec b + \vec b \cdot \vec b
+~~~
+
+Da jedoch nach Voraussetzung $\vec a$ zu $\vec b$ orthogonal ist, gilt $\vec a \cdot \vec b = 0$ und somit
+
+~~~
+|\vec c|^2 = \vec a \cdot \vec a + \vec b \cdot \vec b =|\vec a|^2 + |\vec b|^2 \quad
+\quad c^2 = a^2 + b^2 \quad
+|\vec a| = a, \ |\vec b| = b, \ |\vec c| = c
+~~~
+
+## Beweis der Umkehrung
+
+Die Umkehrung des Satzes lässt sich auf verschiedene Arten beweisen, ein besonders einfacher Beweis ergibt sich, wenn man den Satz des Pythagoras selbst zum Beweis seiner Umkehrung heranzieht.
+
+Zu einem beliebigen Dreieck, dessen Seiten $a, b, c$ die Bedingung $c^2=a^2+b^2$ erfüllen, konstruiert man ein zweites Dreieck. Dieses besitzt einen rechten Winkel, dessen Schenkellängen den Seitenlängen von $a$ und $b$ entsprechen. Nach dem Satz des Pythagoras beträgt nun die Länge der Hypotenuse in diesem zweiten Dreieck $\sqrt{a^2+b^2}$ und entspricht damit der Länge der Seite $c$ des Ausgangsdreiecks. Somit besitzen die beiden Dreiecke die gleichen Seitenlängen und sind aufgrund des ersten Kongruenzsatzes (SSS) kongruent. Damit sind dann aber auch ihre Winkel gleich, das heißt, auch das Ausgangsdreieck besitzt einen rechten Winkel, der der Seite $c$ gegenüberliegt.
+
+# Verallgemeinerungen und Abgrenzung
+
+## Kosinussatz
+
+Der Kosinussatz ist eine Verallgemeinerung des Satzes von Pythagoras für beliebige Dreiecke:
+
+~~~
+c^2 = a^2 + b^2 - 2ab\cdot\cos\gamma
+~~~
+
+wobei $\gamma$ der Winkel zwischen den Seiten $a$ und $b$ ist. Der Kosinussatz unterscheidet sich also durch den Term $-2ab\cdot\cos\gamma$ vom Satz des Pythagoras. Da der Kosinus von $90^\circ$ gleich null ist, fällt dieser Term bei einem rechten Winkel weg, und es ergibt sich als Spezialfall der Satz des Pythagoras. Gilt umgekehrt in einem Dreieck die Beziehung
+
+~~~
+c^2 = a^2 + b^2
+~~~
+
+so muss $- 2ab\cdot\cos\gamma = 0$ sein, woraus $\gamma = 90^\circ$ folgt, und daher ist das Dreieck rechtwinklig. Für spitzwinklige Dreiecke gilt entsprechend
+
+~~~
+c^2 < a^2 + b^2
+~~~
+
+und für stumpfwinklige Dreiecke
+
+~~~
+c^2 > a^2 + b^2
+~~~
+
+## Verallgemeinerung von Thabit ibn Qurra
+
+Eine auf Thabit ibn Qurra zurückgehende Verallgemeinerung liefert zu den Quadraten über zwei Seiten eines beliebigen Dreiecks ein Rechteck über der dritten Seite, dessen Fläche der Summe der beiden Quadratflächen entspricht.
+
+Zu einem beliebigen Dreieck $\triangle ABC$ mit Seiten $a, b, c$, Winkel $\gamma$ in $C$ und Höhe $CD$ konstruiert man ein gleichschenkliges Dreieck $CFE$ dessen Basis auf der Seite $c$ liegt und das $CD$ als Höhe besitzt. Darüber hinaus besitzen seine beiden Basiswinkel die gleiche Größe wie $\gamma$, sofern $\gamma$ ein spitzer Winkel ist. Ist $\gamma$ hingegen ein stumpfer Winkel, so sollen die Basiswinkel $180^\circ-\gamma$ betragen. Ferner wird der Eckpunkt des gleichschenkligen Dreiecks, der auf derselben Seite von $CD$ wie $B$ liegt, mit $E$ bezeichnet und der andere Eckpunkt auf derselben Seite wie $A$ mit $F$. Dies gilt jedoch nur im Falle $\gamma<90^\circ$, für $\gamma>90^\circ$ vertauscht man stattdessen $E$ und $F$. Im Fall $\gamma=90^ \circ$ fällt das gleichschenklige Dreieck mit der Höhe $CD$ zusammen und die Punkte $E$ und $F$ dementsprechend mit dem Punkt $D$. Definiert man nun $r=|AE|$ und $s=|BF|$, so gilt:
+
+~~~
+c(r+s)=a^2+b^2
+~~~
+
+Für $\gamma=90^\circ$ gilt dabei $c=r+s$ und die obige Gleichung liefert den Satz des Pythagoras.
+
+Die Aussage lässt sich analog zum Satz des Pythagoras direkt über ähnliche Dreiecke beweisen, wobei hier die Dreiecke $\triangle ABC$, $\triangle AEC$ und $\triangle FBC$ ähnlich sind.
+
+Aufgrund von
+
+~~~
+2ab\cos(\gamma)=a^2+b^ 2-c^2=c(r+s)-c^2=c(r+s-c)
+~~~
+
+liefert Qurras Verallgemeinerung auch eine geometrische Darstellung des Korrekturterms im Kosinussatz als ein Rechteck, das zu dem Quadrat über der Seite $c$ hinzugefügt oder von ihm abgetrennt wird, um eine Fläche zu erhalten, die der Summe der Flächen der Quadrate über den Seiten $a$ und $b$ entspricht.
+
+## Flächensatz von Pappus
+
+Eine weitere Verallgemeinerung auf beliebige Dreiecke liefert die Flächenformel von Pappus. Hier ergibt sich aus zwei beliebigen Parallelogrammen über zwei Seiten eines beliebigen Dreiecks ein eindeutig bestimmtes Parallelogramm über der dritten Seite des Dreiecks, dessen Fläche der Summe der Flächen der beiden Ausgangsparallelogramme entspricht. Sind die beiden Ausgangsparallelogramme Quadrate, so erhält man im Falle eines rechtwinkligen Dreiecks ein Quadrat über der dritten Seite und damit den Satz des Pythagoras.
+
+Das Parallelogramm über der dritten Seiten erhält man, indem man die beiden Seiten der Ausgangsparallelogramme, die parallel zu den Dreiecksseiten sind, verlängert und deren Schnittpunkt mit dem Eckpunkt des Dreiecks, der auch auf beiden Parallelogrammen liegt, verbindet. Diese Verbindungsstrecke liefert das zweite Seitenpaar des Parallelogramms über der dritten Seite (siehe Zeichnung).
+
+## Ähnliche Figuren, errichtet über den Seiten des rechtwinkligen Dreiecks
+
+Eine Verallgemeinerung des Satzes des Pythagoras mithilfe von drei zueinander ähnlichen Figuren über den Dreieckseiten (neben den bereits bekannten Quadraten) war bereits Hippokrates von Chios im 5. Jahrhundert v. Chr. bekannt und wurde, wahrscheinlich zweihundert Jahre später, von Euklid in seinem Werk Elemente aufgenommen:
+
+Errichtet man über den drei Seiten $a,\;b$ und $c$ des ursprünglichen Dreiecks jeweils eine zu den beiden anderen ähnliche Figur (Bild 1) mit den Flächen $A,\;B$ und $C,$ dann gilt wegen ihrer Ähnlichkeit:
+
+~~~
+\frac{A}{a^2} = \frac{B}{b^2} = \frac{C}{c^2}
+~~~
+
+Stellt man $A$ und $B$ in der Form
+
+~~~
+A = \frac{C \cdot a^2}{c^2}, \ B = \frac{C \cdot b^2}{c^2}
+~~~
+
+dar, so erhält man für die Summe:
+
+~~~
+A + B = \frac{a^2}{c^2}\cdot C + \frac{b^2}{c^2}\cdot C = \frac{a^2 + b^2}{c^2} \cdot C
+~~~
+
+Nach dem Satz des Pythagoras $a^2 + b^2 = c^2$ wird $c^2$ für $a^2 + b^2$ eingesetzt und somit ergibt sich:
+
+~~~
+A + B = C
+~~~
+
+Während Euklids Beweis nur für konvexe Polygone (Vielecke) gilt, ist der Satz auch für konkave Polygone und sogar für ähnliche Figuren mit gekrümmten Grenzen gültig, wobei auch diese Figuren aus einer betreffenden Seite des ursprünglichen Dreiecks hervorgehen. Die im Bild 2 dargestellten Flächen $A,\ B$ und $C$ der Kreise entstehen aus den Seiten $a,\ b$ und $c$ der Fünfecke.
+
+Um zu verdeutlichen, dass Kreise bzw. Halbkreise allein, d. h. ohne Vielecke über den Seiten, zur Verallgemeinerung herangezogen werden können, erweitert man den Satz des Pythagoras mit der Kreiszahl $\pi:$
+
+Aus dem Satz mit Quadraten
+
+~~~
+c^2 = a^2 + b^2
+~~~
+
+wird, mit den entsprechenden Seitenlängen $a,\;b$ und $c$ als Radien, eine Verallgemeinerung mit Kreisen
+
+~~~
+c^2\cdot\pi = a^2\cdot\pi + b^2\cdot\pi
+~~~
+
+bzw. eine Verallgemeinerung mit Halbkreisen:
+
+~~~
+\frac{1}{2}\cdot c^2\cdot\pi = \frac{1}{2}\cdot\left( a^2\cdot\pi + b^2\cdot\pi\right)
+~~~
+
+Die Grundidee hinter dieser Verallgemeinerung ist, dass die Fläche einer ebenen Figur proportional zum Quadrat jeder linearen Dimension und insbesondere proportional zum Quadrat der Länge jeder Seite ist.
+
+## Skalarprodukträume
+
+Abstrahiert man vom gewöhnlichen euklidischen Raum zu allgemeinen Skalarprodukträumen, also Vektorräumen mit einem Skalarprodukt, dann gilt:
+
+Sind zwei Vektoren $u$ und $v$ zueinander orthogonal, ist also ihr Skalarprodukt $\langle u, v \rangle = 0$, dann gilt aufgrund der Linearität des Skalarprodukts
+
+~~~
+\| u + v \|^2 = \langle u+v, u+v \rangle = \langle u,u \rangle + \langle u,v \rangle + \langle v,u \rangle + \langle v,v \rangle = \langle u,u \rangle + \langle v,v \rangle = \| u \|^2 + \| v \|^2
+~~~
+
+wobei $\| \cdot \|$ die von dem Skalarprodukt induzierte Norm bezeichnet.
+
+Bezieht man diesen Satz wiederum auf den euklidischen Raum, dann stehen $u$ und $v$ für die Katheten $a$ und $b$ eines rechtwinkligen Dreiecks. $\|u+v\|$ steht für die Länge der Hypotenuse $c$.
+
+Diese Verallgemeinerung des Satzes des Pythagoras findet sich auch in abstrakten mathematischen Strukturen, etwa unendlichdimensionalen Funktionenräumen wieder. Die Umkehrung gilt ebenfalls. Trifft die Gleichung zu, so sind die beiden Vektoren orthogonal zueinander. Der Satz lässt sich noch weiter verallgemeinern. Ist $\{ u_1, \dotsc, u_n \}$ ein Orthogonalsystem bestehend aus paarweise orthogonalen Vektoren $u_k$, dann folgt durch wiederholte Anwendung obigen Arguments:
+
+~~~
+\left\| \sum_{k=1}^n u_k \right\|^2 = \sum_{k=1}^n \| u_k \|^2
+~~~
+
+Die entsprechende Aussage gilt sogar für unendliche Summen, wenn man eine Folge $(u_k)$ von Vektoren betrachtet, die alle zueinander orthogonal sind. Konvergiert nun die Reihe $\textstyle \sum_{k=1}^\infty u_k$, so konvergiert auch $\textstyle \sum_{k=1}^\infty \| u_k \|^2$ und es gilt:
+
+~~~
+\left\| \sum_{k=1}^\infty u_k \right\|^2 = \sum_{k=1}^\infty \| u_k \|^2
+~~~
+
+Der Beweis der zweiten Behauptung folgt dabei aus der Stetigkeit des Skalarprodukts. Eine weitere Verallgemeinerung führt zur Parsevalschen Gleichung.
+
+## Weitere Verallgemeinerungen
+
+Ebenfalls als Verallgemeinerungen des Satzes des Pythagoras können der Schenkeltransversalensatz, der Satz von Stewart, der Satz von Ptolemäus, die Parallelogrammidentität, der Satz von Carnot über Lote am Dreieck und der Satz von der britischen Flagge gelten. Letzterer stellt sowohl eine Verallgemeinerung in der Ebene als auch im Raum dar. Die pythagoreische Gleichung ist darüber hinaus auch in der Apollonios-Gleichung enthalten.
+
+Ein räumliches Analogon ist der Satz von de Gua. Hier werden das rechtwinklige Dreieck durch ein rechtwinkliges Tetraeder und die Seitenlängen durch die Flächeninhalte der Seitenflächen ersetzt. Sowohl der Satz des Pythagoras als auch der Satz von de Gua sind Spezialfälle eines allgemeinen Satzes über n-Simplexe mit einer rechtwinkligen Ecke.
+
+## Unterschiede in der nichteuklidischen Geometrie
+
+Nichteuklidische Geometrien sind Geometrien, in denen das Parallelenaxiom nicht gilt. Ein Beispiel hierfür ist die Geometrie der Kugeloberfläche. Dort gilt der Satz des Pythagoras nicht mehr, da in solchen Geometrien der Innenwinkelsatz nicht gilt, also die Winkelsumme eines Dreiecks von 180{°} verschieden ist. Ein anderes Beispiel ist der "gekrümmte" Raum der Allgemeinen Relativitätstheorie Albert Einsteins.
+
+# Geschichte
+
+## Babylon und Indien
+
+Bereits auf einer babylonischen Keilschrifttafel, die in die Zeit der Hammurabi-Dynastie datiert wird (ca. 1829 bis ca. 1530 v. Chr.), findet sich eine geometrische Problemstellung mit Lösung, bei der der Satz zur Berechnung von Längen (im Sexagesimalsystem) verwendet wurde:
+
+Ein Balken, 0;30 (= 30/60 GAR = 1/2 GAR {≈} 3 m lang) Von oben ist er 0;6 (= 6/60 GAR) herabgekommen. Von unten was hat er sich entfernt? 0;30 (= 30/60) quadriere, 0;15 (= 900/3600 = 15/60) siehst du. 0;6 (= 6/60) von 0;30 (= 30/60) abgezogen, 0;24 (= 24/60) siehst du. 0;24 (= 24/60) quadriere, 0;9,36 (= 576/3600) siehst du. 0;9,36 (= 576/3600) von 0;15 (= 900/3600) ziehe ab, 0;5,24 (= 324/3600) siehst du. 0;5,24 (= 324/3600) hat was als Quadratwurzel? 0;18 (= 18/60). 0;18 (= 18/60 GAR) am Boden hat er sich entfernt.
+
+Daraus ergibt sich:
+
+~~~
+0;18^2 = 0;30^2 - 0;24^2
+a^2 = c^2 - b^2
+a^2 + b^2 = c^2
+~~~
+
+Ein Interesse der Babylonier an einem mathematischen Beweis geht jedoch aus den Quellen nicht hervor.
+
+Die Keilschrifttafel Plimpton 322 enthält außerdem $15$ verschiedene pythagoreische Tripel, unter anderem
+
+~~~
+(56, 90,106)
+(119, 120, 169)
+(12709, 13500, 18541)
+~~~
+
+was auf ein Verfahren zur Berechnung solcher Tripel schließen lässt.
+
+In indischen Sulbasutras ("Schurregeln" bzw. "Leitfäden zur Meßkunst"), die ungefähr vom 6. bis zum 4. Jahrhundert v. Chr. entstanden, finden sich einige pythagoreische Tripel. Außerdem wurde auch der Lehrsatz dort schon allgemein ausgesprochen und benutzt. Wie er begründet wurde, ist nicht sicher.
+
+## China
+
+Der Satz war im antiken China als Satz der Gougu ({勾股定理}) bekannt. In der Schrift Zhoubi suanjing ("Arithmetischer Klassiker des Zhou-Gnomons"), die ungefähr vom 1. Jahrhundert v. Chr. bis zum 6. Jahrhundert n. Chr. entstand, wird mit der sogenannten "Hypotenusen-Figur" (Xian-tu) ein dort am Beispiel des rechtwinkligen Dreiecks (gougu) mit den Seiten 3, 4 und 5 gegebener Beweis des Satzes veranschaulicht. Auch im Jiu Zhang Suanshu ("Neun Bücher arithmetischer Technik", 1. Jahrhundert n. Chr.), dem klassischen mathematischen Werk Chinas mit einer Sammlung von 263 Problemstellungen, ihren Lösungen und den Lösungswegen, wird er angewendet. Liu Hui (3. Jahrhundert n. Chr.) gab wohl in seinem Kommentar zu den "Neun Büchern" im neunten Kapitel einen Zerlegungsbeweis an.
+
+## Die umstrittene Rolle des Pythagoras
+
+Die Benennung des Satzes nach dem griechischen Philosophen Pythagoras (6. Jahrhundert v. Chr.) ist erst in späteren Quellen bezeugt. Daher ist in der Forschung die Frage nach der Rolle des Pythagoras stark umstritten. Verschiedene Hypothesen kommen in Betracht:
+
+Der historisch nachweisbare Zusammenhang von Pythagoras zu dem ihm zugeschriebenen Theorem ist nach Bartel Leendert van der Waerden sehr zweifelhaft, und auch Thomas Heath sieht nur schwache historische Belege für die Zuschreibung. Gegensätzliche Positionen vertreten zum Beispiel die Wissenschaftshistoriker Walter Burkert und Leonid Zhmud. Burkert zieht allenfalls eine Vermittlerrolle des Pythagoras in Betracht, Zhmud schreibt ihm mathematische Leistungen wie den Beweis des Satzes zu und betont seine Eigenständigkeit gegenüber der orientalischen Mathematik.
+
+Euklid, der in der zweiten Hälfte des 4. Jahrhunderts v. Chr. in seinem berühmten Werk Elemente das mathematische Wissen seiner Zeit zusammentrug, bot einen Beweis, brachte den Satz aber nicht namentlich mit Pythagoras in Zusammenhang. Proklos schrieb dazu im 5. Jahrhundert n. Chr. in seinem Kommentar zu Euklids Elementen: "Wenn wir denen zuhören, die sich gerne mit Geschichte befassen, finden wir, dass sie dieses Theorem Pythagoras zuschreiben und sagen, er hätte dafür einen Ochsen geopfert", was zeigt, dass die Zuschreibung an Pythagoras damals verbreitet war. Auch Plutarch, Cicero und Vitruv berichten von Pythagoras Opferung eines Ochsen, mit unterschiedlichen Versionen zur Ursache - bei Vitruv ist es die Entdeckung eines rechtwinkligen Dreiecks mit den Seitenlängen 3, 4, 5, also einem pythagoreischen Tripel, Cicero (De natura deorum, Buch 3, 88) gibt keine genaueren Hinweise auf die zugrundeliegende geometrische Entdeckung.
+
+Der älteste Beleg dafür, dass der Satz mit Pythagoras in Verbindung gebracht wurde, ist ein Epigramm eines Apollodoros, der möglicherweise mit dem Philosophen Apollodoros von Kyzikos zu identifizieren ist; in diesem Fall stammen die Verse aus der zweiten Hälfte des 4. Jahrhunderts v. Chr. Der Text lautet:
+
+Apollodoros gibt nicht an, welche "berühmte" Zeichnung oder Figur er meint, doch spätere Autoren, darunter Diogenes Laertios, der im 3. Jahrhundert die beiden Verse zitierte, gingen davon aus, dass es sich um den "Satz des Pythagoras" handelt. Diese Überlieferung, wonach Pythagoras einem Gott zum Dank dafür, dass dieser ihm die Erkenntnis eingab, ein Rinderopfer darbrachte, steht - wie schon Cicero bemerkte - in Widerspruch zu dem von zahlreichen antiken Quellen überlieferten Umstand, dass Pythagoras und die Pythagoreer Tieropfer grundsätzlich ablehnten.
+
+# Literarische Rezeption
+
+Johannes Kepler schrieb in seinem Mysterium cosmographicum (Kapitel 13) von 1597: Die Geometrie hat zwei große Schätze: der eine ist der Satz des Pythagoras, der andere die Teilung der Linie in das extreme und mittlere Verhältnis (dabei ist mit dem zweiten Schatz der Goldene Schnitt gemeint). Die Verbindung dieser beiden Sätze sind im Kepler-Dreieck ersichtlich.
+
+Der Philosoph Thomas Hobbes begann, wie sein Biograph John Aubrey berichtete, mit 40 Jahren ernsthaft Mathematik zu studieren, nachdem er in einer Bibliothek ein Exemplar von Euklids Elementen auf der Seite des Beweises des Satzes von Pythagoras (Elemente, I, 47) aufgeschlagen fand, dies auf Anhieb nicht glauben wollte und sich von einer Proposition zur nächsten in den Elementen las, bis er von dessen Wahrheit überzeugt wurde. Anschließend fasste er eine Neigung zur Mathematik.
+
+Hans Christian Andersen verfasste 1831 einen Beweis des Satzes des Pythagoras in Gedichtform mit dem Titel Formens evige Magie (Et poetisk Spilfaegterie).
+
+Adelbert von Chamisso schrieb 1836 in seinem Gedicht Vom Pythagoräischen Lehrsatz: Die Wahrheit, sie besteht in Ewigkeit / Wenn erst die blöde Welt ihr Licht erkannt / Der Lehrsatz, nach Pythagoras benannt / Gilt heute, wie er galt zu seiner Zeit. Zu dem mythischen Opfer von hundert Ochsen, die Pythagoras angeblich als Dank für seine Entdeckung geopfert haben soll, fährt er in satirischer Weise fort: Die Ochsen seit dem Tage, wenn sie wittern / Daß eine neue Wahrheit sich enthülle / Erheben ein unendliches Gebrülle. Pythagoras erfüllt sie mit Entsetzen / Und machtlos, sich dem Licht zu widersetzen / Verschließen sie die Augen und erzittern.
+
+Der Mathematiker und Schriftsteller Lewis Carroll schrieb ähnlich Chamisso 1890: Aber weder 30 Jahre noch 30 Jahrhunderte beeinflussen die Klarheit oder den Charme geometrischer Wahrheiten. Ein Theorem wie "Das Quadrat der Hypotenuse eines rechtwinkligen Dreiecks ist gleich der Summe der Quadrate der Seiten" ist heute von so blendender Schönheit wie an dem Tag, als Pythagoras es als Erster entdeckte.
+
+# Veranschaulichung
+
+Sehr verbreitet sind Anschauungsobjekte, die mit Hilfe von Flüssigkeiten den Satz des Pythagoras beschreiben. Die nebenstehende animierte Prinzipskizze ist quasi die Vorderansicht eines drehbar gelagerten Exponates des Science-Centers phaeno in Wolfsburg. An den Seiten des mittigen rechtwinkligen Dreiecks sind flache durchsichtige Behälter mit der Tiefe $t$ angebracht. Deren quadratische Grundflächen sind gleich den Flächen der Kathetenquadrate bzw. des Hypotenusenquadrates. Die Behälter sind deshalb mit $a^2\cdot t$, $b^2\cdot t$ und $c^2\cdot t$ bezeichnet. Ist das Exponat in seiner Ausgangsstellung ($c^2\cdot t$ unten), fließt das in $a^2\cdot t$ und $b^2\cdot t$ randvoll gefüllte blaue Wasser über die Ecken des Dreiecks $A$ und $B$ restlos ab und füllt somit vollständig $c^2\cdot t$. Daraus folgt
+
+~~~
+a^2\cdot t + b^2\cdot t = c^2\cdot t
+~~~
+
+geteilt durch $t$ ergibt es
+
+~~~
+a^2 + b^2 = c^2.
+~~~

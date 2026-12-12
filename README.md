@@ -49,6 +49,8 @@ Licensed under either of
 
 at your option.
 
+The texts in `corpus/` are adapted from Wikipedia and licensed under CC BY-SA 4.0, see [`corpus/README.md`](corpus/README.md).
+
 ### Contribution
 
 Unless you explicitly state otherwise, any contribution intentionally submitted
