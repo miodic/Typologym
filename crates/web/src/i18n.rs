@@ -113,6 +113,29 @@ messages! {
     NoHistory => "Noch keine Durchgänge. Wähle einen Text in der Bibliothek.", "No runs yet. Pick a passage in the library.";
     Collection => "Sammlung", "Collection";
     CollectionEmpty => "Schließe einen Text ab, und sein Artikel kommt in deine Sammlung.", "Finish a passage, and its article joins your collection.";
+    Domain => "Bereich", "Domain";
+    Topics => "Themen", "Topics";
+    SearchTitles => "Titel suchen", "Search titles";
+    SortBy => "Sortierung", "Sort";
+    SortAlpha => "A–Z", "A–Z";
+    SortRecent => "Zuletzt gespielt", "Recently played";
+    SortUntried => "Ungespielte zuerst", "Untried first";
+    AllTopicsMatches => "Treffer in allen Themen", "Matches in all topics";
+    NoMatches => "Kein Titel passt zu dieser Suche.", "No title matches this search.";
+    NoTextsInLang => "Dieser Bereich hat keine Texte in dieser Sprache.", "This domain has no texts in this language.";
+    YourBest => "Dein Bestwert", "Your best";
+    Met => "erreicht", "met";
+    NotYetMet => "noch offen", "not yet met";
+    Challenge => "Herausforderung", "Challenge";
+    ChallengeHint => "Die Bestwerte der gewählten Person erscheinen in der Bibliothek als Ziele neben deinen.", "The chosen player's bests appear in the library as targets beside yours.";
+    NoChallenge => "Keine", "None";
+    NobodyElse => "Lege eine zweite Person an, um sie als Herausforderung zu wählen.", "Add a second player to choose them as a challenge.";
+    Achievements => "Erfolge", "Achievements";
+    NewAchievements => "Neu erreicht", "Newly earned";
+    Earned => "erreicht am", "earned";
+    Overall => "Insgesamt", "Overall";
+    CharsTyped => "Zeichen getippt", "characters typed";
+    TimeTyped => "Zeit getippt", "time typed";
     Language => "Sprache", "Language";
     ErrInvalidName => "Ein Name hat 1 bis 32 Zeichen und keine Steuerzeichen.", "A name has 1 to 32 characters and no control characters.";
     ErrNameTaken => "Diesen Namen gibt es hier schon.", "That name already exists here.";
@@ -147,6 +170,14 @@ pub(crate) const fn error_text(lang: Lang, code: ErrorCode) -> &'static str {
             ErrorCode::Internal => Msg::ErrInternal,
         },
     )
+}
+
+/// `Ziel von Ada` or `Ada's target`.
+pub(crate) fn target_of(lang: Lang, name: &str) -> alloc::string::String {
+    match lang {
+        Lang::De => alloc::format!("Ziel von {name}"),
+        Lang::En => alloc::format!("{name}'s target"),
+    }
 }
 
 pub(crate) fn localized(lang: Lang, text: &LocalizedText) -> &str {

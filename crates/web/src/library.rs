@@ -1,11 +1,18 @@
-//! The library: the articles of the player's language grouped by topic, with their length categories and the player's bests.
+//! The library of one text domain: a domain switcher, the domain's topics with "tried / total", and the articles of one topic as rows of chips.
+//!
+//! A chip shows the player's best and their challenge's best on that passage; a marathon chip shows neither.
+//! A search over the titles reaches every topic of the domain, and the domain, the topic, and the sort order persist per browser.
 
-use alloc::string::String;
+use alloc::string::{String, ToString};
 use alloc::vec::Vec;
+use core::cmp::Reverse;
 
-use api::{ArticleSummary, Domain, DomainId, PassageId, Profile, Resume, Stats};
-use corpus::Category;
-use leptos::either::EitherOf3;
+use api::{
+    ArticleRow, CategoryMark, DomainId, DomainLibrary, PassageId, Resume, TopicId, TopicInfo,
+    TopicProgress,
+};
+use corpus::{Category, Lang};
+use leptos::either::{Either, EitherOf5};
 use leptos::prelude::*;
 
 use crate::app::{Ctx, Screen, category_name};
@@ -13,12 +20,11 @@ use crate::client;
 use crate::figures::{self, DEFAULT_WPM};
 use crate::i18n::{self, Msg};
 use crate::players::muted;
+use crate::prefs;
 
-/// The WPM a time estimate assumes: the player's best in any category, or `DEFAULT_WPM`.
-pub(crate) fn estimate_wpm(category_bests: &[(Category, f64)]) -> f64 {
-    category_bests
-        .iter()
-        .map(|&(_, wpm)| wpm)
+/// The WPM a time estimate assumes: the best of `wpms`, or `DEFAULT_WPM`.
+pub(crate) fn estimate_wpm(wpms: impl IntoIterator<Item = f64>) -> f64 {
+    wpms.into_iter()
         .filter(|wpm| wpm.is_finite() && *wpm >= 1.0)
         .fold(None, |best: Option<f64>, wpm| {
             Some(best.map_or(wpm, |b| b.max(wpm)))
@@ -26,205 +32,699 @@ pub(crate) fn estimate_wpm(category_bests: &[(Category, f64)]) -> f64 {
         .unwrap_or(DEFAULT_WPM)
 }
 
-/// One offered passage of an article as the library shows it.
-#[derive(Debug, Clone, PartialEq)]
-struct Offer {
-    id: PassageId,
-    chars: u32,
-    best: Option<f64>,
+/// The order of the article rows.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub(crate) enum Sort {
+    Alphabetical,
+    /// The most recently played first, then the untried ones alphabetically.
+    Recent,
+    /// The untried ones first, each group alphabetically.
+    Untried,
 }
 
-pub(crate) fn screen(ctx: Ctx) -> impl IntoView {
-    let articles = LocalResource::new(move || {
-        let lang = ctx.lang.get();
-        async move {
-            let domains = client::domains().await?;
-            let articles = client::articles(lang).await?;
-            Ok((domains, articles))
+impl Sort {
+    const ALL: [Self; 3] = [Self::Alphabetical, Self::Recent, Self::Untried];
+
+    const fn key(self) -> &'static str {
+        match self {
+            Self::Alphabetical => "alpha",
+            Self::Recent => "recent",
+            Self::Untried => "untried",
         }
+    }
+
+    fn from_key(key: &str) -> Option<Self> {
+        Self::ALL.into_iter().find(|sort| sort.key() == key)
+    }
+
+    const fn label(self) -> Msg {
+        match self {
+            Self::Alphabetical => Msg::SortAlpha,
+            Self::Recent => Msg::SortRecent,
+            Self::Untried => Msg::SortUntried,
+        }
+    }
+}
+
+/// `s` in lowercase with the accents of Latin letters removed, so `Über` and `uber` compare equal and sort beside `U`.
+pub(crate) fn fold(s: &str) -> String {
+    let mut out = String::with_capacity(s.len());
+    for ch in s.chars().flat_map(char::to_lowercase) {
+        match ch {
+            'à' | 'á' | 'â' | 'ã' | 'ä' | 'å' | 'ā' => out.push('a'),
+            'ç' | 'č' | 'ć' => out.push('c'),
+            'è' | 'é' | 'ê' | 'ë' | 'ē' => out.push('e'),
+            'ì' | 'í' | 'î' | 'ï' => out.push('i'),
+            'ñ' | 'ń' => out.push('n'),
+            'ò' | 'ó' | 'ô' | 'õ' | 'ö' | 'ø' | 'ō' => out.push('o'),
+            'š' | 'ś' => out.push('s'),
+            'ù' | 'ú' | 'û' | 'ü' | 'ū' => out.push('u'),
+            'ý' | 'ÿ' => out.push('y'),
+            'ž' | 'ź' | 'ż' => out.push('z'),
+            'ß' => out.push_str("ss"),
+            'æ' => out.push_str("ae"),
+            'œ' => out.push_str("oe"),
+            ch => out.push(ch),
+        }
+    }
+    out
+}
+
+/// The rows the library shows, as indices into `rows`, in `sort` order.
+///
+/// An empty `query` shows the rows of `topic`.
+/// Any other query shows every row whose folded title contains each of its words, whatever its topic.
+pub(crate) fn arrange(
+    rows: &[ArticleRow],
+    topic: Option<TopicId>,
+    query: &str,
+    sort: Sort,
+) -> Vec<usize> {
+    let words: Vec<String> = fold(query).split_whitespace().map(String::from).collect();
+    let mut shown: Vec<(usize, String)> = rows
+        .iter()
+        .enumerate()
+        .filter_map(|(idx, row)| {
+            let title = fold(&row.title);
+            let keep = if words.is_empty() {
+                topic == Some(row.topic)
+            } else {
+                words.iter().all(|word| title.contains(word.as_str()))
+            };
+            keep.then_some((idx, title))
+        })
+        .collect();
+    let row = |idx: usize| rows.get(idx);
+    let played = |idx: usize| row(idx).and_then(|row| row.last_played_ms);
+    let qid = |idx: usize| row(idx).map(|row| row.qid);
+    match sort {
+        Sort::Alphabetical => shown.sort_by(|(a, ta), (b, tb)| (ta, qid(*a)).cmp(&(tb, qid(*b)))),
+        Sort::Recent => shown.sort_by(|(a, ta), (b, tb)| {
+            (Reverse(played(*a)), ta, qid(*a)).cmp(&(Reverse(played(*b)), tb, qid(*b)))
+        }),
+        Sort::Untried => shown.sort_by(|(a, ta), (b, tb)| {
+            (played(*a).is_some(), ta, qid(*a)).cmp(&(played(*b).is_some(), tb, qid(*b)))
+        }),
+    }
+    shown.into_iter().map(|(idx, _)| idx).collect()
+}
+
+/// The progress of a topic: `3 / 12`.
+pub(crate) fn progress(topic: &TopicProgress, lang: Lang) -> String {
+    alloc::format!(
+        "{}\u{a0}/ {}",
+        figures::thousands(u64::from(topic.tried), lang),
+        figures::thousands(u64::from(topic.total), lang)
+    )
+}
+
+/// The topic the library shows: `wanted` when the domain offers it in this language, else the first topic that has articles.
+fn current_topic(library: &DomainLibrary, wanted: Option<(DomainId, TopicId)>) -> Option<TopicId> {
+    let offered = |topic: TopicId| {
+        library
+            .topics
+            .iter()
+            .any(|p| p.topic == topic && p.total > 0)
+    };
+    wanted
+        .filter(|&(domain, topic)| domain == library.domain && offered(topic))
+        .map(|(_, topic)| topic)
+        .or_else(|| library.topics.iter().find(|p| p.total > 0).map(|p| p.topic))
+}
+
+fn stored_topic() -> Option<(DomainId, TopicId)> {
+    let stored = prefs::load(prefs::TOPIC)?;
+    let (domain, topic) = stored.split_once('/')?;
+    Some((domain.parse().ok()?, topic.parse().ok()?))
+}
+
+type Loaded = Option<Result<Option<DomainLibrary>, client::Failure>>;
+
+pub(crate) fn screen(ctx: Ctx) -> impl IntoView {
+    let domains = LocalResource::new(client::domains);
+    let chosen = RwSignal::new(prefs::load(prefs::DOMAIN).and_then(|s| s.parse::<DomainId>().ok()));
+    let domain = Memo::new(move |_| {
+        let chosen = chosen.get();
+        domains.with(|loaded| match loaded {
+            Some(Ok(list)) => list
+                .iter()
+                .find(|d| Some(d.id) == chosen)
+                .or_else(|| list.first())
+                .map(|d| d.id),
+            None | Some(Err(_)) => None,
+        })
+    });
+    let topic_names = Memo::new(move |_| {
+        let id = domain.get();
+        domains.with(|loaded| match loaded {
+            Some(Ok(list)) => list
+                .iter()
+                .find(|d| Some(d.id) == id)
+                .map(|d| d.topics.clone())
+                .unwrap_or_default(),
+            None | Some(Err(_)) => Vec::new(),
+        })
     });
     let player = Memo::new(move |_| ctx.player.with(|p| p.as_ref().map(|p| p.id)));
-    let stats = LocalResource::new(move || {
-        let id = player.get();
+    let challenge = Memo::new(move |_| ctx.player.with(|p| p.as_ref().and_then(|p| p.challenge)));
+    let library = LocalResource::new(move || {
+        let domain = domain.get();
+        let player = player.get();
+        let lang = ctx.lang.get();
         async move {
-            match id {
-                Some(id) => client::stats(id).await.map(Some),
+            match domain {
+                Some(domain) => client::library(domain, player, lang).await.map(Some),
                 None => Ok(None),
             }
         }
     });
-
     let resume = LocalResource::new(move || {
-        let id = player.get();
+        let domain = domain.get();
+        let player = player.get();
         let lang = ctx.lang.get();
         async move {
-            match id {
-                Some(id) => client::resume(id, lang).await,
-                None => Ok(Vec::new()),
+            match (player, domain) {
+                (Some(player), Some(domain)) => client::resume(player, domain, lang).await,
+                (None, _) | (_, None) => Ok(Vec::new()),
             }
         }
     });
+    let challenger = LocalResource::new(move || {
+        let challenge = challenge.get();
+        async move {
+            let id = challenge?;
+            let players = client::players().await.ok()?;
+            let player = players.into_iter().find(|p| p.id == id)?;
+            Some(String::from(player.name.as_str()))
+        }
+    });
+    let challenger = Memo::new(move |_| challenger.get().flatten());
 
-    let content = move || {
-        let stats = stats.get();
-        let resume = resume.get();
-        let failed = matches!(stats, Some(Err(_))) || matches!(resume, Some(Err(_)));
-        let profile: Option<Profile> = stats.and_then(Result::ok).flatten();
-        let resume = resume.and_then(Result::ok).unwrap_or_default();
-        let notice = failed.then(|| view! { <p class="notice" role="status">{move || ctx.text(Msg::StatsUnavailable)}</p> });
-        let list = match articles.get() {
-            None => EitherOf3::A(muted(ctx, Msg::Loading)),
-            Some(Err(f)) => {
-                EitherOf3::B(view! { <p class="error">{move || ctx.failure_text(f)}</p> })
-            }
-            Some(Ok((domains, list))) => {
-                let domain = domains.first();
-                let stats = profile.as_ref().and_then(|profile| {
-                    profile
-                        .domains
-                        .iter()
-                        .find(|stats| domain.is_some_and(|d| d.id == stats.domain))
-                });
-                EitherOf3::C(topics(ctx, domain, &list, stats, &resume))
-            }
-        };
-        (notice, list)
+    let picked = RwSignal::new(stored_topic());
+    let topic = Memo::new(move |_| {
+        let wanted = picked.get();
+        library.with(|loaded: &Loaded| match loaded {
+            Some(Ok(Some(library))) => current_topic(library, wanted),
+            None | Some(Ok(None) | Err(_)) => None,
+        })
+    });
+    let sort = RwSignal::new(
+        prefs::load(prefs::SORT)
+            .and_then(|key| Sort::from_key(&key))
+            .unwrap_or(Sort::Alphabetical),
+    );
+    let query = RwSignal::new(String::new());
+
+    let pick_domain = move |id: DomainId| {
+        prefs::save(prefs::DOMAIN, id.as_str());
+        chosen.set(Some(id));
+        query.set(String::new());
+    };
+    let pick_topic = move |topic: TopicId| {
+        if let Some(domain) = domain.get_untracked() {
+            prefs::save(prefs::TOPIC, &alloc::format!("{domain}/{topic}"));
+            picked.set(Some((domain, topic)));
+        }
+        query.set(String::new());
+    };
+    let pick_sort = move |order: Sort| {
+        prefs::save(prefs::SORT, order.key());
+        sort.set(order);
     };
 
-    view! {
-        <main class="page library">
-            <h1>{move || ctx.text(Msg::Library)}</h1>
-            {content}
-        </main>
-    }
-}
-
-fn topics(
-    ctx: Ctx,
-    domain: Option<&Domain>,
-    list: &[ArticleSummary],
-    stats: Option<&Stats>,
-    resume: &[Resume],
-) -> impl IntoView + use<> {
-    let wpm = estimate_wpm(stats.map_or(&[], |s| s.category_bests.as_slice()));
-    let best_of =
-        |id: PassageId| stats.and_then(|s| s.bests.iter().find(|b| b.passage == id).map(|b| b.wpm));
-    let topics = domain.map_or(&[][..], |domain| domain.topics.as_slice());
-    topics
-        .iter()
-        .filter_map(|topic| {
-            let rows: Vec<_> = list
-                .iter()
-                .filter(|a| domain.is_some_and(|d| d.id == a.domain) && a.topic == topic.id)
-                .map(|a| {
-                    let offers: Vec<Offer> = a
-                        .categories
-                        .iter()
-                        .map(|&(category, chars)| {
-                            let id = PassageId {
-                                domain: a.domain,
-                                qid: a.qid,
-                                lang: a.lang,
-                                category,
-                            };
-                            Offer {
-                                id,
-                                chars,
-                                best: best_of(id),
-                            }
-                        })
-                        .collect();
-                    let resume = resume
-                        .iter()
-                        .find(|r| r.domain == a.domain && r.qid == a.qid && r.lang == a.lang)
-                        .map(|&r| (a.domain, r));
-                    article_row(ctx, a.title.clone(), offers, resume, wpm)
+    let switcher = move || {
+        domains.with(|loaded| match loaded {
+            Some(Ok(list)) => {
+                let buttons = list
+                    .iter()
+                    .map(|d| {
+                        let id = d.id;
+                        let name = d.name.clone();
+                        view! {
+                            <button
+                                class="segment"
+                                aria-pressed=move || (domain.get() == Some(id)).to_string()
+                                on:click=move |_| pick_domain(id)
+                            >
+                                {move || String::from(i18n::localized(ctx.lang.get(), &name))}
+                            </button>
+                        }
+                    })
+                    .collect_view();
+                Either::Left(view! {
+                    <div class="segmented domains" role="group" aria-label=move || ctx.text(Msg::Domain)>{buttons}</div>
                 })
-                .collect();
-            let name = topic.name.clone();
-            (!rows.is_empty()).then(|| {
-                view! {
-                    <section class="topic">
-                        <h2>{move || String::from(i18n::localized(ctx.lang.get(), &name))}</h2>
-                        <ul class="articles">{rows}</ul>
-                    </section>
-                }
-            })
+            }
+            None | Some(Err(_)) => Either::Right(()),
         })
-        .collect_view()
-}
+    };
+    let description = move || {
+        let id = domain.get();
+        let lang = ctx.lang.get();
+        domains.with(|loaded| match loaded {
+            Some(Ok(list)) => list
+                .iter()
+                .find(|d| Some(d.id) == id)
+                .map(|d| String::from(i18n::localized(lang, &d.description))),
+            None | Some(Err(_)) => None,
+        })
+    };
 
-fn article_row(
-    ctx: Ctx,
-    title: String,
-    offers: Vec<Offer>,
-    resume: Option<(DomainId, Resume)>,
-    wpm: f64,
-) -> impl IntoView {
-    let buttons = offers
+    let sort_buttons = Sort::ALL
         .into_iter()
-        .map(|offer| {
-            let restart = resume.is_some() && offer.id.category == Category::Marathon;
-            let Offer { id, chars, best } = offer;
-            let minutes = figures::minutes_estimate(chars, wpm);
+        .map(|order| {
             view! {
-                <button class="offer" on:click=move |_| ctx.go(Screen::Typing { id, from: None })>
-                    <span class="offer-name">{move || category_name(ctx, id.category)}</span>
-                    <span class="offer-meta">
-                        {move || {
-                            let lang = ctx.lang.get();
-                            alloc::format!(
-                                "{}\u{a0}{} · {}",
-                                figures::thousands(chars, lang),
-                                i18n::text(lang, Msg::Characters),
-                                figures::duration_estimate(minutes, lang),
-                            )
-                        }}
-                    </span>
-                    {restart.then(|| view! { <span class="offer-note">{move || ctx.text(Msg::FromStart)}</span> })}
-                    {best.map(|wpm| view! {
-                        <span class="offer-best">{move || alloc::format!("{} {}", ctx.text(Msg::Best), figures::wpm(wpm))}" "{move || ctx.text(Msg::Wpm)}</span>
-                    })}
+                <button
+                    class="segment"
+                    aria-pressed=move || (sort.get() == order).to_string()
+                    on:click=move |_| pick_sort(order)
+                >
+                    {move || ctx.text(order.label())}
                 </button>
             }
         })
         .collect_view();
-    let resume_button = resume.map(|(domain, resume)| {
-        let id = PassageId {
-            domain,
-            qid: resume.qid,
-            lang: resume.lang,
-            category: Category::Marathon,
-        };
+
+    let legend = move || {
+        challenger.get().map(|name| {
+            view! {
+                <p class="legend">
+                    <span class="legend-item mine">{move || ctx.text(Msg::YourBest)}</span>
+                    <span class="legend-item target">{move || i18n::target_of(ctx.lang.get(), &name)}</span>
+                </p>
+            }
+        })
+    };
+
+    let topics_pane = move || {
+        let lang = ctx.lang.get();
+        let current = topic.get();
+        let searching = query.with(|q| !q.trim().is_empty());
+        let names = topic_names.get();
+        library.with(|loaded: &Loaded| {
+            let Some(Ok(Some(library))) = loaded else {
+                return Vec::new();
+            };
+            library
+                .topics
+                .iter()
+                .filter(|p| p.total > 0)
+                .map(|p| {
+                    let id = p.topic;
+                    let name = names
+                        .iter()
+                        .find(|t| t.id == id)
+                        .map_or_else(|| String::from(id.as_str()), |t| String::from(i18n::localized(lang, &t.name)));
+                    let count = progress(p, lang);
+                    let selected = !searching && current == Some(id);
+                    view! {
+                        <button class="topic-link" aria-current=selected.then_some("true") on:click=move |_| pick_topic(id)>
+                            <span class="topic-name">{name}</span>
+                            <span class="topic-count">{count}</span>
+                        </button>
+                    }
+                })
+                .collect::<Vec<_>>()
+        })
+    };
+
+    let shelf = move || {
+        let current = topic.get();
+        let order = sort.get();
+        let text = query.get();
+        let resume = resume.get().and_then(Result::ok).unwrap_or_default();
+        let target_name = challenger.get();
+        let names = topic_names.get();
+        library.with(|loaded: &Loaded| match loaded {
+            None => EitherOf5::A(muted(ctx, Msg::Loading)),
+            Some(Err(failure)) => {
+                let failure = *failure;
+                EitherOf5::B(view! { <p class="error">{move || ctx.failure_text(failure)}</p> })
+            }
+            Some(Ok(None)) => EitherOf5::C(muted(ctx, Msg::NoTextsInLang)),
+            Some(Ok(Some(library))) if library.articles.is_empty() => {
+                EitherOf5::C(muted(ctx, Msg::NoTextsInLang))
+            }
+            Some(Ok(Some(library))) => {
+                let shown = arrange(&library.articles, current, &text, order);
+                if shown.is_empty() {
+                    return EitherOf5::D(muted(ctx, Msg::NoMatches));
+                }
+                let searching = !text.trim().is_empty();
+                let wpm = estimate_wpm(library.articles.iter().flat_map(|row| {
+                    row.categories
+                        .iter()
+                        .filter_map(|(_, _, mark)| mark.mine.map(|m| m.wpm))
+                }));
+                let rows = shown
+                    .into_iter()
+                    .filter_map(|idx| library.articles.get(idx))
+                    .map(|row| {
+                        let resume = resume
+                            .iter()
+                            .find(|r| r.qid == row.qid && r.lang == row.lang)
+                            .copied();
+                        let topic_name = searching.then(|| names.iter().find(|t| t.id == row.topic).cloned()).flatten();
+                        article_row(ctx, library.domain, row, resume, topic_name, target_name.as_deref(), wpm)
+                    })
+                    .collect_view();
+                EitherOf5::E(view! {
+                    {searching.then(|| view! { <h2 class="shelf-title">{move || ctx.text(Msg::AllTopicsMatches)}</h2> })}
+                    <ul class="rows">{rows}</ul>
+                })
+            }
+        })
+    };
+
+    let resume_failed = move || {
+        matches!(resume.get(), Some(Err(_)))
+            .then(|| view! { <p class="notice" role="status">{move || ctx.text(Msg::StatsUnavailable)}</p> })
+    };
+
+    view! {
+        <main class="page library">
+            <div class="library-head">
+                <h1>{move || ctx.text(Msg::Library)}</h1>
+                {switcher}
+            </div>
+            <p class="muted domain-description">{description}</p>
+            {resume_failed}
+            <div class="library-tools">
+                <input
+                    class="field search"
+                    type="search"
+                    autocomplete="off"
+                    placeholder=move || ctx.text(Msg::SearchTitles)
+                    aria-label=move || ctx.text(Msg::SearchTitles)
+                    prop:value=move || query.get()
+                    on:input=move |ev| query.set(event_target_value(&ev))
+                />
+                <div class="segmented" role="group" aria-label=move || ctx.text(Msg::SortBy)>{sort_buttons}</div>
+                {legend}
+            </div>
+            <div class="library-body">
+                <nav class="topics" aria-label=move || ctx.text(Msg::Topics)>{topics_pane}</nav>
+                <section class="shelf">{shelf}</section>
+            </div>
+        </main>
+    }
+}
+
+fn article_row(
+    ctx: Ctx,
+    domain: DomainId,
+    row: &ArticleRow,
+    resume: Option<Resume>,
+    topic: Option<TopicInfo>,
+    target_name: Option<&str>,
+    wpm: f64,
+) -> impl IntoView + use<> {
+    let chips = row
+        .categories
+        .iter()
+        .map(|&(category, chars, mark)| {
+            let id = PassageId {
+                domain,
+                qid: row.qid,
+                lang: row.lang,
+                category,
+            };
+            let resume = resume.filter(|_| category == Category::Marathon);
+            chip(
+                ctx,
+                id,
+                chars,
+                mark,
+                resume,
+                target_name.map(String::from),
+                wpm,
+            )
+        })
+        .collect_view();
+    let title = row.title.clone();
+    view! {
+        <li class="row">
+            <div class="row-title">
+                <h3>{title}</h3>
+                {topic.map(|topic| view! {
+                    <span class="row-topic">{move || String::from(i18n::localized(ctx.lang.get(), &topic.name))}</span>
+                })}
+            </div>
+            <div class="chips">{chips}</div>
+        </li>
+    }
+}
+
+/// The grid column of a category's chip, so the chips of every row line up.
+const fn column(category: Category) -> u8 {
+    match category {
+        Category::Short => 1,
+        Category::Medium => 2,
+        Category::Long => 3,
+        Category::Marathon => 4,
+    }
+}
+
+fn chip(
+    ctx: Ctx,
+    id: PassageId,
+    chars: u32,
+    mark: CategoryMark,
+    resume: Option<Resume>,
+    target_name: Option<String>,
+    wpm: f64,
+) -> impl IntoView + use<> {
+    let category = id.category;
+    let marathon = category == Category::Marathon;
+    let minutes = figures::minutes_estimate(chars, wpm);
+    let slot = alloc::format!("--slot: {}", column(category));
+    let (mine, target) = if marathon {
+        (None, None)
+    } else {
+        (mark.mine, mark.challenge)
+    };
+    let tooltip = move || {
+        let lang = ctx.lang.get();
+        alloc::format!(
+            "{}\u{a0}{}",
+            figures::thousands(u64::from(chars), lang),
+            i18n::text(lang, Msg::Characters)
+        )
+    };
+    let main = view! {
+        <button class="chip" class:played=mine.is_some() title=tooltip on:click=move |_| ctx.go(Screen::Typing { id, from: None })>
+            <span class="chip-head">
+                <span class="chip-name">{move || category_name(ctx, category)}</span>
+                <span class="chip-meta">
+                    {move || match resume {
+                        Some(_) => String::from(ctx.text(Msg::FromStart)),
+                        None => figures::duration_estimate(minutes, ctx.lang.get()),
+                    }}
+                </span>
+            </span>
+            {mine.map(|m| view! { <span class="mark mine">{move || figures::mark(m, ctx.lang.get())}</span> })}
+            {target.map(|m| {
+                let name = target_name.unwrap_or_default();
+                view! {
+                    <span class="mark target" title=move || i18n::target_of(ctx.lang.get(), &name)>
+                        {move || figures::mark(m, ctx.lang.get())}
+                    </span>
+                }
+            })}
+        </button>
+    };
+    let resume_button = resume.map(|resume| {
         let from = resume.from;
         let shown = from.get().saturating_add(1);
         let total = resume.total;
         view! {
-            <button class="offer resume" on:click=move |_| ctx.go(Screen::Typing { id, from: Some(from) })>
-                <span class="offer-name">{move || alloc::format!("{} {shown}", ctx.text(Msg::ContinueFrom))}</span>
-                <span class="offer-meta">{move || alloc::format!("{} {total}", ctx.text(Msg::ParagraphOf))}</span>
+            <button class="chip resume" on:click=move |_| ctx.go(Screen::Typing { id, from: Some(from) })>
+                <span class="chip-name">{move || alloc::format!("{} {shown}", ctx.text(Msg::ContinueFrom))}</span>
+                <span class="chip-meta">{move || alloc::format!("{} {total}", ctx.text(Msg::ParagraphOf))}</span>
             </button>
         }
     });
-    view! {
-        <li class="article">
-            <h3 class="article-title">{title}</h3>
-            <div class="offers">{buttons}{resume_button}</div>
-        </li>
-    }
+    view! { <div class="chip-cell" style=slot>{main}{resume_button}</div> }
 }
 
 #[cfg(test)]
 mod tests {
     use super::*;
+    use alloc::vec;
+    use api::Qid;
 
     #[test]
     fn estimate_uses_the_best_or_forty() {
-        assert_eq!(estimate_wpm(&[]), DEFAULT_WPM);
+        assert_eq!(estimate_wpm([]), DEFAULT_WPM);
+        assert_eq!(estimate_wpm([52.5, 61.0]), 61.0);
+        assert_eq!(estimate_wpm([0.0, f64::NAN]), DEFAULT_WPM);
+    }
+
+    fn row(qid: u32, topic: &str, title: &str, last_played_ms: Option<i64>) -> ArticleRow {
+        ArticleRow {
+            qid: alloc::format!("Q{qid}").parse::<Qid>().unwrap(),
+            lang: Lang::De,
+            topic: topic.parse().unwrap(),
+            title: String::from(title),
+            categories: Vec::new(),
+            last_played_ms,
+        }
+    }
+
+    fn shelf() -> Vec<ArticleRow> {
+        vec![
+            row(1, "physics", "Zeit", Some(10)),
+            row(2, "physics", "Äther", None),
+            row(3, "physics", "atom", Some(30)),
+            row(4, "biology", "Zelle", Some(20)),
+            row(5, "physics", "Bahn", None),
+            row(6, "biology", "Ökologie", None),
+            row(7, "physics", "Bahn", Some(5)),
+        ]
+    }
+
+    fn titles(rows: &[ArticleRow], shown: &[usize]) -> Vec<(String, u32)> {
+        shown
+            .iter()
+            .map(|&idx| {
+                let row = &rows[idx];
+                (row.title.clone(), row.qid.get().get())
+            })
+            .collect()
+    }
+
+    #[test]
+    fn fold_lowercases_and_drops_accents() {
+        assert_eq!(fold("Über Straße"), "uber strasse");
+        assert_eq!(fold("ÄÖÜ éçñ Æon"), "aou ecn aeon");
+        assert_eq!(fold("x² + π"), "x² + π");
+        assert_eq!(fold(""), "");
+    }
+
+    #[test]
+    fn sort_orders() {
+        let rows = shelf();
+        let physics = Some("physics".parse().unwrap());
+        let alpha = arrange(&rows, physics, "", Sort::Alphabetical);
         assert_eq!(
-            estimate_wpm(&[(Category::Short, 52.5), (Category::Long, 61.0)]),
-            61.0
+            titles(&rows, &alpha),
+            [
+                ("Äther".into(), 2),
+                ("atom".into(), 3),
+                ("Bahn".into(), 5),
+                ("Bahn".into(), 7),
+                ("Zeit".into(), 1),
+            ],
+            "case and umlauts sort with their base letter, and the qid breaks a tie"
         );
-        assert_eq!(estimate_wpm(&[(Category::Short, 0.0)]), DEFAULT_WPM);
+        let recent = arrange(&rows, physics, "", Sort::Recent);
+        assert_eq!(
+            titles(&rows, &recent),
+            [
+                ("atom".into(), 3),
+                ("Zeit".into(), 1),
+                ("Bahn".into(), 7),
+                ("Äther".into(), 2),
+                ("Bahn".into(), 5),
+            ]
+        );
+        let untried = arrange(&rows, physics, "", Sort::Untried);
+        assert_eq!(
+            titles(&rows, &untried),
+            [
+                ("Äther".into(), 2),
+                ("Bahn".into(), 5),
+                ("atom".into(), 3),
+                ("Bahn".into(), 7),
+                ("Zeit".into(), 1),
+            ]
+        );
+        for sort in Sort::ALL {
+            assert_eq!(Sort::from_key(sort.key()), Some(sort));
+            let mut sorted = arrange(&rows, physics, "", sort);
+            sorted.sort_unstable();
+            assert_eq!(
+                sorted,
+                [0, 1, 2, 4, 6],
+                "{sort:?} keeps every row of the topic once"
+            );
+        }
+        assert_eq!(Sort::from_key("nope"), None);
+    }
+
+    #[test]
+    fn search_filter() {
+        let rows = shelf();
+        let physics = Some("physics".parse().unwrap());
+        let search =
+            |query: &str| titles(&rows, &arrange(&rows, physics, query, Sort::Alphabetical));
+        assert_eq!(
+            search("ze"),
+            [("Zeit".into(), 1), ("Zelle".into(), 4)],
+            "a query reaches every topic"
+        );
+        assert_eq!(search("OKO"), [("Ökologie".into(), 6)]);
+        assert_eq!(search("  öko  "), [("Ökologie".into(), 6)]);
+        assert_eq!(
+            search("a  h"),
+            [("Äther".into(), 2), ("Bahn".into(), 5), ("Bahn".into(), 7)]
+        );
+        assert_eq!(search("quark"), []);
+        assert_eq!(search("   ").len(), 5, "a blank query shows the topic");
+        assert_eq!(
+            arrange(&rows, None, "", Sort::Alphabetical),
+            [] as [usize; 0]
+        );
+        assert_eq!(arrange(&[], physics, "a", Sort::Recent), [] as [usize; 0]);
+    }
+
+    #[test]
+    fn topic_progress_text() {
+        let topic = |tried, total| TopicProgress {
+            topic: "physics".parse().unwrap(),
+            tried,
+            total,
+        };
+        assert_eq!(progress(&topic(0, 12), Lang::De), "0\u{a0}/ 12");
+        assert_eq!(progress(&topic(3, 12), Lang::En), "3\u{a0}/ 12");
+        assert_eq!(progress(&topic(1200, 2500), Lang::De), "1.200\u{a0}/ 2.500");
+        assert_eq!(progress(&topic(1200, 2500), Lang::En), "1,200\u{a0}/ 2,500");
+    }
+
+    #[test]
+    fn current_topic_falls_back_to_the_first_offered() {
+        let progress = |topic: &str, total| TopicProgress {
+            topic: topic.parse().unwrap(),
+            tried: 0,
+            total,
+        };
+        let wiki: DomainId = "wikipedia".parse().unwrap();
+        let library = DomainLibrary {
+            domain: wiki,
+            challenge: None,
+            topics: vec![
+                progress("biology", 0),
+                progress("physics", 2),
+                progress("chemistry", 1),
+            ],
+            articles: Vec::new(),
+        };
+        let topic = |s: &str| s.parse::<TopicId>().unwrap();
+        assert_eq!(current_topic(&library, None), Some(topic("physics")));
+        assert_eq!(
+            current_topic(&library, Some((wiki, topic("chemistry")))),
+            Some(topic("chemistry"))
+        );
+        assert_eq!(
+            current_topic(&library, Some((wiki, topic("biology")))),
+            Some(topic("physics")),
+            "a topic without articles in this language falls back"
+        );
+        let other: DomainId = "geography".parse().unwrap();
+        assert_eq!(
+            current_topic(&library, Some((other, topic("chemistry")))),
+            Some(topic("physics")),
+            "a topic of another domain falls back"
+        );
     }
 }

@@ -6,8 +6,9 @@ use alloc::string::String;
 use alloc::vec::Vec;
 
 use api::{
-    ArticleSummary, AttemptResult, Domain, ErrorCode, LeaderboardEntry, NewAttempt, NewPlayer,
-    ParagraphIdx, PassageId, PassageResponse, Player, PlayerId, Profile, Resume, SetLang,
+    AchievementState, AttemptResult, ChallengeRequest, Domain, DomainId, DomainLibrary, ErrorCode,
+    LeaderboardEntry, NewAttempt, NewPlayer, ParagraphIdx, PassageId, PassageResponse, Player,
+    PlayerId, Profile, Resume, SetLang,
 };
 use corpus::Lang;
 use gloo_net::http::{Request, RequestBuilder};
@@ -67,8 +68,30 @@ pub(crate) async fn domains() -> Result<Vec<Domain>> {
     send(Request::get("/api/domains")).await
 }
 
-pub(crate) async fn articles(lang: Lang) -> Result<Vec<ArticleSummary>> {
-    send(Request::get("/api/articles").query([("lang", lang.as_str())])).await
+/// The articles of `domain` in `lang`, with the marks of `player` and of their challenge.
+pub(crate) async fn library(
+    domain: DomainId,
+    player: Option<PlayerId>,
+    lang: Lang,
+) -> Result<DomainLibrary> {
+    let url = alloc::format!("/api/domains/{domain}/library");
+    let player = player.map(|id| alloc::format!("{id}"));
+    let request = Request::get(&url)
+        .query([("lang", lang.as_str())])
+        .query(player.as_deref().map(|id| ("player", id)));
+    send(request).await
+}
+
+pub(crate) async fn set_challenge(player: PlayerId, challenge: Option<PlayerId>) -> Result<Player> {
+    let url = alloc::format!("/api/players/{player}/challenge");
+    send_json(Request::put(&url), &ChallengeRequest { challenge }).await
+}
+
+pub(crate) async fn achievements(player: PlayerId) -> Result<Vec<AchievementState>> {
+    send(Request::get(&alloc::format!(
+        "/api/players/{player}/achievements"
+    )))
+    .await
 }
 
 pub(crate) async fn passage(id: PassageId, from: Option<ParagraphIdx>) -> Result<PassageResponse> {
@@ -87,9 +110,9 @@ pub(crate) async fn stats(player: PlayerId) -> Result<Profile> {
     send(Request::get(&alloc::format!("/api/players/{player}/stats"))).await
 }
 
-pub(crate) async fn resume(player: PlayerId, lang: Lang) -> Result<Vec<Resume>> {
+pub(crate) async fn resume(player: PlayerId, domain: DomainId, lang: Lang) -> Result<Vec<Resume>> {
     let url = alloc::format!("/api/players/{player}/resume");
-    send(Request::get(&url).query([("lang", lang.as_str())])).await
+    send(Request::get(&url).query([("lang", lang.as_str()), ("domain", domain.as_str())])).await
 }
 
 pub(crate) async fn leaderboard(id: PassageId) -> Result<Vec<LeaderboardEntry>> {
