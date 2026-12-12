@@ -11,6 +11,7 @@ use api::{
 };
 use rusqlite::types::Type;
 use rusqlite::{Connection, ErrorCode, OptionalExtension, Row, TransactionBehavior, params};
+use typing::Score;
 
 use crate::Error;
 use crate::attempt::ValidAttempt;
@@ -216,20 +217,31 @@ impl Store {
         if known.is_none() {
             return Ok(None);
         }
-        let previous_best_wpm: Option<f64> = if attempt.counts_for_best() {
-            transaction.query_row(
-                "SELECT MAX(wpm) FROM attempts
-                 WHERE player_id = ?1 AND qid = ?2 AND lang = ?3 AND category = ?4
-                   AND revision = ?5 AND completed = 1",
-                params![
-                    attempt.player().get(),
-                    id.qid.get().get(),
-                    id.lang.as_str(),
-                    id.category.as_str(),
-                    revision
-                ],
-                |row| row.get(0),
-            )?
+        let previous_best: Option<(Score, f64)> = if attempt.counts_for_best() {
+            transaction
+                .query_row(
+                    "SELECT typed, errors, elapsed_ms, wpm FROM attempts
+                     WHERE player_id = ?1 AND qid = ?2 AND lang = ?3 AND category = ?4
+                       AND revision = ?5 AND completed = 1
+                     ORDER BY accuracy DESC, wpm DESC
+                     LIMIT 1",
+                    params![
+                        attempt.player().get(),
+                        id.qid.get().get(),
+                        id.lang.as_str(),
+                        id.category.as_str(),
+                        revision
+                    ],
+                    |row| {
+                        let counts = Counts {
+                            typed: row.get(0)?,
+                            errors: row.get(1)?,
+                            elapsed: Duration::from_millis(row.get(2)?),
+                        };
+                        Ok((Score::of(&counts), row.get(3)?))
+                    },
+                )
+                .optional()?
         } else {
             None
         };
@@ -255,11 +267,11 @@ impl Store {
             ],
         )?;
         transaction.commit()?;
-        let personal_best =
-            attempt.counts_for_best() && previous_best_wpm.is_none_or(|best| attempt.wpm() > best);
+        let personal_best = attempt.counts_for_best()
+            && previous_best.is_none_or(|(best, _)| attempt.score() > best);
         Ok(Some(Recorded {
             personal_best,
-            previous_best_wpm,
+            previous_best_wpm: previous_best.map(|(_, wpm)| wpm),
         }))
     }
 
@@ -282,12 +294,17 @@ impl Store {
     ) -> rusqlite::Result<Vec<LeaderboardEntry>> {
         let connection = self.lock();
         let mut statement = connection.prepare_cached(
-            "SELECT p.name, a.wpm, a.accuracy, a.ended_ms, MAX(a.wpm) AS best
-             FROM attempts a JOIN players p ON p.id = a.player_id
-             WHERE a.qid = ?1 AND a.lang = ?2 AND a.category = ?3 AND a.revision = ?4
-               AND a.completed = 1
-             GROUP BY a.player_id
-             ORDER BY best DESC, a.ended_ms ASC
+            "SELECT name, wpm, accuracy, ended_ms FROM (
+                 SELECT p.name, a.wpm, a.accuracy, a.ended_ms, ROW_NUMBER() OVER (
+                     PARTITION BY a.player_id
+                     ORDER BY a.accuracy DESC, a.wpm DESC, a.ended_ms ASC
+                 ) AS player_rank
+                 FROM attempts a JOIN players p ON p.id = a.player_id
+                 WHERE a.qid = ?1 AND a.lang = ?2 AND a.category = ?3 AND a.revision = ?4
+                   AND a.completed = 1
+             )
+             WHERE player_rank = 1
+             ORDER BY accuracy DESC, wpm DESC, ended_ms ASC
              LIMIT 10",
         )?;
         let rows = statement.query_map(

@@ -4,6 +4,8 @@ use api::{
     Attempt, Best, Category, Collected, DomainId, Lang, PassageId, Player, Qid, Resume, Stats,
 };
 
+use typing::Score;
+
 use crate::CorpusIndex;
 use crate::store::StoredAttempt;
 
@@ -13,7 +15,7 @@ pub(crate) fn build(player: &Player, attempts: &[StoredAttempt], corpus: &Corpus
             .title(id.domain, id.qid, id.lang)
             .map_or_else(|| id.qid.to_string(), str::to_string)
     };
-    let mut bests: BTreeMap<PassageId, (f64, f64)> = BTreeMap::new();
+    let mut bests: BTreeMap<PassageId, (Score, f64, f64)> = BTreeMap::new();
     let mut longest: BTreeMap<(DomainId, Qid), Category> = BTreeMap::new();
     for attempt in attempts.iter().filter(|attempt| attempt.completed) {
         let id = attempt.passage;
@@ -21,9 +23,12 @@ pub(crate) fn build(player: &Player, attempts: &[StoredAttempt], corpus: &Corpus
             .get(id.domain, id.qid, id.lang)
             .is_some_and(|entry| entry.header().revision == attempt.revision);
         if current && id.category != Category::Marathon {
-            let best = bests.entry(id).or_insert((attempt.wpm, attempt.accuracy));
-            if attempt.wpm > best.0 {
-                *best = (attempt.wpm, attempt.accuracy);
+            let score = Score::of(&attempt.counts);
+            let best = bests
+                .entry(id)
+                .or_insert((score, attempt.wpm, attempt.accuracy));
+            if score > best.0 {
+                *best = (score, attempt.wpm, attempt.accuracy);
             }
         }
         longest
@@ -32,7 +37,7 @@ pub(crate) fn build(player: &Player, attempts: &[StoredAttempt], corpus: &Corpus
             .or_insert(id.category);
     }
     let mut category_bests: BTreeMap<Category, f64> = BTreeMap::new();
-    for (id, &(wpm, _)) in &bests {
+    for (id, &(_, wpm, _)) in &bests {
         let best = category_bests.entry(id.category).or_insert(wpm);
         *best = best.max(wpm);
     }
@@ -70,7 +75,7 @@ pub(crate) fn build(player: &Player, attempts: &[StoredAttempt], corpus: &Corpus
             .collect(),
         bests: bests
             .into_iter()
-            .map(|(passage, (wpm, accuracy))| Best {
+            .map(|(passage, (_, wpm, accuracy))| Best {
                 passage,
                 title: title(passage),
                 wpm,

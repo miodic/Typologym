@@ -989,3 +989,51 @@ async fn domain_layout() {
     assert!(message.contains("domain.toml"), "{message}");
     assert!(message.contains("licence_url"), "{message}");
 }
+
+#[tokio::test]
+async fn score_ranking() {
+    let (_, router) = fresh();
+    let ada = new_player(&router, "Ada").await.id;
+    let bob = new_player(&router, "Bob").await.id;
+    let id = "wikipedia/Q11982/en/short";
+    let fast = finished(&router, ada, id, 30).await;
+    assert!(record(&router, &fast).await.personal_best);
+    let mut flawless = finished(&router, ada, id, 120).await;
+    flawless.counts.errors = 0;
+    let result = record(&router, &flawless).await;
+    assert!(result.personal_best, "accuracy ranks before WPM");
+    assert_eq!(
+        result.previous_best_wpm.map(Close),
+        Some(Close(fast.counts.wpm()))
+    );
+    let faster = finished(&router, ada, id, 20).await;
+    assert!(!record(&router, &faster).await.personal_best);
+    let mut flawless_slower = finished(&router, ada, id, 240).await;
+    flawless_slower.counts.errors = 0;
+    assert!(!record(&router, &flawless_slower).await.personal_best);
+
+    record(&router, &finished(&router, bob, id, 10).await).await;
+    let board = leaderboard(&router, id).await;
+    let rows: Vec<(&str, Close)> = board
+        .iter()
+        .map(|e| (e.name.as_str(), Close(e.wpm)))
+        .collect();
+    assert_eq!(
+        rows,
+        [
+            ("Ada", Close(flawless.counts.wpm())),
+            (
+                "Bob",
+                Close(finished(&router, bob, id, 10).await.counts.wpm())
+            )
+        ]
+    );
+    let stats = stats_of(&router, ada).await;
+    let best = stats
+        .bests
+        .iter()
+        .find(|b| b.passage.to_string() == id)
+        .expect("the passage has a best");
+    assert_eq!(Close(best.wpm), Close(flawless.counts.wpm()));
+    assert_eq!(Close(best.accuracy), Close(1.0));
+}
