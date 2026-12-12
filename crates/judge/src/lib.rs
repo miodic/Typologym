@@ -8,13 +8,12 @@ use std::path::PathBuf;
 
 use serde::{Deserialize, Serialize};
 
-mod coding_standin;
 mod sandbox;
 mod server;
 
-use coding_standin as coding;
-pub use coding_standin::{
-    HarnessReport, JudgeRequest, Problem, TestCase, TestOutcome, Value, Verdict,
+use coding::{
+    Difficulty, HarnessReport, JudgeRequest, LocalizedText, Problem, TestCase, TestOutcome, Value,
+    Verdict,
 };
 use sandbox::Exit;
 pub use sandbox::{Sandbox, landlock_abi};
@@ -162,11 +161,11 @@ struct HarnessInput<'a> {
 #[serde(tag = "status", rename_all = "snake_case")]
 enum HarnessOutput {
     Ok {
-        outcomes: Vec<RawOutcome>,
+        outcomes: Vec<TestOutcome>,
         instructions: u64,
     },
     CompileError {
-        line: u32,
+        line: Option<u32>,
         message: String,
     },
     RuntimeError {
@@ -174,22 +173,6 @@ enum HarnessOutput {
         message: String,
     },
     MemoryLimit,
-}
-
-#[derive(Deserialize)]
-#[serde(rename_all = "snake_case")]
-enum RawOutcome {
-    Returned(Value),
-    Raised { kind: String, message: String },
-}
-
-impl From<RawOutcome> for TestOutcome {
-    fn from(raw: RawOutcome) -> Self {
-        match raw {
-            RawOutcome::Returned(value) => Self::Returned(value),
-            RawOutcome::Raised { kind, message } => Self::Raised { kind, message },
-        }
-    }
 }
 
 pub fn run(request: &JudgeRequest, problem: &Problem, config: &Sandbox) -> Verdict {
@@ -244,15 +227,8 @@ fn judge_output(stdout: &[u8], problem: &Problem) -> Verdict {
             outcomes,
             instructions,
         } => {
-            if outcomes.len() != problem.tests.len() {
-                return judge_error(format_args!(
-                    "the harness answered {} of {} tests",
-                    outcomes.len(),
-                    problem.tests.len()
-                ));
-            }
             let report = HarnessReport {
-                outcomes: outcomes.into_iter().map(TestOutcome::from).collect(),
+                outcomes,
                 instructions,
             };
             coding::judge_compare(problem, &report)
@@ -283,11 +259,8 @@ fn tail(text: &str, max: usize) -> &str {
 
 pub fn self_test(sandbox: &Sandbox) -> Result<(), Error> {
     let problem = self_test_problem();
-    let request = JudgeRequest {
-        code: "import math\n\ndef add(a, b):\n    return math.floor(a) + b\n".to_owned(),
-        function: problem.function.clone(),
-        tests: problem.tests.iter().map(|test| test.args.clone()).collect(),
-    };
+    let code = "import math\n\ndef add(a, b):\n    return math.floor(a) + b\n";
+    let request = JudgeRequest::new(&problem, code.to_owned());
     match run(&request, &problem, sandbox) {
         Verdict::Accepted { .. } => Ok(()),
         verdict => Err(Error::SelfTest { verdict }),
@@ -301,9 +274,19 @@ fn self_test_problem() -> Problem {
         tolerance: None,
         edge: false,
     };
+    let text = |s: &str| LocalizedText {
+        de: s.to_owned(),
+        en: s.to_owned(),
+    };
     Problem {
+        id: "self-test".parse().expect("`self-test` is a slug"),
+        domain: "judge".parse().expect("`judge` is a slug"),
+        title: text("self-test"),
+        task: text("add two numbers"),
+        difficulty: Difficulty::One,
         function: "add".to_owned(),
         params: vec!["a".to_owned(), "b".to_owned()],
+        starter: String::new(),
         target_instructions: 100,
         tests: vec![test(1, 2), test(-3, 3)],
     }

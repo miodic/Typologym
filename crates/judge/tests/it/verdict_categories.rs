@@ -8,12 +8,12 @@ fn one_test(code: &str) -> Verdict {
 fn compile_error_names_the_line() {
     let verdict = one_test("def f():\n    return 1\nx = = 2\n");
     assert!(
-        matches!(verdict, Verdict::CompileError { line: 3, .. }),
+        matches!(verdict, Verdict::CompileError { line: Some(3), .. }),
         "{verdict:?}"
     );
     let verdict = one_test("def f(:\n    pass\n");
     assert!(
-        matches!(verdict, Verdict::CompileError { line: 1, .. }),
+        matches!(verdict, Verdict::CompileError { line: Some(1), .. }),
         "{verdict:?}"
     );
 }
@@ -21,7 +21,11 @@ fn compile_error_names_the_line() {
 #[test]
 fn missing_function_is_a_compile_error() {
     let verdict = one_test("def g():\n    return 1\n");
-    let Verdict::CompileError { message, .. } = verdict else {
+    let Verdict::CompileError {
+        line: None,
+        message,
+    } = verdict
+    else {
         panic!("{verdict:?}");
     };
     assert!(message.contains("`f`"), "{message}");
@@ -114,6 +118,15 @@ fn deep_recursion_is_a_recursion_error() {
     let verdict = one_test("def f():\n    return f() + 1\n");
     assert!(
         matches!(&verdict, Verdict::RuntimeError { test: Some(0), kind, .. } if kind == "RecursionError"),
+        "{verdict:?}"
+    );
+}
+
+#[test]
+fn null_byte_is_a_compile_error() {
+    let verdict = one_test("def f():\n    return 1\0\n");
+    assert!(
+        matches!(verdict, Verdict::CompileError { .. }),
         "{verdict:?}"
     );
 }

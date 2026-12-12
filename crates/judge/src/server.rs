@@ -10,7 +10,9 @@ use std::time::Instant;
 
 use serde::Deserialize;
 
-use crate::{Error, JudgeRequest, Problem, Sandbox, Verdict, run, verdict_kind};
+use coding::{JudgeRequest, Problem, Verdict};
+
+use crate::{Error, Sandbox, run, verdict_kind};
 
 const MAX_REQUEST: usize = 1 << 20;
 const MAX_CONNECTIONS: usize = 8;
@@ -132,11 +134,7 @@ fn judge_line(line: &[u8], sandbox: &Sandbox, running: &Mutex<()>) -> Verdict {
         }
     };
     let Submission { code, problem } = submission;
-    let request = JudgeRequest {
-        code,
-        function: problem.function.clone(),
-        tests: problem.tests.iter().map(|test| test.args.clone()).collect(),
-    };
+    let request = JudgeRequest::new(&problem, code);
     let _running = running.lock().unwrap_or_else(PoisonError::into_inner);
     let start = Instant::now();
     let verdict = run(&request, &problem, sandbox);

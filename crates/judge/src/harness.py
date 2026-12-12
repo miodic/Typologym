@@ -200,10 +200,10 @@ def main():
             return
         code = compile(tree, SOURCE_NAME, "exec", dont_inherit=True)
     except SyntaxError as e:
-        emit({"status": "compile_error", "line": e.lineno or 0, "message": e.msg})
+        emit({"status": "compile_error", "line": e.lineno, "message": e.msg})
         return
     except (ValueError, MemoryError, RecursionError) as e:
-        emit({"status": "compile_error", "line": 0, "message": text(e)})
+        emit({"status": "compile_error", "line": None, "message": text(e)})
         return
 
     counter = [0]
@@ -229,7 +229,7 @@ def main():
     function = req["function"]
     fn = env.get(function)
     if not callable(fn):
-        emit({"status": "compile_error", "line": 0, "message": "the function `%s` is not defined" % function})
+        emit({"status": "compile_error", "line": None, "message": "the function `%s` is not defined" % function})
         return
 
     for c in solution_codes(code):

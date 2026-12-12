@@ -48,7 +48,7 @@ pub enum Verdict {
         got: Value,
     },
     CompileError {
-        line: u32,
+        line: Option<u32>,
         message: String,
     },
     RuntimeError {
@@ -318,8 +318,12 @@ mod tests {
                 ]),
             },
             Verdict::CompileError {
-                line: 3,
+                line: Some(3),
                 message: "invalid syntax".into(),
+            },
+            Verdict::CompileError {
+                line: None,
+                message: "the function `f` is not defined".into(),
             },
             Verdict::RuntimeError {
                 test: Some(0),

@@ -1111,11 +1111,13 @@ dependencies = [
 name = "judge"
 version = "0.1.0"
 dependencies = [
+ "coding",
  "landlock",
  "libc",
  "seccompiler",
  "serde",
  "serde_json",
+ "toml",
 ]
 
 [[package]]

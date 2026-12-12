@@ -2,12 +2,14 @@ use std::env;
 use std::path::PathBuf;
 use std::process::Command;
 
-use judge::{JudgeRequest, Problem, Sandbox, TestCase, Value, Verdict};
+use coding::{Difficulty, JudgeRequest, LocalizedText, Problem, TestCase, Value, Verdict};
+use judge::Sandbox;
 
 mod ast_rejects;
 mod attacks;
 mod deterministic_count;
 mod protocol;
+mod reference_solutions;
 mod verdict_categories;
 
 fn python() -> PathBuf {
@@ -30,9 +32,19 @@ fn sandbox() -> Sandbox {
 }
 
 fn problem(function: &str, tests: Vec<(Vec<Value>, Value)>) -> Problem {
+    let text = |s: &str| LocalizedText {
+        de: s.to_owned(),
+        en: s.to_owned(),
+    };
     Problem {
+        id: "test".parse().expect("`test` is a slug"),
+        domain: "test".parse().expect("`test` is a slug"),
+        title: text("test"),
+        task: text("test"),
+        difficulty: Difficulty::One,
         function: function.to_owned(),
         params: Vec::new(),
+        starter: String::new(),
         target_instructions: u64::MAX,
         tests: tests
             .into_iter()
@@ -47,11 +59,7 @@ fn problem(function: &str, tests: Vec<(Vec<Value>, Value)>) -> Problem {
 }
 
 fn submit(sandbox: &Sandbox, code: &str, problem: &Problem) -> Verdict {
-    let request = JudgeRequest {
-        code: code.to_owned(),
-        function: problem.function.clone(),
-        tests: problem.tests.iter().map(|test| test.args.clone()).collect(),
-    };
+    let request = JudgeRequest::new(problem, code.to_owned());
     judge::run(&request, problem, sandbox)
 }
 

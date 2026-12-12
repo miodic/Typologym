@@ -44,7 +44,7 @@ fn ast_rejects() {
                 else {
                     panic!("{code:?} gave {verdict:?}");
                 };
-                assert_eq!(*found, line, "{code:?}: {message}");
+                assert_eq!(*found, Some(line), "{code:?}: {message}");
                 assert!(message.contains(construct), "{code:?}: {message}");
             });
         }
