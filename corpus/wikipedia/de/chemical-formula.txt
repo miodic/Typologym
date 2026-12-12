@@ -1,0 +1,35 @@
+title: Chemische Formel
+qid: Q83147
+lang: de
+topic: chemistry
+revision: 272523683
+url: https://de.wikipedia.org/wiki/Chemische_Formel
+license: CC BY-SA 4.0
+
+Eine Chemische Formel beschreibt in Formelsprache Stoffteilchen, die in ihrer Gesamtheit eine Stoffportion eines chemischen Stoffes ergeben. Dieser Stoff kann im einfachen Fall ein Reinstoff, also sowohl ein chemisches Element als auch eine Verbindung sein.
+
+Die Elementsymbole sind die Basis der chemischen Formelsprache. Beispielsweise steht H für ein Wasserstoffatom, O für ein Sauerstoffatom, Mg für ein Magnesiumatom, N für ein Stickstoffatom und C für ein Kohlenstoffatom.
+
+# Chemische Formeln von Elementen
+
+Für alle Metalle und die Edelgase ist das Elementsymbol des Periodensystems der Elemente gleichbedeutend mit seiner chemischen Formel, weil die Stoffteilchen der Metalle und Edelgase immer nur aus einem Atom bestehen: Fe für Eisen bzw. He für Helium.
+
+Sind jedoch die Stoffteilchen eines Elementes aus zwei oder mehr Atomen der gleichen Atomsorte aufgebaut, wird das durch eine andere chemische Formel gekennzeichnet. Häufig ist dies bei Nichtmetallen der Fall. So steht unter anderem H2 für ein Wasserstoffmolekül, bestehend aus zwei Wasserstoffatomen in einer Stoffportion Wasserstoff, S8 für ein Schwefelmolekül bestehend aus acht Schwefelatomen in einer Stoffportion gelben Schwefels, O2 für ein Sauerstoffmolekül bestehend aus zwei Sauerstoffatomen in einer Stoffportion Sauerstoff und O3 für ein Ozonmolekül bestehend aus drei Sauerstoffatomen in einer Stoffportion Ozon. Der Zahlenwert des Index, also die Indexzahl, benennt dabei die Anzahl der Atome dieser Atomsorte im Stoffteilchen. Bei den in diesem Abschnitt genannten Beispielen handelt es sich ausnahmslos um Moleküle und solche chemischen Formeln heißen daher genauer Molekülformeln.
+
+# Chemische Formeln von Verbindungen
+
+Befinden sich in den Stoffteilchen einer Verbindung zwei oder mehrere Atome verschiedener Nichtmetallelemente, kann eine chemische Formel wie folgt aufgebaut sein: H2O für ein Wassermolekül bestehend aus zwei Wasserstoffatomen und einem Sauerstoffatom in einer Stoffportion Wasser, H2O2 für ein Wasserstoffperoxidmolekül bestehend aus zwei Wasserstoffatomen und zwei Sauerstoffatom in einer Stoffportion Wasserstoffperoxid sowie CO2 für ein Kohlenstoffdioxidmolekül bestehend aus einem Kohlenstoffatom und zwei Sauerstoffatomen in einer Stoffportion Kohlenstoffdioxid.
+
+Befinden sich in den Stoffteilchen einer Verbindung scheinbar zwei oder mehrere Atome eines Metalls und eines Nichtmetalls, dann kann seine chemische Formel wie folgt aufgebaut sein: Fe2O3 steht dann allerdings für eine Eisen(III)oxidionengruppe bestehend aus zwei Eisenkationen und drei Sauerstoffanionen einer Stoffportion Eisen(III)oxid. Bei der Entstehung dieser Verbindung findet eine Redoxreaktion statt bei der durch Elektronenübertragung aus den Atomen Ionen werden.
+
+# Verwendung chemischer Formeln
+
+Chemische Formeln werden auch zum Aufstellen von Reaktionsgleichungen benötigt, wobei jeder an einer Reaktion teilnehmende Reinstoff in seine chemische Formel "übersetzt" und abschließend stöchiometrisch passend mit Vorzahlen versehen wird.
+
+# Bekannte Formelschreibweisen
+
+Es werden verschiedene Schreibweisen von chemischen Formeln unterschieden. Die bekanntesten sind unter anderem:
+
+Seit Juni 2025 wird die Formelschreibweise für Mineralzusammensetzungen von der IMA/CNMNC hinsichtlich des Kristallwassergehaltes angepasst. In der Form "(H2O)n" gehören die Sauerstoffatome zu einem Koordinationspolyeder, das heißt, sie sind an einen anderen chemischen Bestandteil als Wasserstoff gebunden. In allen anderen Fällen (als Zeolithwasser) wird es in der Form "{·}n(H2O)" angegeben. Beispielsweise wurde beim Acuminit die Formel von ehemals SrAlF4(OH){·}H2O nach SrAlF4(OH)(H2O) umgestellt.
+
+Die Verwendung der Bezeichnungen der einzelnen Formeltypen ist nicht immer einheitlich geregelt und viele Bezeichnungen werden synonym verwendet. Strukturformeln werden hauptsächlich zur Beschreibung von Molekülen genutzt. Allerdings wird eine Strukturformel auch für die Beschreibung von Ionen in Kristallen verwendet, da die Ionen in den Ionenkristallen auch "strukturiert" sind. Eine für salzartige Substanzen verwendete Formel sollte als Formeleinheit bezeichnet werden, nicht als Strukturformel oder Summenformel. Die tatsächliche Struktur einer salzartigen Verbindung wird erst durch dessen Kristallstruktur geklärt.

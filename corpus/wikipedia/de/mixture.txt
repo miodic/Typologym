@@ -1,0 +1,49 @@
+title: Gemisch
+qid: Q169336
+lang: de
+topic: chemistry
+revision: 271873217
+url: https://de.wikipedia.org/wiki/Gemisch
+license: CC BY-SA 4.0
+
+Unter einem Gemisch oder Stoffgemisch versteht man einen Stoff, der aus mindestens zwei Reinstoffen besteht. Ein Gemisch aus zwei Reinstoffen wird binäres Gemisch oder binäres System genannt, ein Gemisch aus drei Reinstoffen ternäres Gemisch oder ternäres System. Gemische können physikalische Eigenschaften aufweisen, die sich von denen der in ihnen enthaltenen Reinstoffe erheblich unterscheiden. Die physikalischen, mechanischen und rheologischen Eigenschaften eines Gemisches hängen dabei in der Regel von der Zusammensetzung des Gemisches ab und sind den entsprechenden Eigenschaften eines der enthaltenen Reinstoffe in der Regel umso ähnlicher, je höher der Gehalt des betreffenden Reinstoffes ist.
+
+# Arten von Gemischen
+
+Grundsätzlich lassen sich Gemische in zwei Gruppen einteilen:
+
+Daneben gibt es in unterschiedlichen Sprachfeldern weitere Bezeichnungen. Wenn von Gemenge die Rede ist, wird darunter oft ein Gemisch von Schüttgütern verstanden, deren Komponenten ihrerseits heterogen von einem Umweltmedium (Luft) durchsetzt sind. Ein Beispiel hierfür sind Kraftfuttermischungen in der Landwirtschaft.
+
+Thermodynamisch formuliert bestehen heterogene Gemische aus koexistierenden Phasen unterschiedlicher stofflicher Zusammensetzung. Nach dem Grad ihrer Dispersität lassen sich heterogene Gemische in grobdisperse und feindisperse heterogene Gemische einteilen. Kompakte grobdisperse heterogene Gemenge werden z. B. im Bergbau als Haufwerk bezeichnet. In der Geologie sind die Bezeichnungen Konglomerat und Brekzie für Gestein geläufig, dass aus Gesteinskomponenten besteht, die durch eine feinkörnige Matrix verkittet sind. In der Metallurgie wird von inhomogenen Legierungen gesprochen. In diesem generell bereits sehr feindispersen Gemisch liegen je nach Art und Menge der Legierungselemente Kristalle mit teilweise unterschiedlicher Gitterstruktur vor. Insbesondere die mechanischen Eigenschaften der Legierung hängen dabei in höchstem Maße von der Dispersität ab, die hier mit Korngröße angegeben wird.
+
+Kolloide sind eine Zwischenform homogener und heterogener Gemische. Beispielsweise ist bei einer kolloidalen Suspension der Feststoff in sehr kleinen Teilchen (typischerweise im Nanometer-Bereich) in der Flüssigkeit verteilt. Deshalb ist das Gemisch heterogen (es enthält mehrere Phasen), es verhält sich aber annähernd wie eine homogene Lösung.
+
+# Beispiele für Gemische
+
+Homogene Gemische, aber auch manche heterogenen Gemische haben einen bestimmten Aggregatzustand (fest, flüssig oder gasförmig). Beispielsweise werden unter Lösungen in der Regel Flüssigkeiten verstanden.
+
+Beispiele von Stoffgemischen in den drei Aggregatzuständen (rot = homogen, gelb = heterogen):
+
+# Maßbegriffe für die Zusammensetzung von Gemischen
+
+Die Zusammensetzung von Gemischen kann über den relativen Gehalt der einzelnen im Gemisch enthaltenen Komponenten angegeben werden. Übliche Gehaltsangaben sind der Massenanteil, der Stoffmengenanteil sowie der Volumenanteil. Ebenso können Gemischzusammensetzungen über volumenbezogene Konzentrationen der im Gemisch vorhandenen Reinstoffe, wie die Massenkonzentration, die Stoffmengenkonzentration und die Volumenkonzentration, spezifiziert werden. Weiterhin können Gemischzusammensetzungen durch die Molalitäten der im Gemisch vorhandenen Reinstoffe quantifiziert werden. Häufig werden Gemischzusammensetzungen im Hinblick auf bestimmte, im jeweiligen Anwendungskontext relevante Komponenten angegeben. Beispiele hierfür sind die Salinität und der Zuckergehalt.
+
+# Physikalische Chemie
+
+Thermodynamisch kann zwischen idealen und realen Mischungen unterschieden werden. In idealen Mischungen verhalten sich die enthaltenen Reinstoffe so, dass kein Unterschied zwischen ihren Stoffmengenanteilen und ihren thermodynamischen Aktivitäten besteht. In diesem Fall lassen sich die Gemischeigenschaften auf Basis der Stoffmengenanteile vorhersagen. In realen Gemischen sind die Stoffmengenanteile der Komponenten von den Aktivitäten der Komponenten verschieden. Die Gemischeigenschaften lassen sich nur mittels der Aktivitäten, nicht jedoch mittels der Stoffmengenanteile präzise vorhersagen.
+
+Gemische können Phasenübergänge durchlaufen, wobei sich das Phasenverhalten von Gemischen durch Phasendiagramme darstellen lässt. So können feste und flüssige Gemische häufig sowohl thermodynamische Zustände einnehmen, in denen sie homogen sind, als auch thermodynamische Zustände, in denen sie heterogen sind und in Form miteinander im thermodynamischen Gleichgewicht stehender koexistierender Phasen existieren. Ein thermodynamischer Zustand ist dabei neben der Gemischzusammensetzung durch einen bestimmten Druck, eine bestimmte Temperatur und ein bestimmtes Gemischvolumen gekennzeichnet. Ein homogenes Gemisch nimmt in seinem thermodynamischen Zustandsraum einen Zustand ein, in dem es als homogene Mischphase vorliegt. Durch Entmischung kann das homogene Gemisch in ein heterogenes Gemisch überführt werden. Dabei wird es durch eine Zustandsänderung, wie beispielsweise durch eine Temperatur- oder Druckänderung, in einen Bereich seines Zustandsraumes überführt, in dem dieser eine Mischungslücke aufweist. Umgekehrt lassen sich koexistierende Phasen durch eine entsprechende Zustandsänderung wieder in eine homogene Mischphase umwandeln. Weiterhin lassen sich viele homogene Gemische durch Phasenübergänge in andere Aggregatzustände überführen. Hierbei wird meist ein Koexistenzgebiet durchlaufen, in dem eine Phase im Ausgangsaggregatzustand und eine Phase des sich neu bildenden Aggregatzustandes, die sich in ihrer stofflichen Zusammensetzung unterscheiden, koexistieren. Ausnahmen hiervon sind Azeotrope und Eutektika.
+
+# Verfahrenstechnik
+
+Die Herstellung von Gemischen durch Mischen ist eine Grundoperation in der mechanischen Verfahrenstechnik und in der chemischen Reaktionstechnik. Während Gase sich spontan mischen, spielen bei Gemischen im flüssigen Aggregatzustand Mischbarkeiten und Löslichkeiten eine erhebliche Rolle. Eine gebräuchliche Methode zur Herstellung von Gemischen mit zumindest einer flüssigen Komponente ist Rühren. Das Vermischen hochviskoser Komponenten erfolgt unter anderem durch Kneten. Das Mischen von Stoffen ist thermodynamisch mit einer Mischungsenthalpie verbunden und kann exotherm oder endotherm verlaufen. Daher kann auch das Management von Wärmeströmen einen wichtigen Aspekt für die Planung und Durchführung eines Mischvorganges darstellen.
+
+Die Auftrennung von Gemischen in deren Reinstoffe kann mittels diverser technischer Trennmethoden erfolgen. Diese fallen häufig in den Bereich der thermischen Verfahrenstechnik, wie beispielsweise Destillation, Rektifikation, Extraktion, Membrantechnik und Umkehrosmose.
+
+# Begriffe in der Gesetzgebung
+
+In der Gesetzgebung zum Gefahrstoffrecht werden für Reinstoffe und Gemische andere Bezeichnungen verwendet als in der Chemie.
+
+# Trivia
+
+Verwechslung: Zur Herstellung von Fotoplatten oder Fotopapier wurde ursprünglich eine Silbernitratlösung und Kaliumbromidlösung in flüssiger Gelatine emulgiert auf Glasplatten oder Fotopapier aufgetragen, darum wird diese feste Schicht in der Foto-Fachsprache fälschlich als Emulsion bezeichnet. Tatsächlich reagieren Silbernitrat und Kaliumbromid in der Emulsion zu wasserunlöslichem lichtempfindlichen Silberbromid, was im Flüssig- und Gelzustand eine Suspension in Gelatine ergibt.

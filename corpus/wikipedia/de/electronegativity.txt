@@ -1,0 +1,91 @@
+title: Elektronegativität
+qid: Q78974
+lang: de
+topic: chemistry
+revision: 268926728
+url: https://de.wikipedia.org/wiki/Elektronegativit%C3%A4t
+license: CC BY-SA 4.0
+
+Elektronegativität (Abkürzung EN; Formelzeichen $\chi$ (griechisch Chi)) ist ein relatives Maß für die Fähigkeit von Atomen, in chemischen Bindungen die bindenden Elektronenpaare an sich zu ziehen. Die Elektronegativität wird von der jeweiligen Kernladung und dem Atomradius bestimmt und kann zur Abschätzung der Polarität und des Ionenbindungscharakters einer Bindung zwischen zwei Atomen genutzt werden: Je höher der Unterschied der Elektronegativitäten der gebundenen Elemente ist, desto polarer ist die Bindung.
+
+Atome mit hoher Elektronegativität bezeichnet man auch als elektronegativ, und Atome mit geringer Elektronegativität als elektropositiv. Die Elektronegativität eines Atoms in einem Molekül bzw. in einem Anion ist abhängig von der Ionisierungsenergie bzw. von der Elektronenaffinität und ist umso größer, je weniger Elektronen auf der Außenschale zur Edelgaskonfiguration fehlen, weil die "Lücken" bestrebt sind, aufgefüllt zu werden. Daher nimmt die Elektronegativität in der Regel innerhalb einer Elementperiode von links nach rechts zu, da die Kernladungszahl höher wird. Innerhalb einer Elementgruppe nimmt die Elektronegativität von oben nach unten ab, hauptsächlich weil der Abstand zum Kern größer wird und damit die Anziehungskraft des Kerns auf die Bindungselektronen abnimmt.
+
+Nichtmetalle sind stärker elektronegativ als Metalle, nehmen bevorzugt Elektronen auf und haben deshalb höhere Werte der Elektronegativität als Metalle, die nur schwach elektronegativ sind und bevorzugt Elektronen abgeben. Die Annahme, dass Edelgase keine Elektronegativität zeigen, weil sie sich in einem sehr stabilen Zustand befinden und weil Werte für Elektronegativitäten von Edelgasen in den Tabellen der zitierten Lehrbücher fehlen, ist nicht zutreffend. Nachdem auch von Edelgasen chemische Verbindungen hergestellt worden waren, konnten auch z. B. für Xenon und Krypton Werte für die Elektronegativitäten der Pauling-Skala berechnet werden, die in etwa den Werten der Halogene entsprechen. Mit neueren Methoden konnten auch für die Elektronegativitätsskalen nach Mulliken und Rochow Zahlenwerte für die übrigen Edelgase berechnet werden, die höher sind als die der Halogene. Bei Helium betragen sie beispielsweise 5,50 nach Allred-Rochow und 4,86 nach Mullikan.
+
+# Bestimmungen und Genauigkeit
+
+Es existieren verschiedene Methoden zur Berechnung der EN. Dabei ist die Hauptschwierigkeit, dass sich die EN auf das Verhalten eines bestimmten Atoms in einem Atomverband mit Einfachbindungen bezieht und nicht auf einzelne, isolierte Atome im Gaszustand, wie es bei der Ionisierungsenergie und der Elektronenaffinität der Fall ist. Die Elektronegativität ist damit abhängig von Art und Anzahl der mit dem betreffenden Atom verbundenen Atome und es ist möglich, dass z. B. ein Chlor-Atom in der Verbindung Phosphortrichlorid, in der drei Cl-Atome als Liganden an ein P-Atom gebunden sind, eine andere Elektronegativität hat als ein Chlor-Atom im Anion Chlorat, in dem das Cl-Atom von drei O-Atomen als Liganden umgeben ist. Zusätzlich können sich bei Berechnungen von Werten für Elektronegativitäten und bei numerischen Angaben von Werten ohne Einheiten die Berechnungsverfahren außer auf Ionisierungsenergie und Elektronegativität auch noch auf weitere verschiedene Eigenschaften der Moleküle stützen. Das hat dazu geführt, dass es drei Skalen (Rochow-Skala, Mulliken-Skala, Pauling-Skala) für berechnete Elektronegativitäten gibt mit jeweils leicht unterschiedlichen Werten für die nach verschiedenen Methoden berechneten Elektronegativitäten.
+
+Trotz der genannten Schwierigkeiten und der darauf beruhenden Einschränkungen und Unsicherheiten bleibt das Konzept der Elektronegativität nützlich, wenn man den nach verschiedenen Methoden berechneten Werten nicht zu viel Gewicht beimisst.
+
+# Anwendungen
+
+Die Werte der Elektronegativitäten können genutzt werden, um abzuschätzen, ob eine vorgegebene Atombindung polar oder unpolar kovalent ist oder ob es sich um eine ionische Bindung handelt. So ergeben sich z. B. für die drei folgenden Verbindungen des Fluors F2, HF und LiF die folgenden Differenzen der Elektronegativität:
+
+Durch Berechnung der Elektronegativitätsdifferenz zwischen möglichen Reaktionspartnern lassen sich auch unter Zuhilfenahme von Faustregeln Aussagen zur Heftigkeit aktivierter Reaktionen und zur chemischen Bindung in den dabei entstehenden Stoffen treffen.
+
+Aus der Bindungsart ergibt sich außerdem, ob eine chemische Verbindung in Wasser löslich ist (hydrophil) oder in Fett (lipophil, dann fast immer auch hydrophob).
+
+# Einteilungssysteme
+
+Das Elektronegativitätsmodell wurde 1932 durch Linus Pauling eingeführt und später mehrmals verfeinert. Heute finden neben der Pauling-Skala auch die Skalen von Allred-Rochow und Mulliken Verwendung.
+
+## Allred-Rochow-Skala
+
+Die Elektronegativität nach der Theorie Albert L. Allred und Eugene G. Rochow (1958) wird oft auch mit $c_{AR}$ oder $\chi_{AR}$ bezeichnet.
+
+Die Skala beruht auf der Überlegung, dass die Elektronegativität proportional zur elektrostatischen Anziehungskraft F ist, die die Kernladung Z auf die Bindungselektronen (von inneren Elektronen abgeschirmt) ausübt:
+
+~~~
+F \sim \frac{e^2 \cdot Z_\text{eff}}{r^2}
+~~~
+
+wobei r der Atomradius, e die Elementarladung und $Z_\text{eff}$ die effektive Kernladungszahl ist.
+
+## Mulliken-Skala
+
+In der Mulliken-Skala (1934 von Robert S. Mulliken vorgeschlagen) wird die Elektronegativität als Mittelwert aus der Ionisierungsenergie $E_I$ und der Elektronenaffinität $E_\mathrm{ea}$ (electron affinity) berechnet:
+
+~~~
+\chi_\mathrm{M} = \frac{E_\mathrm{ea} + E_I}{2}
+~~~
+
+Diese Energie wird in Elektronenvolt angegeben.
+
+Mit folgender Formel kann die Mulliken-Skala recht gut an die Pauling-Skala angepasst werden:
+
+~~~
+\chi_P = 1{,}35 \, \chi^{1/2}_M - 1{,}37
+~~~
+
+Es sind auch andere Umrechnungsformeln in Gebrauch, wie zum Beispiel die lineare Formel:
+
+~~~
+\chi_P = 0{,}336\left(\chi_{M} - 0{,}615\right)
+~~~
+
+## Pauling-Skala
+
+Das Pauling-Modell beruht auf der Elektronegativitätsdifferenz zweier Atome A und B als Maß für den ionischen Anteil ihrer Bindung A-B. Sie setzt die Kenntnis der experimentell ermittelten Bindungsdissoziationsenergien der Moleküle A - B, A2 und B2 voraus.
+
+Die Elektronegativitätsdifferenz zweier Atome A und B ergibt sich gemäß:
+
+~~~
+D_{AB} - \sqrt{D_{AA}D_{BB}} = 96{,}48~\mathrm{\frac{kJ}{mol}}(\chi_A-\chi_B)^2
+~~~
+
+~~~
+1 \mathrm{eV} \cdot N_\text{A} = 96{,}48~\mathrm{\frac{kJ}{mol}}
+~~~
+
+~~~
+N_\text{A}
+~~~
+
+Zur Berechnung der dimensionslosen Elektronegativitätswerte der chemischen Elemente aus der Differenz wurde für Fluor der Wert $\chi_F = 3{,}98$ als Referenzpunkt festgelegt.
+
+In der Literatur finden sich oft unterschiedliche Werte für die EN nach Pauling, was auf folgende Gründe zurückzuführen ist:
+
+## Andere Elektronegativitäts-Skalen
+
+Nach Leland C. Allen wird die Elektronegativität aus dem Energiezustand der Valenzelektronen berechnet, was eine spektroskopische Bestimmung erlaubt. R. T. Sanderson führt die Elektronegativität wie Allred und Rochow auf die effektive Kernladung zurück.

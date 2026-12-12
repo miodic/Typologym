@@ -1,0 +1,61 @@
+title: Alkalimetalle
+qid: Q19557
+lang: de
+topic: chemistry
+revision: 272786828
+url: https://de.wikipedia.org/wiki/Alkalimetalle
+license: CC BY-SA 4.0
+
+Als Alkalimetalle werden die chemischen Elemente Lithium, Natrium, Kalium, Rubidium, Caesium und Francium aus der 1. Hauptgruppe des Periodensystems bezeichnet. Sie sind silbrig glänzende, reaktive Metalle, die in ihrer Valenzschale ein einzelnes Elektron besitzen, das sie als starke Reduktionsmittel leicht abgeben können. Obwohl Wasserstoff in vielen Darstellungen des Periodensystems auch in der ersten Hauptgruppe steht - ganz oben und meist mit einer Lücke abgetrennt, oder in anderer Farbe dargestellt - kann Wasserstoff keinesfalls zu den Alkalimetallen gezählt werden. Als typisches Nichtmetall ist Wasserstoff unter Standardbedingungen gasförmig und nicht fest, hat eine viel größere Ionisierungsenergie und zeigt keine typischen metallischen Eigenschaften.
+
+# Etymologie
+
+Der Name der Alkalimetalle leitet sich von dem arabischen Wort {القلية} / al-qalya für "Pottasche" ab, die alte Bezeichnung für aus Pflanzenaschen gewonnenes Kaliumcarbonat. Humphry Davy stellte im Jahre 1807 erstmals das Element Kalium durch eine Schmelzflusselektrolyse aus Kaliumhydroxid dar. Letzteres gewann er aus Kaliumcarbonat. In einigen Sprachen spiegelt sich dies im Namen wider. So heißt Kalium beispielsweise im Englischen und Französischen potassium und im Italienischen potassio.
+
+# Eigenschaften
+
+Alkalimetalle sind metallisch glänzende, silbrig-weiße weiche Leichtmetalle. Caesium hat bei geringster Verunreinigung einen Goldton. Sie sind mit dem Messer schneidbar. Alkalimetalle haben eine geringe Dichte. Sie reagieren mit vielen Stoffen, so beispielsweise mit Wasser, Luft oder Halogenen teilweise äußerst heftig unter starker Wärmeentwicklung. Insbesondere die schwereren Alkalimetalle können sich an der Luft selbst entzünden. Daher werden sie unter Schutzflüssigkeiten, wie Paraffin oder Petroleum (Lithium, Natrium und Kalium), bzw. unter Luftabschluss in Ampullen (Rubidium und Caesium) aufbewahrt.
+
+Als Elemente der ersten Gruppe des Periodensystems besitzen sie nur ein schwach gebundenes s-Elektron, das sie leicht abgeben. Ihre ersten Ionisierungsenergien und ihre Elektronegativitäten sind entsprechend klein. In Verbindungen kommen sie alle fast ausschließlich als einwertige Kationen vor, wenngleich sogar Verbindungen bekannt sind, in denen diese Metalle anionisch vorliegen (z. B. Natride, komplexiert mit sogenannten Kryptanden).
+
+Alkalimetalle und ihre Salze besitzen eine spezifische Flammenfärbung:
+
+Aufgrund dieser Flammenfärbung werden Alkalimetallverbindungen für Feuerwerke benutzt.
+
+In der Atomphysik werden Alkalimetalle eingesetzt, da sie sich aufgrund ihrer besonders einfachen elektronischen Struktur besonders leicht mit Lasern kühlen lassen.
+
+## Physikalische Eigenschaften
+
+Alle Alkalimetalle kristallisieren in der kubisch-raumzentrierten Struktur. Lediglich Lithium und Natrium kristallisieren in der hexagonal-dichtesten Packung, wenn tiefe Temperaturen vorherrschen.
+
+Der Radius der Elementatome sowie der Kationen nimmt mit steigender Massenzahl zu. Viele andere Eigenschaften der Alkalimetalle zeigen einen Trend innerhalb der Gruppe von oben nach unten:
+
+Die Werte der makroskopischen Eigenschaften von Francium sind das Ergebnis theoretischer Berechnungen.
+
+# Reaktionen und Verbindungen
+
+Die Alkalimetalle reagieren mit Wasserstoff unter Bildung salzartiger Alkalimetallhydride:
+
+Die thermische Beständigkeit der Hydride nimmt vom Lithiumhydrid zum Caesiumhydrid ab. Alkalihydride werden als Reduktions- oder Trocknungsmittel eingesetzt.
+
+Mit Sauerstoff reagieren die Metalle unter Bildung fester, weißer Alkalimetalloxide (Lithiumoxid, Natriumoxid), Alkalimetallperoxide (Natriumperoxid, Kaliumperoxid) und Alkalimetallhyperoxide (Kaliumhyperoxid, Rubidiumhyperoxid, Caesiumhyperoxid):
+
+Die Reaktion mit Wasser zu Alkalimetallhydroxiden erfolgt unter Freisetzung von Wasserstoff:
+
+Vom Lithium zum Caesium steigt die Reaktivität stark an. Während eine annähernd kubische Probe von Lithium relativ träge reagiert, entzündet sich schon bei Natrium aufgrund der Hitzeentwicklung der entstehende Wasserstoff unter Anwesenheit von Luftsauerstoff. Ab dem Kalium erfolgt bei fortschreitender Reaktion auch Verdampfung und Entflammung des Metalls, nicht zuletzt auch wegen des mit der Ordnungszahl abnehmenden Siedepunkts (siehe oben). Aber auch unter Luftabschluss können schon weniger als 0,5 g Natrium explosiv mit Wasser reagieren, was eigentlich durch die an der Kontaktfläche der Edukte entstehenden Reaktionsprodukte, Wasserstoff und Alkalimetalhydroxid, gehemmt werden sollte. Hochgeschwindigkeitsaufnahmen eines Experiments, bei dem Tropfen einer unter Standardbedingungen flüssigen Legierung aus Kalium und Natrium unter einer Inertgas-Atmosphäre mit Wasser in Kontakt gebracht wurden, legen eine initial erfolgende Coulomb-Explosion ("negative Oberflächenspannung") bzw. die damit einhergehende starke Oberflächenvergrößerung der mit Ausnahme von Lithium nach kurzer Zeit schmelzflüssigen unlegierten Alkalimetallproben als Ursache für den ungehemmten Ablauf, die hohe Geschwindigkeit und damit die Heftigkeit dieser Reaktionen nahe. Die Alkalimetallhydroxide sind farblose Feststoffe, die sich in Wasser unter starker Erwärmung leicht lösen und dabei stark basisch reagieren. Die Hydroxide und ihre Lösungen wirken stark ätzend.
+
+Die Reaktivität der Alkalimetalle nimmt mit steigender Ordnungszahl zu, weil mit steigender Zahl von Elektronenschalen das Außenelektron immer mehr von der Anziehungskraft des positiv geladenen Atomkerns abgeschirmt wird und daher leichter abgespalten werden kann. Die Zunahme der Reaktivität lässt sich an der Reaktion der verschiedenen Metalle mit Wasser gut erkennen: Lithium und Natrium reagieren mit Wasser zwar heftig unter Wasserstoffentwicklung, aber ohne dass es zur Entzündung des Wasserstoffs kommt. Kalium und Rubidium reagieren unter spontaner Entzündung des Wasserstoffs, Caesium reagiert explosionsartig. Besonders gut reagieren die Alkalimetalle mit Nichtmetallen, denen nur wenige Elektronen fehlen, um Edelgaskonfiguration zu erreichen.
+
+Mit Halogenen reagieren die Alkalimetalle zu den salzartigen Alkalimetallhalogeniden:
+
+Die Reaktivität steigt vom Lithium zum Caesium und sinkt vom Fluor zum Iod. So reagiert Natrium mit Iod kaum und mit Brom sehr langsam, während die Reaktion von Kalium mit Brom und Iod explosionsartig erfolgt.
+
+Alkalimetalle können Halogenkohlenwasserstoffen unter Explosionserscheinungen das Halogen unter Bildung von Kohlenstoff und dem entsprechenden Alkalimetallhalogenid entziehen:
+
+Alkalimetalle lösen sich in flüssigem Ammoniak unter Bildung von intensiv blau gefärbten Lösungen. Diese Lösungen, die positiv geladene Alkalimetall-Kationen und solvatisierte Elektronen enthalten, wirken als sehr starke Reduktionsmittel und werden z. B für die Birch-Reduktion eingesetzt. Wird diesen Lösungen ein geeigneter Komplexbildner ( e Kryptand oder Kronenether) zugesetzt, können sich entsprechende Salze mit Alkalimetall-Anionen, die sogenannten Alkalide, bilden.
+
+# Wasserstoff
+
+Wasserstoff, das erste Element der 1. Hauptgruppe, ist unter Normalbedingungen ein Nichtmetall und wird deshalb nicht zu den Alkalimetallen gezählt. Wasserstoff hat z. B wie andere typische Nichtmetalle eine deutlich höhere erste Ionisierungsenergie als die Alkalimetalle, die ihr Elektron leicht abgeben, und zeigt dementsprechend andere chemische Eigenschaften. Anders als die Alkalimetalle teilt Wasserstoff sein Elektron mit Nichtmetallen wie Chlor oder Sauerstoff und bildet mit ihnen über kovalente Bindungen Molekularverbindungen. Im Gegensatz zu den Alkalimetallen kann Wasserstoff ein Elektron von Metallen aufnehmen und bildet mit ihnen salzartige Hydride. Die wichtigste charakteristische Eigenschaft des Wasserstoffatoms ist die Fähigkeit, das einzige Elektron an das Molekül Wasser unter Bildung des Hydroniumkations zu verlieren. Dieses Kation spielt bei allen chemischen Reaktionen in wässrigen Lösungen eine wichtige Rolle. Die genannten Besonderheiten des Elements Wasserstoff, haben dazu geführt, dass man in Lehrbüchern auch die Auffassung findet "Wasserstoff gehört im Periodensystem zu keiner bestimmten Gruppe".
+
+Jedoch gibt es auch chemische Eigenschaften und chemisches Verhalten, in denen Wasserstoff den Alkalimetallen ähnlich ist. Wasserstoff ist wie die Alkalimetalle ein starkes Reduktionsmittel und tritt wie die Alkalimetalle stets einwertig auf. Wasserstoff wandelt sich unter extrem hohem Druck in eine metallische Hochdruckmodifikation um, den metallischen Wasserstoff. Umgekehrt haben auch einige Alkalimetalle unter bestimmten Bedingungen Eigenschaften wie Wasserstoff, z. B. besteht Lithium als Gas zu 1 % aus zweiatomigen Molekülen.

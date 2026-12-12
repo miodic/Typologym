@@ -1,0 +1,114 @@
+title: Stöchiometrie
+qid: Q213185
+lang: de
+topic: chemistry
+revision: 272417694
+url: https://de.wikipedia.org/wiki/St%C3%B6chiometrie
+license: CC BY-SA 4.0
+
+Die Stöchiometrie (von altgriechisch {στοιχεῖον} stoicheion "Grundstoff" und {μέτρον} metron "Maß") ist ein grundlegendes mathematisches Hilfsmittel in der Chemie. Mit ihrer Hilfe werden aus der qualitativen Kenntnis der Reaktanten und Produkte einer Reaktion die tatsächlichen Mengenverhältnisse (Reaktionsgleichung) und Stoffmengen berechnet. Im chemischen Fachjargon bezeichnet Stöchiometrie nicht die (meist triviale) Berechnung, sondern deren Ergebnis.
+
+Praktisch werden Reaktionen im Labor häufig "unstöchiometrisch" durchgeführt: Mindestens ein Reaktant wird im Überschuss eingesetzt und wird folglich nicht vollständig umgesetzt. Bei Gleichgewichtsreaktionen kann auf diese Weise das Gleichgewicht auf die Seite der Produkte verschoben werden, was besonders von Bedeutung ist, wenn einer der Reaktanten wesentlich teurer als die anderen ist.
+
+# Grundlagen
+
+Die Berechnungsgrundlagen der modernen Stöchiometrie basieren (auch historisch betrachtet) auf folgenden Gesetzen:
+
+Die Gesetze der Stöchiometrie leiten sich also aus dem Wissen über den Aufbau der Materie aus Atomen und Molekülen her.
+
+# Begriffe
+
+## Stöchiometrische Bilanz
+
+Bei den stöchiometrischen Rechnungen geht es darum, die Menge an Ausgangsstoff(en) (Reaktanten) zu berechnen, die bei einer chemischen Reaktion eingesetzt werden muss. Die Berechnung lässt sich umkehren, so dass man bei Kenntnis der Menge an Reaktant(en) die Menge an Produkt(en) bestimmen kann.
+
+Um jede beliebige Reaktion bilanzieren zu können, wird zu einer allgemeineren Symbolschreibweise übergegangen. Für eine einfache chemische Reaktion lautet sie beispielsweise:
+
+~~~
+\left| \nu_1 \right| A_1 + \left| \nu_2 \right| A_2 = \left| \nu_3 \right| A_3 + \left| \nu_4 \right| A_4
+~~~
+
+wobei $\nu_{i}$ die stöchiometrischen Verhältniszahlen (auch stöchiometrische Koeffizienten genannt) sind, für die in der deutschen Norm DIN 32642 "Symbolische Beschreibung chemischer Reaktionen" auch die Bezeichnung "stöchiometrische Zahl" empfohlen wird.
+
+Da sich für eine Reaktion unterschiedliche Reaktionsgleichungen aufstellen lassen
+
+~~~
+\mathrm{\ CO + \tfrac {1}{2} \ O_2 \longrightarrow \ CO_2}
+\mathrm{\ 2 \ CO + \ O_2 \longrightarrow \ 2 \ CO_2}
+~~~
+
+müssen vor der Bilanzierung die stöchiometrischen Verhältniszahlen festgelegt werden. Dabei gilt:
+
+Bei der Reaktion verändern sich die Stoffmengen der Reaktanten in dem Maße, wie die stöchiometrischen Verhältniszahlen es vorgeben. Die stöchiometrische Bilanz für die Reaktanten i und k ergibt sich als:
+
+~~~
+{n_{i,0} - n_i \over -\nu_i} = {n_{k,0} - n_k \over -\nu_k}
+~~~
+
+Darin sind die Stoffmengen mit null im Index vorher vorhanden, die ohne null die übrig gebliebenen Stoffmengen. Die Gleichung ist so formuliert, dass Zähler und Nenner positiv sind. Manche Autoren schreiben den Nenner auch mit Betragsstrichen.
+
+Durch einfache Umformung erhält man für den diskontinuierlichen Prozess, genannt Satzbetrieb
+
+~~~
+{n_{i,0} - n_i \over n_{k,0} - n_k} = {\nu_i \over \nu_k}
+~~~
+
+und entsprechend für den kontinuierlichen Prozess, genannt Fließbetrieb
+
+~~~
+{\dot n_{i,0} - \dot n_i \over \dot n_{k,0} - \dot n_k} = {\nu_i \over \nu_k}
+~~~
+
+mit $\dot n = {dn \over dt}$
+
+## Umsatzvariable (ξ), auch Fortschreitungsgrad, veraltet Reaktionslaufzahl
+
+Nach der Molaren Masse M und der Stoffmenge n ist die Umsatzvariable (Fortschreitungsgrad) $\xi$ die wichtigste Größe (Definition) in Stöchiometrie und Chemischer Kinetik. Dies liegt an der Art ihrer Definition, die so angelegt wurde, dass diese Größe alle an der Reaktion beteiligten Reaktionspartner/Stoffe ("Reaktanden") miteinander verbindet:
+
+~~~
+\chi_{j}= \frac{\Delta n_A}{ \nu_A } = \frac{\Delta n_B}{\nu_B}= \frac{\Delta n_C}{ \nu_C } = \frac{\Delta n_D}{ \nu_D }
+~~~
+
+## Umsatz (Xi)
+
+Der Umsatz Xi ist ein Begriff der chemischen Reaktionstechnik, der angibt, welcher Anteil des ursprünglichen eingesetzten Ausgangsstoffes i beim Verlassen des Reaktors durch chemische Reaktion in andere chemische Stoffe umgewandelt wurde. Etwas mathematischer ausgedrückt: Der Umsatz(grad) Xi ist der Anteil der umgesetzten Menge der Komponente i bezogen auf deren ursprünglich eingesetzte Menge ni,0, wobei ni die anschließend noch vorhandene Restmenge der Komponente i ist:
+
+~~~
+X_\mathrm{i} ={ n_\mathrm{i,0} - n_\mathrm{i} \over n_\mathrm{i,0} } = 1 - {n_\mathrm{i} \over n_\mathrm{i,0}}
+~~~
+
+Sind mehrere Ausgangsstoffe beteiligt, wird der Umsatzgrad per Konvention auf denjenigen Stoff bezogen, der limitierend ist bzw. im Unterschuss vorliegt.
+
+## Ausbeute (YP)
+
+Die Ausbeute YP ist ein Begriff der chemischen Reaktionstechnik, der die Menge eines Produkts P bezogen auf die eingesetzte Menge der Leitkomponente (k) angibt, also desjenigen Stoffes, der in geringerer Menge vorliegt als es der Stöchiometrie der Reaktion entspräche.
+
+Für einen diskontinuierlichen Satzbetrieb gilt:
+
+~~~
+Y_P = {n_P - n_{P,0} \over n_{k,0}} \cdot {\left| v_k \right| \over v_P}
+~~~
+
+Für einen kontinuierlichen Fluss- bzw. Durchflussbetrieb gilt entsprechend:
+
+~~~
+Y_P = {\dot n_P - \dot n_{P,0} \over \dot n_{k,0}} \cdot {\left| v_k \right| \over v_P}
+~~~
+
+## Selektivität (SP)
+
+Die Selektivität SP einer chemischen Umsetzung oder eines Reaktors ist ein Begriff der chemischen Reaktionstechnik, der angibt, welcher Anteil der umgesetzten Menge des Reaktants unter Berücksichtigung der Stöchiometrie in das gewünschte Zielprodukt umgesetzt wurde. In der Regel nämlich setzen sich nicht alle Moleküle des Ausgangsstoffs zu dem gewünschten Produkt um, da durch Folge- oder Konkurrenzreaktionen auch andere Produkte entstehen können:
+
+~~~
+S_p = {\mathrm{gebildete\;Menge}\,(k) \over \mathrm{umgesetzte\;Menge}\,(i)} = {(n_p - n_{p,0}) \cdot \left|v_k \right| \over (n_{k,0} - n_k) \cdot v_p} = {Y_p \over X_i}
+~~~
+
+## Umsatz, Ausbeute und Selektivität
+
+Kombiniert man die Definitionen für Umsatz, Ausbeute und Selektivität miteinander, erhält man einen einfachen Zusammenhang der drei Größen:
+
+~~~
+Y_P = X_i \cdot S_P
+~~~
+
+Das bedeutet, dass, wenn es nur eine mögliche Reaktion gibt (S=1), die Ausbeute Y automatisch gleich dem Umsatz X ist.

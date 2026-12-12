@@ -1,0 +1,145 @@
+title: Atomorbital
+qid: Q53860
+lang: de
+topic: chemistry
+revision: 270756285
+url: https://de.wikipedia.org/wiki/Atomorbital
+license: CC BY-SA 4.0
+
+Ein Atomorbital (zu englisch atomic orbital) ist in den quantenmechanischen Modellen der Atome die räumliche Wellenfunktion eines einzelnen Elektrons in einem quantenmechanischen Zustand, meist in einem stationären Zustand. Sein Formelzeichen ist meist $\varphi$ (kleines Phi) oder $\psi$ (kleines Psi). Das Betragsquadrat $|\psi(\vec r)|^2$ als Dichtefunktion wird interpretiert als die räumliche Verteilung der Aufenthaltswahrscheinlichkeit, mit der das Elektron am Ort $\vec r = (x,y,z)$ gefunden werden kann (Bornsche Wahrscheinlichkeitsinterpretation der Quantenmechanik). Zusammen mit der Angabe, ob der Spin zu einer festen Achse oder zum Bahndrehimpuls des Elektrons parallel oder antiparallel ausgerichtet ist, beschreibt ein Orbital den Elektronenzustand vollständig.
+
+In den älteren Atommodellen nach Niels Bohr (Bohrsches Atommodell, 1913) und Arnold Sommerfeld (Bohr-Sommerfeldsches Atommodell, 1916) beschreibt ein Orbital eine genaue, durch die Quantisierungsregeln ausgewählte Elektronenbahn. Diese Vorstellung wurde in der Quantenmechanik zugunsten einer diffusen Verteilung der Aufenthaltswahrscheinlichkeit des Elektrons aufgegeben. Das quantenmechanische Atomorbital erstreckt sich für gebundene Elektronen vom Atomkern im Zentrum nach außen bis ins Unendliche, wobei die Aufenthaltswahrscheinlichkeit außerhalb weniger 0,1 nm typischerweise sehr klein ist und für größere Abstände asymptotisch weiter gegen null geht. Der wahrscheinlichste Abstand vom Atomkern ist für das innerste Orbital gleich dem Radius der 1. Bohrschen Kreisbahn.
+
+Anschaulich stellt man ein Orbital gewöhnlich durch die Oberfläche des kleinstmöglichen Volumens dar, in dessen Inneren sich das Elektron mit großer Wahrscheinlichkeit aufhält. Man erhält damit Körper, die ungefähr der Größe und Form der Atome entsprechen, wie sie sich in chemischen Molekülen, kondensierter Materie und der kinetischen Gastheorie bemerkbar machen.
+
+Die gebräuchlichsten Atomorbitale sind die, die sich für das einzige Elektron des Wasserstoffatoms als Lösungen der Schrödingergleichung des Wasserstoffproblems ergeben und 1926 erstmals veröffentlicht wurden. Sie haben verschiedene Formen, die mit $\psi_{nlm_l}(\vec r)$ bezeichnet werden, wobei der untere Index aus der Hauptquantenzahl $n,$ der Bahndrehimpulsquantenzahl $l$ und der magnetischen Quantenzahl $m_l$ besteht.
+
+Im Orbitalmodell für Atome mit mehreren Elektronen nimmt man an, dass die Elektronen sich unter Berücksichtigung des Pauli-Prinzips auf die Orbitale verteilen. Ein solcher Zustand heißt Elektronenkonfiguration und stellt oft eine brauchbare Näherung für die Struktur der Atomhülle dar, obwohl diese durch zusätzliche Elektronenkorrelationen noch komplizierter ist.
+
+Zur Beschreibung von Elektronen in Molekülen werden Molekülorbitale als Linearkombination von Atomorbitalen gebildet. Elektronen in Festkörpern werden durch Orbitale beschrieben, die die Form von Blochwellenfunktionen haben.
+
+In diesem Artikel wird nur auf gebundene Elektronen in Atomen eingegangen. Eine Vereinfachung des Orbitalmodells ist das Schalenmodell.
+
+# Darstellung
+
+Da die Wellenfunktion $\Psi$ von drei Variablen abhängt und im Allgemeinen komplexe Werte hat, ist eine vollständige grafische Darstellung in einer Abbildung nicht möglich. Häufig zeigen Bilder von Orbitalen eine Darstellung der Wahrscheinlichkeitsdichte $|\Psi(\vec{r})|^2$. Dabei wird die Wahrscheinlichkeitsdichte z. B. als Punktwolke visualisiert: Viele dicht liegende Punkte deuten große Wahrscheinlichkeitsdichte an, während in Gebieten geringer Wahrscheinlichkeitsdichte wenige Punkte eingezeichnet werden. Da die Wahrscheinlichkeitsdichte sich im Prinzip ins Unendliche erstreckt, lässt sich keine äußere Begrenzung des Orbitals angeben. Stattdessen kann man Isoflächen gleicher Wahrscheinlichkeitsdichte zeichnen, die durch
+
+~~~
+\text{const}=|\Psi(\vec{r})|^2
+~~~
+
+definiert sind. Häufig wird die Konstante so gewählt, dass die Wahrscheinlichkeit, das Elektron in dem von der Isofläche umschlossenen Raum zu finden, 90 % beträgt. Durch Abtasten verschiedener Winkel $\theta, \phi$ erfährt man etwas über die Form der Isofläche und somit etwas über die "Form des Orbitals". Wie vom Wasserstoffatom bekannt ist, haben die Eigenfunktionen $\Psi(\vec{r})$ der stationären Schrödingergleichung $H \Psi(\vec{r})=E\Psi(\vec{r})$ einen Radialanteil $R_{nl}(r)$ und einen Winkelanteil $Y_l^m(\theta,\phi)$:
+
+~~~
+\Psi(\vec{r})=R_{nl}(r)Y_l^m(\theta,\phi)
+~~~
+
+Da die Winkelabhängigkeit durch eine universelle Kugelflächenfunktion $Y_l^m(\theta,\phi)$ gegeben ist, steckt die jeweils spezifische Information im Radialanteil $R_{nl}(r)$, der als reellwertige Funktion einer reellen Variablen grafisch dargestellt werden kann.
+
+Nicht selten wird bei der Darstellung einer Isofläche von $|\Psi(\vec{r})|^2$ die Fläche entsprechend dem komplexen Argument von $\Psi(\vec{r})$ koloriert (wie in dem Bild des p-Orbitals).
+
+Eine einfache Art der schematischen Darstellung der Besetzung von Atomorbitalen ist die Pauling-Schreibweise.
+
+# Klassifikation
+
+Atomorbitale können durch drei Quantenzahlen $n, l, m_l$ festgelegt werden und bieten dann Platz für zwei Elektronen mit entgegengesetztem Spin. Alternativ können Atomorbitale durch vier Quantenzahlen $n, l, j, m_j$ festgelegt werden und bieten dann Platz für nur jeweils ein Elektron.
+
+## Hauptquantenzahl n: Schale
+
+Die Hauptquantenzahl $n = 1, 2, 3 \dotsc$ bezeichnet die Schale (Bezeichnung auch K-Schale, L-Schale, M-Schale ...), zu der das Orbital gehört. Im Bohrschen Atommodell gibt $n$ das Energieniveau an, beginnend mit dem tiefsten, dem Grundzustand $n = 1.$
+
+Als ungefähre Regel gilt: Je größer $n$, desto geringer die Bindungsenergie des Elektrons und damit desto größer die Wahrscheinlichkeit, das Elektron weiter entfernt vom Atomkern zu finden. Das gilt auch für Atome mit mehreren Elektronen. Bei Wechselwirkungen zwischen Atomen, die sich nahe kommen, (wie Stößen von Gasmolekülen, Raumerfüllung in kondensierter Materie, chemischen Bindungen) spielen deshalb die Elektronen mit der größten Hauptquantenzahl die wichtigste Rolle (die Elektronen der Valenzschale).
+
+Die Anzahl der $(n l m_l)$-Orbitale in einer Schale ergibt sich zu $n^2.$ Unter Berücksichtigung des Pauli-Prinzips kann die Schale mit maximal $2 \cdot n^2$ Elektronen besetzt werden, dann ist sie abgeschlossen. Die entsprechenden Atome gehören zu den Edelgasen.
+
+## Neben- oder Bahndrehimpuls-Quantenzahl l
+
+Die Neben- oder Bahndrehimpulsquantenzahl $l = 0, 1, 2 \dotsc, (n-1)$ innerhalb einer Schale beschreibt den Betrag $|\vec l| = \hbar \cdot \sqrt{l(l+1)}$ des Bahndrehimpulses des Elektrons. Mit der Quantenzahl $m_l$ zusammen wird damit die winkelabhängige "Form" des Orbitals festgelegt. Sie ist für alle Hauptquantenzahlen (beachte $n > l$) dieselbe.
+
+Statt der Ziffern 0, 1, 2 ... wird die Nebenquantenzahl in der Literatur meist durch die Buchstaben s, p, d, f ... bezeichnet, abgeleitet von den ursprünglich gebrauchten Bezeichnungen "sharp, principal, diffuse, fundamental" für die korrespondierenden Spektrallinien; diese konkrete Bedeutung ist seit langem unwesentlich geworden:
+
+Die Orbitale charakterisieren streng genommen nur die stationären Elektronen-Wellen in Systemen mit nur einem Elektron (wie z. B. Wasserstoffatom H, Heliumion He^+, Lithiumion Li^2+ usw.). Da die Form der Orbitale auch in Mehrelektronensystemen in etwa erhalten bleibt, reicht ihre Kenntnis aus, um viele qualitative Fragen zur chemischen Bindung und zum Aufbau von Stoffen zu beantworten.
+
+Dabei ist zu beachten, dass die in der Literatur dargestellten Orbitale zuweilen nicht die Eigenzustände zur magnetischen Quantenzahl $m_l$ der z-Komponente des Drehimpulsoperators $\hat l_z$ sind. Z. B. wird von den p-Orbitalen nur der eine Eigenzustand für den Eigenwert $m_l\mathord =0$ dargestellt und als pz bezeichnet. Die mit px und py bezeichneten Orbitale sind jedoch nicht die entsprechenden Eigenzustände für $m_l = \pm 1,$ sondern sind deren Superpositionen. Sie sind Eigenzustände zu den Operatoren $\hat l_x$ bzw. $\hat l_y,$ jeweils zu $m_{x,y}\mathord =0,$ die aber nicht mit $\hat l_z$ kommutieren. Für die Schlussfolgerungen ist das kein Problem, solange die entsprechenden Wellenfunktionen orthogonal sind.
+
+Je größer $l$, desto größer ist bei festem $n$ die mittlere Entfernung des Elektrons vom Atomkern:
+
+Da bei Atomen mit mehreren Elektronen die inneren Elektronen die anziehende Kernladung abschirmen, verringert sich die Bindungsenergie der äußeren Elektronen. Da die mittleren Kernabstände von der Nebenquantenzahl abhängen, ergeben sich zum gleichen $n$ je nach Nebenquantenzahl verschiedene Energieniveaus innerhalb derselben Schale. Diese werden auch als Unterschalen der Hauptschale (zu festem $n$) bezeichnet.
+
+Die Anzahl der Unterschalen je Schale ist gleich der Hauptquantenzahl $n$:
+
+Pro Unterschale gibt es $2l+1$ Orbitale (jeweils mit anderer Magnetquantenzahl $m_l$, s. folgenden Abschnitt), was auf insgesamt $n^2$ Orbitale pro Schale führt.
+
+## Magnetquantenzahl ml: Neigung des Drehimpulsvektors
+
+Die Magnetquantenzahl
+
+~~~
+m_l = -l, -(l-1), \dotsc, 0, \dotsc, (l-1), l
+~~~
+
+gibt die z-Komponente $m_l \hbar$ des Bahndrehimpulsvektors gegenüber einer (frei gewählten) z-Achse an. Das entspricht anschaulich einem Neigungswinkel
+
+~~~
+\cos \vartheta = \frac{m_l}{\sqrt{l(l+1)}}.
+~~~
+
+Dass bei gegebenem $l$ genau $2l+1$ verschiedene Werte möglich sind, wird als Richtungsquantelung bezeichnet.
+
+Wenn kein äußeres Feld anliegt, haben die $2l+1$ einzelnen Orbitale einer Unterschale gleiche Energie. Dagegen spaltet im Magnetfeld die Energie innerhalb der Unterschale in $2l+1$ äquidistante Werte auf (Zeeman-Effekt), d. h., jedes einzelne Orbital entspricht dann einem separaten Energieniveau.
+
+## Magnetische Spinquantenzahl ms
+
+Bei den leichteren Atomen braucht man den Elektronenspin nur in der Form zu berücksichtigen, dass jedes Orbital $\psi_{nlm_l}$ von genau einem Elektronenpaar besetzt werden kann, dessen zwei Elektronen nach dem Pauli-Prinzip entgegengesetzte magnetische Spinquantenzahlen aufweisen ($m_s = \pm \tfrac{1}{2}$).
+
+## Gesamtdrehimpuls j und magnetische Quantenzahl mj
+
+Zu den schweren Atomen hin wird die Spin-Bahn-Wechselwirkung stärker. Sie bewirkt die Aufspaltung der Energie einer Unterschale mit bestimmten $n > 1, l > 0$ in zwei Unterschalen, je nach Wert des Gesamtdrehimpulses $j = l \pm \tfrac{1}{2}.$ Die magnetische Quantenzahl $m_j = -j, -(j-1), \dotsc, +j$ durchläuft $2j+1$ Werte. Jedes dieser Orbitale kann von einem Elektron besetzt werden, sodass die Gesamtzahl der Plätze gleich bleibt. In der Bezeichnung wird der Wert für $j$ als unterer Index an das Symbol für $nl$ angefügt, z. B. $2p_{3/2}.$
+
+# Quantentheorie
+
+Aus der nichtrelativistischen Quantentheorie ergeben sich die Orbitale wie folgt: Die Wechselwirkung zwischen Elektron und Atomkern der Kernladungszahl $Z$ wird durch das Coulombpotential beschrieben, der Atomkern als fix angenommen. Der Hamiltonoperator für das Ein-Elektron-System ist
+
+~~~
+\hat{H} = \frac{\hat{p}^2}{2m} + V(r)
+~~~
+
+mit dem Potential
+
+~~~
+V(r) = \frac{Ze^2}{4\pi\varepsilon_0r}
+~~~
+
+Da der Hamiltonoperator mit dem Drehimpulsoperator kommutiert, bilden $\hat H,$ $\hat l^2$ und $\hat l_z$ ein vollständiges System kommutierender Observablen. Zu diesen drei Operatoren gibt es also gemeinsame Eigenzustände, die durch die drei zugehörigen Quantenzahlen $n, l, m_l$ bestimmt sind.
+
+Die Schrödingergleichung
+
+~~~
+\hat{H} \cdot \psi_{n, l, m_l}(r, \vartheta, \phi) = E_{n, l, m_l} \cdot \psi_{n, l, m_l}(r, \vartheta, \phi)
+~~~
+
+lässt sich in einen radius- und einen winkelabhängigen Teil zerlegen. Die Eigenfunktionen $\psi_{n, l, m_l}$ sind das Produkt aus einer Kugelflächenfunktion $Y_{lm_l}(\vartheta, \varphi)$ (Eigenfunktion des Drehimpulsoperators) und einer radialen Funktion $\Phi_{nl}(r)\colon$
+
+~~~
+\psi_{n, l, m_l}(r, \vartheta, \phi) = Y_{lm_l}(\vartheta, \varphi) \cdot \Phi_{nl}(r)
+~~~
+
+Diese sind bis $n\mathord = 3$ in der folgenden Tabelle normiert dargestellt. Dabei bezeichnen $a_0$ den Bohrschen Radius und $Z$ die Kernladungszahl.
+
+Die in der folgenden Tabelle dargestellten Orbitale sind alle um die z-Achse ausgerichtet, weil es sich um Eigenfunktionen des $\hat l_z$-Operators handelt. Für Ausrichtung eines Orbitals mit gegebenem Bahndrehimpuls $l$ in eine beliebige andere Richtung muss man Linearkombinationen der Wellenfunktionen zu den verschiedenen $m_l$ bilden. Die grafische Darstellung zeigt ein Volumen, auf dessen Oberfläche die Aufenthaltswahrscheinlichkeitsdichte $|\psi(\vec r)|^2$ konstant ist. Die Farben kodieren die komplexe Phase der Wellenfunktion.
+
+# Natürliches Orbital
+
+Ein natürliches Orbital ist ein Orbital, das sich nicht als Eigenfunktion eines Hamiltonoperators ergibt, sondern als Eigenfunktion eines Einelektronen-Dichteoperators. Dieser wird aus einem vorgegebenen Vielteilchenzustand gewonnen, der beispielsweise auch Elektronenkorrelationen enthalten kann und damit über den Rahmen eines Einzelteilchenmodells hinausgeht. Die mit den natürlichen Orbitalen gebildete Elektronenkonfiguration ergibt die beste Annäherung an den anfangs gegebenen Vielteilchenzustand, die mit einem Einzelteilchenmodell möglich ist.
+
+# Zeitabhängigkeit
+
+Werden Orbitale als Eigenfunktionen eines Operators definiert, der zu einer Energie korrespondiert, dann sind diese Orbitale im Rahmen des gewählten Modells stationär. Beispiele hierfür sind die Hartree-Fock-Orbitale als Eigenfunktionen des Fockoperators $\hat F$ und die Kohn-Sham-Orbitale, die Eigenfunktionen des Kohn-Sham-Hamilton-Operators sind. Im Gegensatz dazu sind die sogenannten natürlichen Orbitale, als Eigenfunktionen des reduzierten Einelektronen-Dichteoperators, nicht stationär.
+
+# Hybridisierung
+
+Einige Symmetrien von chemischen Bindungen scheinen den charakteristischen Formen der Orbitale zu widersprechen. Diese Bindungen werden durch die Bildung von Hybrid-Orbitalen verständlich, die sich bei Anwesenheit von Elektronen mit verschiedenem Bahndrehimpuls bilden können, wenn sie energetisch nahezu gleichwertig sind (siehe oben).
+
+# Mehr-Elektronen-Wellenfunktionen
+
+Die Interpretation von Orbitalen als Wellenfunktionen je eines Elektrons ist nur bei Einzelelektronensystemen eindeutig möglich. Eine Wellenfunktion für N Elektronen kann dann konstruiert werden, indem man N Orbitale in eine Slater-Determinante einsetzt. Dies garantiert die für Fermionen notwendige Antisymmetrie der gesamten Wellenfunktion, kann aber darüber hinaus gehende Elektronenkorrelationen nicht darstellen. Um auch die Elektron-Elektron-Wechselwirkung näherungsweise zu berücksichtigen, können die Orbitale durch Hartree-Fock-, Kohn-Sham-Rechnungen (siehe: Dichtefunktionaltheorie in der Quantenphysik) oder MCSCF-Rechnungen (MCSCF: Multiconfiguration Self Consistent Field) bestimmt werden. Doch stets bleibt gültig, dass anders gewählte Orbitale, wenn sie linear unabhängige Linearkombinationen der ursprünglichen sind, mathematisch die gleiche Slater-Determinante ergeben, sodass man aus einer gegebenen Mehrteilchen-Wellenfunktion nicht eindeutig zurückschließen kann, welches die einzelnen besetzten Orbitale sind.

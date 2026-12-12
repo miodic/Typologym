@@ -1,0 +1,155 @@
+title: Alkohole
+qid: Q156
+lang: de
+topic: chemistry
+revision: 272776730
+url: https://de.wikipedia.org/wiki/Alkohole
+license: CC BY-SA 4.0
+
+Alkohole (arabisch {الكحول}, DMG al-ku{ḥ}ul) sind organische chemische Verbindungen, die eine oder mehrere an unterschiedliche aliphatische Kohlenstoffatome gebundene Hydroxygruppen ( - O - H) besitzen.
+
+Der Unterschied zwischen Alkoholen und anderen Verbindungen mit OH-Gruppen (z. B. Enole, Halbacetale oder Carbonsäuren) als Teil der funktionellen Gruppe ist, dass in Alkoholen jedes Kohlenstoffatom, das eine OH-Gruppe trägt, sp^3-hybridisiert sein muss und außer der Hydroxygruppe nur noch an Kohlenstoff- oder Wasserstoffatomen gebunden sein darf. Nur dieser Bindungszustand entspricht dem Oxidationszustand eines normalen Alkanols.
+
+Wenn die Hydroxygruppe an ein nicht-sp^3-hybridisiertes Kohlenstoffatom gebunden ist, das Teil eines aromatischen Ringes ist, so werden diese Verbindungen als Phenole bezeichnet und zählen nicht zu den Alkoholen.
+
+Während Alkohole schwächer sauer sind als Wasser und mit einem pKS-Wert von ca. 16 zu den "sehr schwachen Säuren" zählen, gehören normale Phenole mit einem pKS-Wert von 10 bereits zu den "schwachen Säuren".
+
+# Etymologie
+
+Das Wort "Alkohol" stammt vom arabischen "kuhl" ({الكحل}, DMG al-ku{ḥ}l), einem Puder, das als Eyeliner verwendet wird. "Al-" ist der arabische bestimmte Artikel (ohne Genus-Zuordnung). Alkohol wurde ursprünglich für das sehr feine Pulver verwendet, das durch die Sublimation des natürlichen Minerals Stibnit zu Antimontrisulfid Sb2S3 entsteht. Es wurde als Essenz oder "Geist" dieses Minerals betrachtet und als Antiseptikum, Eyeliner und Kosmetikum sowie in der Alchemie verwendet und auch Kohl genannt. Die Bedeutung von Alkohol wurde im Laufe der Zeit auf destillierte Substanzen im Allgemeinen ausgedehnt und dann wieder auf Ethanol eingeengt, als "Spiritus" ein Synonym für harter Schnaps war.
+
+Bartholomäus Traheron führt in seiner Übersetzung von Giovanni da Vigo aus dem Jahr 1543 das Wort als erster als einen von "barbarischen" Autoren verwendeten Begriff für "feines Pulver" ein. Vigo schrieb: "the barbarous auctours use alcohol, or (as I fynde it sometymes wryten) alcofoll, for moost fine poudre." Arabische Chemiker verwendeten den Begriff al-kuhl auch für andere Substanzen wie Essenzen, die durch Destillation gewonnen wurden - eine Bedeutung, die erstmals im 17. Jahrhundert im englischen für Alkohol verwendet wurde.
+
+Das Lexicon Chymicum von William Johnson aus dem Jahr 1652 glossiert das Wort als antimonium sive stibium und bezog sich damit auf jede Flüssigkeit, die durch Destillation gewonnen wurde, einschließlich "Weinalkohol", der destillierten Essenz von Wein. Libavius in Alchymia (1594) bezieht sich auf vini alcohol vel vinum alcalisatum. Johnson glossiert alcohol vini als quando omnis superfluitas vini a vino separatur, ita ut accensum ardeat donec totum consumatur, nihilque faecum aut phlegmatis in fundo remaneat. Die Bedeutung des Wortes wurde im 18. Jahrhundert auf "Weingeist" (heute als Branntwein bezeichnet bzw. die als Ethanol bekannte Chemikalie) beschränkt. Doch noch im 18. Jahrhundert wurde Alkohol oft zuerst als Pulver feinster Form und erst in zweiter Linie als Weingeist definiert. In der organischen Chemie wurde das Wort bis 1808 auf die Klasse der gleichartigen Verbindungen ausgedehnt (in einer Übersetzung von Lavoisiers "Elemente der Chemie" von 1790 steht alkoholisches Gas für "die Verbindung von Alkohol mit Kalorik").
+
+# Nomenklatur und Einteilung
+
+Der Name einfacher Alkohole ergibt sich als Zusammensetzung aus dem Namen des ursprünglichen Alkans und der Endung "-ol". Zusätzlich wird die Position der OH-Gruppe durch eine vorangestellte Zahl verdeutlicht, zum Beispiel Propan-2-ol. Eine veraltete, bis 1957 gültige Bezeichnung für Alkohole ist - nach einem Vorschlag von Hermann Kolbe - Carbinole.
+
+Die Stoffgruppe der Alkohole wird nach verschiedenen Kriterien (Zahl der Nichtwasserstoffnachbarn, Wertigkeit, Vorhandensein von Doppel-/Dreifachbindungen und Kettenlänge) eingeteilt.
+
+## Zahl der Nichtwasserstoffnachbarn
+
+Man unterscheidet Alkohole nach der Zahl der C- und H-Atome an dem C-Atom der funktionellen Gruppe, an das auch die Hydroxygruppe gebunden ist. Bei primären Alkoholen sind an dieses C-Atom neben einem C-Atom zwei H-Atome, bei sekundären Alkoholen neben zwei C-Atomen ein H-Atom und bei tertiären Alkoholen neben drei C-Atomen kein Wasserstoffatom gebunden. Ein Sonderfall ist der Alkohol mit nur einem C-Atom, das Methanol, das neben der Hydroxygruppe nur drei Wasserstoffatome am C-Atom der funktionellen Gruppe trägt.
+
+## Wertigkeit der Alkohole
+
+Ist mehr als eine Hydroxygruppe an verschiedenen C-Atomen in einem Alkoholmolekül vorhanden, wird deren Anzahl durch Einfügen einer der Anzahl der Hydroxygruppen entsprechenden griechischen Silbe (-di-, -tri- usw.) vor der Endung -ol angegeben und man spricht von mehrwertigen Alkoholen. Ein Alkandiol ist das Ethan-1,2-diol (Trivialname Ethylenglycol), ein Alkantriol das Propan-1,2,3-triol (Trivialname Glycerin). Die Zahl vor der Endung -ol gibt die Position der funktionellen Gruppe(n) an. Dies gilt auch für einwertige Alkohole, zum Beispiel Propan-2-ol (Trivialname Isopropanol).
+
+## Doppel- bzw. Dreifachbindungen
+
+In Bezug auf das Vorhandensein von Doppel- bzw. Dreifachbindungen in der Kette der C-Atome unterscheidet man Alkanole (abgeleitet von Alkanen), Alkenole (abgeleitet von Alkenen) und Alkinole (abgeleitet von Alkinen). Für den Fall, dass die OH-Gruppe an ein sp^2-hybridisiertes Kohlenstoffatom gebunden ist, hat man es mit einem anderen Oxidationszustand und damit mit einer anderen Stoffgruppe zu tun, nämlich mit den meist instabilen Enolen.
+
+## Kettenlänge
+
+Über die Kettenlänge werden Alkohole ebenfalls unterschieden. Die Bezeichnung Fettalkohole verwendet man für Alkohole mit endständiger primärer - OH-Gruppe mit gerader Kette und einer Länge von sechs (Hexanol) bis hin zu 22 (Behenylalkohol) Kohlenstoffatomen. Sie werden meist durch Reduktion der - COOH-Gruppe aus Fettsäuren gewonnen. Die höheren primären Alkohole mit 24 bis 36 Kohlenstoffatome bezeichnet man als Wachsalkohole.
+
+# Physikalische Eigenschaften
+
+Niedrigmolekulare Alkohole sind Flüssigkeiten, die einen charakteristischen Geruch und einen brennenden Geschmack besitzen. Höhere Alkohole sind meist feste Verbindungen mit nur schwach ausgeprägtem Geruch. Aufgrund von intermolekularen Wasserstoffbrückenbindungen besitzen die Alkohole im Vergleich zu Kohlenwasserstoffen gleicher Molekülmasse relativ hohe Schmelz- und Siedepunkte. Wichtigstes gemeinsames Merkmal der Alkohole ist die Hydrophilie. Diese Eigenschaft nimmt mit zunehmender Länge des Alkylrestes ab und mit der Anzahl der Hydroxygruppen zu. Besonders die kurzkettigen Alkohole werden aufgrund ihres amphiphilen Charakters oft als Lösungsmittel verwendet.
+
+## Hohe Siedepunkte
+
+Sauerstoff ist elektronegativer als Wasserstoff und Kohlenstoff, d. h., er zieht Elektronen stärker an als diese. Das führt zu einer unsymmetrischen Verteilung der Elektronen entlang der C - O - H-Bindung, man spricht von einer polaren Bindung, es bildet sich ein molekularer Dipol aus. Diese Dipole können untereinander Wasserstoffbrückenbindungen ausbilden, die die Anziehung der einzelnen Moleküle untereinander drastisch verstärken. Dies führt für Alkohole zu relativ hohen Siedepunkten gegenüber den um eine Methyleneinheit verlängerten Homologen ihrer Stammverbindung, die eine annähernd gleiche molarer Masse besitzen. So hat beispielsweise das unpolare Ethan (C2H6) (M = 30) einen Siedepunkt von -89 {°}C, während Methanol (CH3OH) (M = 32) diesen erst bei 65 {°}C erreicht.
+
+Zusammenfassend:
+
+## Hydrophilie
+
+Die OH-Gruppe ist ebenfalls in der Lage, Wasserstoffbrückenbindungen mit Wasser einzugehen. Sie erhöht damit die Hydrophilie, die Wasserlöslichkeit, der Verbindung. Organische Alkylreste selbst sind nicht wasserlöslich, also hydrophob. Die Wasserlöslichkeit sinkt daher mit der Größe des organischen Anteils und steigt mit der Zahl der Hydroxygruppen. Die Propanole und tert-Butanol sind bei Raumtemperatur noch in jedem Verhältnis mit Wasser mischbar, alle langkettigeren Alkohole lösen sich nur noch in zunehmend kleinen Mengen. Größere Mengen gelöster anorganischer Salze können auch bei den kurzkettigen Alkoholen eine Phasentrennung bewirken ("Salzfracht").
+
+Zusammenfassend:
+
+## Acidität und Deprotonierung
+
+Mit einem pKS-Wert (Säurestärke) von etwa 16 sind Alkohole schwächer sauer als Wasser und reagieren somit in wässriger Lösung näherungsweise neutral. Die Acidität von Alkoholen nimmt in der Reihe von Methanol über primäre, sekundäre und tertiäre Alkohole ab. Es ist möglich, Alkohole mit starken Basen wie z. B. Hydridanionen oder durch Reaktion mit Natrium unter Entwicklung von Wasserstoff zu deprotonieren. Die dabei entstehenden Alkoholate können dann als stark nucleophile Anionen für weitere Reaktionen eingesetzt werden.
+
+~~~
+\mathrm{2 \; ROH + 2 \; Na \longrightarrow 2 \; RO^{-}+ 2 \; Na^{+} + H_2}
+~~~
+
+Es ist auch möglich, Alkohole in gewissem Umfang mit starken Säuren zu protonieren:
+
+## Spektroskopie
+
+Im IR-Spektrum von Alkoholen ist deutlich die breite Bande der O - H-Valenzschwingung im Bereich von 3200-3650 cm^-1 zu erkennen. Die Breite des Peaks wird durch Wasserstoffbrückenbindungen mit Wassermolekülen verursacht und ist in Spektren von wasserfreien Alkoholen in einem engeren Bereich von 3620-3650 cm^-1 zu finden.
+
+# Chemische Eigenschaften
+
+## Reaktion mit konzentrierter Schwefelsäure
+
+Unterhalb von 140 {°}C bildet sich der Ester der Schwefelsäure.
+
+~~~
+\mathrm{R{-}CH_2OH + H_2SO_4 \longrightarrow R{-}CH_2{-}O{-}SO_3H + H_2O}
+~~~
+
+Bei etwa 140 {°}C findet die Kondensationsreaktion zu einem Ether statt.
+
+~~~
+\mathrm{2 \ R{-}CH_2OH \longrightarrow R{-}CH_2{-}O{-}CH_2{-}R + H_2O}
+~~~
+
+Oberhalb von 170 {°}C werden primäre Alkohole zu Alkenen dehydratisiert. (Eliminierung)
+
+~~~
+\mathrm{R{-}CH_2{-}CH_2OH \longrightarrow R{-}CH{=}CH_2 + H_2O}
+~~~
+
+## Selenoxid-Eliminierung
+
+Die Selenoxid-Eliminierung ist eine milde Variante der Eliminierung.
+
+## Veresterung
+
+Mit Carbonsäuren reagieren Alkohole unter Wasserabgabe zu Estern, diese Reaktion wird auch Veresterung genannt. Diese Reaktion wird durch Säuren katalysiert.
+
+## Oxidation
+
+Primäre Alkohole lassen sich zu Aldehyden und Carbonsäuren, sekundäre Alkohole zu Ketonen oxidieren. Tertiäre Alkohole lassen sich nicht weiter oxidieren, es sei denn unter Zerstörung des Kohlenstoffgerüsts.
+
+Zur Oxidation von primären Alkoholen zur Carbonsäure können Chrom(VI)-haltige Oxidationsmittel eingesetzt werden, wie sie z. B. bei der Jones-Oxidation Anwendung finden. Als chromfreies, weniger giftiges Reagenz steht wässriges Rutheniumtetroxid zur Verfügung.
+
+Die Oxidation eines primären Alkohols kann unter Verwendung bestimmter Chrom(VI)-Verbindungen wie dem Collins-Reagenz auch nur bis zur Stufe des Aldehyds erfolgen. Entscheidend ist, dass wasserfreie Lösungsmittel eingesetzt werden. Ist kein Wasser anwesend, kann keine Hydratisierung zum geminalen Diol des Aldehyds (Aldehydhydrate) stattfinden.
+
+Da lösliche Chromate sehr giftig sind, sowie karzinogene und mutagene Eigenschaften besitzen, wurden alternative Methoden zur Oxidation von Alkoholen entwickelt. Eine häufig zur Anwendung kommende Methode ist die Swern-Oxidation mit aktiviertem Dimethylsulfoxid. Fast alle Methoden eignen sich ebenfalls für die Oxidation sekundärer Alkohole zu Ketonen. Die folgende Aufzählung liefert eine Übersicht der wichtigsten Methoden.
+
+Oxidation zur Carbonsäure/zum Keton:
+
+Oxidation zum Aldehyd/zum Keton:
+
+## Acetalbildung
+
+Mit Aldehyden reagieren Alkohole in Gegenwart saurer Katalysatoren zu Halbacetalen bzw. Acetalen.
+
+# Verwendung
+
+Viele Alkohole sind wichtige Lösungsmittel, die sowohl in der Industrie als auch im Haushalt eingesetzt werden; die mengenmäßig wichtigsten sind Methanol, Ethanol, 2-Propanol und n-Butanol. Im Jahr 2011 wurden weltweit etwa 6,4 Mio. Tonnen dieser alkoholischen Lösungsmittel nachgefragt. Ethanol finden zudem Verwendung als Rauschmittel.
+
+# Nachweis
+
+## Alcotest
+
+Der Umsatz von Alkoholen mit Dichromaten in schwefelsaurer Lösung ist geeignet, um Alkohole quantitativ nachzuweisen und wurde früher in den Alcotest-Röhrchen eingesetzt:
+
+~~~
+\mathrm{3 \ CH_3CH_2OH + Cr_2O_7^{2-} + 8 \ H^+ \longrightarrow 3 \ CH_3CHO + 2 \ Cr^{3+} + 7 \ H_2O}
+~~~
+
+Das Nachweisprinzip beruht auf dem Farbumschlag von gelb-orange (saure Dichromatlösung) nach grün (Chrom(III)-Ionen) und kann spektralphotometrisch gemessen werden.
+
+## Certest
+
+Eine weitere Möglichkeit besteht in der Umsetzung mit Ammoniumcer(IV)-nitrat. Hierbei wird eine konzentrierte Lösung von Ammoniumcer(IV)-nitrat mit einer verdünnten Lösung der unbekannten Substanz versetzt. Enthält die unbekannte Substanz Alkohol-Gruppen, färbt sich das Gemisch rot (manchmal auch grün). Enthält die Substanz Phenole, fällt ein brauner Niederschlag aus. Der Grund für diese Farbreaktion ist eine Komplexbildung, genauer gesagt eine Ligandensubstitution, bei der ein Alkohol/Phenol mit dem Sauerstoffatom am Cer(IV) koordiniert. Durch die Veränderung der Ligandensphäre verändert sich die Farbe des Cer(IV) von hellgelb zu rot/grün/braun. Leicht oxidierbare Alkohole/Phenole können einen negativen Nachweis ergeben, indem sie das Cer(IV) zu Cer(III) reduzieren.
+
+## Lucas-Probe
+
+Der Nachweis des Substitutionsgrades eines Alkohols, also ob es sich dabei um einen primären, sekundären oder tertiären Alkohol handelt, erfolgt über nucleophile Substitution der OH-Gruppe gegen Chlorid durch die Lucas-Probe. Die Substitution hat zur Folge, dass sich die entstehende Substanz nicht mehr in Wasser löst und damit eine eigene Phase ausbildet. Dabei ist die Geschwindigkeit dieser Phasenbildung entscheidend:
+
+Voraussetzung für diesen Test ist, dass sich der ursprüngliche Alkohol in Wasser löst. Auch darf keine andere unter den Reaktionsbedingungen substituierbare Gruppe vorliegen.
+
+## Spektroskopie und Derivatisierung
+
+Die eindeutige Identifizierung eines unbekannten Alkohols erfolgt entweder spektroskopisch oder durch Synthese eines charakteristischen Derivates, das einen Schmelzpunkt hat, der von den Schmelzpunkten gleicher Derivate ähnlicher Alkohole gut zu unterscheiden ist. Oftmals werden sie über Ester der 4-Nitrobenzoesäure oder der 3,5-Dinitrobenzoesäure identifiziert. Hierzu wird die zu analysierende Substanz in Gegenwart geringer Mengen Schwefelsäure umgesetzt. Die Schmelzpunkte dieser Derivate sind in der Regel scharf.
+
+Die Derivate der 3,5-Dinitrobenzoesäure besitzen in der Regel höhere Schmelzpunkte als die der 4-Nitrobenzoesäure. Sie werden dann bevorzugt gewählt, wenn der Schmelzpunkt mit der 4-Nitrobenzoesäure zu niedrig ist und keine genaue Bestimmung mehr möglich wird.

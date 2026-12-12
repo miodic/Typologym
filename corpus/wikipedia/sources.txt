@@ -126,6 +126,31 @@ chemistry: Organic chemistry
 chemistry: Mole (unit)
 chemistry: Polymer
 chemistry: Solution (chemistry)
+chemistry: Ionic bonding
+chemistry: Hydrogen bond
+chemistry: Electronegativity
+chemistry: Ammonia
+chemistry: Chemical equilibrium
+chemistry: Mixture
+chemistry: Stoichiometry
+chemistry: Oxidation state
+chemistry: Electrolysis
+chemistry: Inorganic chemistry
+chemistry: Hydrocarbon
+chemistry: Alcohol (chemistry)
+chemistry: Benzene
+chemistry: Nitrogen
+chemistry: Iron
+chemistry: Noble gas
+chemistry: Halogen
+chemistry: Alkali metal
+chemistry: Atomic orbital
+chemistry: State of matter
+chemistry: Crystal
+chemistry: Combustion
+chemistry: Distillation
+chemistry: Carbon dioxide
+chemistry: Chemical formula
 earth-science: Plate tectonics
 earth-science: Earth
 earth-science: Atmosphere of Earth
