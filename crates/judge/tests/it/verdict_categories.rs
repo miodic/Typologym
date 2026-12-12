@@ -130,3 +130,32 @@ fn null_byte_is_a_compile_error() {
         "{verdict:?}"
     );
 }
+
+#[test]
+fn odd_returned_object_is_a_raised_outcome() {
+    let table = [
+        (
+            sandbox(),
+            "class S(str):\n    def encode(self, *args):\n        raise ValueError('odd')\ndef f():\n    return S('x')\n",
+            "ValueError",
+        ),
+        (
+            sandbox(),
+            "class S(str):\n    def encode(self, *args):\n        raise SystemExit\ndef f():\n    return S('x')\n",
+            "SystemExit",
+        ),
+        (
+            sandbox().without_python_checks(),
+            "class L(list):\n    def __iter__(self):\n        raise TypeError('odd')\ndef f():\n    return L([1])\n",
+            "TypeError",
+        ),
+    ];
+    let problem = problem("f", vec![(vec![], int(1))]);
+    for (sandbox, code, expected) in table {
+        let verdict = submit(&sandbox, code, &problem);
+        assert!(
+            matches!(&verdict, Verdict::RuntimeError { test: Some(0), kind, .. } if kind == expected),
+            "{code:?} gave {verdict:?}"
+        );
+    }
+}

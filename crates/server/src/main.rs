@@ -39,6 +39,7 @@ fn main() -> ExitCode {
                 | Error::ReadProblems { .. }
                 | Error::ParseProblem { .. }
                 | Error::ProblemMismatch { .. }
+                | Error::ProblemWithoutTests { .. }
                 | Error::Runtime(_)
                 | Error::Signal(_)
                 | Error::Bind { .. }

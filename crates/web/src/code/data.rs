@@ -16,5 +16,4 @@ pub(crate) fn localized(text: &api::LocalizedText, lang: Lang) -> &str {
 pub(crate) struct Attempt {
     pub(crate) code: String,
     pub(crate) elapsed_ms: u64,
-    pub(crate) first_submission: bool,
 }

@@ -63,6 +63,21 @@ pub enum Verdict {
     },
 }
 
+impl Verdict {
+    #[must_use]
+    pub const fn kind(&self) -> &'static str {
+        match self {
+            Self::Accepted { .. } => "accepted",
+            Self::WrongAnswer { .. } => "wrong_answer",
+            Self::CompileError { .. } => "compile_error",
+            Self::RuntimeError { .. } => "runtime_error",
+            Self::TimeLimit => "time_limit",
+            Self::MemoryLimit => "memory_limit",
+            Self::JudgeError { .. } => "judge_error",
+        }
+    }
+}
+
 #[must_use]
 pub fn judge_compare(problem: &Problem, report: &HarnessReport) -> Verdict {
     if report.outcomes.len() != problem.tests.len() {
@@ -345,6 +360,8 @@ mod tests {
             let json = serde_json::to_string(&verdict).unwrap();
             let back: Verdict = serde_json::from_str(&json).unwrap();
             assert_eq!(back, verdict, "{json}");
+            let tagged: serde_json::Value = serde_json::from_str(&json).unwrap();
+            assert_eq!(tagged["verdict"], verdict.kind(), "{json}");
         }
     }
 

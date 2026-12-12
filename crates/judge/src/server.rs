@@ -12,7 +12,7 @@ use serde::Deserialize;
 
 use coding::{JudgeRequest, Problem, Verdict};
 
-use crate::{Error, Sandbox, run, verdict_kind};
+use crate::{Error, Sandbox, run};
 
 const MAX_REQUEST: usize = 1 << 20;
 const MAX_CONNECTIONS: usize = 8;
@@ -139,7 +139,7 @@ fn judge_line(line: &[u8], sandbox: &Sandbox, running: &Mutex<()>) -> Verdict {
     let start = Instant::now();
     let verdict = run(&request, &problem, sandbox);
     let ms = start.elapsed().as_millis();
-    let kind = verdict_kind(&verdict);
+    let kind = verdict.kind();
     if let Verdict::JudgeError { reason } = &verdict {
         eprintln!(
             "judge verdict={kind} function={} ms={ms} reason={reason:?}",

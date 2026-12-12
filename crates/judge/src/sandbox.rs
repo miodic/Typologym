@@ -19,6 +19,7 @@ use seccompiler::{
     SeccompAction, SeccompCmpArgLen, SeccompCmpOp, SeccompCondition, SeccompFilter, SeccompRule,
     sock_filter,
 };
+use serde::Serialize;
 
 use crate::Error;
 
@@ -45,7 +46,14 @@ pub struct Sandbox {
     ruleset: RulesetCreated,
     stage1: Arc<[sock_filter]>,
     stage2_hex: Box<str>,
-    checks: bool,
+    checks: PythonChecks,
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize)]
+#[serde(rename_all = "snake_case")]
+pub(crate) enum PythonChecks {
+    On,
+    Off,
 }
 
 #[derive(Debug)]
@@ -80,13 +88,13 @@ impl Sandbox {
             ruleset,
             stage1: stage1.into(),
             stage2_hex: to_hex(&stage2).into(),
-            checks: true,
+            checks: PythonChecks::On,
         })
     }
 
     #[must_use]
     pub fn without_python_checks(mut self) -> Self {
-        self.checks = false;
+        self.checks = PythonChecks::Off;
         self
     }
 
@@ -94,7 +102,7 @@ impl Sandbox {
         &self.python
     }
 
-    pub(crate) const fn checks(&self) -> bool {
+    pub(crate) const fn checks(&self) -> PythonChecks {
         self.checks
     }
 

@@ -95,15 +95,3 @@ pub(crate) fn failing(problem: &Problem, verdict: &Verdict) -> Option<FailingTes
         expected: case.expected.clone(),
     })
 }
-
-pub(crate) const fn kind(verdict: &Verdict) -> &'static str {
-    match verdict {
-        Verdict::Accepted { .. } => "accepted",
-        Verdict::WrongAnswer { .. } => "wrong_answer",
-        Verdict::CompileError { .. } => "compile_error",
-        Verdict::RuntimeError { .. } => "runtime_error",
-        Verdict::TimeLimit => "time_limit",
-        Verdict::MemoryLimit => "memory_limit",
-        Verdict::JudgeError { .. } => "judge_error",
-    }
-}

@@ -96,6 +96,9 @@ pub enum Error {
         found: String,
         expected: &'static str,
     },
+    ProblemWithoutTests {
+        path: PathBuf,
+    },
     Runtime(io::Error),
     Signal(io::Error),
     Bind {
@@ -169,6 +172,9 @@ impl fmt::Display for Error {
                 "{} sets `{field}` to `{found}`, which differs from {expected}",
                 path.display()
             ),
+            Self::ProblemWithoutTests { path } => {
+                write!(f, "{} holds no tests", path.display())
+            }
             Self::Runtime(_) => f.write_str("starting the async runtime failed"),
             Self::Signal(_) => f.write_str("listening for the shutdown signals failed"),
             Self::Bind { addr, .. } => write!(f, "listening on {addr} failed"),
@@ -200,7 +206,8 @@ impl core::error::Error for Error {
             | Self::UnknownTopic { .. }
             | Self::LangMismatch { .. }
             | Self::DuplicateArticle { .. }
-            | Self::ProblemMismatch { .. } => None,
+            | Self::ProblemMismatch { .. }
+            | Self::ProblemWithoutTests { .. } => None,
         }
     }
 }

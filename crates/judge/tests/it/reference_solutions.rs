@@ -3,6 +3,8 @@ use std::path::Path;
 
 use super::*;
 
+const CORE_DOMAINS: [&str; 3] = ["math", "strings", "lists"];
+
 fn reference_problems() -> Vec<(Problem, String)> {
     let root = Path::new(env!("CARGO_MANIFEST_DIR")).join("../../problems");
     let mut found = Vec::new();
@@ -32,15 +34,19 @@ fn reference_problems() -> Vec<(Problem, String)> {
 #[test]
 fn reference_solutions_pass() {
     let problems = reference_problems();
-    let mut domains: Vec<&str> = problems.iter().map(|(p, _)| p.domain.as_str()).collect();
-    domains.sort_unstable();
-    assert!(!domains.is_empty(), "the problem set holds a code domain");
-    for group in domains.chunk_by(|a, b| a == b) {
-        assert_eq!(
-            group.len(),
-            5,
-            "the code domain {} holds five problems",
-            group[0]
+    for core in CORE_DOMAINS {
+        let count = problems
+            .iter()
+            .filter(|(problem, _)| problem.domain.as_str() == core)
+            .count();
+        assert_eq!(count, 5, "the core domain {core} holds five problems");
+    }
+    for (problem, _) in &problems {
+        assert!(
+            (3..=6).contains(&problem.tests.len()),
+            "{}/{}: 3 to 6 tests",
+            problem.domain,
+            problem.id
         );
     }
     let sandbox = sandbox();

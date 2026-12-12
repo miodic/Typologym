@@ -25,8 +25,19 @@ impl ProblemSet {
             path: path.into(),
             source,
         };
+        let entries = match fs::read_dir(dir) {
+            Ok(entries) => entries,
+            Err(error) if error.kind() == io::ErrorKind::NotFound => {
+                eprintln!(
+                    "warn no problems directory, so the code section is empty path={}",
+                    dir.display()
+                );
+                return Ok(Self::empty());
+            }
+            Err(source) => return Err(read(dir, source)),
+        };
         let mut domain_dirs = Vec::new();
-        for entry in fs::read_dir(dir).map_err(|source| read(dir, source))? {
+        for entry in entries {
             let entry = entry.map_err(|source| read(dir, source))?;
             let is_dir = entry
                 .file_type()
@@ -175,6 +186,9 @@ fn load_domain(dir: &Path) -> Result<Option<CodeDomain>, Error> {
                 found: problem.id.to_string(),
                 expected: "the name of its file without `.toml`",
             });
+        }
+        if problem.tests.is_empty() {
+            return Err(Error::ProblemWithoutTests { path });
         }
         problems.push(problem);
     }

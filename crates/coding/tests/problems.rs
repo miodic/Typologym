@@ -3,7 +3,8 @@ use std::path::{Path, PathBuf};
 
 use coding::{Domain, Problem};
 
-const PROBLEMS_PER_DOMAIN: usize = 5;
+const CORE_DOMAINS: [&str; 3] = ["math", "strings", "lists"];
+const PROBLEMS_PER_CORE_DOMAIN: usize = 5;
 
 fn problems_dir() -> PathBuf {
     Path::new(env!("CARGO_MANIFEST_DIR")).join("../../problems")
@@ -75,6 +76,7 @@ fn all() -> Vec<DomainFiles> {
 #[test]
 fn problem_files_parse() {
     let mut functions = Vec::new();
+    let mut names = Vec::new();
     for DomainFiles {
         dir,
         domain,
@@ -88,11 +90,16 @@ fn problem_files_parse() {
             "{}: id matches its directory",
             dir.display()
         );
-        assert_eq!(
-            problems.len(),
-            PROBLEMS_PER_DOMAIN,
-            "{name} holds {PROBLEMS_PER_DOMAIN} problems"
-        );
+        if CORE_DOMAINS.contains(&name) {
+            assert_eq!(
+                problems.len(),
+                PROBLEMS_PER_CORE_DOMAIN,
+                "the core domain {name} holds {PROBLEMS_PER_CORE_DOMAIN} problems"
+            );
+        } else {
+            assert!(!problems.is_empty(), "{name} holds a problem");
+        }
+        names.push(name.to_owned());
         for (path, problem) in problems {
             let shown = path.display();
             assert_eq!(
@@ -136,6 +143,12 @@ fn problem_files_parse() {
             }
             functions.push(problem.function);
         }
+    }
+    for core in CORE_DOMAINS {
+        assert!(
+            names.iter().any(|name| name == core),
+            "the core domain {core} exists"
+        );
     }
     functions.sort();
     let count = functions.len();

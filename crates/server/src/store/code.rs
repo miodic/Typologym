@@ -1,7 +1,7 @@
 use alloc::collections::BTreeMap;
 
 use achievements::{CodeCounts, code_achievements, earned_code};
-use api::{AchievementId, AchievementState, CodeBest, CodeDomainId, PlayerId, ProblemId};
+use api::{AchievementId, AchievementState, CodeBest, CodeDomainId, PlayerId, ProblemId, Verdict};
 use rusqlite::{Connection, OptionalExtension, TransactionBehavior, params};
 
 use super::{Store, grant, parsed};
@@ -14,7 +14,6 @@ pub(crate) struct Run<'a> {
     pub(crate) problem: &'a ProblemId,
     pub(crate) verdict: &'static str,
     pub(crate) elapsed_ms: u64,
-    pub(crate) first_submission: bool,
     pub(crate) instructions: Option<u64>,
 }
 
@@ -43,6 +42,7 @@ impl Store {
             return Ok(None);
         }
         let previous = best_of(&transaction, run.player, run.domain, run.problem)?;
+        let first_submission = first_since_solve(&transaction, run)?;
         transaction.execute(
             "INSERT INTO code_runs (player_id, domain, problem, verdict, elapsed_ms,
                  first_submission, created_ms)
@@ -53,7 +53,7 @@ impl Store {
                 run.problem.as_str(),
                 run.verdict,
                 run.elapsed_ms,
-                run.first_submission,
+                first_submission,
                 now_ms
             ],
         )?;
@@ -69,7 +69,7 @@ impl Store {
                     run.problem.as_str(),
                     run.elapsed_ms,
                     instructions,
-                    run.first_submission,
+                    first_submission,
                     now_ms
                 ],
             )?;
@@ -117,6 +117,26 @@ impl Store {
             })
             .collect())
     }
+}
+
+fn first_since_solve(connection: &Connection, run: &Run<'_>) -> rusqlite::Result<bool> {
+    connection.query_row(
+        "SELECT NOT EXISTS (
+             SELECT 1 FROM code_runs
+             WHERE player_id = ?1 AND domain = ?2 AND problem = ?3
+               AND id > COALESCE(
+                   (SELECT MAX(id) FROM code_runs
+                    WHERE player_id = ?1 AND domain = ?2 AND problem = ?3 AND verdict = ?4),
+                   0)
+         )",
+        params![
+            run.player.get(),
+            run.domain.as_str(),
+            run.problem.as_str(),
+            Verdict::Accepted { instructions: 0 }.kind()
+        ],
+        |row| row.get(0),
+    )
 }
 
 fn best_of(
