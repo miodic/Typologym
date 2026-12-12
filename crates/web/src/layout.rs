@@ -40,7 +40,7 @@ impl Layout {
                     .map_or(next, |at| start + at + 1),
                 None => tokens
                     .get(start..)
-                    .and_then(|para| para.iter().rposition(is_typable))
+                    .and_then(|para| para.iter().rposition(is_inline))
                     .map_or(start + 1, |at| start + at + 1)
                     .min(tokens.len()),
             };
@@ -108,8 +108,15 @@ fn is_break(token: &Token) -> bool {
     )
 }
 
-fn is_typable(token: &Token) -> bool {
-    matches!(token, Token::Type { .. })
+fn is_inline(token: &Token) -> bool {
+    matches!(
+        token,
+        Token::Type { .. }
+            | Token::Show {
+                style: Style::Shown,
+                ..
+            }
+    )
 }
 
 #[cfg(test)]
@@ -120,6 +127,10 @@ pub(crate) mod tests {
     use corpus::{
         Article, Block as CBlock, Category, Header, HeadingLevel, Lang, Revision, Span, Topic,
     };
+
+    fn is_typable(token: &Token) -> bool {
+        matches!(token, Token::Type { .. })
+    }
 
     pub(crate) fn article(blocks: Vec<CBlock>) -> Article {
         Article {
@@ -248,6 +259,22 @@ pub(crate) mod tests {
                 Block::Paragraph(5..6),
                 Block::Shown(6),
             ]
+        );
+    }
+
+    #[test]
+    fn a_trailing_inline_span_stays_in_its_paragraph() {
+        let passage = article(vec![
+            para(&[text("ab"), Span::Shown("β".to_string())]),
+            CBlock::Skip("code".to_string()),
+            heading("Z"),
+        ])
+        .passage(Category::Marathon)
+        .unwrap();
+        let layout = check_partition(&passage);
+        assert_eq!(
+            layout.blocks(),
+            &[Block::Paragraph(0..3), Block::Shown(3), Block::Shown(4)]
         );
     }
 }

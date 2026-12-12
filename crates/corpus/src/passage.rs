@@ -18,6 +18,7 @@ pub enum Style {
     Math,
     Section,
     Subsection,
+    Shown,
     Skipped,
     Break,
 }
@@ -337,7 +338,7 @@ fn walk<'a>(blocks: &'a [Block], mut emit: impl FnMut(Piece<'a>)) {
                         Span::Math(latex) => latex
                             .chars()
                             .for_each(|ch| emit(Piece::Type(ch, Style::Math))),
-                        Span::Shown(text) => emit(Piece::Show(text, Style::Skipped)),
+                        Span::Shown(text) => emit(Piece::Show(text, Style::Shown)),
                     }
                 }
                 if Some(idx) != last_paragraph {
@@ -605,13 +606,53 @@ mod tests {
                 show("S", Style::Section),
                 show("T", Style::Subsection),
                 show("code", Style::Skipped),
-                show("ω", Style::Skipped),
+                show("ω", Style::Shown),
                 typed('c', Style::Text),
                 show("U", Style::Section),
             ]
         );
         assert_eq!(passage.paragraph_starts(), &[0, 7]);
         assert_eq!(passage.typable_len(), 5);
+    }
+
+    #[test]
+    fn shown_style() {
+        let show = |text: &str, style| Token::Show {
+            text: text.to_string(),
+            style,
+        };
+        let inline_last = article(vec![
+            Block::Skip("code".to_string()),
+            Block::Paragraph(vec![
+                Span::Shown("α".to_string()),
+                Span::Text("a".to_string()),
+                Span::Shown("β".to_string()),
+            ]),
+        ]);
+        let passage = inline_last.passage(Category::Marathon).unwrap();
+        assert_eq!(
+            passage.tokens(),
+            &[
+                show("code", Style::Skipped),
+                show("α", Style::Shown),
+                Token::Type {
+                    ch: 'a',
+                    style: Style::Text
+                },
+                show("β", Style::Shown),
+            ]
+        );
+        let skip_last = article(vec![para(1), Block::Skip("code".to_string())]);
+        let passage = skip_last.passage(Category::Marathon).unwrap();
+        assert_eq!(passage.tokens().last(), Some(&show("code", Style::Skipped)));
+        let json =
+            serde_json::to_string(&inline_last.passage(Category::Marathon).unwrap()).unwrap();
+        assert!(
+            json.ends_with(
+                r#"{"style":"shown","show":"β"}],"paragraph_starts":[1],"first_paragraph":0}"#
+            ),
+            "{json}"
+        );
     }
 
     fn wire_sample() -> Passage {
@@ -635,7 +676,7 @@ mod tests {
             json,
             concat!(
                 r#"{"runs":[{"style":"text","type":"ab"},{"style":"math","type":"x"},"#,
-                r#"{"style":"skipped","show":"θ"},{"style":"skipped","show":""},"#,
+                r#"{"style":"shown","show":"θ"},{"style":"shown","show":""},"#,
                 r#"{"style":"break","type":"\n"},{"style":"section","show":"S"},"#,
                 r#"{"style":"text","type":"c d"}],"paragraph_starts":[0,7],"first_paragraph":0}"#
             )
