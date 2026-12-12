@@ -248,6 +248,14 @@ pub struct LeaderboardEntry {
     pub ended_ms: i64,
 }
 
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
+pub struct Resume {
+    pub qid: Qid,
+    pub lang: Lang,
+    pub from: ParagraphIdx,
+    pub total: u32,
+}
+
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
 pub enum ErrorCode {

@@ -3,8 +3,8 @@ use std::time::{SystemTime, UNIX_EPOCH};
 
 use api::{
     ArticleSummary, Attempt, AttemptResult, Category, ErrorCode, Lang, LeaderboardEntry,
-    NewAttempt, NewPlayer, PassageId, PassageResponse, Player, PlayerId, PlayerName, SetLang,
-    Stats,
+    NewAttempt, NewPlayer, ParagraphIdx, PassageId, PassageResponse, Player, PlayerId, PlayerName,
+    Resume, SetLang, Stats,
 };
 use axum::extract::rejection::{JsonRejection, QueryRejection};
 use axum::extract::{Path, Query, State};
@@ -25,6 +25,7 @@ pub fn router(state: AppState) -> Router {
         .route("/players", get(players).post(create_player))
         .route("/players/{id}/lang", put(set_lang))
         .route("/players/{id}/stats", get(player_stats))
+        .route("/players/{id}/resume", get(player_resume))
         .route("/articles", get(articles))
         .route("/passages/{qid}/{lang}/{category}", get(passage))
         .route("/attempts", post(record))
@@ -183,6 +184,33 @@ async fn player_stats(
 }
 
 #[derive(Debug, Deserialize)]
+struct LangQuery {
+    lang: String,
+}
+
+async fn player_resume(
+    State(state): State<AppState>,
+    Path(id): Path<String>,
+    query: Result<Query<LangQuery>, QueryRejection>,
+) -> ApiResult<Json<Vec<Resume>>> {
+    let id = player_id(&id)?;
+    let Query(query) = query.map_err(|err| ApiError::not_found(err.body_text()))?;
+    let lang: Lang = query
+        .lang
+        .parse()
+        .map_err(|err: api::InvalidValue| ApiError::not_found(err.to_string()))?;
+    blocking(move || {
+        state
+            .store
+            .player(id)?
+            .ok_or_else(|| ApiError::not_found(format!("no player has the id {id}")))?;
+        let attempts = state.store.attempts(id)?;
+        Ok(Json(stats::resume(&attempts, lang, &state.corpus)))
+    })
+    .await
+}
+
+#[derive(Debug, Deserialize)]
 struct ArticlesQuery {
     lang: Option<String>,
 }
@@ -200,11 +228,31 @@ async fn articles(
     Ok(Json(state.corpus.summaries(lang)))
 }
 
+#[derive(Debug, Deserialize)]
+struct PassageQuery {
+    from: Option<String>,
+}
+
 async fn passage(
     State(state): State<AppState>,
     Path(parts): Path<(String, String, String)>,
+    query: Result<Query<PassageQuery>, QueryRejection>,
 ) -> ApiResult<Json<PassageResponse>> {
     let id = passage_id(&parts)?;
+    let Query(query) = query.map_err(|err| ApiError::not_found(err.body_text()))?;
+    let from = match (query.from, id.category) {
+        (None, _) => None,
+        (Some(from), Category::Marathon) => Some(
+            from.parse::<u32>()
+                .map(ParagraphIdx::from)
+                .map_err(|_| ApiError::not_found(format!("`{from}` is not a paragraph of {id}")))?,
+        ),
+        (Some(_), Category::Short | Category::Medium | Category::Long) => {
+            return Err(ApiError::not_found(format!(
+                "only a marathon starts at a paragraph, and {id} is not one"
+            )));
+        }
+    };
     let not_offered = move || ApiError::not_found(format!("the corpus does not offer {id}"));
     let offered = state
         .corpus
@@ -216,7 +264,15 @@ async fn passage(
     blocking(move || {
         let entry = state.corpus.get(id.qid, id.lang).ok_or_else(not_offered)?;
         let article = entry.read()?;
-        let passage = article.passage(id.category).ok_or_else(not_offered)?;
+        let passage = match from {
+            Some(from) => article.marathon_from(from).ok_or_else(|| {
+                ApiError::not_found(format!(
+                    "{id} has {} paragraphs, and paragraph {from} is past them",
+                    article.paragraph_count()
+                ))
+            })?,
+            None => article.passage(id.category).ok_or_else(not_offered)?,
+        };
         let header = article.header;
         Ok(Json(PassageResponse {
             id,

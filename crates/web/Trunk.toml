@@ -1,0 +1,5 @@
+[build]
+target = "index.html"
+dist = "dist"
+# Why: the server serves the site from its root, so assets resolve from `/`.
+public_url = "/"
