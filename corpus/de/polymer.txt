@@ -1,0 +1,83 @@
+title: Polymer
+qid: Q81163
+lang: de
+topic: chemistry
+revision: 269411942
+url: https://de.wikipedia.org/wiki/Polymer
+license: CC BY-SA 4.0
+
+Ein Polymer [poli{ˈ}me{ːɐ}] (von altgriechisch {πολύ}, poly 'viel' und {μέρος}, meros 'Teil') ist ein chemischer Stoff, der aus Makromolekülen besteht. Die Makromoleküle dieser Stoffe sind aus einer oder mehreren Struktureinheiten, den sogenannten konstitutionellen Repetiereinheiten oder Wiederholeinheiten, aufgebaut. Das Adjektiv polymer bedeutet entsprechend "aus vielen (gleichen) Teilen aufgebaut". In vielen Fällen besteht ein Polymer aus nicht identischen Makromolekülen, da die Anzahl der Wiederholeinheiten und damit die Molekülmasse der Moleküle variiert. Synthetische oder halbsynthetische Polymere sind die Hauptkomponente für die Herstellung von Kunststoffen. Von Lebewesen erzeugte Polymere werden Biopolymere genannt und haben essentielle Bedeutung für das Leben.
+
+# Einteilung
+
+Polymere können in natürliche und synthetische Polymere unterteilt werden.
+
+Polymere können nach der Anzahl der Grundstoffe (Monomere), aus denen sie aufgebaut sind, eingeteilt werden.
+
+Außerdem lassen sich organische von anorganischen Polymeren unterscheiden. Anorganische Polymere enthalten im Gegensatz zu den organischen Polymeren keine Kohlenstoffatome in der Hauptkette des Polymers. Zu den anorganischen Polymeren zählen Polysiloxane, Polyphosphazene oder Polysilazane. Während Gläser in den meisten chemischen Lehrbüchern nicht zu den Polymeren gezählt werden, gelten Gläser und teilweise auch Keramik und Basalt in anderen Lehrbüchern und in der Textiltechnik als anorganische Polymere.
+
+# Synthetische Polymere
+
+## Polymerchemie
+
+Die Bildung von Polymeren aus einzelnen Monomeren erfolgt über verschiedene Arten von Polyreaktionen, wie Kettenpolymerisationen, Polykondensation oder Polyaddition.
+
+## Struktur von Polymeren
+
+Die sich bei der Synthese bildenden Makromoleküle haben unterschiedliche Grundstrukturen, die die physikalischen Eigenschaften des Polymers bestimmen. Es können sich lineare Makromoleküle bilden, die nur aus einer Polymerkette (Hauptkette) bestehen. Im Fall von Polyethylen ist die Hauptkette ein langkettiges n-Alkan. Je nach Reaktionsbedingungen bilden sich auch verzweigte Makromoleküle mit einer Hauptkette auch Seitenketten, bei Polyethylen wären es Alkylreste. Neben der Kettenlänge bestimmt auch der Verzweigungsgrad Dichte, Festigkeit und Schmelzpunkt des Polymers. Hochverzweigte Polymere sind amorph, die Moleküle im Feststoff wechselwirken ungeordnet miteinander. Besonders unverzweigte Makromoleküle bilden als Feststoff eine teilkristalline Struktur, in der Abbildung unten rot markiert. Während verzweigte und unverzweigte Polymere in der Regel Thermoplaste sind, liegen bei vielen Elastomeren eine weitmaschige Vernetzung zwischen den "Hauptketten" vor. Eine engmaschige Vernetzung führt hingegen zu Duroplasten. Vernetzungen und Verzweigungen sind in den Abbildungen als rote Punkte dargestellt.
+
+Polymere, die aus nur einer (realen oder gedachten) Monomerart aufgebaut sind, werden Homopolymere genannt. Polymere, die aus zwei oder mehr unterschiedlichen Monomerarten hergestellt werden, sind Copolymere. Polymere wie Polyethylenterephthalat, die zwingend aus zwei verschiedenen Monomeren hergestellt werden, werden meist als Homopolymere betrachtet, da sich jeweils nur eine charakteristische Wiederholeinheit ausbilden kann.
+
+Homo- und Copolymere (Beispiele) Homopolymer Polystyrol: Eine Konstitutionelle Repetiereinheit, die sich n-fach im Makromolekül wiederholt. Homopolymer Poly(dimethylsiloxan), ein Silikon. Die Hauptkette wird von Silicium- und Sauerstoffatomen gebildet. Copolymer Styrol-Butadien-Kautschuk: Die Monomeren Styrol und 1,3-Butadien bilden zwei Konstitutionelle Repetiereinheiten, die sich nach der Abbildung in beliebiger Reihenfolge in einem Makromolekül abwechseln können. Polyethylenterephthalat hat nur eine charakteristische Konstitutionelle Repetiereinheit, obwohl zur Synthese zwei Monomere eingesetzt werden müssen.
+
+Bei Copolymeren lassen sich über Syntheseweg die Abfolge der konstitutionellen Repetiereinheiten lenken. Es wird in statistische und alternierende Copolymere, Blockcopolymere, Pfropfcopolymer und Gradientcopolymere unterteilt. In der Abbildung unten werden schematisch Bipolymere dargestellt, {Ⓐ} und {Ⓑ} symbolisieren die beiden Repetiereinheiten.
+
+Repetiereinheiten können Substituenten ("Reste") tragen und werden in Abbildungen häufig mit dem Buchstaben R gekennzeichnet. Sind die Monomereinheiten asymmetrisch, tritt eine Taktizität der Anordnungen im Makromolekül auf. Die Polymere lassen sich in ataktische, isotaktische und syndiotaktische Polymere unterteilen. Ein Beispiel für Taktizitäten ist Polystyrol mit einer Phenylgruppe als Rest. Während der klassische Syntheseweg zu ataktischen, amorphen Kunststoffen führt, ergibt eine syndiotaktische Synthese ein kristallines Polystyrol mit wirtschaftlich steigender Bedeutung.
+
+Bei Polymeren, die in der Hauptkette ungesättigt sind, tritt in Analogie zur cis-trans-Isomerie cis- oder trans-taktische Polymere auf, wie bei Naturkautschuk oder auch Butadien-Kautschuk. Stereospezifische Polymerisationen führen oft zu höherer mechanischer Festigkeit, höherer Kristallinität, höherer Dichte und höherer Wärmestabilität.
+
+Ausschnitt aus einer Polymerkette von cis-1,4-Polybutadien. Eine C4-Einheit ist blau markiert. Ausschnitt aus einer Polymerkette von trans-1,4-Polybutadien. Eine C4-Einheit ist blau markiert.
+
+## Festkörperstrukturen
+
+Die makroskopischen physikalischen Eigenschaften eines Polymers sind eng mit den Wechselwirkungen der Polymerketten untereinander verknüpft.
+
+Art und Anordnung von (funktionellen) Resten der Wiederholeinheiten beeinflussen oder bestimmen die Kristallinität und die Stärke der Nebenvalenzbindungen mit. Bei isotaktischem Polypropylen bilden die Moleküle eine Helix. Helices erlauben, wie bei einer Zickzack-Konformation, eine dichte Kettenpackung. Besonders kräftige intermolekulare Wechselwirkungen treten auf, wenn die Reste der Wiederholeinheiten die Ausbildung von Wasserstoffbrückenbindungen erlauben, wie beispielsweise bei p-Aramid. Die Kristallinität und Überstruktur sind immer abhängig von den Bedingungen ihrer Bildung, siehe auch Kristallisation von Polymeren. Teilkristalline Strukturen führen im Vergleich zu amorphen Strukturen zu einer höheren Steifigkeit, Dichte, Schmelztemperatur und Beständigkeit eines Polymers.
+
+## Polymerphysik
+
+Die Einteilung der Polymerwerkstoffe erfolgt nach DIN 7724 aufgrund des Temperaturverlaufes des Schubmoduls und des Zugverformungsrestes bei Raumtemperatur. Sie beruht auf dem mechanischen Verhalten im Gebrauchstemperaturbereich und der Existenz eines Schmelzbereiches (Fließbereiches):
+
+In der Polymerphysik beschäftigt man sich unter anderem mit:
+
+## Temperaturbeständige Polymere
+
+Die Temperaturbeständigkeit eines Polymers hängt von der Struktur der verwendeten Monomere, der Stabilität der Bindungen zwischen den Monomeren und den Wechselwirkungen der Polymerketten untereinander ab. Eine hohe Wärmebeständigkeit kann durch eine Steigerung der Schmelzenthalpie und eine Verminderung der Schmelzentropie erreicht werden. Bei amorphen Polymeren sollten die Glastemperatur und bei teilkristallinen Polymeren die Glas- und Schmelztemperatur möglichst hoch sein. Zum Erreichen von Temperaturbeständigkeit können C-H-Bindungen und C-C-Bindungen durch Bindungen zwischen Kohlenstoff und Heteroatomen wie Fluor, Stickstoff oder Sauerstoff oder aber durch stabilere aromatische Bindungen ersetzt werden. Eine weitere Möglichkeit ist der Aufbau von Polymeren mit zwei parallelen und miteinander verbundenen Hauptketten (Leiterpolymere).
+
+Durch Beimischung von Glasfasern oder andere Additive lassen sich die Dauergebrauchstemperaturen um 10 bis 50 {°}C steigern.
+
+## Leitfähige Polymere
+
+Eine Voraussetzung für die elektrische Leitfähigkeit von Polymeren ist das Vorhandensein von konjugierten Pi-Elektronensystemen. Allerdings sind solche Polymere zunächst immer noch Isolatoren, bestenfalls Halbleiter. Die Leitfähigkeit, vergleichbar mit der von metallischen Leitern, setzt erst dann ein, wenn die Polymere oxidativ oder reduktiv dotiert werden. Die ersten Untersuchungen hierzu erfolgten am Polyacetylen, dessen Leitfähigkeit über die Dotierung mit Arsenpentafluorid oder Iod erreicht wurde. Außerdem steigt die Leitfähigkeit mit zunehmender Kristallinität des Polymers. Weitere Beispiele für leitfähige Polymere sind dotiertes Polypyrrol, Polyphenylensulfid, Polythiophen sowie metallorganische Komplexe mit makrocyclischen Liganden wie Phthalocyanin. Eine oxidative Dotierung erreicht man mit Arsenpentafluorid, Titantetrachlorid, Brom oder Iod, eine reduktive Dotierung dagegen mit Natrium-Kalium-Legierungen oder Dilithiumbenzophenonat. Beim Dotieren entstehen Ladungen auf den Polymerketten, die durch die {π}-Konjugation über die Ketten delokalisiert sind. Die Erklärung für die Leitfähigkeit von Polymeren ist allerdings sehr komplex. So hat man versucht, den Ladungstransport entlang einer Polyenkette mit dem Soliton-Konzept bzw. mit dem Modell der Bipolaronen (auf einem kleinen Raum zusammengehaltene Ladungspaare) zu beschreiben.
+
+Leitende, also elektrisch aktive Polymere werden zum Aufbau von polytronischen Anwendungen verwendet. Anders als in der Molekularelektronik wird die Information nicht in einzelnen Molekülen, sondern in verschieden dotierten Volumina verarbeitet.
+
+Solche elektronischen Anwendungen sind:
+
+Eine andere Anwendung ist die Verarbeitung von Polymeren mit Hilfe der Elektronik beim Elektrospinnen.
+
+## Gesundheitliche Beurteilung
+
+Polymere werden in der Regel als gesundheitlich unbedenklich eingestuft. Kunststoffe können daher prinzipiell im medizinischen Bereich (bsp. als Implantate) oder im Lebensmittelbereich (als Verpackung) eingesetzt werden. Es muss jedoch darauf geachtet werden, dass nur unbedenkliche Katalysatoren bei der Herstellung verwendet werden, keine schädlichen Monomere zurückbleiben etc.
+
+Die Unbedenklichkeit gilt allerdings meist nur für makroskopische Einheiten von Polymeren; schwer- bis praktisch nicht-abbaubares Nanoplastik akkumuliert bedenklich in Lebewesen, Organen und sogar Zellen. Häufig eingesetzte lösliche Polymere wie Carbomer oder PVP werden gar nicht erst in makroskopischen Einheiten hergestellt.
+
+# Supramolekulare Polymere
+
+Ein relativ neuer Bereich der Polymerchemie umfasst supramolekulare Polymere, also Polymere, deren Bausteine nicht durch kovalente Bindungen, sondern durch vergleichsweise schwache intermolekulare Bindungen, wie etwa Wasserstoffbrückenbindungen, Ionenbindungen, Metall-Ligand-Wechselwirkungen, Van-der-Waals- oder hydrophobe Wechselwirkungen zusammengehalten werden. Diese intermolekularen Bindungen können leicht zerbrochen werden (bei erhöhter Temperatur), können sich jedoch auch schnell wieder zurückbilden (beim Abkühlen). Aufgrund dieser Reversibilität zählen supramolekulare Polymere als neue Klasse selbstheilender Materialien. Eine weitere Folge der schwachen intermolekularen Bindungen ist die geringe Viskosität von Schmelzen supramolekularer Polymere, was bei der Herstellung und Verarbeitung von Vorteil sein kann, aber auch bei bestimmten Anwendungen, wie dem Tintenstrahldrucken.
+
+Während kovalent gebundene Polymere eine große Rolle in der Natur spielen (DNA, Polypeptide, Cellulose), sind relativ wenige natürlich vorkommende supramolekulare Polymere bekannt. Ein Beispiel supramolekularer Polymerisation in der Natur ist die Selbstassemblierung des Tabakmosaikvirus.
+
+# Analytik
+
+Zur Bestimmung von Polymeren, Copolymeren und Polymermischungen kann die analytische Pyrolyse, gekoppelt mit der Gaschromatographie (Py-GC/MS) eingesetzt werden.

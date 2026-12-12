@@ -1,0 +1,83 @@
+title: Welle
+qid: Q37172
+lang: de
+topic: physics
+revision: 262850610
+url: https://de.wikipedia.org/wiki/Welle
+license: CC BY-SA 4.0
+
+In der Physik bezeichnet Welle den Vorgang, dass eine örtliche Erregung, das heißt eine Abweichung vom Ruhezustand, sich räumlich ausbreitet, ohne dass Materie mittransportiert wird. Bei der Erregung kann es sich um örtliche Abweichungen des Drucks, der Dichte, der Höhe einer Wasseroberfläche, zeitliche Veränderung eines elektrischen oder magnetischen Felds usw. handeln. Die Ausbreitung kommt dadurch zustande, dass von jedem Ort aus die dort herrschende Erregung sich auf die nächste Umgebung dieses Ortes überträgt und von dort in gleicher Weise an die weiter angrenzende Umgebung weitergegeben wird und so fort. Dabei werden Energie und Impuls übertragen, aber keine Materie.
+
+Man unterscheidet mechanische Wellen, die sich nur in einem materiellen Medium ausbreiten (z. B. Schallwellen, Wasserwellen, Wellen auf einem Seil) von Wellen, die sich auch im Vakuum ausbreiten können (z. B. elektromagnetische Wellen, Materiewellen, Gravitationswellen). Erfolgt die Anregung über längere Zeit in Form einer periodischen Schwingung, dann schwingen die Werte der Erregung an jedem Ort, den die Welle erreicht, mit der gleichen Frequenz, aber mit einer Phasenverzögerung, die längs der Ausbreitungsrichtung zunimmt. Die grafische Darstellung der Erregungswerte entlang der Ausbreitungsrichtung zeigt dann die typische mehr oder weniger sinusförmige Wellenlinie. Diese bewegt sich, als Ganzes und im Idealfall ohne Formänderung, mit der Phasengeschwindigkeit der Welle in Ausbreitungsrichtung durch den Raum.
+
+Wellen, die aus verschiedenen Richtungen denselben Ort erreichen, überlagern sich dort, wobei sich im einfachsten Fall ihre jeweiligen momentanen Werte an diesem Ort addieren (lineare Superposition). Das kann zur Verstärkung oder Abschwächung der Erregung bis hin zur dauerhaften Auslöschung führen (konstruktive bzw. destruktive Interferenz). Im Bereich der Überlagerung kann sich ein Interferenzmuster bilden, das auch die Form einer stehenden Welle annehmen kann, bei der das Erregungsmuster periodisch schwingt, aber sich räumlich nicht fortbewegt.
+
+# Wellentypen
+
+## Nach Ausbreitungsrichtung
+
+Wie bereits erwähnt, werden Wellen, die an ein Medium gebunden sind, als mechanische Wellen bezeichnet, diese werden je nach Bewegungsrichtung der Materieteilchen in Longitudinal- und Transversalwellen unterteilt. Eine Torsionswelle entsteht durch Superposition von zwei phasenverschobenen Transversalwellen mit verschiedenen Schwingungsebenen.
+
+Wellen, die parallel zur Ausbreitungsrichtung schwingen, werden als Longitudinal- oder Längswelle bezeichnet. Ein wichtiges Beispiel ist der Schall, der sich in Gasen und Flüssigkeiten immer als Longitudinalwelle ausbreitet.
+
+Mechanische Longitudinalwellen sind Druckwellen. Das bedeutet, dass sich in einem Medium Zonen mit erhöhtem bzw. verringertem Druck in der Ausbreitungsrichtung fortpflanzen. Kommen die Druckschwankungen durch Verdichtung und Verdünnung zustande, schwingen die einzelnen Teilchen im Ausbreitungsmedium, Atome oder Moleküle, hierbei in Richtung der Ausbreitung um den Betrag der Amplitude hin und her. Kommen die Druckschwankungen durch periodische oder jedenfalls zeitlich veränderliche Wärmezufuhr zustande, gibt es keine bestimmte Schwingungsrichtung, die Erscheinung der Welle ist aber dieselbe.
+
+Die Leistung einer Longitudinalwelle ist proportional zum Quadrat der Amplitude oder der Druckspannung, siehe auch Schalldruck und Schallschnelle. Longitudinalwellen haben im gleichen festen Medium eine höhere Geschwindigkeit als die entsprechenden Transversalwellen bei ansonsten gleichen Parametern.
+
+Wellen, die senkrecht zur Ausbreitungsrichtung schwingen, werden als Transversal-, Quer-, Schub- oder Scherwellen bezeichnet. Nur Transversalwellen können polarisiert sein.
+
+Beispiele sind elektromagnetische Wellen, Gravitationswellen, Biegewellen und Plasmawellen.
+
+Auch Schallwellen im Festkörper und seismische Wellen können sich bei geeigneter Materialbeschaffenheit als Transversalwelle fortpflanzen.
+
+Wasserwellen sind als Oberflächenwellen in der Regel eine Mischform aus Longitudinal- und Transversalwellen, können aber als stehende Welle (Seiche) auch als reine Transversalwelle auftreten. Sie bilden entweder Schwere- oder Kapillarwellen oder eine Übergangsform zwischen beiden.
+
+## Nach Medium
+
+Bei mechanischen Wellen, die ein schwingfähiges Medium benötigen, um sich ausbreiten zu können, kann weiter unterschieden werden in akustische Wellen und elastische Wellen. Elastische Wellen besitzen sowohl longitudinale (P-Wellen) als auch transversale (S-Wellen) Komponenten, während sich akustische Wellen nur aus longitudinalen Anteilen (P-Welle) zusammensetzen. Daher können sich akustische Wellen in gasförmiger, flüssiger und fester Materie ausbreiten, während transversale Wellen zur Ausbreitung ausreichend großen Schermodule benötigen und sich deswegen nur in fester Materie fortpflanzen.
+
+Des Weiteren können Wellen unterschieden werden, die an kein Medium gebunden sind, wie Materiewellen (nach der Theorie von Louis de Broglie hat ein sich bewegendes Teilchen auch eine Wellenlänge, die bei entsprechendem Versuchsaufbau auch nachgewiesen werden kann) und Wahrscheinlichkeitswellen, die im Rahmen der Quantenphysik die Zustände von physikalischen Systemen beschreiben, oder Gravitationswellen, welche Raumzeit quer zu ihrer Ausbreitungsrichtung stauchen und strecken.
+
+# Mathematische Beschreibung
+
+Zur mathematischen Beschreibung von Wellen sind mehrere Größen nötig. Dazu zählen Amplitude, Phase und Ausbreitungs- oder Phasengeschwindigkeit. Die nebenstehende Tabelle gibt einen Überblick über die Größen, die zur vollständigen Beschreibung nötig sind.
+
+## Wellenfunktion
+
+Mathematisch spricht man von einer Welle, wenn die Wellenfunktion $\mathbf A(\mathbf r, t)$, also die die Welle mathematisch beschreibende Gleichung, eine Lösung einer Wellengleichung ist. Diese Funktionen hängen im Allgemeinen von Ort $\mathbf r$ und Zeit $t\,$ ab.
+
+Dabei gibt $\mathbf A$ die Auslenkung am Ort $\mathbf r$ zur Zeit $t\,$ an. Funktionen dieses Typs entsprechen der Vorstellung, dass Wellen räumlich ausgedehnte Schwingungen sind. Eine allgemeine Funktion für jede Art von Welle anzugeben, ist dabei nicht ohne weiteres möglich. Häufig werden daher sehr einfache Lösungen der Wellengleichung herangezogen und die reale Welle als eine Überlagerung von vielen dieser Lösungen angesehen. Die gebräuchlichsten Elementarlösungen sind die Ebene Welle und die Kugelwelle.
+
+## Amplitude
+
+Die Amplitude $\mathbf A_0$ ist die maximale mögliche Auslenkung der Welle. Sie ist bei Wellen - im Gegensatz zu Schwingungen - eine vektorielle Größe, da neben der Stärke der Auslenkung auch deren Richtung entscheidend ist. Ist die Ausbreitungsrichtung parallel zur Amplitude, handelt es sich um eine Longitudinalwelle, ist sie senkrecht, um eine Transversalwelle. In beiden Fällen ist die Intensität der Welle proportional zum Quadrat der Amplitude.
+
+## Phase
+
+Als Phase einer ebenen Welle wird der Ausdruck $\varphi=\mathbf k \cdot \mathbf r -\omega t$ bezeichnet. Die Phase ist eine Funktion von Zeit $t$ und Ort $\mathbf r$, die von den zwei Parametern Wellenvektor $\mathbf k$ und Kreisfrequenz $\omega$ abhängt. Die Phase steht als Argument in einer mit $2\pi$ periodischen Funktion und wird deshalb modulo $2\pi$ angegeben oder als Winkel zwischen 0{°} und 360{°}, wenn der augenblickliche Zustand innerhalb einer zeitlichen und räumlichen Periode angegeben werden soll.
+
+## Beispiele
+
+Die mathematische Formulierung für eine harmonische (auch: homogene, monochromatische) ebene Welle im dreidimensionalen Raum ist in komplexer Schreibweise:
+
+~~~
+\mathbf A(\mathbf r,t) = \operatorname{Re}\left(\mathbf A_0 e^{ i\left(\mathbf k\cdot \mathbf r-\omega t\right)}\right) = \operatorname{Re}(\mathbf A_0) \cos(\mathbf k\cdot\mathbf r - \omega t ) - \operatorname{Im}(\mathbf A_0) \sin(\mathbf k\cdot\mathbf r - \omega t ).
+~~~
+
+Eine Kugelwelle lässt sich mit folgender Gleichung beschreiben:
+
+~~~
+\mathbf A(r,t) = \operatorname{Re}\left(\frac{\mathbf A_0}{r} e^{i(kr-\omega t)}\right) = \frac{\operatorname{Re}(\mathbf A_0)}{r} \cos(kr - \omega t) - \frac{\operatorname{Im}(\mathbf A_0)}{r} \sin(kr - \omega t) .
+~~~
+
+# Erzeugung von Wellen
+
+Quellen für Wellen können pulsförmige Anregungen, Vibrationen oder periodische Schwingungen sein. Periodische mechanische und elektromagnetische Wellen können durch periodische Schwingungen erzeugt werden. Ein einfaches Beispiel ist ein schwingendes Pendel: An einem solchen Pendel befindet sich zum Beispiel ein Stift, unter dem ein Blatt Papier mit konstanter Geschwindigkeit hergezogen wird. Der am Pendel befestigte Stift beschreibt nun auf dem Papierstreifen, der das Ausbreitungsmedium darstellt, eine sinusförmige Welle. Bei diesem Beispiel ist die Wellenlänge abhängig von der Geschwindigkeit, mit der der Papierstreifen bewegt wird. Die Amplitude der Welle wird durch den maximalen Pendelausschlag bestimmt.
+
+Eine elektromagnetische Welle kann durch eine Antenne erzeugt werden, die an einen elektrischen Schwingungsgenerator angeschlossen ist. Als Schwingungsgenerator kann ein sogenannter Schwingkreis verwendet werden, bei dem der elektrische Strom zwischen einer Spule und einem Kondensator hin und her fließt. Die elektromagnetische Gesamtenergie wird im Schwingkreis periodisch von elektrischer Energie (vermittelt durch das elektrische Feld im Kondensator) in magnetische Energie (vermittelt durch das magnetische Feld der Spule) umgewandelt. Geschieht dies mit einer geeigneten Frequenz für die verwendete Antenne, so wird ein Teil der Energie in Form einer elektromagnetischen Welle effizient von der Antenne in den Raum abgestrahlt. Dieser Effekt ist vor allem in der drahtlosen Kommunikation von besonderer Bedeutung.
+
+# Überlagerung von Wellen
+
+In der Natur vorkommende Wellen sind in den seltensten Fällen reine monochromatische Wellen, sondern eine Überlagerung aus vielen Wellen unterschiedlicher Wellenlängen. Die Überlagerung erfolgt dabei durch das Superpositionsprinzip, was mathematisch bedeutet, dass alle Wellenfunktionen der einzelnen Wellen addiert werden. Die Anteile der Wellenlängen werden als Spektrum bezeichnet. Beispiele:
+
+Dabei können verschiedene Effekte auftreten:

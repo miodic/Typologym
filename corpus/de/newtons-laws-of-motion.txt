@@ -1,0 +1,144 @@
+title: Newtonsche Gesetze
+qid: Q38433
+lang: de
+topic: physics
+revision: 271433121
+url: https://de.wikipedia.org/wiki/Newtonsche_Gesetze
+license: CC BY-SA 4.0
+
+Im Jahr 1687 erschien Isaac Newtons Werk Philosophiae Naturalis Principia Mathematica (lat.; 'Mathematische Prinzipien der Naturphilosophie'), in dem Newton drei Grundsätze der Bewegungslehre formuliert, die als die Newtonschen Axiome, Grundgesetze der Bewegung, Newtonsche Prinzipien oder auch Newtonsche Gesetze bekannt sind. Sie werden in Newtons Werk mit Lex prima, Lex secunda und Lex tertia ('Erstes/Zweites/Drittes Gesetz') bezeichnet, oder zusammengenommen mit axiomata, sive leges motus ('Axiome oder Gesetze der Bewegung').
+
+Diese Gesetze bilden das Fundament der Klassischen Mechanik. Obwohl sie im Rahmen moderner physikalischer Theorien wie der Quantenmechanik und der Relativitätstheorie nicht uneingeschränkt gelten, sind mit ihrer Hilfe innerhalb des weiten Gültigkeitsbereiches der klassischen Mechanik zuverlässige Vorhersagen möglich.
+
+# Überblick
+
+Meistens werden die drei Gesetze in vereinfachter Form so wiedergegeben:
+
+Zudem ging Newton davon aus, dass zwei Kräfte mit einem Kräfteparallelogramm zu einer resultierenden Kraft zusammengefasst werden können. Das Axiom vom Kräfteparallelogramm wurde auch als viertes Newtonsches Gesetz bezeichnet, während in moderner Literatur meist das allgemeinere Superpositionsprinzip als viertes Newtonsches Gesetz genannt wird.
+
+## Erstes Newtonsches Gesetz
+
+Das erste Newtonsche Gesetz wird auch lex prima, Trägheitsprinzip, Trägheitsgesetz oder Inertialgesetz genannt. Das Trägheitsprinzip macht Aussagen über die Bewegung von physikalischen Körpern in Inertialsystemen:
+
+Lateinischer Originaltext:
+
+Corpus omne perseverare in statu suo quiescendi vel movendi uniformiter in directum, nisi quatenus illud a viribus impressis cogitur statum suum mutare.
+
+Die Geschwindigkeit $\vec v$ ist also in Betrag und Richtung konstant. Eine Änderung des Bewegungszustandes kann nur durch Ausübung einer Kraft von außen erreicht werden, beispielsweise durch die Gravitationskraft oder die Reibungskraft. Man beachte, dass innere Kräfte, also Kräfte zwischen den Teilen eines zusammengesetzten Körpers, seine Bewegung als Ganzes nicht beeinflussen.
+
+Andere Formulierungen lauten:
+
+Wirkt auf einen Körper keine Kraft, so ist seine Geschwindigkeit zeitlich konstant.
+
+Wenn auf einen Massenpunkt keine Kraft wirkt, so ist sein Impuls konstant. Dabei ist der Impuls das Produkt aus Masse und Geschwindigkeit.
+
+Daraus folgt nicht, dass gar keine Kraft wirkt, wenn er sich mit konstanter Geschwindigkeit bewegt. Dasselbe Ergebnis tritt nämlich auch dann ein, wenn mehrere Kräfte auf ihn wirken, die einander in ihrer Wirkung aufheben. In diesem Fall befindet er sich im Kräftegleichgewicht und es wirkt keine resultierende Kraft.
+
+Die obigen Fassungen gelten nur dann, wenn die Bewegung in einem Inertialsystem beschrieben wird. Das erste Newtonsche Gesetz ist dann lediglich ein Spezialfall des zweiten. In den modernen Werken zur theoretischen Mechanik wird meist zunächst das Bezugssystem definiert und das erste Newtonsche Gesetz in der folgenden oder einer ähnlichen Fassung eingeführt.
+
+Es gibt Koordinatensysteme, in denen sich jeder kräftefreie Massepunkt geradlinig gleichförmig bewegt oder ruht. Diese besonders wichtigen Koordinatensysteme werden Inertialsysteme genannt.
+
+Das erste Newtonsche Axiom wird somit als Definition für den Begriff des Inertialsystems genutzt.
+
+## Zweites Newtonsches Gesetz
+
+Das zweite Newtonsche Gesetz wird auch lex secunda, Aktionsprinzip oder Impulssatz genannt. Es ist die Grundlage für viele Bewegungsgleichungen der Mechanik:
+
+Lateinischer Originaltext:
+
+Mit "Bewegung" meint Newton hier den Impuls, also das Produkt aus Geschwindigkeit und Masse des Körpers. Formal wird dieser Zusammenhang zwischen Kraft und Impulsänderung als $\dot{\vec p} \propto \vec F$ ausgedrückt, wobei $\dot{\vec p}$ die Zeitableitung (momentane Änderungsrate) des Impulses und $\vec F$ die resultierende äußere Kraft bezeichnet. Sofern für die Kraft eine kohärente Einheit verwendet wird, wie beispielsweise das Newton im Internationalen Einheitensystem (SI), kann diese Beziehung als Gleichung geschrieben werden:
+
+~~~
+\vec F = \dot{\vec p}
+~~~
+
+Diese Formulierung wird vor allem in der Technischen Mechanik und der Strömungslehre als Impulssatz bezeichnet; in der Physik versteht man unter dieser Bezeichnung hingegen meist den Impulserhaltungssatz. In Worten ausgedrückt bedeutet die Gleichung, dass die zeitliche Änderung des Impulses eines Körpers der resultierenden äußeren Kraft entspricht, die auf ihn wirkt. Sie gilt ganz allgemein und beschreibt insbesondere auch die Bewegung von Körpern mit veränderlicher Masse (wie beispielsweise Raketen).
+
+In den meisten Fällen ändert sich die Masse nicht oder nur unwesentlich mit der Zeit. Ist die Masse zeitlich konstant, kann sie vor die Zeitableitung gezogen werden. Man erhält dann die spezielle Gleichung $\vec F = m\dot\vec v$ beziehungsweise
+
+~~~
+\vec F = m\vec a
+~~~
+
+mit der Beschleunigung $\vec a = \dot\vec v$. Vor allem in dieser letzten Schreibweise wird die Beziehung häufig als Grundgleichung der Mechanik bezeichnet. Sie wurde in dieser Form erstmals 1750 von Leonhard Euler formuliert. Für die Bewegung in einer Dimension, d. h. ohne Änderung der Richtung, wurde diese Form des 2. Newtonschen Gesetzes bereits 1716 von Jakob Hermann angegeben.
+
+In seinem Originalwerk postulierte Newton für die einwirkende Kraft und die resultierende Bewegungsänderung eine Proportionalität, allerdings nicht in einer der heute üblichen Formen (wie $\vec F \propto \dot{\vec p}$ oder $\vec F = \mathrm{const} \cdot \dot{\vec p}$) und erst recht nicht als Gleichsetzung (mit $\mathrm{const} = 1$). Er arbeitete, wie zu seiner Zeit üblich, vorrangig mit Quotienten zweier gleichartiger Größen (entsprechend z. B. $F_1 / F_2 = \dot{p}_1 / \dot{p}_2$) statt mit Quotienten oder Produkten von Größen verschiedener Art. Die mathematische Gleichsetzung von begrifflich so verschiedenen Dingen wie Kraft und Impulsänderungsrate wurde erst später von Jakob Hermann, Leonhard Euler (in der Form $\vec F = \dot{\vec p}$) und d'Alembert (in der Form $\vec F_{\mathrm{traeg}} = -m\ddot{\vec x}$ für die Trägheitskraft $\vec F_{\mathrm{traeg}} = -\vec F$) vollzogen.
+
+Das 2. Newtonsche Gesetz kann auch in integraler Form dargestellt werden:
+
+~~~
+\int^{t_1}_{t_0} \vec F(t)\,\mathrm dt = \vec p_1 - \vec p_0 = \Delta \vec p
+~~~
+
+Das Integral der Kraft über die Zeit oder (im Falle einer konstanten Kraft) das Produkt aus Kraft und Einwirkungsdauer wird auch als Kraftstoß bezeichnet. Die Kraft kann somit als Ursache für die Änderung des Impulses gedeutet werden. Kräfte, die parallel oder antiparallel zur Bewegungsrichtung wirken, verändern den Betrag des Impulses; wirken sie rechtwinklig zur Bewegung, so ändern sie dessen Richtung; Kräfte, die schiefwinklig angreifen, beeinflussen beides. Falls die resultierende Kraft null ist, folgt daraus der Impulserhaltungssatz. (siehe Erstes Newtonsches Gesetz)
+
+## Drittes Newtonsches Gesetz
+
+Das dritte Newtonsche Gesetz, auch lex tertia, Wechselwirkungsprinzip, Gegenwirkungsprinzip, oder Reaktionsprinzip genannt, besagt:
+
+Lateinischer Originaltext:
+
+~~~
+\vec {F}_{A \to B} = -\vec {F}_{B \to A}
+~~~
+
+Das Wechselwirkungsprinzip wird auch als Prinzip von actio und reactio bezeichnet.
+
+Im Unterschied zum Kräftegleichgewicht wirken die beiden Kräfte $\vec {F}_{A \to B}$ und $\vec {F}_{B \to A}$ nicht auf denselben, sondern auf verschiedene Körper. Sie heben sich also nicht gegenseitig auf.
+
+Das dritte Newtonsche Gesetz setzt voraus, dass die Wirkung der wechselseitigen Kräfte auf beide Körper unmittelbar, also gleichzeitig erfolgt. Während das bei Körpern, die sich direkt berühren, naheliegend ist, macht es bei weit voneinander entfernten Körpern eine unverzügliche Fernwirkung erforderlich. Dies ist nach heutigem Verständnis der Physik nicht möglich. In der speziellen Relativitätstheorie (und damit der Elektrodynamik) und der allgemeinen Relativitätstheorie zeigt sich, dass das dritte Newtonsche Gesetz nicht immer anwendbar ist - verwendbar ist weiterhin die Impulserhaltung des Gesamtsystems (Teilchen plus Feld). Der Unterschied zwischen der von Newton postulierten Fernwirkung und der verzögerten Kraftübertragung durch Felder wirkt sich vor allem auf relativ zueinander bewegte Körper aus, die Verzögerung ist gut durch Beobachtungen bestätigt.
+
+Das Wechselwirkungsprinzip lässt sich auch so formulieren, dass in einem aus mehreren Körpern bestehenden System die Vektorsumme der Kräfte zwischen den Körpern gleich Null ist.
+
+## Superpositionsprinzip der Kräfte
+
+In Newtons Werk wird das Prinzip der ungestörten Überlagerung oder Superpositionsprinzip der Mechanik als Zusatz zu den Bewegungsgesetzen beschrieben.
+
+~~~
+\vec F_1,\vec F_2, \dots, \vec F_n
+\vec F
+~~~
+
+~~~
+\vec F_\text{res} = \vec F_1 + \vec F_2 + \dots + \vec F_n
+~~~
+
+Später wurde dieses Superpositionsprinzip auch als lex quarta, als viertes Newtonsches Gesetz bezeichnet.
+
+# Grundgleichung der Mechanik
+
+Die Gleichung
+
+~~~
+\vec F = m \vec a
+~~~
+
+ist zentral für das Verständnis von Bewegungsvorgängen. Sie umfasst das 1. und 2. Newtonsche Gesetz und stellt einen quantitativen Zusammenhang zwischen der Kraft $\vec F$, die auf einen Körper der Masse $m$ einwirkt, und der Bewegung bzw. Bewegungsänderung des Körpers her. Wirken mehrere Kräfte auf den Körper ein, ist für $\vec F$ die resultierende Kraft zu nehmen, das ist die Vektorsumme aller einwirkenden Kräfte. Für diese Gleichung gibt es hauptsächlich drei Lesarten:
+
+# Anwendungsbeispiele
+
+## Last an einer festen Rolle
+
+Als einfaches Anwendungsbeispiel soll hier eine Last dienen, die an einem Seil hängt, das über eine feste Rolle läuft (siehe Abbildung).
+
+## Horizontales Federpendel (Harmonischer Oszillator)
+
+Eine Masse $m$ kann sich reibungsfrei in horizontaler Richtung bewegen. Sie ist über eine Feder mit der Wand verbunden. Am Ort $x=0$ ist die Feder entspannt. Die Masse erfährt in horizontaler Richtung keine Kraft. Man bezeichnet diese Position auch als "Gleichgewichtslage", da hier Kräftegleichgewicht herrscht. (In vertikaler Richtung wirkt die Gewichtskraft nach unten und die Stützkraft des Bodens nach oben. Diese beiden Kräfte heben sich gegenseitig auf. Da sich daran während der gesamten Bewegung der Masse nichts ändert, werden diese beiden Kräfte im Weiteren nicht mehr berücksichtigt).
+
+~~~
+F(t)=ma(t)=-Dx(t)
+~~~
+
+Die Beschleunigung ist per Definition die zweite zeitliche Ableitung des Orts: $a(t) = \ddot x(t)$. Es ergibt sich also eine lineare, homogene Differentialgleichung zweiter Ordnung:
+
+~~~
+m\ddot x(t) + Dx(t) =0
+~~~
+
+Die Lösungen dieser Differentialgleichungen sind zeitlich periodische Funktionen der Gestalt $x(t)=\hat x \cdot \sin(\omega t + \varphi_0)$. Die Masse kann also Schwingungen um die Gleichgewichtslage ausführen. Die Parameter $\hat x$ und $\varphi_0$ ergeben sich aus den Anfangsbedingungen, die Kreisfrequenz $\omega$ aus der Masse und der Federhärte: $\omega = \sqrt{\frac D m}$.
+
+# Geschichte
+
+Als Erster erkannte Galileo Galilei zu Beginn des 17. Jahrhunderts das Trägheitsprinzip und formulierte auch schon, dass die kräftefreie Bewegung sich beliebig weit geradlinig fortsetze. Er nutzte dies zur ersten korrekten Behandlung der Bewegungen von Körpern auf der Erde im freien Fall, im schiefen Wurf und auf der schiefen Ebene. Die erste eindeutige Formulierung als allgemeines Prinzip der kräftefreien Bewegungen gab Rene Descartes 1644. Bereits vor der Newtonschen Formulierung als erstes Axiom (Lex Prima), ab Mitte des 17. Jahrhunderts, war das Trägheitsprinzip der Ausgangspunkt zur Begründung verschiedener mechanischer Gesetzmäßigkeiten, wie vor allem aus der Stoßtheorie und der Theorie starrer Körper. In diesem Sinne ist das Trägheitsprinzip in der zeitlich vorausgehenden Mechanik von Christiaan Huygens fest verankert. Newton war dann der Erste, der das Trägheitsprinzip auch zur Begründung von Gesetzen der Himmelsmechanik einbrachte und somit auf die Bewegung der irdischen Körper und der Himmelskörper verallgemeinerte. Darin besteht auch seine besondere Leistung. Die Werke der Antike, die noch bis ins Spätmittelalter als korrekt angesehen wurden, wurden von der aristotelischen Lehrauffassung geprägt, dass die Bewegungen auf der Erde und diejenigen am Himmel verschiedenen Gesetzmäßigkeiten gehorchen. Newton erkannte sie als zwei Spezialfälle eines allgemeinen Gesetzes. Außerdem erklärte Newton damit die geradlinige, unbeschleunigte Bewegung in einem absolut angenommenen Raum zum Normalfall. Nur wenn die Bewegung eines Körpers davon abweicht, muss man dies mit der Wirkung von Kräften erklären. Noch kurz vor Newton ging man davon aus, dass die Kreisbewegung der Normalfall sei.
+
+Newton selbst hat seine drei 'Gesetze der Bewegung' nicht als originell aufgefasst oder für sie Priorität beansprucht. Tatsächlich finden sich auch gewisse Vorgänger des zweiten Gesetzes sowohl in Galileis Schriften (Newton erwähnt seine Discorsi) und in der Mechanica (1670) von John Wallis, wo er die Richtungsänderung bei elastischen Stößen betrachtet. Nicht die Quantitas motus $mv$ nach Descartes, sondern ihre Änderungsrate $\Delta (mv)$ gilt als die entscheidende Größe zur dynamischen Beschreibung von Bewegungsabläufen. Und das dritte Gesetz, das Gegenwirkungsprinzip, findet sich auch in der Stoßmechanik Wallis' und war bereits Teil der Cartesischen Dynamik. Was hingegen Newton durchaus als seinen Beitrag zur Formulierung der Mechanik ansah - das macht er auch im ersten Vorwort zu seinen Principia (1687) deutlich - war ihre klare Voranstellung als Prinzipien. Das beinhaltet die Annahme, dass die Beschreibung der Naturphänomene durch Kraftgesetze hinreichen würde; dass die Physik aller Körperbewegungen zu einer 'Rationalen Mechanik' ausgebildet werden könne und keine lose Ansammlung aus einer Vielzahl empirischer Gesetzmäßigkeiten bleibt. Auch später bestätigt Newton das so:

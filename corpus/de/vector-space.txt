@@ -1,0 +1,258 @@
+title: Vektorraum
+qid: Q125977
+lang: de
+topic: mathematics
+revision: 265680954
+url: https://de.wikipedia.org/wiki/Vektorraum
+license: CC BY-SA 4.0
+
+Ein Vektorraum oder linearer Raum ist eine algebraische Struktur, die in vielen Teilgebieten der Mathematik verwendet wird. Vektorräume bilden den zentralen Untersuchungsgegenstand der linearen Algebra. Die Elemente eines Vektorraums heißen Vektoren. Sie können addiert oder mit Skalaren (Zahlen) multipliziert werden. Das Ergebnis ist wieder ein Vektor desselben Vektorraums. Entstanden ist der Begriff, indem diese Eigenschaften ausgehend von (geometrischen) Vektoren des euklidischen Raumes abstrahiert wurden, so dass sie dann auf abstraktere Objekte wie Funktionen oder Matrizen übertragbar sind.
+
+Die Skalare, mit denen man einen Vektor multiplizieren kann, stammen aus einem Körper. Deswegen ist ein Vektorraum immer ein Vektorraum über einem bestimmten Körper. Sehr oft handelt es sich dabei um den Körper $\R$ der reellen Zahlen oder den Körper $\Complex$ der komplexen Zahlen. Man spricht dann von einem reellen Vektorraum bzw. einem komplexen Vektorraum.
+
+Eine Basis eines Vektorraums ist eine Menge von Vektoren, die es erlaubt, jeden Vektor durch eindeutige Koordinaten darzustellen. Die Anzahl der Basisvektoren in einer Basis wird Dimension des Vektorraums genannt. Sie ist unabhängig von der Wahl der Basis und kann auch unendlich sein. Die strukturellen Eigenschaften eines Vektorraums sind eindeutig durch den Körper, über dem er definiert ist, und seine Dimension bestimmt.
+
+Eine Basis ermöglicht es, Rechnungen mit Vektoren über deren Koordinaten statt mit den Vektoren selbst auszuführen, was manche Anwendungen erleichtert.
+
+# Definition
+
+Es seien $V$ eine Menge, $(K, +, \cdot)$ ein Körper, $\oplus\colon V \times V \to V$ eine innere zweistellige Verknüpfung, genannt Vektoraddition, und $\odot\colon K \times V \to V$ eine äußere zweistellige Verknüpfung, genannt Skalarmultiplikation. Man nennt dann $(V, \oplus, \odot)$ einen Vektorraum über dem Körper $K$ oder kurz $K$-Vektorraum, wenn für alle $u, v, w \in V$ und $\alpha, \beta \in K$ die folgenden Eigenschaften gelten:
+
+Vektoraddition:
+
+~~~
+u \oplus (v \oplus w) = (u \oplus v ) \oplus w
+~~~
+
+~~~
+0_V \in V
+v \oplus 0_V = 0_V \oplus v = v
+~~~
+
+~~~
+v \in V
+-v \in V
+v \oplus (-v) = (-v) \oplus v = 0_V
+~~~
+
+~~~
+v \oplus u = u \oplus v
+~~~
+
+Skalarmultiplikation:
+
+~~~
+\alpha \odot (u \oplus v) = (\alpha \odot u) \oplus (\alpha \odot v)
+~~~
+
+~~~
+(\alpha + \beta) \odot v = (\alpha \odot v) \oplus (\beta \odot v)
+~~~
+
+~~~
+(\alpha \cdot \beta) \odot v = \alpha \odot (\beta \odot v)
+~~~
+
+~~~
+1 \odot v = v
+1 \in K
+~~~
+
+# Erste Eigenschaften
+
+Für alle $\alpha \in K$ und $v, w \in V$ gelten folgende Aussagen:
+
+# Beispiele
+
+## Euklidische Ebene
+
+Ein anschaulicher Vektorraum ist die zweidimensionale euklidische Ebene $\mathbb R^2$ (in rechtwinkligen kartesischen Koordinatensystemen) mit den Pfeilklassen (Verschiebungen oder Translationen) als Vektoren und den reellen Zahlen als Skalaren.
+
+~~~
+\vec v = (2, 3)
+~~~
+
+$\vec w = (3, -5)$ die Verschiebung um 3 Einheiten nach rechts und 5 Einheiten nach unten.
+
+Die Summe zweier Verschiebungen ist wieder eine Verschiebung, und zwar diejenige Verschiebung, die man erhält, indem man die beiden Verschiebungen nacheinander ausführt:
+
+$\vec v + \vec w = (5, -2)$, d. h. die Verschiebung um 5 Einheiten nach rechts und 2 Einheiten nach unten.
+
+Der Nullvektor $\vec 0 = (0, 0)$ entspricht der Verschiebung, die alle Punkte an ihrem Platz belässt, d. h. der identischen Abbildung.
+
+Durch die Streckung der Verschiebung $\vec v$ mit einem Skalar $a = 3$ aus der Menge der reellen Zahlen erhalten wir das Dreifache der Verschiebung:
+
+~~~
+a \cdot \vec v = 3 \cdot (2, 3) = (6, 9)
+~~~
+
+Alles zu diesem Beispiel Gesagte gilt auch in der reellen affinen Ebene.
+
+## Koordinatenraum
+
+Ist $K$ ein Körper und $n$ eine natürliche Zahl, so bildet das $n$-fache kartesische Produkt
+
+~~~
+K^n = \{(v_1, \dots, v_n) \mid v_1, \dots, v_n \in K\},
+~~~
+
+die Menge aller $n$-Tupel mit Einträgen in $K$, einen Vektorraum über $K$. Die Addition und die skalare Multiplikation werden komponentenweise definiert; für $u = (u_1, u_2, \dots, u_n), v = (v_1, v_2, \dots, v_n) \in K^n$, $\alpha \in K$ setzt man
+
+~~~
+u + v = (u_1, u_2, \dots, u_n) + (v_1, v_2, \dots, v_n) = (u_1 + v_1, u_2 + v_2, \dots, u_n + v_n)
+~~~
+
+und
+
+~~~
+\alpha \cdot v = \alpha \cdot (v_1, v_2, \dots, v_n) = (\alpha \, v_1, \alpha \, v_2, \dots, \alpha \, v_n).
+~~~
+
+Häufig werden die $n$-Tupel auch als Spaltenvektoren notiert, das heißt, ihre Einträge werden untereinander geschrieben. Die Vektorräume $K^n$ bilden gewissermaßen die Standardbeispiele für endlichdimensionale Vektorräume. Jeder $n$-dimensionale $K$-Vektorraum ist isomorph zum Vektorraum $K^n$. Mit Hilfe einer Basis kann jedes Element eines Vektorraums eindeutig durch ein Element des $K^n$ als Koordinatentupel dargestellt werden.
+
+## Funktionenräume
+
+Ist $K$ ein Körper, $V$ ein $K$-Vektorraum und $A$ eine beliebige Menge, so kann auf der Menge $F(A,V)$ aller Funktionen $f \colon A \to V$ eine Addition und eine skalare Multiplikation punktweise definiert werden: Für $f, g \in F(A,V)$ und $\alpha \in K$ sind die Funktionen $f + g \in F(A,V)$ und $\alpha \cdot f \in F(A,V)$ definiert durch
+
+~~~
+(f + g)(x) = f(x) + g(x)
+x \in A
+~~~
+
+~~~
+(\alpha \cdot f)(x) = \alpha \cdot f(x)
+x \in A
+~~~
+
+Mit dieser Addition und dieser skalaren Multiplikation ist $F(A,V)$ ein $K$-Vektorraum. Insbesondere gilt dies für $F(A,K)$, wenn also als Zielraum der Körper $K$ selbst gewählt wird. Weitere Beispiele für Vektorräume erhält man als Untervektorräume dieser Funktionenräume.
+
+In vielen Anwendungen ist $K = \R$, der Körper der reellen Zahlen, oder $K = \Complex$, der Körper der komplexen Zahlen, und $A$ ist eine Teilmenge von $\R$, $\R^n$, $\Complex$ oder $\Complex^n$. Beispiele sind etwa der Vektorraum aller Funktionen von $\R$ nach $\R$ und die Unterräume $C^0(\R,\R)$ aller stetigen Funktionen und $C^k(\R,\R)$ aller $k$-mal stetig differenzierbaren Funktionen von $\R$ nach $\R$.
+
+Ein einfaches Beispiel für einen Funktionenraum ist der zweidimensionale Raum der reellen linearen Funktionen, das heißt der Funktionen der Form
+
+~~~
+f \colon \R \to \R,\;x \mapsto a x + b
+~~~
+
+mit reellen Zahlen $a$ und $b$. Dies sind diejenigen Funktionen, deren Graph eine Gerade ist. Die Menge dieser Funktionen ist ein Untervektorraum des Raums aller reellen Funktionen, denn die Summe zweier linearer Funktionen ist wieder linear, und ein Vielfaches einer linearen Funktion ist auch eine lineare Funktion.
+
+Zum Beispiel ist die Summe der beiden linearen Funktionen $f$ und $g$ mit
+
+~~~
+f(x) = 2x + 3
+g(x) = 3x - 5
+~~~
+
+die Funktion $f + g$ mit
+
+~~~
+(f + g)(x) = f(x) + g(x) = 2x + 3 + 3x - 5 = (2+3)x + (3-5) = 5x - 2
+~~~
+
+Das 3-Fache der linearen Funktion $f$ ist die lineare Funktion $3f$ mit
+
+~~~
+(3f)(x) = 3 \cdot f(x) = 3 \cdot (2x + 3) = (3 \cdot 2)x + (3 \cdot 3) = 6x + 9
+~~~
+
+## Polynomräume
+
+Die Menge $K[X]$ der Polynome mit Koeffizienten aus einem Körper $K$ bildet mit der üblichen Addition und der üblichen Multiplikation mit einem Körperelement einen unendlichdimensionalen Vektorraum. Die Menge der Monome $\{1,\ x,\ x^2,\ x^3,\ x^4, \dots\}$ ist eine Basis dieses Vektorraums. Die Menge der Polynome, deren Grad durch ein $n \in \mathbb N$ nach oben beschränkt ist, bildet einen Untervektorraum der Dimension $n+1$. Beispielsweise bildet die Menge aller Polynome vom Grad kleiner gleich 4, also aller Polynome der Form
+
+~~~
+ax^4 + b x^3 + c x^2 + d x + e
+~~~
+
+einen 5-dimensionalen Vektorraum mit der Basis $\{1,\ x,\ x^2,\ x^3,\ x^4\}$.
+
+Bei unendlichen Körpern $K$ kann man die (abstrakten) Polynome mit den zugehörigen Polynomfunktionen identifizieren. Bei dieser Betrachtungsweise entsprechen die Polynomräume Unterräumen des Raums aller Funktionen von $K$ nach $K$. Zum Beispiel entspricht der Raum aller reellen Polynome vom Grad $\le 1$ dem Raum der linearen Funktionen.
+
+## Körpererweiterungen
+
+Ist $L$ ein Oberkörper von $K$, so ist $L$ mit seiner Addition und der eingeschränkten Multiplikation $K \times L \rightarrow L$ als skalare Multiplikation ein $K$-Vektorraum. Die nachzuweisenden Regeln ergeben sich unmittelbar aus den Körperaxiomen für $L$. Diese Beobachtung spielt eine wichtige Rolle in der Körpertheorie.
+
+Beispielsweise ist $\Complex$ auf diese Weise ein zweidimensionaler $\R$-Vektorraum; eine Basis ist $\{1, \mathrm i\}$. Ebenso ist $\R$ ein unendlichdimensionaler $\mathbb Q$-Vektorraum, bei dem eine Basis jedoch nicht konkret angegeben werden kann.
+
+# Lineare Abbildungen
+
+Lineare Abbildungen sind die Abbildungen zwischen zwei Vektorräumen, die die Struktur des Vektorraums erhalten. Sie sind die Homomorphismen zwischen Vektorräumen im Sinne der universellen Algebra. Eine Funktion $f \colon U \to V$ zwischen zwei Vektorräumen $U$ und $V$ über demselben Körper $K$ heißt genau dann linear, wenn für alle $a, b \in U$ und alle $\lambda \in K$
+
+erfüllt sind. Das heißt, $f$ ist kompatibel mit den Strukturen, die den Vektorraum konstituieren: der Addition und der Skalarmultiplikation. Zwei Vektorräume heißen isomorph, wenn es eine lineare Abbildung zwischen ihnen gibt, die bijektiv ist, also eine Umkehrfunktion besitzt. Diese Umkehrfunktion ist dann automatisch ebenfalls linear. Isomorphe Vektorräume unterscheiden sich nicht bezüglich ihrer Struktur als Vektorraum.
+
+# Basis eines Vektorraums
+
+Für endlich viele $v_1, \dotsc, v_n \in V$ und $\alpha_1, \dotsc, \alpha_n \in K$ bezeichnet man die Summe
+
+~~~
+s = \alpha_1v_1+\dotsb+\alpha_nv_n = \sum_{i=1}^n\alpha_iv_i
+~~~
+
+als Linearkombination der Vektoren $v_1, \dotsc, v_n$. Dabei ist $s$ selbst wieder ein Vektor aus dem Vektorraum $V$.
+
+Ist $S$ eine Teilmenge von $V$, so wird die Menge aller Linearkombinationen von Vektoren aus $S$ die lineare Hülle von $S$ genannt. Sie ist ein Untervektorraum von $V$, und zwar der kleinste Untervektorraum, der $S$ enthält.
+
+Eine Teilmenge $S$ eines Vektorraums $V$ heißt linear abhängig, wenn sich der Nullvektor auf nicht-triviale Weise als eine Linearkombination von Vektoren $v_1, \dotsc, v_n \in S$ ausdrücken lässt. "Nicht-trivial" bedeutet, dass mindestens ein Skalar (ein Koeffizient der Linearkombination) von null verschieden ist. Andernfalls heißt $S$ linear unabhängig.
+
+Eine Teilmenge $B$ eines Vektorraums $V$ ist eine Basis von $V$, wenn $B$ linear unabhängig ist und die lineare Hülle von $B$ der ganze Vektorraum ist.
+
+Unter Voraussetzung des Auswahlaxioms lässt sich mit dem Lemma von Zorn beweisen, dass jeder Vektorraum eine Basis hat (er ist frei), wobei diese Aussage im Rahmen von Zermelo-Fraenkel äquivalent zum Auswahlaxiom ist. Dies hat weitreichende Konsequenzen für die Struktur eines jeden Vektorraums: Zunächst einmal lässt sich zeigen, dass je zwei Basen eines Vektorraums dieselbe Kardinalität haben, sodass die Kardinalität einer beliebigen Basis eines Vektorraums eine eindeutige Kardinalzahl ist, die man als Dimension des Vektorraums bezeichnet. Zwei Vektorräume über demselben Körper sind nun genau dann isomorph, wenn sie dieselbe Dimension haben, denn aufgrund der Gleichmächtigkeit zweier Basen von zwei Vektorräumen existiert eine Bijektion zwischen ihnen. Diese lässt sich zu einer bijektiven linearen Abbildung, also einem Isomorphismus der beiden Vektorräume, fortsetzen. Ebenso lässt sich zeigen, dass beliebige lineare Abbildungen durch die Bilder von Elementen einer Basis festgelegt sind. Dies ermöglicht die Darstellung jedweder linearer Abbildungen zwischen endlichdimensionalen Vektorräumen als Matrix. Dies lässt sich auf unendlichdimensionale Vektorräume übertragen, wobei jedoch sichergestellt werden muss, dass jede verallgemeinerte "Spalte" nur endlich viele von null verschiedene Einträge enthält, damit jeder Basisvektor auf eine Linearkombinationen von Basisvektoren im Zielraum abgebildet wird.
+
+Mittels des Basisbegriffs hat sich das Problem, ein Skelett in der Kategorie aller Vektorräume über einem gegebenen Körper zu finden, darauf reduziert, ein Skelett in der Kategorie der Mengen zu finden, das durch die Klasse der Kardinalzahlen gegeben ist. Jeder $d$-dimensionale Vektorraum lässt sich auch als die $d$-fache direkte Summe des zugrunde liegenden Körpers auffassen. Die direkten Summen eines Körpers bilden also ein Skelett der Kategorie der Vektorräume über ihm.
+
+Die Linearfaktoren der Darstellung eines Vektors in den Basisvektoren heißen Koordinaten des Vektors bezüglich der Basis und sind Elemente des zugrunde liegenden Körpers. Erst durch Einführung einer Basis werden jedem Vektor seine Koordinaten bezüglich der gewählten Basis zugeordnet. Dadurch wird das Rechnen erleichtert, insbesondere wenn man statt Vektoren in "abstrakten" Vektorräumen ihre zugeordneten "anschaulichen" Koordinatenvektoren verwenden kann.
+
+# Untervektorraum
+
+Ein Untervektorraum (auch linearer Unterraum) ist eine Teilmenge eines Vektorraums, die selbst wieder ein Vektorraum über demselben Körper ist. Dabei werden die Vektorraumoperationen auf den Untervektorraum vererbt. Ist $V$ ein Vektorraum über einem Körper $K$, so bildet eine Teilmenge $U \subseteq V$ genau dann einen Untervektorraum, wenn die folgenden Bedingungen erfüllt sind:
+
+Die Menge $U$ muss also abgeschlossen bezüglich der Vektoraddition und der Skalarmultiplikation sein. Jeder Vektorraum enthält zwei triviale Untervektorräume, nämlich zum einen sich selbst, zum anderen den Nullvektorraum $\{0\}$, der nur aus dem Nullvektor besteht. Da $U$ selbst ein Vektorraum ist, impliziert dies insbesondere die notwendige Bedingung, dass $U$ den Nullvektor enthalten muss. Jeder Unterraum ist Bild eines anderen Vektorraums unter einer linearen Abbildung in den Raum und Kern einer linearen Abbildung in einen anderen Vektorraum. Aus einem Vektorraum und einem Untervektorraum kann man durch Bildung von Äquivalenzklassen einen weiteren Vektorraum, den Quotientenraum oder Faktorraum, bilden, was maßgeblich mit der Eigenschaft eines Unterraums zusammenhängt, ein Kern zu sein, siehe auch Homomorphiesatz.
+
+# Verknüpfung von Vektorräumen
+
+Zwei oder mehrere Vektorräume können auf verschiedene Weisen miteinander verknüpft werden, sodass ein neuer Vektorraum entsteht.
+
+## Direkte Summe
+
+Die direkte Summe zweier Vektorräume $V, W$ über dem gleichen Körper besteht aus allen geordneten Paaren von Vektoren, von denen die erste Komponente aus dem ersten Raum und die zweite Komponente aus dem zweiten Raum stammt:
+
+~~~
+V \oplus W := \left\{\left(v, w\right)\mid v \in V, w \in W\right\}
+~~~
+
+Auf dieser Menge von Paaren wird dann die Vektoraddition und die Skalarmultiplikation komponentenweise definiert, wodurch wiederum ein Vektorraum entsteht. Die Dimension von $V \oplus W$ ist dann gleich der Summe der Dimensionen von $V$ und $W$. Häufig werden die Elemente von $V \oplus W$ statt als Paar $(v,w)$ auch als Summe $v+w$ geschrieben. Die direkte Summe kann auch auf die Summe endlich vieler und sogar unendlich vieler Vektorräume verallgemeinert werden, wobei im letzteren Fall nur endlich viele Komponenten ungleich dem Nullvektor sein dürfen.
+
+## Direktes Produkt
+
+Das direkte Produkt zweier Vektorräume $V, W$ über dem gleichen Körper besteht, wie die direkte Summe, aus allen geordneten Paaren von Vektoren der Form
+
+~~~
+V \times W = \left\{\left(v, w\right)\mid v \in V, w \in W\right\}
+~~~
+
+Die Vektoraddition und die Skalarmultiplikation werden wieder komponentenweise definiert und die Dimension von $V \times W$ ist wieder gleich der Summe der Dimensionen von $V$ und $W$. Bei dem direkten Produkt unendlich vieler Vektorräume dürfen jedoch auch unendlich viele Komponenten ungleich dem Nullvektor sein, wodurch es sich in diesem Fall von der direkten Summe unterscheidet.
+
+## Tensorprodukt
+
+Das Tensorprodukt zweier Vektorräume $V, W$ über dem gleichen Körper wird durch
+
+~~~
+V \otimes W
+~~~
+
+notiert. Die Elemente des Tensorproduktraums haben dabei die bilineare Darstellung
+
+~~~
+\sum_{i \in I} \sum_{j \in J} a_{ij} (v_i \otimes w_j)
+~~~
+
+wobei $a_{ij}$ Skalare sind, $(v_i)_{i \in I}$ eine Basis von $V$ ist und $(w_j)_{j \in J}$ eine Basis von $W$ ist. Ist $V$ oder $W$ unendlichdimensional, dürfen hierbei wieder nur endlich viele Summanden ungleich null sein. Die Dimension von $V \otimes W$ ist dann gleich dem Produkt der Dimensionen von $V$ und $W$. Auch das Tensorprodukt kann auf mehrere Vektorräume verallgemeinert werden.
+
+# Vektorräume mit zusätzlicher Struktur
+
+In vielen Anwendungsbereichen in der Mathematik, etwa der Geometrie oder Analysis, ist die Struktur eines Vektorraums nicht ausreichend, etwa erlauben Vektorräume an sich keine Grenzwertprozesse, und man betrachtet daher Vektorräume mit bestimmten zusätzlich auf ihnen definierten Strukturen, die mit der Vektorraumstruktur in gewissem Sinn kompatibel sind. Beispiele:
+
+Bei all diesen Beispielen handelt es sich um topologische Vektorräume. In topologischen Vektorräumen sind die analytischen Konzepte der Konvergenz, der gleichmäßigen Konvergenz und der Vollständigkeit anwendbar. Ein vollständiger normierter Vektorraum heißt Banachraum, ein vollständiger Prähilbertraum heißt Hilbertraum.
+
+# Historische Anmerkung
+
+Bartel Leendert van der Waerden merkt an, dass seines Wissens der Begriff "n-dimensionaler Vektorraum" zum ersten Mal von Hermann Günther Graßmann in seinem Buch "Die lineale Ausdehnungslehre" von 1844 explizit definiert wurde. Implizit gearbeitet wird mit dem Strukturbegriff in diversen Zusammenhängen natürlich schon wesentlich früher.

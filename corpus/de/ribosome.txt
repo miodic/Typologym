@@ -1,0 +1,91 @@
+title: Ribosom
+qid: Q42244
+lang: de
+topic: biology
+revision: 268768339
+url: https://de.wikipedia.org/wiki/Ribosom
+license: CC BY-SA 4.0
+
+Ribosomen sind die makromolekularen Komplexe in Zellen, an denen Proteine hergestellt werden. Hierbei wird die Nukleotidsequenz (Basensequenz) eines Messenger-Ribonukleinsäure-Einzelstrangs (mRNA) in die Aminosäurensequenz der Polypeptidkette eines Proteins übersetzt. Diese Umwandlung der in der RNA gespeicherten Information in eine Abfolge von verknüpften Aminosäuren heißt Translation (lateinisch für Übersetzung) und ist in allen Lebewesen ein zentraler Bestandteil der Proteinbiosynthese. Die dabei wirksame Übersetzungsregel wird als Genetischer Code bezeichnet. In der Zelle geschieht die Translation, nachdem die in der Abfolge von Basenpaaren des DNA-Doppelstrangs niedergelegte Erbinformation eines Gens in die Sequenz des mRNA-Einzelstrangs umgeschrieben (transkribiert) worden ist.
+
+Ribosomen sind aus Ribosomaler RNA, englisch Ribosomal ribonucleic acid (rRNA) und Proteinen (rProtein, auch r-Protein) aufgebaut und finden sich im Cytoplasma sowie in Zellorganellen, die aufgrund ihres endosymbiotischen Ursprungs eine eigene Technik zur Proteinbiosynthese besitzen, wie den Mitochondrien und Chloroplasten. Auch bei einigen Viren sind in den Viruspartikeln Ribosomen enthalten, die von den Wirtszellen stammen, ohne dass sie in diesen eine Funktion erfüllen; beispielsweise sorgen diese bei den Arenaviren für das "sandfarbige" Aussehen (lateinisch arena 'Sand').
+
+# Aufbau und Arten
+
+Ribosomen sind granuläre Partikel mit einem Durchmesser von etwa 20-25 nm. Sie bestehen zu etwa zwei Dritteln aus RNA (rRNA) und einem Drittel aus ribosomalen Proteinen. Sie setzen sich in allen Organismen aus zwei unterschiedlich großen und funktionell verschiedenen Untereinheiten zusammen. Die Masse der Ribosomen wird durch ihr Sedimentationsverhalten charakterisiert, das in Svedberg-Einheiten (S) angegeben wird. Während der Translation assemblieren sie zu einem funktionalen Komplex, wobei die große Untereinheit in der Proteinbiosynthese die Aminosäuren zur Kette verknüpft (Peptidyltransferaseaktivität), und die kleine Untereinheit für die mRNA-Erkennung verantwortlich ist. Beide Untereinheiten bestehen aus Proteinen und rRNA, wobei die Proteine für den Zusammenhalt und die richtige Positionierung zuständig sind, die eigentlichen Reaktionen hingegen werden durch die rRNAs vorgenommen. Beide Untereinheiten werden bei Eukaryonten in den Nucleoli innerhalb der Zellkerne gebildet und werden dann durch die Kernporen ins Cytoplasma geleitet.
+
+## Prokaryotische Ribosomen
+
+Die Anzahl von Ribosomen je Zelle liegt bei Prokaryoten in der Größenordnung von 10.000, beispielsweise besitzt ein einzelnes E.-coli-Bakterium etwa 20.000 Ribosomen. Die Ribosomen haben einen Sedimentationskoeffizienten von 70S und eine molare Masse von etwa 2,5 MDa. Bei Magnesiumkonzentrationen unter 1 mmol/l zerfällt das 70S-Ribosom zu einer 50S- und einer kleineren 30S-Untereinheit. Die 30S-Untereinheit (0,9 MDa) ist aus 21 verschiedenen ribosomalen Proteinen und einer ribosomalen RNA (16S-rRNA) zusammengesetzt. In der 50S-Untereinheit (1,6 MDa) finden sich 31 verschiedene Proteine und zwei rRNAs (23S- und 5S-rRNA).
+
+Die Proteine der kleinen Untereinheit werden mit "s" (englisch small 'klein'), die der großen Untereinheit mit "L" (engl. large 'groß') gekennzeichnet. Ihre Aminosäuresequenzen besitzen keine besonderen Gemeinsamkeiten, sind aber reich an positiv geladenen Aminosäuren wie L-Lysin oder L-Arginin. Dies erlaubt eine bessere Interaktion mit den negativ geladenen rRNAs. Das größte bakterielle, ribosomale Protein ist S1 mit 61,2 kDa und 557 Aminosäuren, das kleinste ist L34 mit 5,4 kDa und 34 Aminosäuren.
+
+## Eukaryotische Ribosomen
+
+In eukaryotischen Zellen befinden sich die Ribosomen im Cytoplasma (nicht im Karyoplasma des Zellkerns). Daneben kommen spezielle Ribosomen auch in einigen Organellen vor, wenn diese über eigene DNA verfügen:
+
+## Cytosolische Ribosomen
+
+Man schätzt die Zahl cytosolischer Ribosomen je Zelle auf zwischen 10^5 und über 10^7, womit eukaryotische Zellen weitaus mehr Ribosomen besitzen als prokaryotische. Die Anzahl ist vom Zelltyp abhängig und zwar von der Proteinsyntheserate der Zelle. So ist die Ribosomenanzahl in Leberzellen besonders hoch. Außerdem sind die eukaryotischen Ribosomen des Cytosols auch größer, sie haben einen Durchmesser von etwa 25 nm. Diese haben eine molare Masse von etwa 4,2 MDa, der Sedimentationskoeffizient beträgt 80S. Bei der großen Untereinheit liegt er bei 60S (2,8 MDa) und bei seiner kleinen Untereinheit bei 40S (1,4 MDa). Die kleine Untereinheit besteht in Säugern aus 33 Proteinen und einer rRNA (18S rRNA), die große Untereinheit aus 49 Proteinen und drei rRNAs (28S, 5,8S und 5S). Cytosolische Ribosomen höherer Eukaryoten sind komplexer als die niederer Eukaryoten. So ist die 28S rRNA in Backhefe 3.392 Nukleotide lang, in Säugern wie der Ratte dagegen 4.718 Nukleotide. Auch die 18S rRNA ist in Backhefe kleiner als in der Ratte (1799 gegenüber 1.874 Nukleotide).
+
+Die eigentliche katalytische Funktion besitzt die rRNA, wohingegen die Proteine eher am Rand des Ribosoms sitzen. In Eukaryoten gibt es außer den freien cytoplasmatischen Ribosomen auch membrangebundene Ribosomen, die an die Membran des rauen Endoplasmatischen Retikulums (ER) gebunden sind (s. u.). Die Bildung der ribosomalen Untereinheiten findet im Nucleolus statt. Zellen mit hoher Proteinsyntheserate haben deshalb besonders gut ausgeprägte Nucleoli. Freie und membrangebundene Ribosomen haben die gleiche Struktur und können zwischen den Funktionen wechseln.
+
+Die Schreibweise eukaryotischer ribosomaler Proteine ist nicht ganz einheitlich. In Backhefe werden Proteine der großen Untereinheit mit "Rpl", die der kleinen mit "Rps" bezeichnet. Bei den entsprechenden Proteinen der Säuger verwendet man auch die Großschreibung RPL bzw. RPS.
+
+## Mitoribosomen und Plastoribosomen
+
+Die Ribosomen aus Mitochondrien und Chloroplasten sind den prokaryotischen Ribosomen ähnlich, was die Endosymbiontenhypothese stützt. Die mitochondrialen Ribosomen des Menschen und anderen Säugern bestehen aus vielen Proteinen, von denen 21 nur in Mitochondrien vorkommen, und erzeugen nur mitochondriale Membranproteine.
+
+## 80S-Ribosomen in komplexen Plastiden
+
+Im Gegensatz dazu können die komplexen Plastiden etwa der Chlorarachniophyten mit einem zusätzlichen Zellkern (Nucleomorph) eigene eukaryotische 80S-Ribosomen enthalten. Die komplexen Plastiden werden als Resultat einer sekundären Endosymbiose gedeutet (sekundäre Plastiden).
+
+## Freie und membrangebundene Ribosomen
+
+Ribosomen können in eukaryotischen Zellen nach dem Ort ihrer Synthesetätigkeit unterschieden werden. Freie Ribosomen liegen im Cytoplasma verstreut und erzeugen Proteine, die ihre Aufgabe meistens ebenfalls im Zellplasma wahrnehmen. Membrangebundene Ribosomen sind mit der Membran des Endoplasmatischen Retikulums verbunden. Die dort synthetisierten Proteine werden mittels des cotranslationalen Proteintransportes in das Lumen des Endoplasmatischen Reticulums geleitet. Membrangebundene Ribosomen findet man gehäuft in sekretbildenden Zellen wie z. B. in der Bauchspeicheldrüse.
+
+# Funktionsweise
+
+Die Funktionsweise des Ribosoms während der Translation kann durch das Dreistellenmodell charakterisiert werden. Demnach besitzt das Ribosom drei tRNA-Bindungsstellen, die A-(Aminoacyl-), P-(Peptidyl-) und E-(Exit-)Stelle. Während des Elongationszyklus oszilliert das Ribosom zwischen zwei Zuständen, dem prä- und dem post-translationalen Zustand, wobei zwei der drei tRNA-Bindungsstellen mit einer tRNA besetzt sind. Im prätranslationalen Zustand sind die A- und P-Stelle besetzt, wobei die P-Stelle die tRNA mit der Polypeptidkette trägt und die A-Stelle von der neu hinzugekommenen Aminoacyl-tRNA besetzt ist. Im Ribosom wird nun die Polypeptidkette mittels Peptidyltransferase von der P-Stellen-tRNA auf die A-Stellen-tRNA übertragen. Danach wechselt das Ribosom in den posttranslationalen Zustand und wandert um drei Basen auf der mRNA weiter, wodurch die vorherige A-Stellen-tRNA zur P-Stellen-tRNA wird und die nun leere ehemalige P-Stellen-tRNA über die E-Stelle (Exit) aus dem Ribosom geschleust wird. Dabei ist eine Translokase (EF-G) beteiligt.
+
+Die beiden Hauptzustände des Ribosoms (prä- und posttranslational) sind durch eine hohe Aktivierungsenergie-Barriere voneinander getrennt. Die zentrale Rolle der beiden Elongationsfaktoren besteht darin, diese Energiebarriere zu erniedrigen und so das Ribosom in den jeweils anderen Zustand zu versetzen.
+
+Manchmal formieren sich mehrere prokaryotische Ribosomen an demselben mRNA-Molekül perlschnurartig zu einem Polysom.
+
+Nachdem ein Peptid im Ribosom verknüpft wurde, durchwandert es einen ribosomalen Tunnel. Dieser besteht größtenteils aus rRNA und tritt aus der großen ribosomalen Untereinheit aus. Er hat eine Länge von ca. 100 A (10 nm) und einen durchschnittlichen Durchmesser von 15 A (1,5 nm). An dessen engster Stelle wird der Kanal durch zwei konservierte ribosomale Proteine begrenzt, L4e und L22.
+
+# Ribophagie
+
+Der Abbau von Ribosomen ist noch nicht vollständig verstanden. Er wird in der Regel unter Nährstoffmangel eingeleitet. Für Bakterien wie E. coli wurde vorgeschlagen, dass intakte 70S-Ribosomen zunächst in beide Untereinheiten zerfallen. Unter Mangelbedingungen wird die Translation in der Zelle heruntergefahren, so dass viele Ribosomen inaktiv sind. Die beiden Untereinheiten sind wesentlich empfindlicher gegenüber Ribonukleasen (RNasen) als ein intaktes Ribosom, da sie eine größere Angriffsfläche bieten. Danach könnten auch Exonukleasen die ribosomale RNA weiter abbauen.
+
+Für Backhefe, einen Eukaryot, wurde ein mit "Ribophagie" bezeichneter Autophagieweg vorgeschlagen. Dieser lehnt an die Begriffe Mitophagie (Abbau von Mitochondrien), Pexophagie (Abbau von Peroxisomen) und Reticulophagie (Abbau des Endoplasmatischen Retikulums) an. Unter Nährstoffmangel baut Hefe Ribosomen auf einem Weg ab, der ähnlich wie bei Prokaryoten beginnt. Zunächst werden die beiden Untereinheiten getrennt. Eine Ubiquitinligase entfernt dann Ubiquitin an der 60S-Untereinheit, welche dann in einem Vesikel zur Vakuole transportiert wird. Dies erscheint zunächst paradox, da Ubiquitin ein allgemeines Abbausignal für die meisten Proteine ist. Von den Autoren wurde vorgeschlagen, dass eine Ubiquitinligase die 60S-Untereinheit zunächst für den Abbauweg markiert, der Prozess aber erst durch die Ubiquitinprotease endgültig ablaufen kann.
+
+# Strukturaufklärung
+
+Ribosomen wurden durch den Forscher Albert Claude Mitte des 20. Jahrhunderts entdeckt. 1940 hatte er mit Hilfe der Dunkelfeldmikroskopie RNA-enthaltende Granula aus dem Cytosol tierischer Zellen identifiziert, die kleiner als Mitochondrien waren. Er bezeichnete diese als "Mikrosomen", spätere Analysen zeigten, dass sie Komplexe aus Phospholipiden und Ribonukleinproteinen waren. Heutzutage werden Fragmente des ERs als Mikrosomen bezeichnet. Durch Fortschritte in der Elektronenmikroskopie gelang es 1955 George Emil Palade, jene "Mikrosomen" eindeutig als Bestandteile einer Zelle und nicht bloß als Artefakte von Zelltrümmern zu identifizieren. Es gab immer mehr Hinweise darauf, dass diese Ribonukleinproteinpartikel etwas mit der Translation zu tun hatten. 1959, wurde auch der Beweis in E. coli erbracht, dass Ribosomen für die Biosynthese von Polypeptiden notwendig sind.
+
+1958 griff Richard B. Roberts in einem Symposium den Vorschlag auf, den Namen "Mikrosom" bzw. "mikrosome Partikel" auf den besserklingenden und einfachen Namen - so Roberts - "Ribosom" zu ändern. Diese Abkürzung verweist auf die Art der Partikel, Komplexe aus RNA und Proteinen (Ribonukleopartikel). Die Bezeichnung "Ribosom" konnte sich durchsetzen und wird im heutigen Sprachgebrauch ausschließlich verwendet.
+
+Wegen ihrer Kleinheit konnten erst in jüngerer Zeit hochauflösende Strukturen von Ribosomen gewonnen werden, wenngleich der grobe molekulare Aufbau seit den 1970er-Jahren bekannt ist. Einige Details ribosomaler Proteine konnten mittels Affinitätsmarkierung und chemisches Quervernetzen (crosslinking) aufgeklärt werden. Ende 2000 wurde zum ersten Mal die 50S-Untereinheit des Archaeon Haloarcula marismortui in einer Auflösung von 2,4 A aufgeklärt. In dieser Auflösung kann man einzelne Moleküle auflösen. Zeitgleich wurde auch die Strukturen der kleinen ribosomalen Untereinheit aus Thermus thermophilus in einer atomaren Auflösung von 3 A publiziert. Da zu diesem Zeitpunkt keine Strukturdaten des kompletten Ribosoms vorlagen, wurden die vorhandenen Daten genutzt, um das prokaryotische Ribosom zu rekonstruieren.
+
+Während die A und P-Stelle schon länger bekannt waren, wurde die E-Stelle erst 1981 entdeckt (Knud Nierhaus und Kollegen, Alpha-Epsilon-Theorie der Bindung der tRNA im Ribosom).
+
+2005 wurden zum ersten Mal die kristallographischen Strukturdaten eines intakten Ribosom aus E. coli in einer Auflösung von 3,5 A vorgestellt. Nahezu zeitgleich konnte eine andere Forschergruppe eine Struktur präsentieren, die mit Hilfe der Cryoelektronenmikroskopie gewonnen wurde. Die Auflösung war mit über 10 A vergleichsweise gering, zeigte aber eine Momentaufnahme der Translation am Translokon.
+
+Später wurden immer mehr Strukturdaten von (prokaryotischen) Ribosomen veröffentlicht, die gerade mRNAs oder tRNAs gebunden hatten und damit einen besseren Einblick auf die Prozesse der Translation gewährten.
+
+Für das eukaryotische Ribosom (80S) gibt es noch keine vergleichbaren Strukturdaten. Eine dreidimensionale Rekonstruktion ist indes aus den gesammelten Daten der Kryoelektronenmikroskopie, der Röntgenkristallographie einzelner ribosomalen Komponenten sowie Homologievergleiche mit prokaryontischen Ribosomen möglich.
+
+Die kleine Untereinheit (SSU) zeigt beim Vergleich von Bakterien, Archaaen und Eukaryoten (Cytosol) charakteristische Unterschiede: die SSU der Bakterien besteht aus einem sog. Körper (englisch body), einer Platte (en. platform) und einem Kopf (en. head), bei den Archaeen kommt noch ein Schnabel (en. bill) genannte Ausstülpung am Kopf hinzu, bei Eukaryoten (Cytosol) darüber hinaus noch zwei benachbarte Lappen (en. lobes) am Körper. Insgesamt wird die Struktur von Bakterien über Archaeen bis hin zu Eukaryoten immer komplexer.
+
+Thomas A. Steitz, Ada Yonath und Venkatraman Ramakrishnan erhielten für ihre Arbeit an der Strukturaufklärung 2009 den Nobelpreis für Chemie.
+
+# Ursprung
+
+Der Ursprung der Ribosomen wird in der RNA-Welt vermutet, in der ein selbstreplizierender Komplex erst später die Fähigkeit zur Proteinsynthese entwickelte, als dafür ausreichend Aminosäuren zur Verfügung standen. Die katalytischen Fähigkeiten der RNA (Ribozym) sind ein zentraler Bestandteil der RNA-Welt-Hypothese. Untersuchungen legen nahe, dass diese Ribosomen-Vorläufer, die ausschließlich aus rRNA aufgebaut waren, die Fähigkeit zur Bildung von Peptidbindungen entwickelt haben könnten. Darüber hinaus gibt es eine starke Evidenz, dass ursprüngliche Ribosomen selbstreplizierende Komplexe waren, in denen die rRNA informationelle, strukturelle und katalytische Zwecke hatte, da sie tRNA und Proteine für die ribosomale Selbstreplikation codiert haben könnte. Die hypothetischen DNA-freien zellulären Organismen, die mit solcher selbstreplizierender RNA ausgestattet waren, nennt man Ribozyten.
+
+Als sich in der RNA-Welt unter noch präbiotischen Bedingungen allmählich Aminosäuren anreicherten, könnte ihre Wechselwirkung mit der katalytischen RNA sowohl deren Wirkungsbereich als auch ihre Effizienz erhöht haben. Der selektive Druck, Proteine in die selbstreplizierenden Mechanismen der Ribosomen einzubauen, könnte die treibende Kraft für die Evolution der Ribosomen von einer ursprünglich selbstreplizierenden Maschine in ihre heutige Form als Translationsmaschine gewesen sein, da dies die Kapazität der Selbstreplikation erhöht hätte.
+
+# Entstehung der DNA
+
+Die Speicherung des Genoms in Form der DNA-Doppelhelix erscheint als eine erst spätere Zutat. DNA-Replikation und Transkription sind bei Bakterien auf der einen und Archaeen und Eukaryoten (Neomura) auf der anderen Seite so stark verschieden, dass die Annahme eines gemeinsamen Ursprungs (Homologie) unwahrscheinlich erscheint. Stattdessen könnten diese beiden Gruppen - ausgehend von primitiven zellulären Organismen mit Ribosomen - die Fähigkeit zur Speicherung der Erbinformation in DNA jeweils für sich erworben haben, mutmaßlich mit Hilfe von DNA-Viren. Nach dieser Annahme hatten sich zuvor die DNA-Viren aus den ursprünglicheren RNA-Viren entwickelt, um ihr Genom besser vor Attacken durch die Wirtszellen zu schützen, was das Ende der reinen RNA-Welt bedeutete.
