@@ -3,7 +3,7 @@
 use alloc::string::String;
 use core::fmt::Write;
 
-use coding::Value;
+use api::Value;
 use corpus::Lang;
 
 /// A solve time with tenths: `0:42,1` or `1:02:03,4` in German, with a point in English.

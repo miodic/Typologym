@@ -362,7 +362,6 @@ h1, h2, h3 { line-height: 1.25; }
 .achievement.earned .achievement-title::before { content: "◆ "; color: var(--accent); font-size: 0.8em; }
 .achievement-note { font-size: 0.9rem; text-align: right; }
 
-.preview-bar { max-width: none; flex-wrap: wrap; gap: 0.5rem 1rem; }
 
 @media (max-width: 900px) {
   .workbench { grid-template-columns: 1fr; }

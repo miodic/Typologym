@@ -3,8 +3,9 @@
 mod data;
 mod edit;
 mod editor;
+mod endpoints;
 mod format;
 mod highlight;
-pub(crate) mod preview;
 mod screens;
-mod strings;
+
+pub(crate) use screens::{home_page, problem_page, profile_section};

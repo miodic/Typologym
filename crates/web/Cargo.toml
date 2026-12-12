@@ -7,7 +7,6 @@ publish.workspace = true
 
 [dependencies]
 api.workspace = true
-coding.workspace = true
 corpus.workspace = true
 typing.workspace = true
 serde.workspace = true
