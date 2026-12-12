@@ -64,8 +64,8 @@ struct Response {
 
 impl Response {
     fn json<T: DeserializeOwned>(&self) -> T {
-        serde_json::from_slice(&self.body).unwrap_or_else(|err| {
-            panic!("{err}: {}", String::from_utf8_lossy(&self.body));
+        serde_json::from_slice(&self.body).unwrap_or_else(|error| {
+            panic!("{error}: {}", String::from_utf8_lossy(&self.body));
         })
     }
 
@@ -680,8 +680,9 @@ async fn migration_from_empty() {
     fs::create_dir_all(&dir).unwrap();
     let path = dir.join("typologym.db");
     let version = |path: &Path| -> u32 {
-        let conn = rusqlite::Connection::open(path).unwrap();
-        conn.query_row("PRAGMA user_version", [], |row| row.get(0))
+        let connection = rusqlite::Connection::open(path).unwrap();
+        connection
+            .query_row("PRAGMA user_version", [], |row| row.get(0))
             .unwrap()
     };
 

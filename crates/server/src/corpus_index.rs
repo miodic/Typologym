@@ -48,7 +48,7 @@ impl CorpusIndex {
             let lang_dir = dir.join(lang.as_str());
             let entries = match fs::read_dir(&lang_dir) {
                 Ok(entries) => entries,
-                Err(err) if err.kind() == io::ErrorKind::NotFound => continue,
+                Err(error) if error.kind() == io::ErrorKind::NotFound => continue,
                 Err(source) => return Err(read(&lang_dir, source)),
             };
             for entry in entries {

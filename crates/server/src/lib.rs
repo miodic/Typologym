@@ -209,9 +209,23 @@ impl AppState {
     }
 }
 
+pub fn runtime() -> Result<tokio::runtime::Runtime, Error> {
+    tokio::runtime::Builder::new_current_thread()
+        .enable_io()
+        .enable_time()
+        .build()
+        .map_err(Error::Runtime)
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn runtime_has_timers() {
+        let runtime = runtime().unwrap();
+        runtime.block_on(async { tokio::time::sleep(core::time::Duration::ZERO).await });
+    }
 
     fn parse(args: &[&str]) -> Result<Config, Error> {
         Config::from_args(args.iter().map(OsString::from))
