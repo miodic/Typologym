@@ -10,6 +10,7 @@ extern crate alloc;
 
 mod app;
 mod client;
+mod code;
 mod figures;
 mod i18n;
 mod layout;
@@ -20,6 +21,8 @@ mod result;
 mod runs;
 mod typing_view;
 
+#[doc(hidden)]
+pub use code::preview::code_preview;
 use leptos::either::EitherOf5;
 use leptos::prelude::*;
 

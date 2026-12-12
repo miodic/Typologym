@@ -250,3 +250,134 @@ h1, h2, h3 { line-height: 1.25; }
 .offer.resume { border-style: dashed; border-color: var(--accent); }
 .offer.resume .offer-name { color: var(--accent); }
 .marathon-state { display: inline-block; font-weight: 600; color: var(--text); }
+
+/* Code: home */
+.code-home .judge-down, .code-problem .judge-down { margin-bottom: 1.5rem; }
+.code-domains { display: grid; gap: 2rem; }
+.code-domain-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: 0.75rem; }
+.code-domain-head h2 { margin: 0 !important; }
+.code-progress { display: inline-flex; align-items: center; gap: 0.6rem; color: var(--muted); font-size: 0.9rem; font-variant-numeric: tabular-nums; }
+.bar { display: inline-block; width: 8rem; height: 0.45rem; border-radius: 999px; background: var(--line); overflow: hidden; }
+.bar-fill { display: block; height: 100%; background: var(--accent); border-radius: inherit; }
+.problems { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.5rem; }
+.problem-open {
+  width: 100%; display: grid; grid-template-columns: minmax(0, 1fr) 4rem 6rem 13rem; gap: 1rem; align-items: center;
+  padding: 0.7rem 1rem; text-align: left; cursor: pointer;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+}
+.problem-open:hover { border-color: var(--accent); }
+.problem-open:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.problem-title { font-weight: 550; }
+.difficulty { color: var(--accent); letter-spacing: 0.15em; font-size: 0.95rem; }
+.problem-best { display: contents; font-size: 0.9rem; font-variant-numeric: tabular-nums; }
+.problem-best > span { text-align: right; font-size: 0.9rem; font-variant-numeric: tabular-nums; }
+.problem-best > .muted { grid-column: span 2; }
+.best-time { color: var(--text); }
+.best-instr { color: var(--muted); }
+.best-instr.efficient { color: var(--accent); }
+.best-instr.efficient::before { content: "◆ "; font-size: 0.8em; }
+
+/* Code: problem */
+.page.code-problem { max-width: 96rem; }
+.back { background: none; border: 0; padding: 0; margin-bottom: 1rem; cursor: pointer; color: var(--muted); }
+.back:hover { color: var(--accent); }
+.problem-head { display: flex; align-items: baseline; gap: 1rem; }
+.problem-head h1 { margin-bottom: 0.75rem !important; }
+.task { max-width: var(--measure); margin: 0 0 0.6rem; }
+.task code, .verdict code, .signature-code { font-family: var(--mono); font-size: 0.9em; }
+.task code { background: var(--accent-soft); padding: 0.05rem 0.3rem; border-radius: 4px; }
+.signature { margin: 0 0 1.25rem; }
+.workbench { display: grid; grid-template-columns: minmax(0, 1fr) minmax(18rem, 26rem); gap: 1.5rem; align-items: start; }
+.editor-bar { display: flex; align-items: center; gap: 1.25rem; margin-top: 0.75rem; }
+.editor-bar .button { margin-left: auto; }
+.key-hint { font-size: 0.85rem; }
+.clock { font-variant-numeric: tabular-nums; font-size: 1.4rem; font-weight: 600; color: var(--muted); min-width: 4.5rem; }
+.clock.running { color: var(--text); }
+.clock.solved { color: var(--accent); }
+
+/* The editor: the textarea draws the caret and the selection, and the <pre> under it draws the text.
+   The highlight changes colours only, because a bold or italic glyph can differ in width. */
+.editor {
+  position: relative; height: clamp(18rem, 56vh, 46rem);
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden;
+}
+.editor:focus-within { border-color: var(--accent); }
+.editor-hl, .editor-input {
+  position: absolute; inset: 0; margin: 0; border: 0; padding: 0.9rem 1.1rem;
+  font-family: var(--mono); font-size: 0.95rem; line-height: 1.6; letter-spacing: 0;
+  font-variant-ligatures: none; tab-size: 4; white-space: pre; overflow: auto;
+}
+.editor-hl { color: var(--text); pointer-events: none; }
+.editor-hl code { font: inherit; }
+.editor-input {
+  z-index: 1; resize: none; outline: none; background: transparent;
+  color: transparent; caret-color: var(--text); -webkit-text-fill-color: transparent;
+}
+.editor-input::selection { background: rgb(47 111 106 / 0.25); }
+.hl-k { color: #8b3fa8; }
+.hl-b { color: #2b6cb0; }
+.hl-s { color: #3d7a2e; }
+.hl-n { color: #b4570e; }
+.hl-c { color: var(--muted); }
+.hl-o { color: #a0412d; }
+.hl-f { color: #1f5f9e; }
+@media (prefers-color-scheme: dark) {
+  .hl-k { color: #d19ae6; }
+  .hl-b { color: #7fb3e8; }
+  .hl-s { color: #9bcf7f; }
+  .hl-n { color: #f0a868; }
+  .hl-o { color: #e8957f; }
+  .hl-f { color: #8cc4f5; }
+}
+
+/* Code: verdicts */
+.verdict-column { min-width: 0; }
+.verdict-hint { margin: 0.5rem 0 0; }
+.verdict { padding: 1rem 1.2rem; border-radius: var(--radius); border: 1px solid var(--line); background: var(--surface); }
+.verdict p { margin: 0 0 0.5rem; }
+.verdict.ok { border-color: var(--accent); background: var(--accent-soft); }
+.verdict.bad { border-left: 3px solid var(--wrong); }
+.verdict.checking { color: var(--muted); }
+.verdict-title { font-weight: 600; font-size: 1.1rem; }
+.verdict.ok .verdict-title { color: var(--accent); }
+.verdict-figures { display: flex; gap: 1.5rem; align-items: baseline; flex-wrap: wrap; margin-bottom: 0.4rem; font-variant-numeric: tabular-nums; }
+.verdict-figures b { font-size: 1.8rem; font-weight: 600; }
+.verdict-figures .figure { flex-direction: row; gap: 0.4rem; align-items: baseline; }
+.target { color: var(--muted); }
+.target.met { color: var(--accent); }
+.verdict h3 { font-size: 0.85rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin: 1rem 0 0.3rem; }
+.earned { margin: 0; padding-left: 1.1rem; }
+.failing { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.3rem 0.9rem; margin: 0.5rem 0 0.75rem; }
+.failing dt { color: var(--muted); }
+.failing dd { margin: 0; overflow-wrap: anywhere; }
+.verdict-detail { font-family: var(--mono); font-size: 0.85rem; white-space: pre-wrap; overflow-wrap: anywhere; margin: 0.25rem 0 0.75rem; padding: 0.5rem 0.7rem; background: var(--bg); border-radius: 6px; }
+
+/* Code: profile */
+.code-profile h3 { font-size: 0.95rem; font-weight: 600; margin: 1rem 0 0.5rem; }
+.code-progress-list, .achievements { list-style: none; padding: 0; margin: 0; }
+.code-progress-row { display: grid; grid-template-columns: 9rem 8rem 1fr; gap: 1rem; align-items: center; padding: 0.3rem 0; font-variant-numeric: tabular-nums; }
+.achievement { display: flex; justify-content: space-between; gap: 1rem; padding: 0.4rem 0; border-bottom: 1px solid var(--line); color: var(--muted); }
+.achievement:last-child { border-bottom: 0; }
+.achievement.earned { color: var(--text); }
+.achievement.earned .achievement-title::before { content: "◆ "; color: var(--accent); font-size: 0.8em; }
+.achievement-note { font-size: 0.9rem; text-align: right; }
+
+.preview-bar { max-width: none; flex-wrap: wrap; gap: 0.5rem 1rem; }
+
+@media (max-width: 900px) {
+  .workbench { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .problem-open { grid-template-columns: minmax(0, 1fr) auto auto; gap: 0.3rem 0.8rem; }
+  .problem-open .difficulty { grid-column: 2 / -1; text-align: right; }
+  .problem-best > span { text-align: left; }
+  .problem-best > .muted { grid-column: 1 / -1; }
+  .code-domain-head { flex-direction: column; gap: 0.3rem; }
+  .editor { height: 50vh; }
+  .editor-hl, .editor-input { font-size: 0.85rem; padding: 0.7rem 0.8rem; }
+  .key-hint { display: none; }
+  .code-progress-row { grid-template-columns: 1fr auto; }
+  .code-progress-row .muted { grid-column: 1 / -1; }
+  .achievement { flex-direction: column; gap: 0.1rem; }
+  .achievement-note { text-align: left; }
+}
