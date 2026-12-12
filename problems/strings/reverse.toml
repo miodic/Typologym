@@ -1,0 +1,32 @@
+id = "reverse"
+domain = "strings"
+title.de = "Text umdrehen"
+title.en = "Reverse a text"
+task.de = "Gib `text` rückwärts zurück."
+task.en = "Return `text` backwards."
+difficulty = 1
+function = "reverse"
+params = ["text"]
+starter = '''
+def reverse(text):
+    pass
+'''
+target_instructions = 50
+
+[[tests]]
+args = ["abc"]
+expected = "cba"
+
+[[tests]]
+args = ["Straße"]
+expected = "eßartS"
+edge = true
+
+[[tests]]
+args = [""]
+expected = ""
+edge = true
+
+[[tests]]
+args = ["a"]
+expected = "a"

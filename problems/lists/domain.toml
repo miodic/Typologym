@@ -1,0 +1,7 @@
+id = "lists"
+name.de = "Listen"
+name.en = "Lists"
+description.de = "Aufgaben mit Listen: suchen, summieren, filtern und zusammenführen."
+description.en = "Tasks with lists: search, sum, filter, and merge."
+license = "MIT OR Apache-2.0"
+license_url = "https://opensource.org/licenses/MIT"

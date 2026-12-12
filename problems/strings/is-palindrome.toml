@@ -1,0 +1,36 @@
+id = "is-palindrome"
+domain = "strings"
+title.de = "Palindrom"
+title.en = "Palindrome"
+task.de = "Gib `True` zurück, wenn `text` vorwärts und rückwärts gleich lautet, sonst `False`. Groß- und Kleinschreibung zählen nicht."
+task.en = "Return `True` if `text` reads the same forwards and backwards, otherwise `False`. Upper and lower case do not matter."
+difficulty = 2
+function = "is_palindrome"
+params = ["text"]
+starter = '''
+def is_palindrome(text):
+    pass
+'''
+target_instructions = 90
+
+[[tests]]
+args = ["Anna"]
+expected = true
+
+[[tests]]
+args = ["Regallager"]
+expected = true
+
+[[tests]]
+args = ["abc"]
+expected = false
+
+[[tests]]
+args = ["Ab"]
+expected = false
+edge = true
+
+[[tests]]
+args = [""]
+expected = true
+edge = true

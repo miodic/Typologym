@@ -1,0 +1,35 @@
+id = "circle-area"
+domain = "math"
+title.de = "Kreisfläche"
+title.en = "Circle area"
+task.de = "Gib die Fläche eines Kreises mit dem Radius `radius` zurück. Nach `import math` steht die Zahl π als `math.pi` bereit."
+task.en = "Return the area of a circle with the radius `radius`. After `import math`, the number π is available as `math.pi`."
+difficulty = 1
+function = "circle_area"
+params = ["radius"]
+starter = '''
+def circle_area(radius):
+    pass
+'''
+target_instructions = 50
+
+[[tests]]
+args = [1]
+expected = 3.141592653589793
+tolerance = 1e-9
+
+[[tests]]
+args = [0]
+expected = 0.0
+tolerance = 1e-9
+edge = true
+
+[[tests]]
+args = [2.5]
+expected = 19.634954084936208
+tolerance = 1e-9
+
+[[tests]]
+args = [10]
+expected = 314.1592653589793
+tolerance = 1e-9

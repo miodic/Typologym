@@ -1,0 +1,36 @@
+id = "fibonacci"
+domain = "math"
+title.de = "Fibonacci-Zahl"
+title.en = "Fibonacci number"
+task.de = "Gib die `n`-te Fibonacci-Zahl zurück. Die Folge beginnt mit 0 und 1, jede weitere Zahl ist die Summe der beiden davor."
+task.en = "Return the `n`-th Fibonacci number. The sequence starts with 0 and 1, and every further number is the sum of the two before it."
+difficulty = 2
+function = "fibonacci"
+params = ["n"]
+starter = '''
+def fibonacci(n):
+    pass
+'''
+target_instructions = 750
+
+[[tests]]
+args = [0]
+expected = 0
+edge = true
+
+[[tests]]
+args = [1]
+expected = 1
+edge = true
+
+[[tests]]
+args = [2]
+expected = 1
+
+[[tests]]
+args = [10]
+expected = 55
+
+[[tests]]
+args = [50]
+expected = 12586269025
