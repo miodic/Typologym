@@ -175,6 +175,31 @@ earth-science: Cloud
 earth-science: Wind
 earth-science: Fossil
 earth-science: Ice age
+earth-science: Geology
+earth-science: Geologic time scale
+earth-science: Metamorphic rock
+earth-science: Rock cycle
+earth-science: Magma
+earth-science: Weathering
+earth-science: Fault (geology)
+earth-science: Pangaea
+earth-science: Tsunami
+earth-science: Cave
+earth-science: Valley
+earth-science: Island
+earth-science: Lake
+earth-science: Groundwater
+earth-science: Tide
+earth-science: Ocean current
+earth-science: Meteorology
+earth-science: Precipitation
+earth-science: Thunderstorm
+earth-science: Tornado
+earth-science: Tropical cyclone
+earth-science: Ozone layer
+earth-science: Greenhouse effect
+earth-science: Carbon cycle
+earth-science: Climate change
 mathematics: Pythagorean theorem
 mathematics: Prime number
 mathematics: Set (mathematics)

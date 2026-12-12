@@ -1,0 +1,49 @@
+title: Ozonschicht
+qid: Q79995
+lang: de
+topic: earth-science
+revision: 269186228
+url: https://de.wikipedia.org/wiki/Ozonschicht
+license: CC BY-SA 4.0
+
+Die Ozonschicht ist ein Bereich erhöhter Konzentration des Spurengases Ozon (O3) in der Erdatmosphäre, hauptsächlich in der unteren Stratosphäre. Etwa 90 % des atmosphärischen Ozons befinden sich in 15 bis 30 km Höhe, in etwa 40 km Höhe hat es seine höchste Volumenkonzentration von etwa 8 ppm. Es entsteht aus dem Luftsauerstoff, indem dessen Moleküle O2 durch den energiereichsten Anteil des Sonnenlichts (UV-C) zu Sauerstoffatomen gespalten werden. Die Atome verbinden sich dann sofort mit je einem weiteren O2 zu O3.
+
+Ozon selbst ist viel lichtempfindlicher als O2. Es absorbiert auch UV-B und schützt damit Pflanzen, Organismen, Tiere und Menschen vor Strahlenschäden. Wenn ein Ozon-Molekül ein UV-Photon absorbiert, wird es zwar gespalten, aber in den allermeisten Fällen bildet das freigesetzte O-Atom sofort wieder Ozon. Nur die Ausnahmen, hauptsächlich O + O3 {→} 2 O2, bedeuten einen Verlust von Ozon.
+
+Ozon hat großen Einfluss auf die Temperatur der Stratosphäre, einerseits über die UV-Absorption, andererseits absorbiert und emittiert es als gewinkeltes Molekül entsprechend seiner Resonanz um 9...10 {µ}m im Mittleren Infrarot und trägt so zum Treibhauseffekt bei.
+
+Die Temperatur steigt wegen der UV-Absorption durch Ozon von etwa -60 {°}C in 15 bis 20 km Höhe auf etwa 0 {°}C in 50 km Höhe an.
+
+Als Entdecker der Ozonschicht gelten die französischen Physiker Charles Fabry und Henri Buisson. Sie wiesen 1913 durch UV-spektroskopische Messungen Ozon in höheren Atmosphärenschichten nach.
+
+# Globale Verteilung
+
+Die effektive Lebensdauer des Ozons ist groß genug, dass es von den langsamen Strömungen der Stratosphäre global transportiert wird: Obwohl das meiste Ozon im Bereich des Äquators entsteht, befindet sich der überwiegende Teil des Ozons in gemäßigten und hohen Breiten, im Höhenbereich zwischen 15 und 25 Kilometern. Die Säulenhöhe, gemessen in Dobson-Einheiten (DU), beträgt in gemäßigten Breiten zwischen 300 und 400 DU, in höheren Breiten im Frühsommer teils über 500 DU, wobei 100 DU einer Stärke von 1 mm entsprechen. In den Tropen wird die Ozonschicht vom Aufstrom aus der Troposphäre auf 20 bis 30 km Höhe angehoben und auf 200 bis 300 DU ausgedünnt. Die global geringste Säulenhöhe beträgt im sogenannten Ozonloch, das sich regelmäßig im Frühjahr der Antarktis auftut, manchmal weit unter 200 DU.
+
+# Messung
+
+Die Ozonverteilung und dessen Konzentration können mit Stratosphärenballons bis 30 km und durch Messung der Infrarotstrahlung der Erde von künstlichen Erdsatelliten (Raumsonden) aus gemessen werden. Letzteres ist möglich, weil die entsprechend der Planckschen Strahlungskurve von der Erdoberfläche abgegebene Wärmestrahlung nach Durchtritt durch die Atmosphäre die durch die typischen Absorptionsmaxima der Treibhausgase verursachten Minima enthält. Bei Ozon ist das ein Bereich unterhalb 10 {µ}m Wellenlänge. Ballonsonden messen den Ozongehalt elektrochemisch mittels Kaliumjodidlösung und funken die Werte während ihres Aufstieges bis über 30 km laufend zur Erde. Ozon emittiert wie andere Treibhausgase seinerseits bei der charakteristischen Wellenlänge um 10 {µ}m entsprechend seiner Temperatur. Daher kann die Gesamtkonzentration bei Kenntnis der Druck- und Temperaturverteilung auch vom Boden und von Flugzeugen aus gemessen werden.
+
+# Prozesse
+
+Die Photolyse eines Sauerstoffmoleküls (O2) bei Wellenlängen unter 240 nm liefert zwei Sauerstoffatome, die sich jeweils an ein weiteres Sauerstoffmolekül binden, sodass zwei Ozonmoleküle entstehen:
+
+Ozon absorbiert langwelligeres UV-Licht, bis etwa 300 nm, wobei die Ozonmoleküle je ein Sauerstoffatom abspalten. Dieses Atom findet in den allermeisten Fällen gleich wieder Anschluss an ein Sauerstoffmolekül, sodass die Ozonmenge kaum abnimmt:
+
+In einer sauberen Stratosphäre ist der häufigste Verlustprozess die Reaktion eines Sauerstoffatoms mit einem Ozonmolekül. Dabei entstehen zwei gewöhnliche Sauerstoffmoleküle:
+
+Dies ist der sogenannte Ozon-Sauerstoff-Zyklus, bei dem die Menge von Ozon annähernd konstant bleibt.
+
+# Beobachtbarkeit
+
+Trotz der geringen Anzahl der Ozonmoleküle in 15 bis 30 km Höhe macht sich die Ozonschicht bei zwei atmosphärischen Phänomenen während der Dämmerung bemerkbar, die beide auf die Chappuis-Absorption zurückzuführen sind:
+
+# Erdgeschichte
+
+Vor etwa 3,5 Milliarden Jahren enthielt die Erdatmosphäre noch keinen freien Sauerstoff (O2). Mit dem Auftreten der ersten oxygen-phototrophen (bei der Photosynthese O2 freisetzenden) Mikroorganismen, wahrscheinlich Cyanobakterien, begann die Freisetzung von Sauerstoff (O2) aus Wasser. Der freigesetzte Sauerstoff (O2) gelangte aber vorerst nicht in die Atmosphäre, sondern wurde bei der Oxidation der im Wasser gelösten unedlen Metall-Ionen, vor allem Fe^2+, und des ebenfalls im Wasser gelösten Sulfids verbraucht. Erst als nach sehr langer Zeit diese Oxidationen abgeschlossen waren, konnte sich freier Sauerstoff in der Erdatmosphäre ansammeln. Diese Phase der Entwicklung der Erdatmosphäre wird als große Sauerstoffkatastrophe bezeichnet, seitdem besteht die Ozonschicht.
+
+# Ozonloch
+
+Als Bestandteil bestimmter Gase, insbesondere Fluorchlorkohlenwasserstoffen (FCKW), gelangen Chlor und Brom in die Stratosphäre, die dann durch katalytische Kreisprozesse zum Abbau des stratosphärischen Ozons beitragen. Dadurch erhöht sich die UV-B-Strahlung auf der Erdoberfläche, was nachteilige Auswirkungen auf Mensch und Natur hat, weil organische Stoffe photochemisch zerlegt werden. In der Polarnacht über der Antarktis entstehen Polare Stratosphärenwolken, für die es sonst in der trockenen Stratosphäre zu warm ist. In ihnen sind die Ozon abbauenden Stoffe gebunden und werden beim Sonnenaufgang im Frühjahr durch Photolyse massiv frei. Im unteren Teil der Stratosphäre wird dadurch das Ozon innerhalb weniger Wochen fast vollständig abgebaut. Erst wenn der Polarwirbel instabil wird, dringen ozonreichere Luftmassen in das Ozonloch ein und schließen es, während ozonarme Luft manchmal bis Südamerika und Australien vordringt und dort zu erhöhten UV-B-Werten führt. Auswirkungen sind zu erwarten, aber schwer zu erfassen. Im Jahr 1981 beschrieb Veerabhadran Ramanathan, dass allein der sehr starke Treibhauseffekt der Fluorchlorkohlenwasserstoffe die Erdatmosphäre bis zum Jahr 2000 um ein ganzes Grad erwärmen würde, wenn die Emissionen dieser Gase nicht dramatisch reduziert werden.
+
+Die stratosphärische Ozonschicht steht nicht in Verbindung mit dem bodennah vermehrt auftretenden Ozon bei Sommersmog.

@@ -1,0 +1,135 @@
+title: Geologic time scale
+qid: Q43521
+lang: en
+topic: earth-science
+revision: 1390223253
+url: https://en.wikipedia.org/wiki/Geologic_time_scale
+license: CC BY-SA 4.0
+
+The geologic time scale or geological time scale describes how geologic time is divided into standardised intervals. It uses the rock record together with the principles of chronostratigraphy to place rock sequences into their relative age positions, and geochronology techniques, such as radiometric dating, to precisely date the boundaries between them. The geologic time scale is used primarily by those in the Earth sciences (including geologists, paleontologists, geophysicists, geochemists, and paleoclimatologists) to describe the timing and relationships of events in geologic history. The time scale has been developed through the study of rock layers and the observation of their relationships and identifying features such as lithologies, paleomagnetic properties, and fossils.
+
+The definition of standardised international units of geological time is the responsibility of the International Commission on Stratigraphy (ICS), a constituent body of the International Union of Geological Sciences (IUGS), whose primary objective is to precisely define global chronostratigraphic units of the International Chronostratigraphic Chart (ICC) that are used to define divisions of geological time. The chronostratigraphic divisions are in turn used to define geochronologic units.
+
+# Principles
+
+The geologic time scale is a way of representing deep time based on events that have occurred throughout Earth's history, a time span of about 4.54 {±} 0.05 billion years. It arranges the rock record in chronological order by observing fundamental changes in stratigraphy that correspond to major geological or paleontological events. It combines the disciplines of chronostratigraphy, which studies the relationships between rock sequences to determine their relative ages, and geochronology, the science of dating rocks and other geological materials.
+
+## Chronostratigraphy
+
+Chronostratigraphy is the branch of stratigraphy that organises all the rocks of the Earth's crust into groups, known as chronostratigraphic units, based on their relative ages. A chronostratigraphic unit includes all rock sequences globally that were deposited during a particular time interval.
+
+Chronostratigraphy uses several key principles to determine the relative relationships of rocks and thus their chronostratigraphic position in the rock record.
+
+## Geochronology
+
+Geochronology is the study of geological time. It uses quantitative measurements (geochronometry), such as radiometric dating, to provide precise ages, and relative methods of dating (e.g. paleomagnetism and stable isotope ratios) to establish a timeframe for events in Earth's history. A geochronologic unit is an interval of time during which a chronostratigraphic unit formed. For example, all the rocks of the Silurian System (a chronostratigraphic unit) were deposited during the Silurian Period (a geochronologic unit).
+
+The age of a geochronologic unit can be refined and changed by improved dating techniques. However, the equivalent chronostratigraphic unit boundary remains unchanged. For example, in early 2022, the base of the Cambrian Period (a geochronologic unit) was revised from 541 Ma to 538.8 Ma but the rock definition of the boundary (GSSP) at the base of the Cambrian, and thus the boundary between the Ediacaran and Cambrian systems (chronostratigraphic units) has not been changed; rather, the absolute age has merely been refined.
+
+## Global Boundary Stratotype Section and Point (GSSP)
+
+Historically, regional geologic time scales were used due to the litho- and biostratigraphic differences around the world in time equivalent rocks. The ICS has long worked to reconcile conflicting terminology by standardising globally significant and identifiable stratigraphic horizons that can be used to define the lower boundaries of chronostratigraphic units. A Global Boundary Stratotype Section and Point (GSSP) defines the lower boundary of a stage as being at a precise point in a specific rock succession in a particular geographic location. These reference points are known informally as "golden" spikes. All the beds above the spike belong to one time interval and all those below it to another. This allows beds of a similar age around the world to be correlated with the strata that contain the golden spike. For example, the iridium anomaly produced by the Chicxulub asteroid impact marks the lower boundary of the Paleogene System and thus the boundary between the Cretaceous and Paleogene. Whilst the GSSP is defined at Oued Djerfane in Tunisia, strata containing the iridium anomaly are found worldwide.
+
+The Proterozoic (apart from the Ediacaran), Archean and Hadean are subdivided by absolute ages (Global Standard Stratigraphic Ages) rather than geological features. Proposals have been made to better reconcile these divisions with the rock record.
+
+# Divisions of geologic time
+
+The standard international units of the geologic time scale are published by the International Commission on Stratigraphy on the International Chronostratigraphic Chart. However, regional terms are still in use in some areas. The numeric values on the International Chronostratigraphic Chart are represented by the unit Ma (megaannum, for 'million years'). For example, 201.4 {±} 0.2 Ma, the lower boundary of the Jurassic Period, is defined as 201,400,000 years old with an uncertainty of 200,000 years. Other SI prefix units commonly used by geologists are Ga (gigaannum, billion years), and ka (kiloannum, thousand years), with the latter often represented in calibrated units (before present).
+
+The geologic time scale is divided into chronostratigraphic units and their corresponding geochronologic units:
+
+The subdivisions Early and Late are used as the geochronologic equivalents of the chronostratigraphic Lower and Upper, e.g., Early Triassic Period (geochronologic unit) is used in place of Lower Triassic System (chronostratigraphic unit).
+
+# Naming of geologic time
+
+The names of geologic time units are defined for chronostratigraphic units with the corresponding geochronologic unit sharing the same name with a change to the suffix (e.g. Phanerozoic Eonothem becomes the Phanerozoic Eon). Names of erathems in the Phanerozoic were chosen to reflect major changes in the history of life on Earth: Paleozoic (old life), Mesozoic (middle life), and Cenozoic (new life). Names of systems are diverse in origin, with some indicating chronologic position (e.g., Paleogene), while others are named for lithology (e.g., Cretaceous), geography (e.g., Permian), or are tribal (e.g., Ordovician) in origin. Most currently recognised series and subseries are named for their position within a system/series (early/middle/late); however, the International Commission on Stratigraphy advocates for all new series and subseries to be named for a geographic feature in the vicinity of its stratotype or type locality. The name of stages should also be derived from a geographic feature in the locality of its stratotype or type locality.
+
+Informally, the time before the Cambrian is often referred to as the Precambrian or pre-Cambrian (Supereon).
+
+# History of the geologic time scale
+
+## Early history
+
+The most modern geological time scale was not formulated until 1911 by Arthur Holmes (1890 - 1965), who drew inspiration from James Hutton (1726-1797), a Scottish Geologist who presented the idea of uniformitarianism or the theory that changes to the Earth's crust resulted from continuous and uniform processes. The broader concept of the relation between rocks and time can be traced back to (at least) the philosophers of Ancient Greece from 1200 BC to 600 AD. Xenophanes of Colophon (c. 570-487 BCE) observed rock beds with fossils of seashells located above the sea-level, viewed them as once living organisms, and used this to imply an unstable relationship in which the sea had at times transgressed over the land and at other times had regressed. This view was shared by a few of Xenophanes's scholars and those that followed, including Aristotle (384-322 BC) who (with additional observations) reasoned that the positions of land and sea had changed over long periods of time. The concept of deep time was also recognized by Chinese naturalist Shen Kuo (1031-1095) and Islamic scientist-philosophers, notably the Brothers of Purity, who wrote on the processes of stratification over the passage of time in their treatises. Their work likely inspired that of the 11th-century Persian polymath Avicenna (Ibn Sina, 980-1037) who wrote in The Book of Healing (1027) on the concept of stratification and superposition, pre-dating Nicolas Steno by more than six centuries. Avicenna also recognized fossils as "petrifications of the bodies of plants and animals", with the 13th-century Dominican bishop Albertus Magnus (c. 1200-1280), who drew from Aristotle's natural philosophy, extending this into a theory of a petrifying fluid. These works appeared to have little influence on scholars in Medieval Europe who looked to the Bible to explain the origins of fossils and sea-level changes, often attributing these to the 'Deluge', including Ristoro d'Arezzo in 1282. It was not until the Italian Renaissance when Leonardo da Vinci (1452-1519) would reinvigorate the relationships between stratification, relative sea-level change, and time, denouncing attribution of fossils to the 'Deluge':
+
+These views of da Vinci remained unpublished, and thus lacked influence at the time; however, questions of fossils and their significance were pursued and, while views against Genesis were not readily accepted and dissent from religious doctrine was in some places unwise, scholars such as Girolamo Fracastoro shared da Vinci's views, and found the attribution of fossils to the 'Deluge' absurd. Although many theories surrounding philosophy and concepts of rocks were developed in earlier years, "the first serious attempts to formulate a geological time scale that could be applied anywhere on Earth were made in the late 18th century." Later, in the 19th century, academics further developed theories on stratification. William Smith, often referred to as the "Father of Geology" developed theories through observations rather than drawing from the scholars that came before him. Smith's work was primarily based on his detailed study of rock layers and fossils during his time and he created "the first map to depict so many rock formations over such a large area". After studying rock layers and the fossils they contained, Smith concluded that each layer of rock contained distinct material that could be used to identify and correlate rock layers across different regions of the world. Smith developed the concept of faunal succession or the idea that fossils can serve as a marker for the age of the strata they are found in and published his ideas in his 1816 book, "Strata identified by organized fossils."
+
+## Establishment of primary principles
+
+Niels Stensen, more commonly known as Nicolas Steno (1638-1686), is credited with establishing four of the guiding principles of stratigraphy. In De solido intra solidum naturaliter contento dissertationis prodromus Steno states:
+
+Respectively, these are the principles of superposition, original horizontality, lateral continuity, and cross-cutting relationships. From this Steno reasoned that strata were laid down in succession and inferred relative time (in Steno's belief, time from Creation). While Steno's principles were simple and attracted much attention, applying them proved challenging. These basic principles, albeit with improved and more nuanced interpretations, still form the foundational principles of determining the correlation of strata relative to geologic time.
+
+Over the course of the 18th-century geologists realised that:
+
+## Formulation of a modern geologic time scale
+
+The apparent, earliest formal division of the geologic record with respect to time was introduced during the era of Biblical models by Thomas Burnet who applied a two-fold terminology to mountains by identifying "montes primarii" for rock formed at the time of the 'Deluge', and younger "monticulos secundarios" formed later from the debris of the "primarii". Anton Moro (1687-1784) also used primary and secondary divisions for rock units but his mechanism was volcanic. In this early version of the Plutonism theory, the interior of Earth was seen as hot, and this drove the creation of primary igneous and metamorphic rocks and secondary rocks formed contorted and fossiliferous sediments. These primary and secondary divisions were expanded on by Giovanni Targioni Tozzetti (1712-1783) and Giovanni Arduino (1713-1795) to include tertiary and quaternary divisions. These divisions were used to describe both the time during which the rocks were laid down, and the collection of rocks themselves (i.e., it was correct to say Tertiary rocks, and Tertiary Period). Only the Quaternary division is retained in the modern geologic time scale, while the Tertiary division was in use until the early 21st century. The Neptunism and Plutonism theories would compete into the early 19th century with a key driver for resolution of this debate being the work of James Hutton (1726-1797), in particular his Theory of the Earth, first presented before the Royal Society of Edinburgh in 1785. Hutton's theory would later become known as uniformitarianism, popularised by John Playfair (1748-1819) and later Charles Lyell (1797-1875) in his Principles of Geology. Their theories strongly contested the 6,000 year age of the Earth as suggested determined by James Ussher via Biblical chronology that was accepted at the time by western religion. Instead, using geological evidence, they contested Earth to be much older, cementing the concept of deep time.
+
+During the early 19th century William Smith, Georges Cuvier, Jean d'Omalius d'Halloy, and Alexandre Brongniart pioneered the systematic division of rocks by stratigraphy and fossil assemblages. These geologists began to use the local names given to rock units in a wider sense, correlating strata across national and continental boundaries based on their similarity to each other. Many of the names below erathem/era rank in use on the modern ICC/GTS were determined during the early to mid-19th century.
+
+## The advent of geochronometry
+
+During the 19th century, the debate regarding Earth's age was renewed, with geologists estimating ages based on denudation rates and sedimentary thicknesses or ocean chemistry, and physicists determining ages for the cooling of the Earth or the Sun using basic thermodynamics or orbital physics. These estimations varied from 15,000 million years to 0.075 million years depending on method and author, but the estimations of Lord Kelvin and Clarence King were held in high regard at the time due to their pre-eminence in physics and geology. All of these early geochronometric determinations would later prove to be incorrect.
+
+The discovery of radioactive decay by Henri Becquerel, Marie Curie, and Pierre Curie laid the ground work for radiometric dating, but the knowledge and tools required for accurate determination of radiometric ages would not be in place until the mid-1950s. Early attempts at determining ages of uranium minerals and rocks by Ernest Rutherford, Bertram Boltwood, Robert Strutt, and Arthur Holmes, would culminate in what are considered the first international geological time scales by Holmes in 1911 and 1913. The discovery of isotopes in 1913 by Frederick Soddy, and the developments in mass spectrometry pioneered by Francis William Aston, Arthur Jeffrey Dempster, and Alfred O. C. Nier during the early to mid-20th century would finally allow for the accurate determination of radiometric ages, with Holmes publishing several revisions to his geological time-scale with his final version in 1960.
+
+## Modern international geological time scale
+
+The establishment of the IUGS in 1961 and acceptance of the Commission on Stratigraphy (applied in 1965) to become a member commission of IUGS led to the founding of the ICS. One of the primary objectives of the ICS is "the establishment, publication and revision of the ICS International Chronostratigraphic Chart which is the standard, reference global Geological Time Scale to include the ratified Commission decisions".
+
+Following on from Holmes, several A Geological Time Scale books were published in 1982, 1989, 2004, 2008, 2012, 2016, and 2020. However, since 2013, the ICS has taken responsibility for producing and distributing the ICC citing the commercial nature, independent creation, and lack of oversight by the ICS on the prior published GTS versions (GTS books prior to 2013) although these versions were published in close association with the ICS. Subsequent Geologic Time Scale books (2016 and 2020) are commercial publications with no oversight from the ICS, and do not entirely conform to the chart produced by the ICS. The ICS produced GTS charts are versioned (year/month) beginning at v2013/01. At least one new version is published each year incorporating any changes ratified by the ICS since the prior version.
+
+The following five timelines show the geologic time scale to scale. The first shows the entire time from the formation of Earth to the present, but this gives little space for the most recent eon. The second timeline shows an expanded view of the most recent eon. In a similar way, the most recent era is expanded in the third timeline, the most recent period is expanded in the fourth timeline, and the most recent epoch is expanded in the fifth timeline.
+
+(Horizontal scale is millions of years for the above timelines; thousands of years for the timeline below)
+
+# Table of geologic time
+
+The following table summarises the major events and characteristics of the divisions making up the geologic time scale of Earth. This table is arranged with the most recent geologic periods at the top, and the oldest at the bottom. The height of each table entry does not correspond to the duration of each subdivision of time. As such, this table is not to scale and does not accurately represent the relative time-spans of each geochronologic unit. While the Phanerozoic Eon looks longer than the rest, it merely spans ~538.8 Ma (~11.8% of Earth's history), whilst the previous three eons collectively span ~4,028.2 Ma (~88.2% of Earth's history). This bias toward the most recent eon is in part due to the relative lack of information about events that occurred during the first three eons compared to the current eon (the Phanerozoic). The use of subseries/subepochs has been ratified by the ICS.
+
+While some regional terms are still in use, the table of geologic time conforms to the nomenclature, ages, and colour codes set forth by the International Commission on Stratigraphy in the official International Chronostratigraphic Chart.
+
+# Major proposed revisions to the ICC
+
+## Proposed Anthropocene Series/Epoch
+
+First suggested in 2000, the Anthropocene is a proposed epoch/series for the most recent time in Earth's history. While still informal, it is a widely used term to denote the present geologic time interval, in which many conditions and processes on Earth are profoundly altered by human impact. The definition of the Anthropocene as a geologic time period rather than a geologic event remains controversial and difficult.
+
+In May 2019 the Anthropocene Working Group voted in favour of submitting a formal proposal to the ICS for the establishment of the Anthropocene Series/Epoch. The formal proposal was completed and submitted to the Subcommission on Quaternary Stratigraphy in late 2023 for a section in Crawford Lake, Ontario, with heightened Plutonium levels corresponding to 1952 CE. This proposal was rejected as a formal geologic epoch in early 2024, to be left instead as an "invaluable descriptor of human impact on the Earth system"
+
+## Proposals for revisions to pre-Cryogenian timeline
+
+The ICS Subcommission for Cryogenian Stratigraphy has outlined a template to improve the pre-Cryogenian geologic time scale based on the rock record to bring it in line with the post-Tonian geologic time scale. This work assessed the geologic history of the currently defined eons and eras of the Precambrian, and the proposals in the "Geological Time Scale" books 2004, 2012, and 2020. Their recommend revisions of the pre-Cryogenian geologic time scale were as below (changes from the current scale [v2023/09] are italicised). This suggestion was unanimously rejected by the Subcommission on Precryogenian Stratigraphy, based on scientific weaknesses.
+
+Proposed pre-Cambrian timeline (Shield et al. 2021, ICS working group on pre-Cryogenian chronostratigraphy), shown to scale:
+
+ICC pre-Cambrian timeline (v2026-06, current as of August 2026), shown to scale:
+
+The book, Geologic Time Scale 2012, was the last commercial publication of an international chronostratigraphic chart that was closely associated with the ICS and the Subcommission on Precambrian Stratigraphy. It included a proposal to substantially revise the pre-Cryogenian time scale to reflect important events such as the formation of the Solar System and the Great Oxidation Event, among others, while at the same time maintaining most of the previous chronostratigraphic nomenclature for the pertinent time span. As of April 2022 these proposed changes have not been accepted by the ICS. The proposed changes (changes from the current scale [v2023/09]) are italicised:
+
+Proposed pre-Cambrian timeline (GTS2012), shown to scale:
+
+ICC pre-Cambrian timeline (v2024/12, current as of January 2025), shown to scale:
+
+# Extraterrestrial geologic time scales
+
+Some other planets and satellites in the Solar System have sufficiently rigid structures to have preserved records of their own histories, for example, Venus, Mars and the Earth's Moon. Dominantly fluid planets, such as the giant planets, do not comparably preserve their history. Apart from the Late Heavy Bombardment, events on other planets probably had little direct influence on the Earth, and events on Earth had correspondingly little effect on those planets. Construction of a time scale that links the planets is, therefore, of only limited relevance to the Earth's time scale, except in a Solar System context. The existence, timing, and terrestrial effects of the Late Heavy Bombardment are still a matter of debate.
+
+## Lunar (selenological) time scale
+
+The geologic history of Earth's Moon has been divided into a time scale based on geomorphological markers, namely impact cratering, volcanism, and erosion. This process of dividing the Moon's history in this manner means that the time scale boundaries do not imply fundamental changes in geological processes, unlike Earth's geologic time scale. Five geologic systems/periods (Pre-Nectarian, Nectarian, Imbrian, Eratosthenian, Copernican), with the Imbrian divided into two series/epochs (Early and Late) were defined in the latest Lunar geologic time scale. The Moon is unique in the Solar System in that it is the only other body from which humans have rock samples with a known geological context.
+
+## Martian geologic time scale
+
+The geological history of Mars has been divided into two alternate time scales. The first time scale for Mars was developed by studying the impact crater densities on the Martian surface. Through this method four periods have been defined, the Pre-Noachian (~4,500-4,100 Ma), Noachian (~4,100-3,700 Ma), Hesperian (~3,700-3,000 Ma), and Amazonian (~3,000 Ma to present).
+
+A second time scale based on mineral alteration observed by the OMEGA spectrometer on board the Mars Express. Using this method, three periods were defined, the Phyllocian (~4,500-4,000 Ma), Theiikian (~4,000-3,500 Ma), and Siderikian (~3,500 Ma to present).
+
+## Mercurian time scale
+
+Planetary geologists Paul Spudis and John Guest divide Mercury's geologic units into five time periods in a manner similar to those of the Moon. The five periods are: the pre-Tolstojan (before ~4,000 Ma), Tolstojan (~4,000-3,900 Ma), Calorian (~3,900-1700{±}200 Ma), Mansurian (1700{±}200-280{±}60 Ma), and Kuiperian (280{±}60 Ma to present).
+
+## Plutonian time scale
+
+The geologic history of Pluto has been tentatively divided into four periods for the regions closely observed by New Horizons, each named after an associated significant feature: the Burneyan, representing the oldest, most cratered terrain; the Hayabusan, representing middle-aged, eroded terrain; the Tartaran, representing relatively young terrain associated with the sublimation and deposition of volatiles; and Sputnikian, representing the very young ice deposits of Sputnik Planitia.
