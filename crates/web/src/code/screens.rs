@@ -159,7 +159,6 @@ pub(crate) fn home(
     }
 }
 
-/// What the verdict panel shows.
 #[derive(Debug, Clone, PartialEq)]
 enum Panel {
     Empty,
