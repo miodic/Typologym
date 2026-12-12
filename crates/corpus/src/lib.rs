@@ -59,6 +59,8 @@ impl fmt::Display for InvalidValue {
 
 impl core::error::Error for InvalidValue {}
 
+pub const CC_BY_SA_4_0: &str = "CC BY-SA 4.0";
+
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize, Deserialize)]
 #[serde(rename_all = "kebab-case")]
 pub enum Lang {

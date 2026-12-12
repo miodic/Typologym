@@ -16,10 +16,10 @@ use std::path::PathBuf;
 
 use corpus::{InvalidValue, Lang};
 
-pub use client::{Client, USER_AGENT};
+pub use client::Client;
 pub use extract::extract;
 pub use sources::{Source, parse_sources, slug};
-pub use update::{LICENSE, Remote, Written, header, render, update};
+pub use update::{Written, update};
 
 pub type Result<T> = core::result::Result<T, Error>;
 

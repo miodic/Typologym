@@ -1,18 +1,16 @@
 use std::fs;
 use std::path::{Path, PathBuf};
 
-use corpus::{Article, Header, Lang, Qid, Revision};
+use corpus::{Article, CC_BY_SA_4_0, Header, Lang, Qid, Revision};
 use serde::Deserialize;
 
 use crate::{Client, Error, Result, Source, extract};
 
-pub const LICENSE: &str = "CC BY-SA 4.0";
-
 #[derive(Debug, Clone, PartialEq, Eq)]
-pub struct Remote {
-    pub lang: Lang,
-    pub title: String,
-    pub revision: Revision,
+struct Remote {
+    lang: Lang,
+    title: String,
+    revision: Revision,
 }
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
@@ -77,8 +75,7 @@ pub fn update(
     Ok(written)
 }
 
-#[must_use]
-pub fn header(source: &Source, qid: Qid, remote: &Remote) -> Header {
+fn header(source: &Source, qid: Qid, remote: &Remote) -> Header {
     Header {
         title: remote.title.clone(),
         qid,
@@ -86,12 +83,11 @@ pub fn header(source: &Source, qid: Qid, remote: &Remote) -> Header {
         topic: source.topic,
         revision: remote.revision,
         url: article_url(remote.lang, &remote.title),
-        license: LICENSE.to_string(),
+        license: CC_BY_SA_4_0.to_string(),
     }
 }
 
-#[must_use]
-pub fn render(header: Header, html: &str) -> String {
+fn render(header: Header, html: &str) -> String {
     let article = Article {
         blocks: extract(header.lang, html),
         header,
