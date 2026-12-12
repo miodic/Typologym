@@ -57,7 +57,10 @@ impl Article {
             title: one_line(&self.header.title),
             url: one_line(&self.header.url),
             license: one_line(&self.header.license),
-            ..self.header.clone()
+            qid: self.header.qid,
+            lang: self.header.lang,
+            topic: self.header.topic,
+            revision: self.header.revision,
         };
         let blocks = self.blocks.iter().filter_map(canonical_block).collect();
         Self { header, blocks }
@@ -84,7 +87,9 @@ fn canonical_block(block: &Block) -> Option<Block> {
                         last.push(' ');
                         last.push_str(&next);
                     }
-                    (_, span) => out.push(span),
+                    (None | Some(Span::Text(_) | Span::Shown(_) | Span::Math(_)), span) => {
+                        out.push(span);
+                    }
                 }
             }
             debug_assert!(out.windows(2).all(|w| !w[0].same_kind(&w[1])));
@@ -112,10 +117,8 @@ fn canonical_span(span: &Span) -> Option<Span> {
         Span::Shown(text) => Span::Shown(one_line(text)),
         Span::Math(latex) => Span::Math(canonical_math(latex)),
     };
-    match &span {
-        Span::Text(s) | Span::Shown(s) | Span::Math(s) if s.is_empty() => None,
-        _ => Some(span),
-    }
+    let (Span::Text(inner) | Span::Shown(inner) | Span::Math(inner)) = &span;
+    (!inner.is_empty()).then_some(span)
 }
 
 fn canonical_math(latex: &str) -> String {

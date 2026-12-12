@@ -42,7 +42,10 @@ impl core::error::Error for ParseError {}
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub enum ParseErrorKind {
     MissingNewline,
-    HeaderKey { expected: &'static str },
+    HeaderKey {
+        expected: &'static str,
+        found: Option<String>,
+    },
     InvalidValue(InvalidValue),
     BlankLineExpected,
     BlockExpected,
@@ -62,8 +65,13 @@ impl fmt::Display for ParseErrorKind {
     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
         match self {
             Self::MissingNewline => f.write_str("the file does not end with a newline"),
-            Self::HeaderKey { expected } => {
-                write!(f, "expected the header line `{expected}: <value>`")
+            Self::HeaderKey { expected, found } => {
+                write!(f, "expected the header line `{expected}: <value>`, found ")?;
+                match found.as_deref() {
+                    None => f.write_str("the end of the file"),
+                    Some("") => f.write_str("a blank line"),
+                    Some(found) => write!(f, "`{found}`"),
+                }
             }
             Self::InvalidValue(invalid) => fmt::Display::fmt(invalid, f),
             Self::BlankLineExpected => f.write_str("expected a blank line after the block above"),
@@ -208,13 +216,24 @@ impl<'a> Lines<'a> {
 fn header(lines: &mut Lines<'_>) -> Result<Header, ParseError> {
     let mut values = [("", NonZeroU32::MIN); KEYS.len()];
     for (key, slot) in KEYS.into_iter().zip(&mut values) {
-        let number = lines.number;
-        let missing = || ParseError::new(number, ParseErrorKind::HeaderKey { expected: key });
-        let (number, line) = lines.next().ok_or_else(missing)??;
+        let wrong_key = |number, found: Option<&str>| {
+            ParseError::new(
+                number,
+                ParseErrorKind::HeaderKey {
+                    expected: key,
+                    found: found.map(String::from),
+                },
+            )
+        };
+        let end = lines.number;
+        let (number, line) = lines.next().ok_or_else(|| wrong_key(end, None))??;
         let value = line
             .strip_prefix(key)
             .and_then(|rest| rest.strip_prefix(": "))
-            .ok_or_else(missing)?;
+            .ok_or_else(|| {
+                let found = line.split_once(": ").map_or(line, |(found, _)| found);
+                wrong_key(number, Some(found))
+            })?;
         *slot = (value, number);
     }
     let [title, qid, lang, topic, revision, url, license] = values;
@@ -503,24 +522,16 @@ mod tests {
         use ParseErrorKind as K;
         let invalid = |expected, found: &str| K::InvalidValue(InvalidValue::new(expected, found));
         let body = |b: &str| alloc::format!("{HEADER}{b}");
+        let key = |expected, found: Option<&str>| K::HeaderKey {
+            expected,
+            found: found.map(String::from),
+        };
         let cases: Vec<(String, u32, ParseErrorKind)> = vec![
-            (String::new(), 1, K::HeaderKey { expected: "title" }),
+            (String::new(), 1, key("title", None)),
             ("title: x".to_string(), 1, K::MissingNewline),
-            (
-                "titel: x\n".to_string(),
-                1,
-                K::HeaderKey { expected: "title" },
-            ),
-            (
-                "title:x\n".to_string(),
-                1,
-                K::HeaderKey { expected: "title" },
-            ),
-            (
-                "title: x\nqid: Q1\n".to_string(),
-                3,
-                K::HeaderKey { expected: "lang" },
-            ),
+            ("titel: x\n".to_string(), 1, key("title", Some("titel"))),
+            ("title:x\n".to_string(), 1, key("title", Some("title:x"))),
+            ("title: x\nqid: Q1\n".to_string(), 3, key("lang", None)),
             (
                 HEADER.replace("Q11982", "Q0"),
                 2,
@@ -582,6 +593,26 @@ mod tests {
                     .to_string()
                     .starts_with(&alloc::format!("line {line}: "))
             );
+        }
+    }
+
+    #[test]
+    fn header_key_names_what_it_found() {
+        for (src, message) in [
+            (
+                "titel: x\n",
+                "line 1: expected the header line `title: <value>`, found `titel`",
+            ),
+            (
+                "\n",
+                "line 1: expected the header line `title: <value>`, found a blank line",
+            ),
+            (
+                "title: x\nqid: Q1\n",
+                "line 3: expected the header line `lang: <value>`, found the end of the file",
+            ),
+        ] {
+            assert_eq!(parse(src).unwrap_err().to_string(), message);
         }
     }
 
