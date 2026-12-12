@@ -6,7 +6,7 @@ use alloc::string::String;
 use alloc::vec::Vec;
 
 use api::{
-    ArticleSummary, AttemptResult, ErrorCode, LeaderboardEntry, NewAttempt, NewPlayer,
+    ArticleSummary, AttemptResult, Domain, ErrorCode, LeaderboardEntry, NewAttempt, NewPlayer,
     ParagraphIdx, PassageId, PassageResponse, Player, PlayerId, Resume, SetLang, Stats,
 };
 use corpus::Lang;
@@ -61,6 +61,10 @@ pub(crate) async fn create_player(name: String) -> Result<Player> {
 pub(crate) async fn set_lang(player: PlayerId, lang: Lang) -> Result<Player> {
     let url = alloc::format!("/api/players/{player}/lang");
     send_json(Request::put(&url), &SetLang { lang }).await
+}
+
+pub(crate) async fn domains() -> Result<Vec<Domain>> {
+    send(Request::get("/api/domains")).await
 }
 
 pub(crate) async fn articles(lang: Lang) -> Result<Vec<ArticleSummary>> {

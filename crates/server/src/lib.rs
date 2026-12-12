@@ -9,7 +9,7 @@ use std::ffi::OsString;
 use std::io;
 use std::path::{Path, PathBuf};
 
-use api::{Lang, Qid};
+use api::{DomainId, Lang, Qid, TopicId};
 
 mod attempt;
 mod corpus_index;
@@ -55,6 +55,19 @@ pub enum Error {
         path: PathBuf,
         source: corpus::ParseError,
     },
+    Manifest {
+        path: PathBuf,
+        source: Box<toml::de::Error>,
+    },
+    DomainMismatch {
+        path: PathBuf,
+        id: DomainId,
+    },
+    UnknownTopic {
+        path: PathBuf,
+        topic: TopicId,
+        domain: DomainId,
+    },
     LangMismatch {
         path: PathBuf,
         header: Lang,
@@ -96,6 +109,23 @@ impl fmt::Display for Error {
             ),
             Self::ReadCorpus { path, .. } => write!(f, "reading {} failed", path.display()),
             Self::ParseCorpus { path, .. } => write!(f, "parsing {} failed", path.display()),
+            Self::Manifest { path, .. } => {
+                write!(f, "{} is not a valid domain manifest", path.display())
+            }
+            Self::DomainMismatch { path, id } => write!(
+                f,
+                "{} declares the domain id `{id}`, which differs from the name of its directory",
+                path.display()
+            ),
+            Self::UnknownTopic {
+                path,
+                topic,
+                domain,
+            } => write!(
+                f,
+                "{} names the topic `{topic}`, which the domain `{domain}` does not declare in its domain.toml",
+                path.display()
+            ),
             Self::LangMismatch { path, header } => write!(
                 f,
                 "{} declares the language `{header}` and lies in another language directory",
@@ -125,10 +155,13 @@ impl core::error::Error for Error {
             | Self::Serve(source) => Some(source),
             Self::Database { source, .. } => Some(source),
             Self::ParseCorpus { source, .. } => Some(source),
+            Self::Manifest { source, .. } => Some(source.as_ref()),
             Self::UnknownArgument(_)
             | Self::MissingValue(_)
             | Self::JournalMode { .. }
             | Self::SchemaTooNew { .. }
+            | Self::DomainMismatch { .. }
+            | Self::UnknownTopic { .. }
             | Self::LangMismatch { .. }
             | Self::DuplicateArticle { .. } => None,
         }

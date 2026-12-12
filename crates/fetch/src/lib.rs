@@ -14,7 +14,7 @@ use core::num::NonZeroU32;
 use std::io;
 use std::path::PathBuf;
 
-use corpus::{InvalidValue, Lang};
+use corpus::{Domain, InvalidValue, Lang, TopicId};
 
 pub use client::Client;
 pub use extract::extract;
@@ -22,6 +22,10 @@ pub use sources::{Source, parse_sources, slug};
 pub use update::{Written, update};
 
 pub type Result<T> = core::result::Result<T, Error>;
+
+pub fn parse_domain(src: &str) -> core::result::Result<Domain, toml::de::Error> {
+    toml::from_str(src)
+}
 
 #[derive(Debug)]
 pub enum Error {
@@ -49,12 +53,17 @@ pub enum Error {
         path: PathBuf,
         source: io::Error,
     },
+    Manifest {
+        path: PathBuf,
+        source: Box<toml::de::Error>,
+    },
 }
 
 #[derive(Debug)]
 pub enum SourceProblem {
     Shape,
     Topic(InvalidValue),
+    UnknownTopic(TopicId),
 }
 
 impl fmt::Display for Error {
@@ -74,8 +83,15 @@ impl fmt::Display for Error {
                 SourceProblem::Topic(invalid) => {
                     write!(f, "line {line} of the source list: {invalid}")
                 }
+                SourceProblem::UnknownTopic(topic) => write!(
+                    f,
+                    "line {line} of the source list names the topic `{topic}`, which domain.toml does not declare"
+                ),
             },
             Self::Io { path, .. } => write!(f, "{} could not be accessed", path.display()),
+            Self::Manifest { path, .. } => {
+                write!(f, "{} is not a valid domain manifest", path.display())
+            }
         }
     }
 }
@@ -85,6 +101,7 @@ impl core::error::Error for Error {
         match self {
             Self::Network { source, .. } => Some(source.as_ref()),
             Self::Io { source, .. } => Some(source),
+            Self::Manifest { source, .. } => Some(source.as_ref()),
             Self::Status { .. }
             | Self::Response { .. }
             | Self::MissingArticle { .. }

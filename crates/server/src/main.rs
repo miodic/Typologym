@@ -31,6 +31,9 @@ fn main() -> ExitCode {
                 | Error::SchemaTooNew { .. }
                 | Error::ReadCorpus { .. }
                 | Error::ParseCorpus { .. }
+                | Error::Manifest { .. }
+                | Error::DomainMismatch { .. }
+                | Error::UnknownTopic { .. }
                 | Error::LangMismatch { .. }
                 | Error::DuplicateArticle { .. }
                 | Error::Runtime(_)
@@ -50,6 +53,20 @@ fn run() -> Result<(), Error> {
     })?;
     let store = Store::open(&config.database())?;
     let corpus = CorpusIndex::load(&config.corpus_dir)?;
+    for skipped in corpus.skipped() {
+        eprintln!(
+            "warn skipped a corpus directory without domain.toml path={}",
+            skipped.display()
+        );
+    }
+    for domain in corpus.domains() {
+        eprintln!(
+            "domain loaded id={} topics={} articles={}",
+            domain.id,
+            domain.topics.len(),
+            corpus.articles_of(domain.id)
+        );
+    }
     let articles = corpus.len();
     let state = AppState::new(store, corpus, config.site_dir.clone());
     let runtime = server::runtime()?;

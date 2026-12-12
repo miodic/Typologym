@@ -243,7 +243,7 @@ mod tests {
     use super::*;
     use alloc::string::ToString;
     use alloc::vec::Vec;
-    use corpus::{Article, Block, Category, Header, HeadingLevel, Lang, Revision, Span, Topic};
+    use corpus::{Article, Block, Category, Header, HeadingLevel, Lang, Revision, Span};
 
     fn article(blocks: Vec<Block>) -> Article {
         Article {
@@ -251,7 +251,7 @@ mod tests {
                 title: "Test".to_string(),
                 qid: "Q1".parse().unwrap(),
                 lang: Lang::En,
-                topic: Topic::Physics,
+                topic: "physics".parse().unwrap(),
                 revision: Revision::from(1),
                 url: "https://example.org".to_string(),
                 license: "CC BY-SA 4.0".to_string(),

@@ -6,7 +6,7 @@ use std::path::Path;
 use std::sync::{Mutex, MutexGuard, PoisonError};
 
 use api::{
-    Category, Counts, Lang, LeaderboardEntry, ParagraphIdx, PassageId, Player, PlayerId,
+    Category, Counts, DomainId, Lang, LeaderboardEntry, ParagraphIdx, PassageId, Player, PlayerId,
     PlayerName, Qid, Revision,
 };
 use rusqlite::types::Type;
@@ -43,6 +43,12 @@ const MIGRATIONS: [&str; 1] = ["
     CREATE INDEX attempts_player ON attempts(player_id, ended_ms);
     CREATE INDEX attempts_passage ON attempts(qid, lang, category, revision);
 "];
+
+const STORED_DOMAIN: &str = "wikipedia";
+
+pub(crate) fn stored_domain() -> DomainId {
+    DomainId::try_from(STORED_DOMAIN).expect("`wikipedia` is a valid domain id")
+}
 
 #[derive(Debug, Clone)]
 pub struct Store {
@@ -324,6 +330,7 @@ fn stored_attempt(row: &Row<'_>) -> rusqlite::Result<StoredAttempt> {
     let elapsed_ms: u64 = row.get(6)?;
     Ok(StoredAttempt {
         passage: PassageId {
+            domain: stored_domain(),
             qid: Qid::from(qid),
             lang: parsed(row, 1)?,
             category: parsed::<Category>(row, 2)?,

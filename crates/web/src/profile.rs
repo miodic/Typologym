@@ -4,8 +4,8 @@ use alloc::string::{String, ToString};
 use alloc::vec::Vec;
 use core::fmt::Write;
 
-use api::{Attempt, Stats};
-use corpus::{Category, Lang, Topic};
+use api::{Attempt, Domain, Stats, TopicInfo};
+use corpus::{Category, Lang};
 use leptos::either::{Either, EitherOf3};
 use leptos::prelude::*;
 
@@ -32,7 +32,11 @@ pub(crate) fn screen(ctx: Ctx) -> impl IntoView {
         ctx.lang.track();
         async move {
             match id {
-                Some(id) => client::stats(id).await.map(Some),
+                Some(id) => {
+                    let stats = client::stats(id).await?;
+                    let domains = client::domains().await?;
+                    Ok(Some((stats, domains)))
+                }
                 None => Ok(None),
             }
         }
@@ -45,7 +49,7 @@ pub(crate) fn screen(ctx: Ctx) -> impl IntoView {
     let content = move || match stats.get() {
         None | Some(Ok(None)) => EitherOf3::A(muted(ctx, Msg::Loading)),
         Some(Err(f)) => EitherOf3::B(view! { <p class="error">{move || ctx.failure_text(f)}</p> }),
-        Some(Ok(Some(stats))) => EitherOf3::C(sections(ctx, stats)),
+        Some(Ok(Some((stats, domains)))) => EitherOf3::C(sections(ctx, stats, &domains)),
     };
     let lang_choice = move |lang: Lang, label: &'static str| {
         view! {
@@ -73,7 +77,7 @@ pub(crate) fn screen(ctx: Ctx) -> impl IntoView {
     }
 }
 
-fn sections(ctx: Ctx, stats: Stats) -> impl IntoView {
+fn sections(ctx: Ctx, stats: Stats, domains: &[Domain]) -> impl IntoView + use<> {
     let Stats {
         history,
         bests,
@@ -139,12 +143,18 @@ fn sections(ctx: Ctx, stats: Stats) -> impl IntoView {
         })
         .collect_view();
 
-    let collected = Topic::ALL
+    let mut topics: Vec<&TopicInfo> = Vec::new();
+    for topic in domains.iter().flat_map(|domain| &domain.topics) {
+        if topics.iter().all(|seen| seen.id != topic.id) {
+            topics.push(topic);
+        }
+    }
+    let collected = topics
         .into_iter()
         .filter_map(|topic| {
             let items: Vec<_> = collection
                 .iter()
-                .filter(|c| c.topic == topic)
+                .filter(|c| c.topic == topic.id)
                 .map(|c| {
                     let longest = c.longest;
                     view! {
@@ -155,10 +165,11 @@ fn sections(ctx: Ctx, stats: Stats) -> impl IntoView {
                     }
                 })
                 .collect();
+            let name = topic.name.clone();
             (!items.is_empty()).then(|| {
                 view! {
                     <div class="collection-topic">
-                        <h3>{move || ctx.text(i18n::topic(topic))}</h3>
+                        <h3>{move || String::from(i18n::localized(ctx.lang.get(), &name))}</h3>
                         <ul>{items}</ul>
                     </div>
                 }

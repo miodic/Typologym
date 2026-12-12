@@ -124,9 +124,7 @@ pub(crate) mod tests {
     use super::*;
     use alloc::string::ToString;
     use alloc::vec;
-    use corpus::{
-        Article, Block as CBlock, Category, Header, HeadingLevel, Lang, Revision, Span, Topic,
-    };
+    use corpus::{Article, Block as CBlock, Category, Header, HeadingLevel, Lang, Revision, Span};
 
     fn is_typable(token: &Token) -> bool {
         matches!(token, Token::Type { .. })
@@ -138,7 +136,7 @@ pub(crate) mod tests {
                 title: "Test".to_string(),
                 qid: "Q1".parse().unwrap(),
                 lang: Lang::En,
-                topic: Topic::Physics,
+                topic: "physics".parse().unwrap(),
                 revision: Revision::from(1),
                 url: "https://example.org".to_string(),
                 license: corpus::CC_BY_SA_4_0.to_string(),

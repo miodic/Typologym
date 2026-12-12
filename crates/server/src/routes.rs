@@ -2,7 +2,7 @@ use core::fmt::Write as _;
 use std::time::{SystemTime, UNIX_EPOCH};
 
 use api::{
-    ArticleSummary, Attempt, AttemptResult, Category, ErrorCode, Lang, LeaderboardEntry,
+    ArticleSummary, Attempt, AttemptResult, Category, Domain, ErrorCode, Lang, LeaderboardEntry,
     NewAttempt, NewPlayer, ParagraphIdx, PassageId, PassageResponse, Player, PlayerId, PlayerName,
     Resume, SetLang, Stats,
 };
@@ -16,6 +16,7 @@ use serde::Deserialize;
 use tower_http::services::{ServeDir, ServeFile};
 
 use crate::attempt::ValidAttempt;
+use crate::store::stored_domain;
 use crate::{AppState, stats};
 
 pub fn router(state: AppState) -> Router {
@@ -26,10 +27,14 @@ pub fn router(state: AppState) -> Router {
         .route("/players/{id}/lang", put(set_lang))
         .route("/players/{id}/stats", get(player_stats))
         .route("/players/{id}/resume", get(player_resume))
+        .route("/domains", get(domains))
         .route("/articles", get(articles))
-        .route("/passages/{qid}/{lang}/{category}", get(passage))
+        .route("/passages/{domain}/{qid}/{lang}/{category}", get(passage))
         .route("/attempts", post(record))
-        .route("/leaderboard/{qid}/{lang}/{category}", get(leaderboard))
+        .route(
+            "/leaderboard/{domain}/{qid}/{lang}/{category}",
+            get(leaderboard),
+        )
         .fallback(unknown_route);
     Router::new()
         .nest("/api", api)
@@ -115,9 +120,12 @@ fn player_id(id: &str) -> ApiResult<PlayerId> {
         .map_err(|error: api::InvalidValue| ApiError::not_found(error.to_string()))
 }
 
-fn passage_id((qid, lang, category): &(String, String, String)) -> ApiResult<PassageId> {
+type PassagePath = (String, String, String, String);
+
+fn passage_id((domain, qid, lang, category): &PassagePath) -> ApiResult<PassageId> {
     let not_found = |error: api::InvalidValue| ApiError::not_found(error.to_string());
     Ok(PassageId {
+        domain: domain.parse().map_err(not_found)?,
         qid: qid.parse().map_err(not_found)?,
         lang: lang.parse().map_err(not_found)?,
         category: category.parse().map_err(not_found)?,
@@ -210,6 +218,10 @@ async fn player_resume(
     .await
 }
 
+async fn domains(State(state): State<AppState>) -> Json<Vec<Domain>> {
+    Json(state.corpus.domains().to_vec())
+}
+
 #[derive(Debug, Deserialize)]
 struct ArticlesQuery {
     lang: Option<String>,
@@ -235,7 +247,7 @@ struct PassageQuery {
 
 async fn passage(
     State(state): State<AppState>,
-    Path(parts): Path<(String, String, String)>,
+    Path(parts): Path<PassagePath>,
     query: Result<Query<PassageQuery>, QueryRejection>,
 ) -> ApiResult<Json<PassageResponse>> {
     let id = passage_id(&parts)?;
@@ -256,13 +268,16 @@ async fn passage(
     let not_offered = move || ApiError::not_found(format!("the corpus does not offer {id}"));
     let offered = state
         .corpus
-        .get(id.qid, id.lang)
+        .get(id.domain, id.qid, id.lang)
         .is_some_and(|entry| entry.offers(id.category));
     if !offered {
         return Err(not_offered());
     }
     blocking(move || {
-        let entry = state.corpus.get(id.qid, id.lang).ok_or_else(not_offered)?;
+        let entry = state
+            .corpus
+            .get(id.domain, id.qid, id.lang)
+            .ok_or_else(not_offered)?;
         let article = entry.read()?;
         let passage = match from {
             Some(from) => article.marathon_from(from).ok_or_else(|| {
@@ -292,10 +307,16 @@ async fn record(
 ) -> ApiResult<Json<AttemptResult>> {
     let Json(new) = body.map_err(|error| ApiError::invalid_attempt(error.body_text()))?;
     let id = new.passage;
+    if id.domain != stored_domain() {
+        return Err(ApiError::invalid_attempt(format!(
+            "the store records attempts of the domain `{}` only, and {id} is not one",
+            stored_domain()
+        )));
+    }
     blocking(move || {
         let entry = state
             .corpus
-            .get(id.qid, id.lang)
+            .get(id.domain, id.qid, id.lang)
             .filter(|entry| entry.offers(id.category))
             .ok_or_else(|| ApiError::invalid_attempt(format!("the corpus does not offer {id}")))?;
         let article = entry.read()?;
@@ -325,12 +346,12 @@ async fn record(
 
 async fn leaderboard(
     State(state): State<AppState>,
-    Path(parts): Path<(String, String, String)>,
+    Path(parts): Path<PassagePath>,
 ) -> ApiResult<Json<Vec<LeaderboardEntry>>> {
     let id = passage_id(&parts)?;
     let revision = state
         .corpus
-        .get(id.qid, id.lang)
+        .get(id.domain, id.qid, id.lang)
         .filter(|entry| entry.offers(id.category))
         .map(|entry| entry.header().revision)
         .ok_or_else(|| ApiError::not_found(format!("the corpus does not offer {id}")))?;

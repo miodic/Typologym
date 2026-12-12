@@ -3,15 +3,21 @@ use std::path::PathBuf;
 
 use corpus::{Block, Lang};
 
-fn corpus_dir() -> PathBuf {
-    PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../corpus")
+fn domain_dir() -> PathBuf {
+    PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../corpus/wikipedia")
 }
 
 #[test]
 fn every_source_has_a_parsing_file_per_language() {
-    let dir = corpus_dir();
-    let sources =
-        fetch::parse_sources(&fs::read_to_string(dir.join("sources.txt")).unwrap()).unwrap();
+    let dir = domain_dir();
+    let domain =
+        fetch::parse_domain(&fs::read_to_string(dir.join("domain.toml")).unwrap()).unwrap();
+    assert_eq!(domain.id.as_str(), "wikipedia");
+    let sources = fetch::parse_sources(
+        &fs::read_to_string(dir.join("sources.txt")).unwrap(),
+        &domain,
+    )
+    .unwrap();
     assert!(!sources.is_empty());
     for source in &sources {
         let mut qids = Vec::new();

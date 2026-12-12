@@ -5,7 +5,7 @@ use core::num::NonZeroU32;
 
 use crate::article::FENCE;
 use crate::{
-    Article, Block, Header, HeadingLevel, InvalidValue, Lang, Qid, Revision, Span, Topic,
+    Article, Block, Header, HeadingLevel, InvalidValue, Lang, Qid, Revision, Span, TopicId,
     is_canonical_decimal,
 };
 
@@ -241,7 +241,7 @@ fn header(lines: &mut Lines<'_>) -> Result<Header, ParseError> {
         title: String::from(title.0),
         qid: value(qid, str::parse::<Qid>)?,
         lang: value(lang, str::parse::<Lang>)?,
-        topic: value(topic, str::parse::<Topic>)?,
+        topic: value(topic, str::parse::<TopicId>)?,
         revision: value(revision, parse_revision)?,
         url: String::from(url.0),
         license: String::from(license.0),
@@ -395,7 +395,7 @@ mod tests {
             title: "Photosynthesis".to_string(),
             qid: "Q11982".parse().unwrap(),
             lang: Lang::En,
-            topic: Topic::Biology,
+            topic: "biology".parse().unwrap(),
             revision: Revision::from(1234),
             url: "https://en.wikipedia.org/wiki/Photosynthesis".to_string(),
             license: "CC BY-SA 4.0".to_string(),
@@ -542,7 +542,14 @@ mod tests {
                 3,
                 invalid("language", "fr"),
             ),
-            (HEADER.replace("biology", "art"), 4, invalid("topic", "art")),
+            (
+                HEADER.replace("biology", "Art"),
+                4,
+                invalid(
+                    "topic id of 1 to 32 lowercase ASCII letters, digits, and `-`",
+                    "Art",
+                ),
+            ),
             (
                 HEADER.replace("1234", "01234"),
                 5,

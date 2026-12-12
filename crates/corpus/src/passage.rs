@@ -370,7 +370,7 @@ fn build(blocks: &[Block], first_paragraph: ParagraphIdx) -> Passage {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use crate::{Header, Lang, Revision, Topic};
+    use crate::{Header, Lang, Revision};
     use alloc::vec;
 
     fn article(blocks: Vec<Block>) -> Article {
@@ -379,7 +379,7 @@ mod tests {
                 title: "Test".to_string(),
                 qid: "Q1".parse().unwrap(),
                 lang: Lang::En,
-                topic: Topic::Physics,
+                topic: "physics".parse().unwrap(),
                 revision: Revision::from(7),
                 url: "https://example.org".to_string(),
                 license: "CC BY-SA 4.0".to_string(),

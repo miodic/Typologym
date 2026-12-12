@@ -1,0 +1,35 @@
+id = "wikipedia"
+license = "CC BY-SA 4.0"
+license_url = "https://creativecommons.org/licenses/by-sa/4.0/"
+
+[name]
+de = "Wikipedia"
+en = "Wikipedia"
+
+[description]
+de = "Einleitungen und Abschnitte aus Artikeln der deutschen Wikipedia über Naturwissenschaften, Mathematik und Informatik."
+en = "Introductions and sections of English Wikipedia articles on the sciences, mathematics, and computer science."
+
+[[topics]]
+id = "biology"
+name = { de = "Biologie", en = "Biology" }
+
+[[topics]]
+id = "physics"
+name = { de = "Physik", en = "Physics" }
+
+[[topics]]
+id = "chemistry"
+name = { de = "Chemie", en = "Chemistry" }
+
+[[topics]]
+id = "earth-science"
+name = { de = "Geowissenschaften", en = "Earth science" }
+
+[[topics]]
+id = "mathematics"
+name = { de = "Mathematik", en = "Mathematics" }
+
+[[topics]]
+id = "computer-science"
+name = { de = "Informatik", en = "Computer science" }
