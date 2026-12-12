@@ -3,7 +3,7 @@ use std::fs;
 use std::path::{Path, PathBuf};
 use std::process::ExitCode;
 
-use fetch::{Client, Error, Written, parse_domain, parse_sources, update};
+use fetch::{BATCH, Client, Error, Written, lookup, parse_domain, parse_sources, update};
 
 const USAGE: &str = "usage: corpus-fetch [--force] [--domain-dir DIR]
 
@@ -90,19 +90,32 @@ fn main() -> ExitCode {
 
     let mut client = Client::new();
     let (mut written, mut unchanged, mut failed) = (0_usize, 0_usize, 0_usize);
-    for source in &sources {
-        match update(&mut client, &args.domain_dir, source, args.force) {
-            Ok(articles) => {
-                for (_, state) in articles {
-                    match state {
-                        Written::Written => written += 1,
-                        Written::Unchanged => unchanged += 1,
-                    }
-                }
-            }
+    for batch in sources.chunks(BATCH) {
+        let found = match lookup(&mut client, batch) {
+            Ok(found) => found,
             Err(err) => {
                 report(&err);
-                failed += 1;
+                failed += batch.len();
+                continue;
+            }
+        };
+        for (source, found) in batch.iter().zip(found) {
+            let result = found.and_then(|found| {
+                update(&mut client, &args.domain_dir, source, &found, args.force)
+            });
+            match result {
+                Ok(articles) => {
+                    for (_, state) in articles {
+                        match state {
+                            Written::Written => written += 1,
+                            Written::Unchanged => unchanged += 1,
+                        }
+                    }
+                }
+                Err(err) => {
+                    report(&err);
+                    failed += 1;
+                }
             }
         }
     }

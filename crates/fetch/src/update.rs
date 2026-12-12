@@ -19,30 +19,80 @@ pub enum Written {
     Written,
 }
 
-pub fn update(
-    client: &mut Client,
-    corpus_dir: &Path,
-    source: &Source,
-    force: bool,
-) -> Result<[(Lang, Written); 2]> {
+// Why: the Action API takes at most 50 titles per request from a client without the bot right.
+pub const BATCH: usize = 50;
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct Found {
+    qid: Qid,
+    de: Remote,
+    en: Remote,
+}
+
+pub fn lookup(client: &mut Client, sources: &[Source]) -> Result<Vec<Result<Found>>> {
     let en_api = api_url(Lang::En);
+    let titles = join_titles(sources.iter().map(|source| source.title.as_str()));
     let body = client.get(
         &en_api,
         &query(&[
             ("prop", "revisions|pageprops|langlinks"),
             ("ppprop", "wikibase_item"),
             ("lllang", "de"),
-            ("titles", &source.title),
+            ("lllimit", "max"),
+            ("titles", &titles),
         ]),
     )?;
-    let page = first_page(&en_api, &body)?;
+    let en_batch = parse_query(&en_api, &body)?;
+    let english: Vec<Result<(Qid, String, Remote)>> = sources
+        .iter()
+        .map(|source| english(&en_api, &en_batch, &source.title))
+        .collect();
+
+    let de_api = api_url(Lang::De);
+    let de_titles = join_titles(
+        english
+            .iter()
+            .filter_map(|found| found.as_ref().ok())
+            .map(|(_, de_title, _)| de_title.as_str()),
+    );
+    let de_batch = if de_titles.is_empty() {
+        Query::default()
+    } else {
+        let body = client.get(
+            &de_api,
+            &query(&[("prop", "revisions"), ("titles", &de_titles)]),
+        )?;
+        parse_query(&de_api, &body)?
+    };
+    Ok(english
+        .into_iter()
+        .map(|found| {
+            let (qid, de_title, en) = found?;
+            let de = de_batch
+                .page(&de_title)
+                .ok_or_else(|| Error::MissingArticle {
+                    lang: Lang::De,
+                    title: de_title.clone(),
+                })?
+                .remote(Lang::De, &de_title)?;
+            Ok(Found { qid, de, en })
+        })
+        .collect())
+}
+
+fn english(url: &str, batch: &Query, title: &str) -> Result<(Qid, String, Remote)> {
+    let page = batch.page(title).ok_or_else(|| Error::MissingArticle {
+        lang: Lang::En,
+        title: title.to_string(),
+    })?;
+    let en = page.remote(Lang::En, title)?;
     let qid = page
         .pageprops
         .as_ref()
         .and_then(|props| props.wikibase_item.parse::<Qid>().ok())
         .ok_or_else(|| Error::Response {
-            url: en_api.clone(),
-            problem: format!("no Wikidata id for `{}`", source.title),
+            url: url.to_string(),
+            problem: format!("no Wikidata id for `{title}`"),
         })?;
     let de_title = page
         .langlinks
@@ -51,25 +101,37 @@ pub fn update(
         .map(|link| link.title.clone())
         .ok_or_else(|| Error::MissingArticle {
             lang: Lang::De,
-            title: source.title.clone(),
+            title: title.to_string(),
         })?;
-    let en = page.remote(Lang::En, &source.title)?;
+    Ok((qid, de_title, en))
+}
 
-    let de_api = api_url(Lang::De);
-    let body = client.get(
-        &de_api,
-        &query(&[("prop", "revisions"), ("titles", &de_title)]),
-    )?;
-    let de = first_page(&de_api, &body)?.remote(Lang::De, &de_title)?;
+fn join_titles<'a>(titles: impl IntoIterator<Item = &'a str>) -> String {
+    let mut joined = String::new();
+    for title in titles {
+        if !joined.is_empty() {
+            joined.push('|');
+        }
+        joined.push_str(title);
+    }
+    joined
+}
 
+pub fn update(
+    client: &mut Client,
+    domain_dir: &Path,
+    source: &Source,
+    found: &Found,
+    force: bool,
+) -> Result<[(Lang, Written); 2]> {
     let mut written = [
         (Lang::De, Written::Unchanged),
         (Lang::En, Written::Unchanged),
     ];
-    for (remote, slot) in [de, en].iter().zip(&mut written) {
+    for (remote, slot) in [&found.de, &found.en].into_iter().zip(&mut written) {
         *slot = (
             remote.lang,
-            sync(client, corpus_dir, source, qid, remote, force)?,
+            sync(client, domain_dir, source, found.qid, remote, force)?,
         );
     }
     Ok(written)
@@ -195,9 +257,37 @@ struct Response {
     query: Query,
 }
 
-#[derive(Deserialize)]
+#[derive(Default, Deserialize)]
 struct Query {
+    #[serde(default)]
+    normalized: Vec<Rename>,
+    #[serde(default)]
+    redirects: Vec<Rename>,
     pages: Vec<Page>,
+}
+
+#[derive(Deserialize)]
+struct Rename {
+    from: String,
+    to: String,
+}
+
+impl Query {
+    fn page(&self, asked: &str) -> Option<&Page> {
+        let mut title = asked;
+        for _ in 0..3 {
+            if let Some(page) = self.pages.iter().find(|page| page.title == title) {
+                return Some(page);
+            }
+            title = &self
+                .normalized
+                .iter()
+                .chain(&self.redirects)
+                .find(|rename| rename.from == title)?
+                .to;
+        }
+        None
+    }
 }
 
 #[derive(Deserialize)]
@@ -243,19 +333,12 @@ impl Page {
     }
 }
 
-fn first_page(url: &str, body: &str) -> Result<Page> {
-    let response: Response = serde_json::from_str(body).map_err(|err| Error::Response {
-        url: url.to_string(),
-        problem: format!("JSON that does not fit a query result ({err})"),
-    })?;
-    response
-        .query
-        .pages
-        .into_iter()
-        .next()
-        .ok_or_else(|| Error::Response {
+fn parse_query(url: &str, body: &str) -> Result<Query> {
+    serde_json::from_str::<Response>(body)
+        .map(|response| response.query)
+        .map_err(|err| Error::Response {
             url: url.to_string(),
-            problem: "a query result with no page".to_string(),
+            problem: format!("JSON that does not fit a query result ({err})"),
         })
 }
 
@@ -280,27 +363,44 @@ mod tests {
     }
 
     #[test]
-    fn page_of_a_query_result() {
-        let body = r#"{"batchcomplete":true,"query":{"pages":[{"pageid":7955,"ns":0,"title":"DNA","revisions":[{"revid":1388548052,"parentid":1386029671}],"pageprops":{"wikibase_item":"Q7430"},"langlinks":[{"lang":"de","title":"Desoxyribonukleinsäure"}]}]}}"#;
-        let page = first_page("u", body).unwrap();
+    fn revision_batching() {
+        let body = r#"{"batchcomplete":true,"query":{
+            "normalized":[{"fromencoded":false,"from":"black hole","to":"Black hole"}],
+            "redirects":[{"from":"Deoxyribonucleic acid","to":"DNA"}],
+            "pages":[
+                {"ns":0,"title":"Nope","missing":true},
+                {"pageid":4650,"ns":0,"title":"Black hole","revisions":[{"revid":1390000001}],"pageprops":{"wikibase_item":"Q589"},"langlinks":[{"lang":"de","title":"Schwarzes Loch"}]},
+                {"pageid":7955,"ns":0,"title":"DNA","revisions":[{"revid":1388548052}],"pageprops":{"wikibase_item":"Q7430"},"langlinks":[{"lang":"de","title":"Desoxyribonukleinsäure"}]},
+                {"pageid":24544,"ns":0,"title":"Photosynthesis","revisions":[{"revid":1390736525}],"pageprops":{"wikibase_item":"Q11982"},"langlinks":[{"lang":"de","title":"Fotosynthese"}]}
+            ]}}"#;
+        let batch = parse_query("u", body).unwrap();
+        let revisions: Vec<(String, u64)> =
+            ["Photosynthesis", "black hole", "Deoxyribonucleic acid"]
+                .into_iter()
+                .map(|asked| {
+                    let remote = batch.page(asked).unwrap().remote(Lang::En, asked).unwrap();
+                    (remote.title, remote.revision.get())
+                })
+                .collect();
         assert_eq!(
-            page.remote(Lang::En, "DNA").unwrap(),
-            Remote {
-                lang: Lang::En,
-                title: "DNA".to_string(),
-                revision: Revision::from(1_388_548_052),
-            }
+            revisions,
+            [
+                ("Photosynthesis".to_string(), 1_390_736_525),
+                ("Black hole".to_string(), 1_390_000_001),
+                ("DNA".to_string(), 1_388_548_052),
+            ]
         );
-        assert_eq!(page.langlinks[0].title, "Desoxyribonukleinsäure");
-
-        let missing = r#"{"query":{"pages":[{"ns":0,"title":"Nope","missing":true}]}}"#;
-        let page = first_page("u", missing).unwrap();
+        assert_eq!(
+            batch.page("black hole").unwrap().langlinks[0].title,
+            "Schwarzes Loch"
+        );
         assert!(matches!(
-            page.remote(Lang::De, "Nope"),
-            Err(Error::MissingArticle { lang: Lang::De, .. })
+            batch.page("Nope").unwrap().remote(Lang::En, "Nope"),
+            Err(Error::MissingArticle { lang: Lang::En, .. })
         ));
+        assert!(batch.page("Unasked").is_none());
         assert!(matches!(
-            first_page("u", "<html>"),
+            parse_query("u", "<html>"),
             Err(Error::Response { .. })
         ));
     }

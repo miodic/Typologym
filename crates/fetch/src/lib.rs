@@ -19,7 +19,7 @@ use corpus::{Domain, InvalidValue, Lang, TopicId};
 pub use client::Client;
 pub use extract::extract;
 pub use sources::{Source, parse_sources, slug};
-pub use update::{Written, update};
+pub use update::{BATCH, Found, Written, lookup, update};
 
 pub type Result<T> = core::result::Result<T, Error>;
 
