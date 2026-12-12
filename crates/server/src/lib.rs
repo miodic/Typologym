@@ -13,6 +13,7 @@ use api::{DomainId, Lang, Qid, TopicId};
 
 mod attempt;
 mod corpus_index;
+mod library;
 mod routes;
 mod stats;
 mod store;

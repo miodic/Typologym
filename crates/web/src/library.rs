@@ -3,7 +3,7 @@
 use alloc::string::String;
 use alloc::vec::Vec;
 
-use api::{ArticleSummary, Domain, DomainId, PassageId, Resume, Stats};
+use api::{ArticleSummary, Domain, DomainId, PassageId, Profile, Resume, Stats};
 use corpus::Category;
 use leptos::either::EitherOf3;
 use leptos::prelude::*;
@@ -69,7 +69,7 @@ pub(crate) fn screen(ctx: Ctx) -> impl IntoView {
         let stats = stats.get();
         let resume = resume.get();
         let failed = matches!(stats, Some(Err(_))) || matches!(resume, Some(Err(_)));
-        let stats: Option<Stats> = stats.and_then(Result::ok).flatten();
+        let profile: Option<Profile> = stats.and_then(Result::ok).flatten();
         let resume = resume.and_then(Result::ok).unwrap_or_default();
         let notice = failed.then(|| view! { <p class="notice" role="status">{move || ctx.text(Msg::StatsUnavailable)}</p> });
         let list = match articles.get() {
@@ -78,7 +78,14 @@ pub(crate) fn screen(ctx: Ctx) -> impl IntoView {
                 EitherOf3::B(view! { <p class="error">{move || ctx.failure_text(f)}</p> })
             }
             Some(Ok((domains, list))) => {
-                EitherOf3::C(topics(ctx, domains.first(), &list, stats.as_ref(), &resume))
+                let domain = domains.first();
+                let stats = profile.as_ref().and_then(|profile| {
+                    profile
+                        .domains
+                        .iter()
+                        .find(|stats| domain.is_some_and(|d| d.id == stats.domain))
+                });
+                EitherOf3::C(topics(ctx, domain, &list, stats, &resume))
             }
         };
         (notice, list)
@@ -129,7 +136,7 @@ fn topics(
                         .collect();
                     let resume = resume
                         .iter()
-                        .find(|r| r.qid == a.qid && r.lang == a.lang)
+                        .find(|r| r.domain == a.domain && r.qid == a.qid && r.lang == a.lang)
                         .map(|&r| (a.domain, r));
                     article_row(ctx, a.title.clone(), offers, resume, wpm)
                 })

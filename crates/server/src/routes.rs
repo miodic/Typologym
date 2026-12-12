@@ -1,10 +1,12 @@
 use core::fmt::Write as _;
 use std::time::{SystemTime, UNIX_EPOCH};
 
+use achievements::text_achievements;
 use api::{
-    ArticleSummary, Attempt, AttemptResult, Category, Domain, ErrorCode, Lang, LeaderboardEntry,
-    NewAttempt, NewPlayer, ParagraphIdx, PassageId, PassageResponse, Player, PlayerId, PlayerName,
-    Resume, SetLang, Stats,
+    AchievementState, ArticleSummary, Attempt, AttemptResult, Category, ChallengeRequest, Domain,
+    DomainId, DomainLibrary, ErrorCode, Lang, LeaderboardEntry, NewAttempt, NewPlayer,
+    ParagraphIdx, PassageId, PassageResponse, Player, PlayerId, PlayerName, Profile, Resume,
+    SetLang,
 };
 use axum::extract::rejection::{JsonRejection, QueryRejection};
 use axum::extract::{Path, Query, State};
@@ -16,7 +18,8 @@ use serde::Deserialize;
 use tower_http::services::{ServeDir, ServeFile};
 
 use crate::attempt::ValidAttempt;
-use crate::store::stored_domain;
+use crate::library::{self, Marks};
+use crate::store::ChallengeChange;
 use crate::{AppState, stats};
 
 pub fn router(state: AppState) -> Router {
@@ -25,9 +28,12 @@ pub fn router(state: AppState) -> Router {
     let api = Router::new()
         .route("/players", get(players).post(create_player))
         .route("/players/{id}/lang", put(set_lang))
+        .route("/players/{id}/challenge", put(set_challenge))
         .route("/players/{id}/stats", get(player_stats))
         .route("/players/{id}/resume", get(player_resume))
+        .route("/players/{id}/achievements", get(player_achievements))
         .route("/domains", get(domains))
+        .route("/domains/{domain}/library", get(domain_library))
         .route("/articles", get(articles))
         .route("/passages/{domain}/{qid}/{lang}/{category}", get(passage))
         .route("/attempts", post(record))
@@ -67,7 +73,9 @@ impl ApiError {
 impl IntoResponse for ApiError {
     fn into_response(self) -> Response {
         let status = match self.0.code {
-            ErrorCode::InvalidName | ErrorCode::InvalidAttempt => StatusCode::BAD_REQUEST,
+            ErrorCode::InvalidName | ErrorCode::InvalidAttempt | ErrorCode::InvalidChallenge => {
+                StatusCode::BAD_REQUEST
+            }
             ErrorCode::NameTaken => StatusCode::CONFLICT,
             ErrorCode::NotFound => StatusCode::NOT_FOUND,
             ErrorCode::Internal => StatusCode::INTERNAL_SERVER_ERROR,
@@ -175,51 +183,141 @@ async fn set_lang(
     .await
 }
 
+fn unknown_player(id: PlayerId) -> ApiError {
+    ApiError::not_found(format!("no player has the id {id}"))
+}
+
+fn parsed<T: core::str::FromStr<Err = api::InvalidValue>>(text: &str) -> ApiResult<T> {
+    text.parse()
+        .map_err(|error: api::InvalidValue| ApiError::not_found(error.to_string()))
+}
+
+async fn set_challenge(
+    State(state): State<AppState>,
+    Path(id): Path<String>,
+    body: Result<Json<ChallengeRequest>, JsonRejection>,
+) -> ApiResult<Json<Player>> {
+    let id = player_id(&id)?;
+    let invalid = |detail: String| ApiError::new(ErrorCode::InvalidChallenge, detail);
+    let Json(ChallengeRequest { challenge }) = body.map_err(|error| invalid(error.body_text()))?;
+    blocking(move || match state.store.set_challenge(id, challenge)? {
+        ChallengeChange::Set(player) => Ok(Json(player)),
+        ChallengeChange::UnknownPlayer => Err(unknown_player(id)),
+        ChallengeChange::UnknownChallenge => Err(ApiError::not_found(format!(
+            "no player has the id {}, so player {id} cannot challenge them",
+            challenge.map_or(0, PlayerId::get)
+        ))),
+        ChallengeChange::SelfChallenge => Err(invalid(format!(
+            "player {id} cannot challenge themself; choose another player"
+        ))),
+    })
+    .await
+}
+
 async fn player_stats(
     State(state): State<AppState>,
     Path(id): Path<String>,
-) -> ApiResult<Json<Stats>> {
+) -> ApiResult<Json<Profile>> {
     let id = player_id(&id)?;
     blocking(move || {
-        let player = state
-            .store
-            .player(id)?
-            .ok_or_else(|| ApiError::not_found(format!("no player has the id {id}")))?;
+        let player = state.store.player(id)?.ok_or_else(|| unknown_player(id))?;
         let attempts = state.store.attempts(id)?;
-        Ok(Json(stats::build(&player, &attempts, &state.corpus)))
+        Ok(Json(stats::profile(&player, &attempts, &state.corpus)))
     })
     .await
 }
 
 #[derive(Debug, Deserialize)]
-struct LangQuery {
+struct ResumeQuery {
     lang: String,
+    domain: Option<String>,
 }
 
 async fn player_resume(
     State(state): State<AppState>,
     Path(id): Path<String>,
-    query: Result<Query<LangQuery>, QueryRejection>,
+    query: Result<Query<ResumeQuery>, QueryRejection>,
 ) -> ApiResult<Json<Vec<Resume>>> {
     let id = player_id(&id)?;
     let Query(query) = query.map_err(|err| ApiError::not_found(err.body_text()))?;
-    let lang: Lang = query
-        .lang
-        .parse()
-        .map_err(|err: api::InvalidValue| ApiError::not_found(err.to_string()))?;
+    let lang: Lang = parsed(&query.lang)?;
+    let domain: Option<DomainId> = query.domain.as_deref().map(parsed).transpose()?;
     blocking(move || {
-        state
-            .store
-            .player(id)?
-            .ok_or_else(|| ApiError::not_found(format!("no player has the id {id}")))?;
+        state.store.player(id)?.ok_or_else(|| unknown_player(id))?;
         let attempts = state.store.attempts(id)?;
-        Ok(Json(stats::resume(&attempts, lang, &state.corpus)))
+        Ok(Json(stats::resume(&attempts, domain, lang, &state.corpus)))
+    })
+    .await
+}
+
+async fn player_achievements(
+    State(state): State<AppState>,
+    Path(id): Path<String>,
+) -> ApiResult<Json<Vec<AchievementState>>> {
+    let id = player_id(&id)?;
+    blocking(move || {
+        state.store.player(id)?.ok_or_else(|| unknown_player(id))?;
+        Ok(Json(state.store.text_achievements(id)?))
     })
     .await
 }
 
 async fn domains(State(state): State<AppState>) -> Json<Vec<Domain>> {
     Json(state.corpus.domains().to_vec())
+}
+
+#[derive(Debug, Deserialize)]
+struct LibraryQuery {
+    player: Option<String>,
+    lang: Option<String>,
+}
+
+async fn domain_library(
+    State(state): State<AppState>,
+    Path(domain): Path<String>,
+    query: Result<Query<LibraryQuery>, QueryRejection>,
+) -> ApiResult<Json<DomainLibrary>> {
+    let domain: DomainId = parsed(&domain)?;
+    let Query(query) = query.map_err(|err| ApiError::not_found(err.body_text()))?;
+    let lang: Option<Lang> = query.lang.as_deref().map(parsed).transpose()?;
+    let player = query.player.as_deref().map(player_id).transpose()?;
+    if state.corpus.domain(domain).is_none() {
+        return Err(unknown_domain(domain));
+    }
+    blocking(move || {
+        let (mine, challenge, played, challenge_id) = match player {
+            Some(id) => {
+                let player = state.store.player(id)?.ok_or_else(|| unknown_player(id))?;
+                let challenge = match player.challenge {
+                    Some(challenge) => state.store.passage_bests(challenge, domain)?,
+                    None => Vec::new(),
+                };
+                (
+                    state.store.passage_bests(id, domain)?,
+                    challenge,
+                    state.store.played(id, domain)?,
+                    player.challenge,
+                )
+            }
+            None => (Vec::new(), Vec::new(), Vec::new(), None),
+        };
+        let manifest = state
+            .corpus
+            .domain(domain)
+            .ok_or_else(|| unknown_domain(domain))?;
+        let marks = Marks {
+            mine: &mine,
+            challenge: &challenge,
+            played: &played,
+        };
+        let library = library::build(&state.corpus, manifest, lang, challenge_id, marks);
+        Ok(Json(library))
+    })
+    .await
+}
+
+fn unknown_domain(domain: DomainId) -> ApiError {
+    ApiError::not_found(format!("the corpus holds no domain `{domain}`"))
 }
 
 #[derive(Debug, Deserialize)]
@@ -307,12 +405,6 @@ async fn record(
 ) -> ApiResult<Json<AttemptResult>> {
     let Json(new) = body.map_err(|error| ApiError::invalid_attempt(error.body_text()))?;
     let id = new.passage;
-    if id.domain != stored_domain() {
-        return Err(ApiError::invalid_attempt(format!(
-            "the store records attempts of the domain `{}` only, and {id} is not one",
-            stored_domain()
-        )));
-    }
     blocking(move || {
         let entry = state
             .corpus
@@ -322,9 +414,16 @@ async fn record(
         let article = entry.read()?;
         let valid = ValidAttempt::new(&new, &article).map_err(ApiError::invalid_attempt)?;
         let ended_ms = now_ms();
-        let recorded = state.store.record(&valid, ended_ms)?.ok_or_else(|| {
-            ApiError::invalid_attempt(format!("no player has the id {}", new.player))
-        })?;
+        let corpus = &state.corpus;
+        let recorded = state
+            .store
+            .record(&valid, ended_ms, |domain, qid| corpus.topic_of(domain, qid))?
+            .ok_or_else(|| {
+                ApiError::invalid_attempt(format!("no player has the id {}", new.player))
+            })?;
+        for earned in &recorded.earned {
+            eprintln!("achievement earned player={} id={earned}", new.player);
+        }
         Ok(Json(AttemptResult {
             attempt: Attempt {
                 passage: id,
@@ -339,6 +438,11 @@ async fn record(
             },
             personal_best: recorded.personal_best,
             previous_best_wpm: recorded.previous_best_wpm,
+            earned: text_achievements()
+                .into_iter()
+                .filter(|achievement| recorded.earned.contains(&achievement.id))
+                .collect(),
+            challenge_met: recorded.challenge_met,
         }))
     })
     .await

@@ -79,6 +79,7 @@ messages! {
     ErrNameTaken => "Diesen Namen gibt es hier schon.", "That name already exists here.";
     ErrNotFound => "Das gibt es nicht mehr.", "That no longer exists.";
     ErrInvalidAttempt => "Der Server hat diesen Durchgang nicht angenommen.", "The server did not accept this run.";
+    ErrInvalidChallenge => "Diese Herausforderung geht nicht. Wähle eine andere Person.", "That challenge is not possible. Choose another player.";
     ErrInternal => "Auf dem Server ist ein Fehler aufgetreten.", "The server ran into an error.";
     ErrNetwork => "Der Server ist nicht erreichbar.", "The server cannot be reached.";
     ErrUnexpected => "Unerwartete Antwort vom Server.", "Unexpected answer from the server.";
@@ -101,6 +102,7 @@ pub(crate) const fn error_text(lang: Lang, code: ErrorCode) -> &'static str {
             ErrorCode::NameTaken => Msg::ErrNameTaken,
             ErrorCode::NotFound => Msg::ErrNotFound,
             ErrorCode::InvalidAttempt => Msg::ErrInvalidAttempt,
+            ErrorCode::InvalidChallenge => Msg::ErrInvalidChallenge,
             ErrorCode::Internal => Msg::ErrInternal,
         },
     )

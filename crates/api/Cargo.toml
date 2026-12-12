@@ -6,6 +6,7 @@ license.workspace = true
 publish.workspace = true
 
 [dependencies]
+achievements.workspace = true
 corpus.workspace = true
 serde.workspace = true
 typing.workspace = true

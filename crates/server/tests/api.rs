@@ -3,9 +3,9 @@ use std::fs;
 use std::path::{Path, PathBuf};
 
 use api::{
-    ArticleSummary, AttemptResult, Category, Counts, Error, ErrorCode, LeaderboardEntry,
-    NewAttempt, ParagraphIdx, PassageId, PassageResponse, Player, PlayerId, Resume, Revision,
-    Stats,
+    AchievementState, ArticleSummary, AttemptResult, Category, Counts, DomainLibrary, Error,
+    ErrorCode, LeaderboardEntry, Mark, NewAttempt, ParagraphIdx, PassageId, PassageResponse,
+    Player, PlayerId, Profile, Resume, Revision, Stats,
 };
 use axum::Router;
 use axum::body::Body;
@@ -173,10 +173,22 @@ async fn record(router: &Router, attempt: &NewAttempt) -> AttemptResult {
     response.json()
 }
 
-async fn stats_of(router: &Router, player: PlayerId) -> Stats {
+async fn profile_of(router: &Router, player: PlayerId) -> Profile {
     let response = get(router, &format!("/api/players/{player}/stats")).await;
     assert_eq!(response.status, StatusCode::OK);
     response.json()
+}
+
+fn section(profile: Profile, domain: &str) -> Stats {
+    profile
+        .domains
+        .into_iter()
+        .find(|stats| stats.domain.as_str() == domain)
+        .unwrap_or_else(|| panic!("the profile has a section for {domain}"))
+}
+
+async fn stats_of(router: &Router, player: PlayerId) -> Stats {
+    section(profile_of(router, player).await, "wikipedia")
 }
 
 async fn leaderboard(router: &Router, id: &str) -> Vec<LeaderboardEntry> {
@@ -739,6 +751,7 @@ async fn resume_point() {
     record(&router, &marathon_run(&router, player, 0, Some(1)).await).await;
     let qid = "Q11982".parse().unwrap();
     let at = |from: u32| Resume {
+        domain: "wikipedia".parse().unwrap(),
         qid,
         lang: api::Lang::En,
         from: ParagraphIdx::from(from),
@@ -848,10 +861,10 @@ async fn migration_from_empty() {
     let store = Store::open(&path).unwrap();
     let first = new_player(&app(&store, &fixture("corpus")), "User").await;
     drop(store);
-    assert_eq!(version(&path), 1);
+    assert_eq!(version(&path), SCHEMA_VERSION);
 
     let store = Store::open(&path).unwrap();
-    assert_eq!(version(&path), 1);
+    assert_eq!(version(&path), SCHEMA_VERSION);
     let players: Vec<Player> = get(&app(&store, &fixture("corpus")), "/api/players")
         .await
         .json();
@@ -955,9 +968,8 @@ async fn domain_layout() {
 
     let player = new_player(&router, "User").await.id;
     let attempt = finished(&router, player, "poetry/Q1/de/short", 60).await;
-    let response = post(&router, "/api/attempts", &attempt).await;
-    assert_eq!(response.status, StatusCode::BAD_REQUEST);
-    assert_eq!(response.error(), ErrorCode::InvalidAttempt);
+    let result = record(&router, &attempt).await;
+    assert_eq!(result.attempt.passage.to_string(), "poetry/Q1/de/short");
 
     let undeclared = two_domains("domain_layout_undeclared");
     fs::write(
@@ -1036,4 +1048,396 @@ async fn score_ranking() {
         .expect("the passage has a best");
     assert_eq!(Close(best.wpm), Close(flawless.counts.wpm()));
     assert_eq!(Close(best.accuracy), Close(1.0));
+}
+
+const SCHEMA_VERSION: u32 = 2;
+
+const V1_SCHEMA: &str = "
+    CREATE TABLE players (
+        id INTEGER PRIMARY KEY,
+        name TEXT NOT NULL,
+        name_key TEXT NOT NULL UNIQUE,
+        lang TEXT NOT NULL,
+        created_ms INTEGER NOT NULL
+    ) STRICT;
+    CREATE TABLE attempts (
+        id INTEGER PRIMARY KEY,
+        player_id INTEGER NOT NULL REFERENCES players(id),
+        qid INTEGER NOT NULL,
+        lang TEXT NOT NULL,
+        category TEXT NOT NULL,
+        revision INTEGER NOT NULL,
+        typed INTEGER NOT NULL,
+        errors INTEGER NOT NULL,
+        elapsed_ms INTEGER NOT NULL,
+        wpm REAL NOT NULL,
+        accuracy REAL NOT NULL,
+        completed INTEGER NOT NULL,
+        start_paragraph INTEGER NOT NULL,
+        end_paragraph INTEGER NOT NULL,
+        ended_ms INTEGER NOT NULL
+    ) STRICT;
+    CREATE INDEX attempts_player ON attempts(player_id, ended_ms);
+    CREATE INDEX attempts_passage ON attempts(qid, lang, category, revision);
+    INSERT INTO players (id, name, name_key, lang, created_ms)
+        VALUES (1, 'User', 'user', 'en', 0);
+    INSERT INTO attempts (player_id, qid, lang, category, revision, typed, errors, elapsed_ms,
+            wpm, accuracy, completed, start_paragraph, end_paragraph, ended_ms)
+        VALUES (1, 11982, 'en', 'short', 1000, 300, 3, 60000, 60.0, 0.99, 1, 0, 0, 1700000000000);
+    PRAGMA user_version = 1;
+";
+
+fn earned(result: &AttemptResult) -> Vec<&str> {
+    result.earned.iter().map(|a| a.id.as_str()).collect()
+}
+
+fn mark(attempt: &NewAttempt) -> (Close, Close) {
+    (
+        Close(attempt.counts.wpm()),
+        Close(attempt.counts.accuracy()),
+    )
+}
+
+fn closes(mark: Option<Mark>) -> Option<(Close, Close)> {
+    mark.map(|mark| (Close(mark.wpm), Close(mark.accuracy)))
+}
+
+#[tokio::test]
+async fn migration_v1_to_v2() {
+    let dir = Path::new(env!("CARGO_TARGET_TMPDIR")).join("migration_v1_to_v2");
+    let _ = fs::remove_dir_all(&dir);
+    fs::create_dir_all(&dir).unwrap();
+    let path = dir.join("typologym.db");
+    rusqlite::Connection::open(&path)
+        .unwrap()
+        .execute_batch(V1_SCHEMA)
+        .unwrap();
+
+    let store = Store::open(&path).unwrap();
+    let version: u32 = rusqlite::Connection::open(&path)
+        .unwrap()
+        .query_row("PRAGMA user_version", [], |row| row.get(0))
+        .unwrap();
+    assert_eq!(version, SCHEMA_VERSION);
+    let router = app(&store, &fixture("corpus"));
+    let players: Vec<Player> = get(&router, "/api/players").await.json();
+    assert_eq!(players.len(), 1);
+    assert_eq!(players[0].challenge, None);
+    let user = players[0].id;
+    let stats = stats_of(&router, user).await;
+    assert_eq!(stats.history.len(), 1);
+    assert_eq!(
+        stats.history[0].passage.to_string(),
+        "wikipedia/Q11982/en/short"
+    );
+    assert_eq!(stats.bests.len(), 1);
+    assert_eq!(
+        leaderboard(&router, "wikipedia/Q11982/en/short")
+            .await
+            .len(),
+        1
+    );
+    let attempt = finished(&router, user, "wikipedia/Q11982/en/short", 600).await;
+    let result = record(&router, &attempt).await;
+    assert_eq!(result.previous_best_wpm.map(Close), Some(Close(60.0)));
+    assert!(earned(&result).contains(&"first-passage"));
+}
+
+#[tokio::test]
+async fn stats_per_domain() {
+    let dir = two_domains("stats_per_domain");
+    fs::write(
+        dir.join("poetry").join("de").join("erlkoenig.txt"),
+        BALLAD
+            .replace("qid: Q1\n", "qid: Q11982\n")
+            .replace("revision: 1\n", "revision: 2000\n"),
+    )
+    .unwrap();
+    let store = Store::open_in_memory().unwrap();
+    let router = app(&store, &dir);
+    let player = new_player(&router, "User").await.id;
+    let other = new_player(&router, "Ada").await.id;
+    let poem = finished(&router, player, "poetry/Q11982/de/short", 60).await;
+    let wiki = finished(&router, player, "wikipedia/Q11982/de/short", 30).await;
+    assert!(record(&router, &poem).await.personal_best);
+    let result = record(&router, &wiki).await;
+    assert!(
+        result.personal_best,
+        "a best in another domain is no previous best"
+    );
+    assert_eq!(result.previous_best_wpm, None);
+    let ada = finished(&router, other, "wikipedia/Q11982/de/short", 90).await;
+    record(&router, &ada).await;
+
+    let profile = profile_of(&router, player).await;
+    let domains: Vec<&str> = profile.domains.iter().map(|s| s.domain.as_str()).collect();
+    assert_eq!(domains, ["poetry", "wikipedia"]);
+    assert_eq!(
+        profile.total,
+        api::Totals {
+            chars_typed: u64::from(poem.counts.typed + wiki.counts.typed),
+            time_typed_ms: 90_000,
+        }
+    );
+    let poetry = section(profile.clone(), "poetry");
+    let passages = |stats: &Stats| -> Vec<String> {
+        stats
+            .history
+            .iter()
+            .map(|a| a.passage.to_string())
+            .collect()
+    };
+    assert_eq!(passages(&poetry), ["poetry/Q11982/de/short"]);
+    assert_eq!(poetry.bests.len(), 1);
+    assert_eq!(Close(poetry.bests[0].wpm), Close(poem.counts.wpm()));
+    assert_eq!(poetry.collection.len(), 1);
+    assert_eq!(poetry.collection[0].title, "Der Erlkönig");
+    assert_eq!(poetry.collection[0].topic.as_str(), "ballads");
+    let wikipedia = section(profile, "wikipedia");
+    assert_eq!(passages(&wikipedia), ["wikipedia/Q11982/de/short"]);
+    assert_eq!(wikipedia.bests.len(), 1);
+    assert_eq!(Close(wikipedia.bests[0].wpm), Close(wiki.counts.wpm()));
+    assert_eq!(wikipedia.collection[0].title, "Fotosynthese");
+
+    let board = |entries: Vec<LeaderboardEntry>| -> Vec<(String, Close)> {
+        entries
+            .into_iter()
+            .map(|e| (e.name.to_string(), Close(e.wpm)))
+            .collect()
+    };
+    assert_eq!(
+        board(leaderboard(&router, "poetry/Q11982/de/short").await),
+        [("User".to_string(), Close(poem.counts.wpm()))]
+    );
+    assert_eq!(
+        board(leaderboard(&router, "wikipedia/Q11982/de/short").await),
+        [
+            ("User".to_string(), Close(wiki.counts.wpm())),
+            ("Ada".to_string(), Close(ada.counts.wpm()))
+        ]
+    );
+}
+
+#[tokio::test]
+async fn library_marks() {
+    let (_, router) = fresh();
+    let ada = new_player(&router, "Ada").await.id;
+    let bob = new_player(&router, "Bob").await.id;
+    let id = "wikipedia/Q11982/en/short";
+    let bob_run = finished(&router, bob, id, 60).await;
+    record(&router, &bob_run).await;
+    let first = finished(&router, ada, id, 120).await;
+    assert_eq!(
+        record(&router, &first).await.challenge_met,
+        None,
+        "no challenge is set"
+    );
+    let response = put(
+        &router,
+        &format!("/api/players/{ada}/challenge"),
+        &serde_json::json!({ "challenge": bob }),
+    )
+    .await;
+    assert_eq!(response.status, StatusCode::OK);
+    let slow = finished(&router, ada, id, 90).await;
+    assert_eq!(record(&router, &slow).await.challenge_met, Some(false));
+    let fast = finished(&router, ada, id, 30).await;
+    let result = record(&router, &fast).await;
+    assert_eq!(result.challenge_met, Some(true));
+    assert!(earned(&result).contains(&"challenge-met"));
+    let medium = finished(&router, ada, "wikipedia/Q11982/en/medium", 600).await;
+    assert_eq!(
+        record(&router, &medium).await.challenge_met,
+        None,
+        "the challenge has no best on the medium passage"
+    );
+
+    let library = |uri: String| {
+        let router = router.clone();
+        async move {
+            let response = get(&router, &uri).await;
+            assert_eq!(
+                response.status,
+                StatusCode::OK,
+                "{uri}: {}",
+                String::from_utf8_lossy(&response.body)
+            );
+            response.json::<DomainLibrary>()
+        }
+    };
+    let mine = library(format!(
+        "/api/domains/wikipedia/library?player={ada}&lang=en"
+    ))
+    .await;
+    assert_eq!(mine.domain.as_str(), "wikipedia");
+    assert_eq!(mine.challenge, Some(bob));
+    let topics: Vec<(&str, u32, u32)> = mine
+        .topics
+        .iter()
+        .map(|t| (t.topic.as_str(), t.tried, t.total))
+        .collect();
+    assert_eq!(
+        topics,
+        [
+            ("biology", 1, 1),
+            ("physics", 0, 1),
+            ("chemistry", 0, 0),
+            ("earth-science", 0, 0),
+            ("mathematics", 0, 0),
+            ("computer-science", 0, 0)
+        ]
+    );
+    let titles: Vec<&str> = mine.articles.iter().map(|a| a.title.as_str()).collect();
+    assert_eq!(titles, ["Photosynthesis", "Entropy"]);
+    let photo = &mine.articles[0];
+    assert!(photo.last_played_ms.is_some());
+    assert_eq!(mine.articles[1].last_played_ms, None);
+    let offered: Vec<Category> = photo.categories.iter().map(|c| c.0).collect();
+    assert_eq!(offered, Category::ALL);
+    let short = photo.categories[0].2;
+    assert_eq!(closes(short.mine), Some(mark(&fast)), "the best by Score");
+    assert_eq!(closes(short.challenge), Some(mark(&bob_run)));
+    let medium_mark = photo.categories[1].2;
+    assert_eq!(closes(medium_mark.mine), Some(mark(&medium)));
+    assert_eq!(medium_mark.challenge, None);
+    assert!(
+        mine.articles[1]
+            .categories
+            .iter()
+            .all(|c| c.2 == api::CategoryMark::default())
+    );
+
+    let theirs = library(format!(
+        "/api/domains/wikipedia/library?player={bob}&lang=en"
+    ))
+    .await;
+    assert_eq!(theirs.challenge, None);
+    let short = theirs.articles[0].categories[0].2;
+    assert_eq!(closes(short.mine), Some(mark(&bob_run)));
+    assert_eq!(short.challenge, None);
+
+    let anonymous = library("/api/domains/wikipedia/library".to_string()).await;
+    let rows: Vec<(&str, api::Lang)> = anonymous
+        .articles
+        .iter()
+        .map(|a| (a.title.as_str(), a.lang))
+        .collect();
+    assert_eq!(
+        rows,
+        [
+            ("Fotosynthese", api::Lang::De),
+            ("Photosynthesis", api::Lang::En),
+            ("Entropy", api::Lang::En)
+        ]
+    );
+    assert!(anonymous.topics.iter().all(|t| t.tried == 0));
+    assert!(anonymous.articles.iter().all(|a| {
+        a.last_played_ms.is_none()
+            && a.categories
+                .iter()
+                .all(|c| c.2 == api::CategoryMark::default())
+    }));
+
+    for missing in [
+        "/api/domains/poetry/library".to_string(),
+        "/api/domains/Wiki/library".to_string(),
+        "/api/domains/wikipedia/library?player=999".to_string(),
+        "/api/domains/wikipedia/library?player=x".to_string(),
+        "/api/domains/wikipedia/library?lang=fr".to_string(),
+    ] {
+        let response = get(&router, &missing).await;
+        assert_eq!(response.status, StatusCode::NOT_FOUND, "{missing}");
+        assert_eq!(response.error(), ErrorCode::NotFound, "{missing}");
+    }
+}
+
+#[tokio::test]
+async fn challenge_rules() {
+    let (_, router) = fresh();
+    let ada = new_player(&router, "Ada").await.id;
+    let bob = new_player(&router, "Bob").await.id;
+    let uri = format!("/api/players/{ada}/challenge");
+    let set = |challenge: serde_json::Value| {
+        let (router, uri) = (router.clone(), uri.clone());
+        async move {
+            put(
+                &router,
+                &uri,
+                &serde_json::json!({ "challenge": challenge }),
+            )
+            .await
+        }
+    };
+    let itself = set(serde_json::json!(ada)).await;
+    assert_eq!(itself.status, StatusCode::BAD_REQUEST);
+    assert_eq!(itself.error(), ErrorCode::InvalidChallenge);
+    let unknown = set(serde_json::json!(999)).await;
+    assert_eq!(unknown.status, StatusCode::NOT_FOUND);
+    assert_eq!(unknown.error(), ErrorCode::NotFound);
+    let nobody = put(
+        &router,
+        "/api/players/999/challenge",
+        &serde_json::json!({ "challenge": bob }),
+    )
+    .await;
+    assert_eq!(nobody.status, StatusCode::NOT_FOUND);
+    let malformed = send(&router, "PUT", &uri, Some("{".to_string())).await;
+    assert_eq!(malformed.status, StatusCode::BAD_REQUEST);
+    assert_eq!(malformed.error(), ErrorCode::InvalidChallenge);
+
+    let response = set(serde_json::json!(bob)).await;
+    assert_eq!(response.status, StatusCode::OK);
+    assert_eq!(response.json::<Player>().challenge, Some(bob));
+    let players: Vec<Player> = get(&router, "/api/players").await.json();
+    let challenges: Vec<Option<PlayerId>> = players.iter().map(|p| p.challenge).collect();
+    assert_eq!(challenges, [Some(bob), None]);
+
+    let cleared = set(serde_json::Value::Null).await;
+    assert_eq!(cleared.status, StatusCode::OK);
+    assert_eq!(cleared.json::<Player>().challenge, None);
+    let players: Vec<Player> = get(&router, "/api/players").await.json();
+    assert!(players.iter().all(|p| p.challenge.is_none()));
+}
+
+#[tokio::test]
+async fn achievements_earned_once() {
+    let (_, router) = fresh();
+    let ada = new_player(&router, "Ada").await.id;
+    let uri = format!("/api/players/{ada}/achievements");
+    let listed: Vec<AchievementState> = get(&router, &uri).await.json();
+    assert_eq!(listed.len(), 32);
+    assert!(listed.iter().all(|a| a.earned_ms.is_none()));
+
+    let id = "wikipedia/Q11982/en/short";
+    let first = record(&router, &finished(&router, ada, id, 600).await).await;
+    assert!(earned(&first).contains(&"first-passage"));
+    assert!(!earned(&first).contains(&"improved"));
+    let shown = first
+        .earned
+        .iter()
+        .find(|a| a.id.as_str() == "first-passage")
+        .expect("the answer carries the achievement");
+    assert_eq!(shown.title.en, "First passage");
+    assert_eq!(shown.condition.de, "Schließe einen Abschnitt ab.");
+    let second = record(&router, &finished(&router, ada, id, 500).await).await;
+    assert!(second.personal_best);
+    assert!(!earned(&second).contains(&"first-passage"));
+    assert!(earned(&second).contains(&"improved"));
+    let third = record(&router, &finished(&router, ada, id, 400).await).await;
+    assert!(third.personal_best);
+    assert!(earned(&third).is_empty(), "{:?}", third.earned);
+
+    let listed: Vec<AchievementState> = get(&router, &uri).await.json();
+    let earned_ms = |id: &str| {
+        listed
+            .iter()
+            .find(|a| a.achievement.id.as_str() == id)
+            .unwrap_or_else(|| panic!("{id} is listed"))
+            .earned_ms
+    };
+    assert_eq!(earned_ms("first-passage"), Some(first.attempt.ended_ms));
+    assert_eq!(earned_ms("improved"), Some(second.attempt.ended_ms));
+    assert_eq!(earned_ms("first-marathon"), None);
+    let unknown = get(&router, "/api/players/999/achievements").await;
+    assert_eq!(unknown.status, StatusCode::NOT_FOUND);
 }

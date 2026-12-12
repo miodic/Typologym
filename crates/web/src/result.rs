@@ -19,6 +19,8 @@ pub(crate) fn screen(ctx: Ctx, result: AttemptResult) -> impl IntoView {
         attempt,
         personal_best,
         previous_best_wpm,
+        earned: _,
+        challenge_met: _,
     } = result;
     let id = attempt.passage;
     let marathon = id.category == Category::Marathon;

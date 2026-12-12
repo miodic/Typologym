@@ -49,7 +49,17 @@ pub(crate) fn screen(ctx: Ctx) -> impl IntoView {
     let content = move || match stats.get() {
         None | Some(Ok(None)) => EitherOf3::A(muted(ctx, Msg::Loading)),
         Some(Err(f)) => EitherOf3::B(view! { <p class="error">{move || ctx.failure_text(f)}</p> }),
-        Some(Ok(Some((stats, domains)))) => EitherOf3::C(sections(ctx, stats, &domains)),
+        Some(Ok(Some((profile, domains)))) => {
+            let stats = profile.domains.into_iter().find(|stats| {
+                domains
+                    .first()
+                    .is_some_and(|domain| domain.id == stats.domain)
+            });
+            match stats {
+                Some(stats) => EitherOf3::C(Either::Left(sections(ctx, stats, &domains))),
+                None => EitherOf3::C(Either::Right(muted(ctx, Msg::NoHistory))),
+            }
+        }
     };
     let lang_choice = move |lang: Lang, label: &'static str| {
         view! {
@@ -79,6 +89,7 @@ pub(crate) fn screen(ctx: Ctx) -> impl IntoView {
 
 fn sections(ctx: Ctx, stats: Stats, domains: &[Domain]) -> impl IntoView + use<> {
     let Stats {
+        domain: _,
         history,
         bests,
         category_bests,

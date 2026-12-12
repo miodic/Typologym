@@ -10,6 +10,7 @@ name = "typologym"
 path = "src/main.rs"
 
 [dependencies]
+achievements.workspace = true
 api.workspace = true
 axum.workspace = true
 corpus.workspace = true

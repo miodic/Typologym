@@ -11,6 +11,7 @@ use core::str::FromStr;
 
 use serde::{Deserialize, Serialize};
 
+pub use achievements::{Achievement, AchievementId};
 pub use corpus::{
     Category, Domain, DomainId, InvalidValue, Lang, LocalizedText, ParagraphIdx, Passage, Qid,
     Revision, TopicId, TopicInfo,
@@ -126,6 +127,7 @@ pub struct Player {
     pub id: PlayerId,
     pub name: PlayerName,
     pub lang: Lang,
+    pub challenge: Option<PlayerId>,
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
@@ -136,6 +138,11 @@ pub struct NewPlayer {
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 pub struct SetLang {
     pub lang: Lang,
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
+pub struct ChallengeRequest {
+    pub challenge: Option<PlayerId>,
 }
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize, Deserialize)]
@@ -228,6 +235,8 @@ pub struct AttemptResult {
     pub attempt: Attempt,
     pub personal_best: bool,
     pub previous_best_wpm: Option<f64>,
+    pub earned: Vec<Achievement>,
+    pub challenge_met: Option<bool>,
 }
 
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
@@ -248,10 +257,66 @@ pub struct Collected {
 
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
 pub struct Stats {
+    pub domain: DomainId,
     pub history: Vec<Attempt>,
     pub bests: Vec<Best>,
     pub category_bests: Vec<(Category, f64)>,
     pub collection: Vec<Collected>,
+}
+
+#[derive(Debug, Clone, Copy, Default, PartialEq, Eq, Serialize, Deserialize)]
+pub struct Totals {
+    pub chars_typed: u64,
+    pub time_typed_ms: u64,
+}
+
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
+pub struct Profile {
+    pub domains: Vec<Stats>,
+    pub total: Totals,
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Serialize, Deserialize)]
+pub struct Mark {
+    pub wpm: f64,
+    pub accuracy: f64,
+}
+
+#[derive(Debug, Clone, Copy, Default, PartialEq, Serialize, Deserialize)]
+pub struct CategoryMark {
+    pub mine: Option<Mark>,
+    pub challenge: Option<Mark>,
+}
+
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
+pub struct ArticleRow {
+    pub qid: Qid,
+    pub lang: Lang,
+    pub topic: TopicId,
+    pub title: String,
+    pub categories: Vec<(Category, u32, CategoryMark)>,
+    pub last_played_ms: Option<i64>,
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
+pub struct TopicProgress {
+    pub topic: TopicId,
+    pub tried: u32,
+    pub total: u32,
+}
+
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
+pub struct DomainLibrary {
+    pub domain: DomainId,
+    pub challenge: Option<PlayerId>,
+    pub topics: Vec<TopicProgress>,
+    pub articles: Vec<ArticleRow>,
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct AchievementState {
+    pub achievement: Achievement,
+    pub earned_ms: Option<i64>,
 }
 
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
@@ -264,6 +329,7 @@ pub struct LeaderboardEntry {
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 pub struct Resume {
+    pub domain: DomainId,
     pub qid: Qid,
     pub lang: Lang,
     pub from: ParagraphIdx,
@@ -277,6 +343,7 @@ pub enum ErrorCode {
     NameTaken,
     NotFound,
     InvalidAttempt,
+    InvalidChallenge,
     Internal,
 }
 
