@@ -117,11 +117,13 @@ pub struct Entry {
     pub kind: Kind,
     pub title: String,
     pub qid: Qid,
+    pub file: Option<String>,
 }
 
 #[derive(Debug, Default)]
 pub struct Dropped {
     pub no_continent: Vec<String>,
+    pub no_continent_members: Vec<String>,
     pub duplicate: usize,
     pub same_file: Vec<String>,
 }
@@ -259,6 +261,7 @@ pub fn build(rows: &Rows) -> (Vec<Entry>, Dropped) {
                 kind: Kind::Country,
                 title: title.clone(),
                 qid: *country,
+                file: None,
             });
         }
     }
@@ -273,20 +276,26 @@ pub fn build(rows: &Rows) -> (Vec<Entry>, Dropped) {
                 let item = entity(row.get(var)?)?;
                 Some((country, item, row.get("en")?.as_str()))
             })
-            .filter(|(country, ..)| country_continent.contains_key(country))
             .collect();
         members.sort_unstable();
         members.dedup();
         for (country, item, title) in members {
+            let Some(&continent) = country_continent.get(&country) else {
+                dropped
+                    .no_continent_members
+                    .push(format!("{title} | {item} of {country}"));
+                continue;
+            };
             if !taken.insert(item) {
                 dropped.duplicate += 1;
                 continue;
             }
             entries.push(Entry {
-                continent: country_continent[&country],
+                continent,
                 kind,
                 title: title.to_string(),
                 qid: item,
+                file: None,
             });
         }
     }
@@ -302,15 +311,25 @@ pub fn build(rows: &Rows) -> (Vec<Entry>, Dropped) {
             .then_with(|| a.qid.cmp(&b.qid))
     });
     let mut slugs = HashSet::new();
-    entries.retain(|entry| {
-        let slug = slug(&entry.title);
-        let keep = !slug.is_empty() && slugs.insert(slug);
-        if !keep {
-            dropped
-                .same_file
-                .push(format!("{} | {}", entry.title, entry.qid));
+    entries.retain_mut(|entry| {
+        let plain = slug(&entry.title);
+        if !plain.is_empty() && slugs.insert(plain.clone()) {
+            return true;
         }
-        keep
+        let qid = entry.qid.to_string().to_ascii_lowercase();
+        let file = if plain.is_empty() {
+            qid
+        } else {
+            format!("{plain}-{qid}")
+        };
+        if slugs.insert(file.clone()) {
+            entry.file = Some(file);
+            return true;
+        }
+        dropped
+            .same_file
+            .push(format!("{} | {}", entry.title, entry.qid));
+        false
     });
     (entries, dropped)
 }
@@ -329,7 +348,7 @@ pub fn render_sources(entries: &[Entry]) -> String {
             text.push('\n');
             last = Some(topic);
         }
-        writeln!(
+        write!(
             text,
             "{}: {} | {}",
             topic_id(entry.continent, entry.kind),
@@ -337,6 +356,10 @@ pub fn render_sources(entries: &[Entry]) -> String {
             entry.qid
         )
         .expect("writing to a String cannot fail");
+        if let Some(file) = &entry.file {
+            write!(text, " | {file}").expect("writing to a String cannot fail");
+        }
+        text.push('\n');
     }
     text
 }
@@ -433,16 +456,10 @@ mod tests {
     }
 
     fn lines(entries: &[Entry]) -> Vec<String> {
-        entries
-            .iter()
-            .map(|entry| {
-                format!(
-                    "{}: {} | {}",
-                    topic_id(entry.continent, entry.kind),
-                    entry.title,
-                    entry.qid
-                )
-            })
+        render_sources(entries)
+            .lines()
+            .filter(|line| !line.is_empty() && !line.starts_with('#'))
+            .map(ToString::to_string)
             .collect()
     }
 
@@ -470,6 +487,7 @@ mod tests {
                     ("capital", "Q1"),
                     ("en", "Of a non-state"),
                 ]),
+                row(&[("country", "Q98"), ("capital", "Q97"), ("en", "Somewhere")]),
             ],
             regions: vec![
                 row(&[("country", "Q183"), ("sub", "Q64"), ("en", "Berlin")]),
@@ -477,6 +495,8 @@ mod tests {
                 row(&[("country", "Q183"), ("sub", "Q980"), ("en", "Bavaria")]),
                 row(&[("country", "Q159"), ("sub", "Q5389"), ("en", "Tatarstan")]),
                 row(&[("country", "Q159"), ("sub", "Q7"), ("en", "Bavaria!")]),
+                row(&[("country", "Q159"), ("sub", "Q8"), ("en", "\u{3b1}")]),
+                row(&[("country", "Q99"), ("sub", "Q96"), ("en", "Inland")]),
             ],
         };
         let (entries, dropped) = build(&rows);
@@ -488,7 +508,9 @@ mod tests {
                 "europe-countries: Russia | Q159",
                 "europe-capitals: Berlin | Q64",
                 "europe-regions: Bavaria | Q980",
+                "europe-regions: Bavaria! | Q7 | bavaria-q7",
                 "europe-regions: Tatarstan | Q5389",
+                "europe-regions: \u{3b1} | Q8 | q8",
                 "asia-countries: Indonesia | Q252",
                 "africa-countries: Egypt | Q79",
                 "africa-capitals: Cairo | Q85",
@@ -498,8 +520,20 @@ mod tests {
             dropped.no_continent,
             ["Nowhere Else | Q98", "Nowhere | Q99"]
         );
+        assert_eq!(
+            dropped.no_continent_members,
+            [
+                "Of a non-state | Q1 of Q85",
+                "Somewhere | Q97 of Q98",
+                "Inland | Q96 of Q99"
+            ]
+        );
         assert_eq!(dropped.duplicate, 2);
-        assert_eq!(dropped.same_file, ["Bavaria! | Q7"]);
+        assert!(dropped.same_file.is_empty());
+        let rendered = render_sources(&entries);
+        let parsed = parse_sources(&rendered, &parse_domain(&render_domain()).unwrap()).unwrap();
+        assert_eq!(parsed.len(), entries.len());
+        assert_eq!(parsed[5].slug(), "bavaria-q7");
     }
 
     #[test]
@@ -510,12 +544,14 @@ mod tests {
                 kind: Kind::Country,
                 title: "Andorra".to_string(),
                 qid: "Q228".parse().unwrap(),
+                file: None,
             },
             Entry {
                 continent: Continent::Oceania,
                 kind: Kind::Region,
                 title: "Northern Territory".to_string(),
                 qid: "Q3235".parse().unwrap(),
+                file: None,
             },
         ];
         let domain = parse_domain(&render_domain()).unwrap();
@@ -545,6 +581,35 @@ mod tests {
         let counts = counts(&entries);
         assert_eq!(counts[0], ("europe-countries".to_string(), 1));
         assert_eq!(counts[17], ("oceania-regions".to_string(), 1));
+    }
+
+    #[test]
+    fn the_committed_index_renders_byte_identical() {
+        let path = concat!(
+            env!("CARGO_MANIFEST_DIR"),
+            "/../../corpus/geography/sources.txt"
+        );
+        let committed = std::fs::read_to_string(path).unwrap();
+        let domain = parse_domain(&render_domain()).unwrap();
+        let entries: Vec<Entry> = parse_sources(&committed, &domain)
+            .unwrap()
+            .into_iter()
+            .map(|source| {
+                let (continent, kind) = topics()
+                    .find(|&(continent, kind)| topic_id(continent, kind) == source.topic.as_str())
+                    .unwrap();
+                let file =
+                    (source.slug() != slug(&source.title)).then(|| source.slug().to_string());
+                Entry {
+                    continent,
+                    kind,
+                    title: source.title,
+                    qid: source.qid.unwrap(),
+                    file,
+                }
+            })
+            .collect();
+        assert_eq!(render_sources(&entries), committed);
     }
 
     #[test]

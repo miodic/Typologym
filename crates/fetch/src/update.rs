@@ -4,17 +4,17 @@ use serde::Deserialize;
 use crate::{Client, Error, Result, Source, extract};
 
 #[derive(Debug, Clone, PartialEq, Eq)]
-pub struct Remote {
+pub(crate) struct Remote {
     pub lang: Lang,
     pub title: String,
     pub revision: Revision,
 }
 
 // Why: the Action API takes at most 50 titles per request from a client without the bot right.
-pub const BATCH: usize = 50;
+pub(crate) const BATCH: usize = 50;
 
 #[derive(Debug, Clone, PartialEq, Eq)]
-pub struct Found {
+pub(crate) struct Found {
     pub qid: Qid,
     de: Remote,
     en: Remote,
@@ -22,7 +22,7 @@ pub struct Found {
 
 impl Found {
     #[must_use]
-    pub const fn remote(&self, lang: Lang) -> &Remote {
+    pub(crate) const fn remote(&self, lang: Lang) -> &Remote {
         match lang {
             Lang::De => &self.de,
             Lang::En => &self.en,
@@ -30,7 +30,7 @@ impl Found {
     }
 }
 
-pub fn lookup(client: &mut Client, sources: &[&Source]) -> Result<Vec<Result<Found>>> {
+pub(crate) fn lookup(client: &mut Client, sources: &[&Source]) -> Result<Vec<Result<Found>>> {
     let en_api = api_url(Lang::En);
     let titles = join_titles(sources.iter().map(|source| source.title.as_str()));
     let body = client.get(
@@ -46,7 +46,7 @@ pub fn lookup(client: &mut Client, sources: &[&Source]) -> Result<Vec<Result<Fou
     let en_batch = parse_query(&en_api, &body)?;
     let english: Vec<Result<(Qid, String, Remote)>> = sources
         .iter()
-        .map(|source| english(&en_api, &en_batch, source))
+        .map(|source| english(&en_batch, source))
         .collect();
 
     let de_api = api_url(Lang::De);
@@ -81,7 +81,7 @@ pub fn lookup(client: &mut Client, sources: &[&Source]) -> Result<Vec<Result<Fou
         .collect())
 }
 
-fn english(url: &str, batch: &Query, source: &Source) -> Result<(Qid, String, Remote)> {
+fn english(batch: &Query, source: &Source) -> Result<(Qid, String, Remote)> {
     let title = source.title.as_str();
     let page = batch.page(title).ok_or_else(|| Error::MissingArticle {
         lang: Lang::En,
@@ -92,9 +92,8 @@ fn english(url: &str, batch: &Query, source: &Source) -> Result<(Qid, String, Re
         .pageprops
         .as_ref()
         .and_then(|props| props.wikibase_item.parse::<Qid>().ok())
-        .ok_or_else(|| Error::Response {
-            url: url.to_string(),
-            problem: format!("no Wikidata id for `{title}`"),
+        .ok_or_else(|| Error::NoItem {
+            title: title.to_string(),
         })?;
     if let Some(expected) = source.qid
         && expected != qid
@@ -129,7 +128,7 @@ fn join_titles<'a>(titles: impl IntoIterator<Item = &'a str>) -> String {
 }
 
 #[must_use]
-pub fn header(source: &Source, qid: Qid, remote: &Remote) -> Header {
+pub(crate) fn header(source: &Source, qid: Qid, remote: &Remote) -> Header {
     Header {
         title: remote.title.clone(),
         qid,
@@ -141,7 +140,7 @@ pub fn header(source: &Source, qid: Qid, remote: &Remote) -> Header {
     }
 }
 
-pub fn fetch_html(client: &mut Client, remote: &Remote) -> Result<String> {
+pub(crate) fn fetch_html(client: &mut Client, remote: &Remote) -> Result<String> {
     let url = format!(
         "https://{}.wikipedia.org/w/rest.php/v1/revision/{}/html",
         remote.lang, remote.revision
@@ -182,7 +181,7 @@ fn check_html(html: &str, lang: Lang, revision: Revision) -> core::result::Resul
 }
 
 #[must_use]
-pub fn render(header: Header, html: &str) -> String {
+pub(crate) fn render(header: Header, html: &str) -> String {
     let article = Article {
         blocks: extract(header.lang, html),
         header,
@@ -384,14 +383,16 @@ mod tests {
             {"title":"Georgia","revisions":[{"revid":5}],"pageprops":{"wikibase_item":"Q1428"},"langlinks":[{"lang":"de","title":"Georgia"}]}
         ]}}"#;
         let batch = parse_query("u", body).unwrap();
-        let source = |qid: &str| Source {
-            topic: "europe-countries".parse().unwrap(),
-            title: "Georgia".to_string(),
-            qid: Some(qid.parse().unwrap()),
+        let source = |qid: &str| {
+            Source::new(
+                "europe-countries".parse().unwrap(),
+                "Georgia",
+                Some(qid.parse().unwrap()),
+            )
         };
-        assert!(english("u", &batch, &source("Q1428")).is_ok());
+        assert!(english(&batch, &source("Q1428")).is_ok());
         assert!(matches!(
-            english("u", &batch, &source("Q230")),
+            english(&batch, &source("Q230")),
             Err(Error::WrongItem { .. })
         ));
     }

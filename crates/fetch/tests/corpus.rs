@@ -96,11 +96,14 @@ fn remote_candidates_add_new_files_to_the_wikipedia_domain() {
     )
     .unwrap();
     assert!(!remote.is_empty());
-    let known: std::collections::HashSet<String> = known.iter().map(fetch::Source::slug).collect();
+    let known: std::collections::HashSet<String> = known
+        .iter()
+        .map(|source| source.slug().to_string())
+        .collect();
     for source in &remote {
         assert!(source.qid.is_some(), "{} has no Wikidata id", source.title);
         assert!(
-            !known.contains(&source.slug()),
+            !known.contains(source.slug()),
             "{} is in sources.txt",
             source.title
         );

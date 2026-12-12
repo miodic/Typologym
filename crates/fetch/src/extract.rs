@@ -111,7 +111,7 @@ const INLINE_DROP_CLASSES: [&str; 9] = [
 const DD_PROSE_LETTERS: usize = 40;
 
 #[must_use]
-pub fn extract(lang: Lang, html: &str) -> Vec<Block> {
+pub(crate) fn extract(lang: Lang, html: &str) -> Vec<Block> {
     let doc = Html::parse_document(html);
     let root = doc.root_element();
     let body = root

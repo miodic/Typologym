@@ -25,13 +25,15 @@ use std::path::PathBuf;
 
 use corpus::{Domain, InvalidValue, Lang, Qid, TopicId};
 
-pub use client::{Cadence, CadenceChange, Client};
-pub use extract::extract;
-pub use queue::{ATTEMPTS, Failure, Moved, Queue};
+pub use client::Client;
+pub(crate) use extract::extract;
+pub use queue::PERSISTENT_ATTEMPTS;
+pub(crate) use queue::{Failure, Queue};
 pub use run::{Options, Summary, Verified, run, verify};
-pub use sources::{Source, parse_sources, slug};
-pub use store::{MANIFEST, Manifest};
-pub use update::{BATCH, Found, Remote, fetch_html, header, lookup, render};
+pub(crate) use sources::slug;
+pub use sources::{Source, parse_sources};
+pub(crate) use update::{BATCH, Found, fetch_html, header, lookup, render};
+pub use ureq::config::IpFamily;
 
 pub type Result<T> = core::result::Result<T, Error>;
 
@@ -74,10 +76,22 @@ pub enum Error {
         expected: Qid,
         found: Qid,
     },
+    NoItem {
+        title: String,
+    },
+    Rendered {
+        path: PathBuf,
+        problem: String,
+    },
     Corrupt {
         path: PathBuf,
         problem: String,
     },
+    ShortLookup {
+        asked: usize,
+        answered: usize,
+    },
+    Deadline,
     Index {
         problem: String,
     },
@@ -85,12 +99,13 @@ pub enum Error {
 
 impl Error {
     #[must_use]
-    pub const fn failure(&self) -> Failure {
+    pub(crate) const fn failure(&self) -> Failure {
         match self {
             Self::Network { .. }
             | Self::Response { .. }
             | Self::Io { .. }
-            | Self::Corrupt { .. } => Failure::Transient,
+            | Self::Corrupt { .. }
+            | Self::Deadline => Failure::Transient,
             Self::Status { status, .. } => {
                 if matches!(*status, 408 | 425 | 429) || *status >= 500 {
                     Failure::Transient
@@ -102,6 +117,9 @@ impl Error {
             | Self::Source { .. }
             | Self::Manifest { .. }
             | Self::WrongItem { .. }
+            | Self::NoItem { .. }
+            | Self::Rendered { .. }
+            | Self::ShortLookup { .. }
             | Self::Index { .. } => Failure::Permanent,
         }
     }
@@ -115,6 +133,7 @@ pub enum SourceProblem {
     Qid(InvalidValue),
     SameFile { first: NonZeroU32, slug: String },
     NoFileName,
+    FileName(String),
 }
 
 impl fmt::Display for Error {
@@ -149,6 +168,10 @@ impl fmt::Display for Error {
                     f,
                     "line {line} of the source list has a title with no ASCII letter or digit"
                 ),
+                SourceProblem::FileName(file) => write!(
+                    f,
+                    "line {line} of the source list names the file `{file}`, which is not lowercase ASCII letters, digits, and `-`"
+                ),
             },
             Self::Io { path, .. } => write!(f, "{} could not be accessed", path.display()),
             Self::Manifest { path, .. } => {
@@ -162,9 +185,19 @@ impl fmt::Display for Error {
                 f,
                 "the English article `{title}` belongs to {found} and not to {expected}"
             ),
+            Self::NoItem { title } => {
+                write!(f, "the English article `{title}` has no Wikidata item")
+            }
+            Self::Rendered { path, problem } => {
+                write!(f, "the article rendered for {} {problem}", path.display())
+            }
             Self::Corrupt { path, problem } => {
                 write!(f, "{} {problem}", path.display())
             }
+            Self::ShortLookup { asked, answered } => {
+                write!(f, "a lookup of {asked} sources returned {answered} results")
+            }
+            Self::Deadline => write!(f, "the next request would start after the deadline"),
             Self::Index { problem } => write!(f, "the index could not be built: {problem}"),
         }
     }
@@ -181,8 +214,62 @@ impl core::error::Error for Error {
             | Self::MissingArticle { .. }
             | Self::Source { .. }
             | Self::WrongItem { .. }
+            | Self::NoItem { .. }
+            | Self::Rendered { .. }
             | Self::Corrupt { .. }
+            | Self::ShortLookup { .. }
+            | Self::Deadline
             | Self::Index { .. } => None,
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn a_deterministic_failure_is_permanent() {
+        let path = || PathBuf::from("corpus/geography/en/andorra.txt");
+        let cases = [
+            (
+                Error::Rendered {
+                    path: path(),
+                    problem: "has no text".to_string(),
+                },
+                Failure::Permanent,
+            ),
+            (
+                Error::NoItem {
+                    title: "Andorra".to_string(),
+                },
+                Failure::Permanent,
+            ),
+            (
+                Error::ShortLookup {
+                    asked: 50,
+                    answered: 49,
+                },
+                Failure::Permanent,
+            ),
+            (
+                Error::Corrupt {
+                    path: path(),
+                    problem: "differs from the bytes written".to_string(),
+                },
+                Failure::Transient,
+            ),
+            (
+                Error::Response {
+                    url: "u".to_string(),
+                    problem: "HTML that ends before </html>".to_string(),
+                },
+                Failure::Transient,
+            ),
+            (Error::Deadline, Failure::Transient),
+        ];
+        for (error, failure) in cases {
+            assert_eq!(error.failure(), failure, "{error}");
         }
     }
 }

@@ -1,13 +1,16 @@
 use core::time::Duration;
 use std::thread;
-use std::time::Instant;
+use std::time::{Instant, SystemTime};
 
-use crate::{Error, Result};
+use crate::{Error, IpFamily, Result};
 
 const USER_AGENT: &str = "Typologym-corpus-fetch/0.1 (hobbyist-dev)";
 
 // Why: a stalled connection must not hang a run of several days.
 const TIMEOUT: Duration = Duration::from_secs(180);
+
+// Why: an unreachable address family must fail over to the other one within seconds.
+const CONNECT_TIMEOUT: Duration = Duration::from_secs(10);
 
 // Why: a broken `Retry-After` header must not park the run for days.
 const MAX_RETRY_AFTER: Duration = Duration::from_secs(6 * 60 * 60);
@@ -17,14 +20,14 @@ pub(crate) const MAX_CADENCE_STEPS: u32 = 10;
 pub(crate) const RETRY_AFTER_MARGIN: Duration = Duration::from_secs(5);
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
-pub struct Cadence {
+pub(crate) struct Cadence {
     base: Duration,
     steps: u32,
     once: Option<Duration>,
 }
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
-pub enum CadenceChange {
+pub(crate) enum CadenceChange {
     Unchanged,
     Reset,
     Stepped,
@@ -33,7 +36,7 @@ pub enum CadenceChange {
 
 impl Cadence {
     #[must_use]
-    pub const fn new(base: Duration) -> Self {
+    pub(crate) const fn new(base: Duration) -> Self {
         Self {
             base,
             steps: 1,
@@ -42,20 +45,20 @@ impl Cadence {
     }
 
     #[must_use]
-    pub fn spacing(self) -> Duration {
+    pub(crate) fn spacing(self) -> Duration {
         self.base.saturating_mul(self.steps)
     }
 
-    pub fn next_wait(&mut self) -> Duration {
+    pub(crate) fn next_wait(&mut self) -> Duration {
         self.once.take().unwrap_or_else(|| self.spacing())
     }
 
     #[must_use]
-    pub fn peek_wait(self) -> Duration {
+    pub(crate) fn peek_wait(self) -> Duration {
         self.once.unwrap_or_else(|| self.spacing())
     }
 
-    pub fn rate_limited(&mut self, retry_after: Option<Duration>) -> CadenceChange {
+    pub(crate) fn rate_limited(&mut self, retry_after: Option<Duration>) -> CadenceChange {
         if let Some(wait) = retry_after {
             self.once = Some(wait.saturating_add(RETRY_AFTER_MARGIN));
             return CadenceChange::RetryAfter;
@@ -69,7 +72,7 @@ impl Cadence {
         }
     }
 
-    pub fn succeeded(&mut self) -> CadenceChange {
+    pub(crate) fn succeeded(&mut self) -> CadenceChange {
         self.once = None;
         if self.steps == 1 {
             CadenceChange::Unchanged
@@ -85,14 +88,17 @@ pub struct Client {
     agent: ureq::Agent,
     cadence: Cadence,
     last: Option<Instant>,
+    deadline: Option<SystemTime>,
 }
 
 impl Client {
     #[must_use]
-    pub fn new(spacing: Duration) -> Self {
+    pub fn new(spacing: Duration, ip_family: IpFamily) -> Self {
         let agent = ureq::Agent::config_builder()
             .user_agent(USER_AGENT)
             .timeout_global(Some(TIMEOUT))
+            .timeout_connect(Some(CONNECT_TIMEOUT))
+            .ip_family(ip_family)
             // Why: a 429 has to reach the client as a response to show its `Retry-After` header.
             .http_status_as_error(false)
             .build()
@@ -101,17 +107,17 @@ impl Client {
             agent,
             cadence: Cadence::new(spacing),
             last: None,
+            deadline: None,
         }
+    }
+
+    pub const fn set_deadline(&mut self, deadline: Option<SystemTime>) {
+        self.deadline = deadline;
     }
 
     #[must_use]
     pub fn spacing(&self) -> Duration {
         self.cadence.spacing()
-    }
-
-    #[must_use]
-    pub fn next_wait(&self) -> Duration {
-        self.cadence.peek_wait()
     }
 
     pub fn get(&mut self, url: &str, query: &[(&str, &str)]) -> Result<String> {
@@ -132,6 +138,11 @@ impl Client {
         )
             -> core::result::Result<ureq::http::Response<ureq::Body>, ureq::Error>,
     ) -> Result<String> {
+        if let Some(deadline) = self.deadline
+            && SystemTime::now() + self.cadence.peek_wait() >= deadline
+        {
+            return Err(Error::Deadline);
+        }
         self.wait();
         let response = call(&self.agent);
         let network = |source| Error::Network {
@@ -255,6 +266,16 @@ mod tests {
         cadence.rate_limited(Some(Duration::from_secs(30)));
         assert_eq!(cadence.succeeded(), CadenceChange::Reset);
         assert_eq!(cadence.next_wait(), BASE);
+    }
+
+    #[test]
+    fn a_request_that_would_start_after_the_deadline_is_not_sent() {
+        let mut client = Client::new(BASE, IpFamily::Any);
+        client.set_deadline(Some(SystemTime::now()));
+        let result = client.get("https://en.wikipedia.org/w/api.php", &[]);
+        assert!(matches!(result, Err(Error::Deadline)), "{result:?}");
+        let result = client.post_form("https://query.wikidata.org/sparql", &[]);
+        assert!(matches!(result, Err(Error::Deadline)), "{result:?}");
     }
 
     #[test]

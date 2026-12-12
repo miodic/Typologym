@@ -10,12 +10,23 @@ pub struct Source {
     pub topic: TopicId,
     pub title: String,
     pub qid: Option<Qid>,
+    slug: String,
 }
 
 impl Source {
+    #[cfg(test)]
+    pub(crate) fn new(topic: TopicId, title: &str, qid: Option<Qid>) -> Self {
+        Self {
+            topic,
+            title: title.to_string(),
+            qid,
+            slug: slug(title),
+        }
+    }
+
     #[must_use]
-    pub fn slug(&self) -> String {
-        slug(&self.title)
+    pub fn slug(&self) -> &str {
+        &self.slug
     }
 }
 
@@ -34,17 +45,17 @@ pub fn parse_sources(src: &str, domain: &Domain) -> Result<Vec<Source>, Error> {
         let Some((topic, title)) = line.split_once(':') else {
             return Err(error(SourceProblem::Shape));
         };
-        let (title, qid) = match title.rsplit_once('|') {
-            Some((title, qid)) => {
-                let qid = qid
-                    .trim()
-                    .parse::<Qid>()
-                    .map_err(|invalid| error(SourceProblem::Qid(invalid)))?;
-                (title.trim(), Some(qid))
-            }
-            None => (title.trim(), None),
-        };
-        if title.is_empty() || title.contains('|') {
+        let mut fields = title.split('|').map(str::trim);
+        let title = fields.next().unwrap_or_default();
+        let qid = fields
+            .next()
+            .map(|qid| {
+                qid.parse::<Qid>()
+                    .map_err(|invalid| error(SourceProblem::Qid(invalid)))
+            })
+            .transpose()?;
+        let file = fields.next();
+        if title.is_empty() || fields.next().is_some() {
             return Err(error(SourceProblem::Shape));
         }
         let topic = topic
@@ -54,25 +65,32 @@ pub fn parse_sources(src: &str, domain: &Domain) -> Result<Vec<Source>, Error> {
         if domain.topic(topic).is_none() {
             return Err(error(SourceProblem::UnknownTopic(topic)));
         }
-        let slug = slug(title);
+        let slug = match file {
+            Some(file) if file.is_empty() || slug(file) != file => {
+                return Err(error(SourceProblem::FileName(file.to_string())));
+            }
+            Some(file) => file.to_string(),
+            None => slug(title),
+        };
         if slug.is_empty() {
             return Err(error(SourceProblem::NoFileName));
         }
         if let Some(&first) = slugs.get(&slug) {
             return Err(error(SourceProblem::SameFile { first, slug }));
         }
-        slugs.insert(slug, number);
+        slugs.insert(slug.clone(), number);
         sources.push(Source {
             topic,
             title: title.to_string(),
             qid,
+            slug,
         });
     }
     Ok(sources)
 }
 
 #[must_use]
-pub fn slug(title: &str) -> String {
+pub(crate) fn slug(title: &str) -> String {
     title
         .chars()
         .filter_map(|ch| match ch.to_ascii_lowercase() {
@@ -146,21 +164,9 @@ name = { de = "Informatik", en = "Computer science" }
         assert_eq!(
             parse_sources(src, &domain()).unwrap(),
             vec![
-                Source {
-                    topic: topic("biology"),
-                    title: "Photosynthesis".to_string(),
-                    qid: None,
-                },
-                Source {
-                    topic: topic("physics"),
-                    title: "Black hole".to_string(),
-                    qid: None,
-                },
-                Source {
-                    topic: topic("computer-science"),
-                    title: "Turing machine".to_string(),
-                    qid: None,
-                },
+                Source::new(topic("biology"), "Photosynthesis", None),
+                Source::new(topic("physics"), "Black hole", None),
+                Source::new(topic("computer-science"), "Turing machine", None),
             ]
         );
         assert_eq!(parse_sources("", &domain()).unwrap(), vec![]);
@@ -174,7 +180,11 @@ name = { de = "Informatik", en = "Computer science" }
             ("biology: DNA\n:\n", 2, "shape"),
             ("biology: DNA | Q\n", 1, "qid"),
             ("biology: DNA | 7430\n", 1, "qid"),
-            ("biology: DNA | Q7430 | Q1\n", 1, "shape"),
+            ("biology: DNA | Q7430 | Q1\n", 1, "file name"),
+            ("biology: DNA | Q7430 | dna 2\n", 1, "file name"),
+            ("biology: DNA | Q7430 |  \n", 1, "file name"),
+            ("biology: DNA | Q7430 | dna-2 | x\n", 1, "shape"),
+            ("biology: DNA | Q1 | gene\nbiology: Gene\n", 2, "same file"),
             ("biology: | Q7430\n", 1, "shape"),
             ("biology: DNA\nphysics: Dna\n", 2, "same file"),
             ("biology: DNA\nbiology: DNA | Q7430\n", 2, "same file"),
@@ -194,6 +204,7 @@ name = { de = "Informatik", en = "Computer science" }
                         SourceProblem::Qid(_) => "qid",
                         SourceProblem::SameFile { .. } => "same file",
                         SourceProblem::NoFileName => "no file name",
+                        SourceProblem::FileName(_) => "file name",
                     };
                     assert_eq!(found_kind, kind, "{src:?}");
                 }
@@ -229,6 +240,20 @@ name = { de = "Informatik", en = "Computer science" }
         assert!(message.contains("line 2"), "{message}");
         assert!(message.contains("line 1"), "{message}");
         assert!(message.contains("dna"), "{message}");
+    }
+
+    #[test]
+    fn a_line_can_name_its_file() {
+        let src = "biology: Georgia | Q1428 | georgia-q1428\nphysics: Georgia | Q230\nbiology: \u{3b1} | Q7 | q7\n";
+        let sources = parse_sources(src, &domain()).unwrap();
+        let files: Vec<&str> = sources.iter().map(Source::slug).collect();
+        assert_eq!(files, ["georgia-q1428", "georgia", "q7"]);
+        assert_eq!(sources[0].title, "Georgia");
+        assert_eq!(sources[0].qid, Some("Q1428".parse().unwrap()));
+        let message = parse_sources("biology: DNA | Q7430 | DNA\n", &domain())
+            .unwrap_err()
+            .to_string();
+        assert!(message.contains("`DNA`"), "{message}");
     }
 
     #[test]
