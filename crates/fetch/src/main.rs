@@ -3,7 +3,7 @@ use std::fs;
 use std::path::PathBuf;
 use std::process::ExitCode;
 
-use fetch::{Client, Error, parse_sources, update};
+use fetch::{Client, Error, Written, parse_sources, update};
 
 const USAGE: &str = "usage: corpus-fetch [--force] [--corpus-dir DIR]
 
@@ -76,14 +76,27 @@ fn main() -> ExitCode {
     };
 
     let mut client = Client::new();
-    let mut failed = 0_usize;
+    let (mut written, mut unchanged, mut failed) = (0_usize, 0_usize, 0_usize);
     for source in &sources {
-        if let Err(err) = update(&mut client, &args.corpus_dir, source, args.force) {
-            report(&err);
-            failed += 1;
+        match update(&mut client, &args.corpus_dir, source, args.force) {
+            Ok(articles) => {
+                for (_, state) in articles {
+                    match state {
+                        Written::Written => written += 1,
+                        Written::Unchanged => unchanged += 1,
+                    }
+                }
+            }
+            Err(err) => {
+                report(&err);
+                failed += 1;
+            }
         }
     }
-    eprintln!("done sources={} failed={failed}", sources.len());
+    eprintln!(
+        "done sources={} written={written} unchanged={unchanged} failed={failed}",
+        sources.len()
+    );
     if failed == 0 {
         ExitCode::SUCCESS
     } else {

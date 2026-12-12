@@ -25,7 +25,12 @@ fn every_source_has_a_parsing_file_per_language() {
                 corpus::parse(&text).unwrap_or_else(|err| panic!("{}: {err}", path.display()));
             assert_eq!(article.header.lang, lang, "{}", path.display());
             assert_eq!(article.header.topic, source.topic, "{}", path.display());
-            assert_eq!(article.header.license, fetch::LICENSE, "{}", path.display());
+            assert_eq!(
+                article.header.license,
+                corpus::CC_BY_SA_4_0,
+                "{}",
+                path.display()
+            );
             assert!(
                 matches!(article.blocks.first(), Some(Block::Paragraph(_))),
                 "{} does not open with its introduction",

@@ -30,7 +30,7 @@ pub(crate) enum End {
 
 /// The state of one token of the cursor's paragraph.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Default)]
-struct TokState {
+struct TokenState {
     typed: bool,
     current: bool,
     error: bool,
@@ -38,7 +38,7 @@ struct TokState {
     flash: u8,
 }
 
-impl TokState {
+impl TokenState {
     const fn class(self, style: Style) -> &'static str {
         let base = match style {
             Style::Math => 0,
@@ -90,17 +90,23 @@ pub(crate) fn typing_view(
     lang: Signal<Lang>,
     on_end: Callback<End>,
     footer: impl IntoView + 'static,
-) -> impl IntoView {
+) -> (
+    impl IntoView,
+    impl Fn() -> Option<Summary> + Copy + Send + Sync + 'static,
+) {
     let layout = Layout::new(&passage);
     let session = StoredValue::new(Session::new(&passage));
     let first_block = session
         .with_value(Session::cursor)
         .and_then(|token| layout.block_of(token));
+    let block_count = layout.blocks().len();
+    let redraw: StoredValue<Vec<Trigger>> =
+        StoredValue::new((0..block_count).map(|_| Trigger::new()).collect());
     let layout = StoredValue::new(layout);
     let passage = StoredValue::new(passage);
     let cursor_block = RwSignal::new(first_block);
     let active = Selector::new(move || cursor_block.get());
-    let tok_sigs: StoredValue<Vec<RwSignal<TokState>>> = StoredValue::new(Vec::new());
+    let token_signals: StoredValue<Vec<RwSignal<TokenState>>> = StoredValue::new(Vec::new());
     let active_start = StoredValue::new(0_usize);
     let live = RwSignal::new(None::<Live>);
     let ended = StoredValue::new(false);
@@ -113,9 +119,21 @@ pub(crate) fn typing_view(
         }
     };
 
-    let token_sig = move |token: usize| {
+    let stop = move || {
+        if !marathon || ended.get_value() {
+            return None;
+        }
+        let summary = session.with_value(|s| s.clone().stop(now()));
+        if summary.counts.keystrokes() == 0 {
+            return None;
+        }
+        ended.set_value(true);
+        Some(summary)
+    };
+
+    let token_signal = move |token: usize| {
         let offset = token.checked_sub(active_start.get_value())?;
-        tok_sigs.with_value(|sigs| sigs.get(offset).copied())
+        token_signals.with_value(|signals| signals.get(offset).copied())
     };
 
     let feed = move |ch: char| {
@@ -132,8 +150,8 @@ pub(crate) fn typing_view(
         };
         match outcome {
             Outcome::Correct | Outcome::Completed => {
-                if let Some(sig) = before.and_then(token_sig) {
-                    sig.update(|t| {
+                if let Some(signal) = before.and_then(token_signal) {
+                    signal.update(|t| {
                         t.typed = true;
                         t.current = false;
                         t.flash = 0;
@@ -141,8 +159,8 @@ pub(crate) fn typing_view(
                 }
                 let to_block = after.and_then(|to| layout.with_value(|l| l.block_of(to)));
                 if to_block == cursor_block.get_untracked() {
-                    if let Some(sig) = after.and_then(token_sig) {
-                        sig.update(|t| t.current = true);
+                    if let Some(signal) = after.and_then(token_signal) {
+                        signal.update(|t| t.current = true);
                     }
                 } else {
                     cursor_block.set(to_block);
@@ -150,8 +168,8 @@ pub(crate) fn typing_view(
                 request_animation_frame(keep_cursor_in_view);
             }
             Outcome::Wrong => {
-                if let Some(sig) = before.and_then(token_sig) {
-                    sig.update(|t| {
+                if let Some(signal) = before.and_then(token_signal) {
+                    signal.update(|t| {
                         t.error = true;
                         t.flash = t.flash.wrapping_add(1).max(1);
                     });
@@ -180,9 +198,20 @@ pub(crate) fn typing_view(
             return;
         }
         field.set_value("");
+        let from = cursor_block.get_untracked();
         for ch in value.chars() {
             feed(if ch == '\r' { '\n' } else { ch });
         }
+        // Why: `active` sees only the last block of one drain and misses every paragraph the drain passed through.
+        layout.with_value(|l| {
+            redraw.with_value(|redraw| {
+                for block in l.passed(from, cursor_block.get_untracked()) {
+                    if let Some(trigger) = redraw.get(block) {
+                        trigger.notify();
+                    }
+                }
+            });
+        });
     };
 
     let on_input = move |ev: ev::Event| {
@@ -206,10 +235,10 @@ pub(crate) fn typing_view(
             }
             "Escape" => {
                 ev.prevent_default();
-                let stopped = marathon
-                    .then(|| session.with_value(|s| s.clone().stop(now())))
-                    .filter(|summary| summary.counts.keystrokes() > 0);
-                finish(stopped.map_or(End::Left, End::Stopped));
+                match stop() {
+                    Some(summary) => on_end.run(End::Stopped(summary)),
+                    None => finish(End::Left),
+                }
             }
             "Tab" => ev.prevent_default(),
             _ => {}
@@ -226,7 +255,6 @@ pub(crate) fn typing_view(
         }
     });
 
-    let block_count = layout.with_value(|l| l.blocks().len());
     let blocks = (0..block_count)
         .map(|i| {
             let block = layout.with_value(|l| l.blocks().get(i).cloned());
@@ -249,14 +277,18 @@ pub(crate) fn typing_view(
                 }
                 Some(Block::Paragraph(_)) => {
                     let active = active.clone();
+                    let trigger = redraw.with_value(|redraw| redraw.get(i).copied());
                     EitherOf3::B(move || {
+                        if let Some(trigger) = trigger {
+                            trigger.track();
+                        }
                         if active.selected(&Some(i)) {
                             Either::Left(active_paragraph(
                                 session,
                                 passage,
                                 layout,
                                 i,
-                                tok_sigs,
+                                token_signals,
                                 active_start,
                             ))
                         } else {
@@ -275,7 +307,6 @@ pub(crate) fn typing_view(
         })
         .collect_view();
 
-    // Why: `autocorrect` is no standard attribute, so the view macro has no method for it.
     let sink_el = view! {
         <textarea
             class="sink"
@@ -291,23 +322,35 @@ pub(crate) fn typing_view(
     }
     .attr("autocorrect", "off");
 
-    let t = move |msg| text(lang.get(), msg);
-    view! {
+    let message = move |msg| text(lang.get(), msg);
+    let view = view! {
         <main class="typing" on:click=refocus>
             {sink_el}
             <div class="stats">
                 {move || match live.get() {
                     Some(l) => Either::Left(view! {
-                        <span class="stat"><b>{figures::wpm(l.wpm)}</b>" "{t(Msg::Wpm)}</span>
-                        <span class="stat"><b>{figures::percent(l.accuracy_permille, lang.get())}</b>" "{t(Msg::Accuracy)}</span>
+                        <span class="stat"><b>{figures::wpm(l.wpm)}</b>" "{message(Msg::Wpm)}</span>
+                        <span class="stat"><b>{figures::percent(l.accuracy_permille, lang.get())}</b>" "{message(Msg::Accuracy)}</span>
                     }),
-                    None => Either::Right(view! { <span class="stat start">{t(Msg::StartHint)}</span> }),
+                    None => Either::Right(view! { <span class="stat start">{message(Msg::StartHint)}</span> }),
                 }}
-                <span class="hint">{move || t(if marathon { Msg::EscStops } else { Msg::EscLeaves })}</span>
+                <span class="hint">{move || message(if marathon { Msg::EscStops } else { Msg::EscLeaves })}</span>
             </div>
             <article class="passage" id="passage">{blocks}</article>
             <footer class="attribution">{footer}</footer>
         </main>
+    };
+    (view, stop)
+}
+
+pub(crate) fn focus_input() {
+    let field = document()
+        .query_selector("textarea.sink")
+        .ok()
+        .flatten()
+        .and_then(|el| el.dyn_into::<leptos::web_sys::HtmlElement>().ok());
+    if let Some(field) = field {
+        _ = field.focus();
     }
 }
 
@@ -352,18 +395,18 @@ fn active_paragraph(
     passage: StoredValue<Passage>,
     layout: StoredValue<Layout>,
     i: usize,
-    tok_sigs: StoredValue<Vec<RwSignal<TokState>>>,
+    token_signals: StoredValue<Vec<RwSignal<TokenState>>>,
     active_start: StoredValue<usize>,
 ) -> impl IntoView {
     let range = layout.with_value(|l| l.range(i)).unwrap_or_default();
     let tokens: Vec<Token> =
         passage.with_value(|p| p.tokens().get(range.clone()).unwrap_or_default().to_vec());
-    let sigs: Vec<RwSignal<TokState>> = session.with_value(|s| {
+    let signals: Vec<RwSignal<TokenState>> = session.with_value(|s| {
         let cursor = s.cursor();
         range
             .clone()
             .map(|t| {
-                RwSignal::new(TokState {
+                RwSignal::new(TokenState {
                     typed: cursor.is_none_or(|c| t < c),
                     current: cursor == Some(t),
                     error: s.had_error(t),
@@ -373,15 +416,15 @@ fn active_paragraph(
             .collect()
     });
     active_start.set_value(range.start);
-    tok_sigs.set_value(sigs.clone());
+    token_signals.set_value(signals.clone());
     let spans = tokens.len();
     let children = tokens
         .into_iter()
-        .zip(sigs)
-        .map(|(token, sig)| match token {
+        .zip(signals)
+        .map(|(token, signal)| match token {
             Token::Type { ch, style } => {
                 let shown = if style == Style::Break { '↵' } else { ch };
-                Either::Left(view! { <span class=move || sig.get().class(style)>{shown}</span> })
+                Either::Left(view! { <span class=move || signal.get().class(style)>{shown}</span> })
             }
             Token::Show { text, .. } => Either::Right(view! { <span class="skip">{text}</span> }),
         })
@@ -411,9 +454,9 @@ mod tests {
 
     #[test]
     fn flash_alternates_so_the_animation_restarts() {
-        let mut t = TokState {
+        let mut t = TokenState {
             current: true,
-            ..TokState::default()
+            ..TokenState::default()
         };
         for style in [Style::Text, Style::Math, Style::Break] {
             t.flash = 1;

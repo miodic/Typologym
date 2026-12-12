@@ -10,6 +10,7 @@ api.workspace = true
 corpus.workspace = true
 typing.workspace = true
 serde.workspace = true
+serde_json.workspace = true
 leptos.workspace = true
 gloo-net.workspace = true
 web-sys.workspace = true

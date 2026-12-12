@@ -107,7 +107,7 @@ const INLINE_DROP_CLASSES: [&str; 9] = [
     "Abbr-Text",
 ];
 
-// Why: the fetcher PoC picked 40 letters to tell a prose `dd` from the label beside a formula in the 24 cached articles.
+// Why: 40 letters trades kept prose `dd` text against kept formula labels and a rerun of `corpus-fetch --force` with a read of its `dd` paragraphs measures it again.
 const DD_PROSE_LETTERS: usize = 40;
 
 #[must_use]

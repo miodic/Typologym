@@ -56,6 +56,8 @@ h1, h2, h3 { line-height: 1.25; }
 }
 .muted { color: var(--muted); }
 .error { color: var(--wrong); }
+.notice { color: var(--wrong); margin: 0 0 1.25rem; }
+.top + .notice { max-width: 64rem; margin: 0.75rem auto 0; padding: 0 2rem; }
 
 /* Header */
 .top {
@@ -224,6 +226,7 @@ h1, h2, h3 { line-height: 1.25; }
   .nav { order: 3; width: 100%; margin-left: -0.6rem; }
   .who { gap: 0.6rem; }
   .page { padding: 1.5rem 1rem 3rem; }
+  .top + .notice { padding: 0 1rem; }
   .article { grid-template-columns: 1fr; gap: 0.6rem; }
   .offers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .figures { gap: 1.75rem; }

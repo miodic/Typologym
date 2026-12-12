@@ -87,6 +87,9 @@ messages! {
     ErrInvalidAttempt => "Der Server hat diesen Durchgang nicht angenommen.", "The server did not accept this run.";
     ErrInternal => "Auf dem Server ist ein Fehler aufgetreten.", "The server ran into an error.";
     ErrNetwork => "Der Server ist nicht erreichbar.", "The server cannot be reached.";
+    ErrUnexpected => "Unerwartete Antwort vom Server.", "Unexpected answer from the server.";
+    LangNotSaved => "Die Sprache wurde nicht gespeichert. Versuche es noch einmal.", "The language was not saved. Try again.";
+    StatsUnavailable => "Bestwerte und Fortsetzungen konnten nicht geladen werden.", "Bests and continue offers could not be loaded.";
 }
 
 pub(crate) const fn text(lang: Lang, msg: Msg) -> &'static str {

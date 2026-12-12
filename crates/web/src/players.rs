@@ -80,7 +80,7 @@ pub(crate) fn screen(ctx: Ctx, auto_pick: StoredValue<Option<String>>) -> impl I
     view! {
         <main class="page players">
             <h1 class="wordmark">"Typologym"</h1>
-            <h2 class="who-title">{move || ctx.t(Msg::WhoIsTyping)}</h2>
+            <h2 class="who-title">{move || ctx.text(Msg::WhoIsTyping)}</h2>
             {buttons}
             <form class="add-player" on:submit=add>
                 <input
@@ -88,8 +88,8 @@ pub(crate) fn screen(ctx: Ctx, auto_pick: StoredValue<Option<String>>) -> impl I
                     type="text"
                     maxlength="64"
                     autocomplete="off"
-                    placeholder=move || ctx.t(Msg::NewName)
-                    aria-label=move || ctx.t(Msg::NewName)
+                    placeholder=move || ctx.text(Msg::NewName)
+                    aria-label=move || ctx.text(Msg::NewName)
                     prop:value=move || name.get()
                     on:input=move |ev| {
                         name.set(event_target_value(&ev));
@@ -97,7 +97,7 @@ pub(crate) fn screen(ctx: Ctx, auto_pick: StoredValue<Option<String>>) -> impl I
                     }
                 />
                 <button class="button primary" type="submit" disabled=move || busy.get() || name.with(|n| n.trim().is_empty())>
-                    {move || ctx.t(Msg::Add)}
+                    {move || ctx.text(Msg::Add)}
                 </button>
             </form>
             {move || failure.get().map(|f| view! { <p class="error">{move || ctx.failure_text(f)}</p> })}
@@ -107,5 +107,5 @@ pub(crate) fn screen(ctx: Ctx, auto_pick: StoredValue<Option<String>>) -> impl I
 
 /// One line of quiet text in the current language.
 pub(crate) fn muted(ctx: Ctx, msg: Msg) -> impl IntoView {
-    view! { <p class="muted">{move || ctx.t(msg)}</p> }
+    view! { <p class="muted">{move || ctx.text(msg)}</p> }
 }

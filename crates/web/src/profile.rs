@@ -29,6 +29,7 @@ pub(crate) fn screen(ctx: Ctx) -> impl IntoView {
     let player = Memo::new(move |_| ctx.player.with(|p| p.as_ref().map(|p| p.id)));
     let stats = LocalResource::new(move || {
         let id = player.get();
+        ctx.lang.track();
         async move {
             match id {
                 Some(id) => client::stats(id).await.map(Some),
@@ -62,7 +63,7 @@ pub(crate) fn screen(ctx: Ctx) -> impl IntoView {
             <h1>{name}</h1>
             {content}
             <section class="card">
-                <h2>{move || ctx.t(Msg::Language)}</h2>
+                <h2>{move || ctx.text(Msg::Language)}</h2>
                 <div class="lang large" role="group">
                     {lang_choice(Lang::De, "Deutsch")}
                     {lang_choice(Lang::En, "English")}
@@ -96,7 +97,7 @@ fn sections(ctx: Ctx, stats: Stats) -> impl IntoView {
                 <li class="stat-tile">
                     <span class="tile-label">{move || category_name(ctx, category)}</span>
                     <b>{figures::wpm(wpm)}</b>
-                    <span class="tile-unit">{move || ctx.t(Msg::Wpm)}</span>
+                    <span class="tile-unit">{move || ctx.text(Msg::Wpm)}</span>
                 </li>
             })
         })
@@ -111,7 +112,7 @@ fn sections(ctx: Ctx, stats: Stats) -> impl IntoView {
                 <tr>
                     <td>{best.title}</td>
                     <td class="muted">{move || category_name(ctx, category)}</td>
-                    <td class="num">{figures::wpm(best.wpm)}" "{move || ctx.t(Msg::Wpm)}</td>
+                    <td class="num">{figures::wpm(best.wpm)}" "{move || ctx.text(Msg::Wpm)}</td>
                     <td class="num muted">{move || figures::percent(permille, ctx.lang.get())}</td>
                 </tr>
             }
@@ -129,9 +130,9 @@ fn sections(ctx: Ctx, stats: Stats) -> impl IntoView {
                     <td>{attempt.title}</td>
                     <td class="muted">
                         {move || category_name(ctx, category)}
-                        {move || (!completed).then(|| alloc::format!(" · {}", ctx.t(Msg::Stopped)))}
+                        {move || (!completed).then(|| alloc::format!(" · {}", ctx.text(Msg::Stopped)))}
                     </td>
-                    <td class="num">{figures::wpm(attempt.wpm)}" "{move || ctx.t(Msg::Wpm)}</td>
+                    <td class="num">{figures::wpm(attempt.wpm)}" "{move || ctx.text(Msg::Wpm)}</td>
                     <td class="num muted">{move || figures::percent(permille, ctx.lang.get())}</td>
                 </tr>
             }
@@ -157,7 +158,7 @@ fn sections(ctx: Ctx, stats: Stats) -> impl IntoView {
             (!items.is_empty()).then(|| {
                 view! {
                     <div class="collection-topic">
-                        <h3>{move || ctx.t(i18n::topic(topic))}</h3>
+                        <h3>{move || ctx.text(i18n::topic(topic))}</h3>
                         <ul>{items}</ul>
                     </div>
                 }
@@ -168,26 +169,26 @@ fn sections(ctx: Ctx, stats: Stats) -> impl IntoView {
 
     Either::Right(view! {
         <section class="card">
-            <h2>{move || ctx.t(Msg::WpmOverTime)}</h2>
+            <h2>{move || ctx.text(Msg::WpmOverTime)}</h2>
             {chart(&wpms)}
         </section>
         <section class="card">
-            <h2>{move || ctx.t(Msg::BestsByLength)}</h2>
+            <h2>{move || ctx.text(Msg::BestsByLength)}</h2>
             <ul class="tiles">{category_rows}</ul>
         </section>
         <section class="card">
-            <h2>{move || ctx.t(Msg::BestsByPassage)}</h2>
+            <h2>{move || ctx.text(Msg::BestsByPassage)}</h2>
             <table class="table">{passage_rows}</table>
         </section>
         <section class="card">
-            <h2>{move || ctx.t(Msg::Collection)}</h2>
+            <h2>{move || ctx.text(Msg::Collection)}</h2>
             {collection_empty.then(|| muted(ctx, Msg::CollectionEmpty))}
             <div class="collection">{collected}</div>
         </section>
         <section class="card">
-            <h2>{move || ctx.t(Msg::Recent)}</h2>
+            <h2>{move || ctx.text(Msg::Recent)}</h2>
             <table class="table">{recent_rows}</table>
-            <button class="button" on:click=move |_| ctx.go(Screen::Library)>{move || ctx.t(Msg::Library)}</button>
+            <button class="button" on:click=move |_| ctx.go(Screen::Library)>{move || ctx.text(Msg::Library)}</button>
         </section>
     })
 }
