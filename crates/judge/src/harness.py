@@ -5,7 +5,7 @@ import json
 import math
 import sys
 
-ALLOWED = ("math", "string", "collections", "itertools", "functools", "heapq", "bisect")
+ALLOWED = ("math", "collections", "itertools", "functools", "heapq", "bisect")
 PRELOAD = ALLOWED + ("collections.abc",)
 FORBIDDEN = frozenset(
     (
@@ -28,7 +28,6 @@ FORBIDDEN = frozenset(
 )
 SOURCE_NAME = "<solution>"
 TOOL_ID = 3
-OUTPUT_CAP = 64 * 1024
 MESSAGE_CAP = 500
 REPR_CAP = 200
 DEPTH_CAP = 50
@@ -37,11 +36,7 @@ INT_MAX = 2**63 - 1
 
 
 class Sink:
-    def __init__(self):
-        self.size = 0
-
     def write(self, text):
-        self.size += len(text)
         return len(text)
 
     def flush(self):
@@ -190,7 +185,7 @@ def main():
     for name in PRELOAD:
         __import__(name)
     install_stage2(req["seccomp2"])
-    checks = req["checks"]
+    checks = {"on": True, "off": False}[req["checks"]]
 
     try:
         tree = ast.parse(req["code"], SOURCE_NAME)
@@ -214,6 +209,8 @@ def main():
         counter[0] += 1
 
     mon.register_callback(TOOL_ID, mon.events.INSTRUCTION, on_instruction)
+    for c in solution_codes(code):
+        mon.set_local_events(TOOL_ID, c, mon.events.INSTRUCTION)
 
     env = {"__name__": "solution", "__builtins__": player_builtins() if checks else builtins}
     sys.stdout = sys.stderr = Sink()
@@ -232,9 +229,6 @@ def main():
         emit({"status": "compile_error", "line": None, "message": "the function `%s` is not defined" % function})
         return
 
-    for c in solution_codes(code):
-        mon.set_local_events(TOOL_ID, c, mon.events.INSTRUCTION)
-
     outcomes = []
     try:
         for args in req["tests"]:
@@ -245,7 +239,14 @@ def main():
             except BaseException as e:
                 outcomes.append({"raised": {"kind": type(e).__name__, "message": text(e)}})
                 continue
-            outcomes.append({"returned": to_json(got)})
+            try:
+                returned = to_json(got)
+            except MemoryError:
+                raise
+            except BaseException as e:
+                outcomes.append({"raised": {"kind": type(e).__name__, "message": text(e)}})
+                continue
+            outcomes.append({"returned": returned})
     except MemoryError:
         emit({"status": "memory_limit"})
         return

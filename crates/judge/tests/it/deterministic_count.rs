@@ -31,3 +31,17 @@ fn count_covers_the_submitted_code_only() {
     assert!(short > 0 && short < 10, "{short}");
     assert!(with_library < 30, "{with_library}");
 }
+
+#[test]
+fn module_level_work_counts() {
+    let sandbox = sandbox();
+    let problem = problem("f", vec![(vec![], int(1))]);
+    let count = |code: &str| match submit(&sandbox, code, &problem) {
+        Verdict::Accepted { instructions } => instructions,
+        verdict => panic!("{verdict:?}"),
+    };
+    let plain = count("def f():\n    return 1\n");
+    let table =
+        count("table = []\nfor i in range(1000):\n    table.append(i)\ndef f():\n    return 1\n");
+    assert!(table > plain + 1000, "plain {plain} table {table}");
+}

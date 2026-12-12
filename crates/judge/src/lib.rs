@@ -15,11 +15,11 @@ use coding::{
     Difficulty, HarnessReport, JudgeRequest, LocalizedText, Problem, TestCase, TestOutcome, Value,
     Verdict,
 };
-use sandbox::Exit;
+use sandbox::{Exit, PythonChecks};
 pub use sandbox::{Sandbox, landlock_abi};
 pub use server::{bind, serve};
 
-pub const DEFAULT_SOCKET: &str = "/run/typologym/judge.sock";
+pub(crate) const DEFAULT_SOCKET: &str = "/run/typologym/judge.sock";
 
 pub const USAGE: &str = "usage: typologym-judge --python PATH [--socket PATH]";
 
@@ -83,6 +83,10 @@ pub enum Error {
         path: PathBuf,
         source: io::Error,
     },
+    Accept {
+        path: PathBuf,
+        source: io::Error,
+    },
 }
 
 impl fmt::Display for Error {
@@ -120,6 +124,9 @@ impl fmt::Display for Error {
                 write!(f, "another judge already listens on {}", path.display())
             }
             Self::Bind { path, .. } => write!(f, "listening on {} failed", path.display()),
+            Self::Accept { path, .. } => {
+                write!(f, "accepting connections on {} failed", path.display())
+            }
         }
     }
 }
@@ -127,7 +134,9 @@ impl fmt::Display for Error {
 impl core::error::Error for Error {
     fn source(&self) -> Option<&(dyn core::error::Error + 'static)> {
         match self {
-            Self::Python { source, .. } | Self::Bind { source, .. } => Some(source),
+            Self::Python { source, .. }
+            | Self::Bind { source, .. }
+            | Self::Accept { source, .. } => Some(source),
             Self::LibraryDir { source, .. } => Some(source),
             Self::Landlock(source) => Some(source),
             Self::Seccomp(source) => Some(source),
@@ -154,7 +163,7 @@ struct HarnessInput<'a> {
     function: &'a str,
     tests: &'a [Vec<Value>],
     seccomp2: &'a str,
-    checks: bool,
+    checks: PythonChecks,
 }
 
 #[derive(Deserialize)]
@@ -289,17 +298,5 @@ fn self_test_problem() -> Problem {
         starter: String::new(),
         target_instructions: 100,
         tests: vec![test(1, 2), test(-3, 3)],
-    }
-}
-
-pub const fn verdict_kind(verdict: &Verdict) -> &'static str {
-    match verdict {
-        Verdict::Accepted { .. } => "accepted",
-        Verdict::WrongAnswer { .. } => "wrong-answer",
-        Verdict::CompileError { .. } => "compile-error",
-        Verdict::RuntimeError { .. } => "runtime-error",
-        Verdict::TimeLimit => "time-limit",
-        Verdict::MemoryLimit => "memory-limit",
-        Verdict::JudgeError { .. } => "judge-error",
     }
 }
