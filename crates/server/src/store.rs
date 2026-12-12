@@ -18,7 +18,11 @@ use typing::Score;
 use crate::Error;
 use crate::attempt::ValidAttempt;
 
-const MIGRATIONS: [&str; 2] = [
+mod code;
+
+pub(crate) use code::{CodeBests, Run};
+
+const MIGRATIONS: [&str; 3] = [
     "
     CREATE TABLE players (
         id INTEGER PRIMARY KEY,
@@ -58,6 +62,30 @@ const MIGRATIONS: [&str; 2] = [
         earned_ms INTEGER NOT NULL,
         PRIMARY KEY (player_id, id)
     ) STRICT;
+",
+    "
+    CREATE TABLE code_runs (
+        id INTEGER PRIMARY KEY,
+        player_id INTEGER NOT NULL REFERENCES players(id) ON DELETE CASCADE,
+        domain TEXT NOT NULL,
+        problem TEXT NOT NULL,
+        verdict TEXT NOT NULL,
+        elapsed_ms INTEGER NOT NULL,
+        first_submission INTEGER NOT NULL,
+        created_ms INTEGER NOT NULL
+    ) STRICT;
+    CREATE INDEX code_runs_player ON code_runs(player_id, domain, problem);
+    CREATE TABLE code_solves (
+        id INTEGER PRIMARY KEY,
+        player_id INTEGER NOT NULL REFERENCES players(id) ON DELETE CASCADE,
+        domain TEXT NOT NULL,
+        problem TEXT NOT NULL,
+        elapsed_ms INTEGER NOT NULL,
+        instructions INTEGER NOT NULL,
+        first_try INTEGER NOT NULL,
+        solved_ms INTEGER NOT NULL
+    ) STRICT;
+    CREATE INDEX code_solves_player ON code_solves(player_id, domain, problem);
 ",
 ];
 

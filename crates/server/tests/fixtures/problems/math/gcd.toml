@@ -1,0 +1,37 @@
+id = "gcd"
+domain = "math"
+title.de = "Größter gemeinsamer Teiler"
+title.en = "Greatest common divisor"
+task.de = "Gib den größten gemeinsamen Teiler von `a` und `b` zurück, ohne `math.gcd`. Das Ergebnis ist nie negativ, und der Teiler von 0 und 0 ist 0."
+task.en = "Return the greatest common divisor of `a` and `b`, without `math.gcd`. The result is never negative, and the divisor of 0 and 0 is 0."
+difficulty = 2
+function = "gcd"
+params = ["a", "b"]
+starter = '''
+def gcd(a, b):
+    pass
+'''
+target_instructions = 250
+
+[[tests]]
+args = [12, 18]
+expected = 6
+
+[[tests]]
+args = [17, 5]
+expected = 1
+
+[[tests]]
+args = [0, 7]
+expected = 7
+edge = true
+
+[[tests]]
+args = [-12, 18]
+expected = 6
+edge = true
+
+[[tests]]
+args = [0, 0]
+expected = 0
+edge = true

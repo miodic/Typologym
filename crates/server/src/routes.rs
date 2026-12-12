@@ -1,12 +1,14 @@
+use alloc::sync::Arc;
 use core::fmt::Write as _;
 use std::time::{SystemTime, UNIX_EPOCH};
 
 use achievements::text_achievements;
 use api::{
-    AchievementState, ArticleSummary, Attempt, AttemptResult, Category, ChallengeRequest, Domain,
-    DomainId, DomainLibrary, ErrorCode, Lang, LeaderboardEntry, NewAttempt, NewPlayer,
-    ParagraphIdx, PassageId, PassageResponse, Player, PlayerId, PlayerName, Profile, Resume,
-    SetLang,
+    AchievementState, ArticleSummary, Attempt, AttemptResult, Category, ChallengeRequest,
+    CodeDomainId, CodeDomainSummary, CodeProfile, CodeSolve, Domain, DomainId, DomainLibrary,
+    ErrorCode, JudgeStatus, Lang, LeaderboardEntry, NewAttempt, NewPlayer, ParagraphIdx, PassageId,
+    PassageResponse, Player, PlayerId, PlayerName, ProblemId, ProblemView, Profile, Resume,
+    SetLang, Submission, SubmissionResult, Verdict,
 };
 use axum::extract::rejection::{JsonRejection, QueryRejection};
 use axum::extract::{Path, Query, State};
@@ -18,9 +20,11 @@ use serde::Deserialize;
 use tower_http::services::{ServeDir, ServeFile};
 
 use crate::attempt::ValidAttempt;
+use crate::code;
 use crate::library::{self, Marks};
 use crate::store::ChallengeChange;
-use crate::{AppState, stats};
+use crate::store::{CodeBests, Run};
+use crate::{AppState, ProblemSet, stats};
 
 pub fn router(state: AppState) -> Router {
     let site =
@@ -32,6 +36,11 @@ pub fn router(state: AppState) -> Router {
         .route("/players/{id}/stats", get(player_stats))
         .route("/players/{id}/resume", get(player_resume))
         .route("/players/{id}/achievements", get(player_achievements))
+        .route("/players/{id}/code", get(player_code))
+        .route("/code/domains", get(code_domains))
+        .route("/code/problems/{domain}/{problem}", get(code_problem))
+        .route("/code/submissions", post(submit))
+        .route("/code/status", get(judge_status))
         .route("/domains", get(domains))
         .route("/domains/{domain}/library", get(domain_library))
         .route("/articles", get(articles))
@@ -73,9 +82,10 @@ impl ApiError {
 impl IntoResponse for ApiError {
     fn into_response(self) -> Response {
         let status = match self.0.code {
-            ErrorCode::InvalidName | ErrorCode::InvalidAttempt | ErrorCode::InvalidChallenge => {
-                StatusCode::BAD_REQUEST
-            }
+            ErrorCode::InvalidName
+            | ErrorCode::InvalidAttempt
+            | ErrorCode::InvalidChallenge
+            | ErrorCode::InvalidSubmission => StatusCode::BAD_REQUEST,
             ErrorCode::NameTaken => StatusCode::CONFLICT,
             ErrorCode::NotFound => StatusCode::NOT_FOUND,
             ErrorCode::Internal => StatusCode::INTERNAL_SERVER_ERROR,
@@ -463,4 +473,160 @@ async fn leaderboard(
         return Ok(Json(Vec::new()));
     }
     blocking(move || Ok(Json(state.store.leaderboard(id, revision)?))).await
+}
+
+const MAX_CODE_BYTES: usize = 64 * 1024;
+
+#[derive(Debug, Deserialize)]
+struct PlayerQuery {
+    player: Option<String>,
+}
+
+fn code_ids(domain: &str, problem: &str) -> ApiResult<(CodeDomainId, ProblemId)> {
+    let not_found = |error: coding::InvalidSlug| ApiError::not_found(error.to_string());
+    Ok((
+        domain.parse().map_err(not_found)?,
+        problem.parse().map_err(not_found)?,
+    ))
+}
+
+fn unknown_problem(domain: &CodeDomainId, problem: &ProblemId) -> ApiError {
+    ApiError::not_found(format!(
+        "the problem set holds no problem {domain}/{problem}"
+    ))
+}
+
+async fn code_domains(
+    State(state): State<AppState>,
+    query: Result<Query<PlayerQuery>, QueryRejection>,
+) -> ApiResult<Json<Vec<CodeDomainSummary>>> {
+    let Query(query) = query.map_err(|err| ApiError::not_found(err.body_text()))?;
+    let player = query.player.as_deref().map(player_id).transpose()?;
+    blocking(move || {
+        let bests = match player {
+            Some(id) => {
+                state.store.player(id)?.ok_or_else(|| unknown_player(id))?;
+                state.store.code_bests(id)?
+            }
+            None => CodeBests::new(),
+        };
+        Ok(Json(code::summaries(&state.problems, &bests)))
+    })
+    .await
+}
+
+async fn code_problem(
+    State(state): State<AppState>,
+    Path((domain, problem)): Path<(String, String)>,
+) -> ApiResult<Json<ProblemView>> {
+    let (domain, problem) = code_ids(&domain, &problem)?;
+    let found = state
+        .problems
+        .problem(&domain, &problem)
+        .ok_or_else(|| unknown_problem(&domain, &problem))?;
+    Ok(Json(code::view(found)))
+}
+
+async fn submit(
+    State(state): State<AppState>,
+    body: Result<Json<Submission>, JsonRejection>,
+) -> ApiResult<Json<SubmissionResult>> {
+    let invalid = |detail: String| ApiError::new(ErrorCode::InvalidSubmission, detail);
+    let Json(submission) = body.map_err(|error| invalid(error.body_text()))?;
+    if submission.code.len() > MAX_CODE_BYTES {
+        return Err(invalid(format!(
+            "the code has {} bytes and a submission holds at most {MAX_CODE_BYTES}",
+            submission.code.len()
+        )));
+    }
+    let problems = Arc::clone(&state.problems);
+    let problem = problems
+        .problem(&submission.domain, &submission.problem)
+        .ok_or_else(|| unknown_problem(&submission.domain, &submission.problem))?;
+    let player = submission.player;
+    let known = {
+        let state = state.clone();
+        blocking(move || Ok(state.store.player(player)?.is_some())).await?
+    };
+    if !known {
+        return Err(invalid(format!("no player has the id {player}")));
+    }
+    let verdict = state.judge.submit(problem, &submission.code).await;
+    let failing = code::failing(problem, &verdict);
+    let instructions = match verdict {
+        Verdict::Accepted { instructions } => Some(instructions),
+        Verdict::WrongAnswer { .. }
+        | Verdict::CompileError { .. }
+        | Verdict::RuntimeError { .. }
+        | Verdict::TimeLimit
+        | Verdict::MemoryLimit
+        | Verdict::JudgeError { .. } => None,
+    };
+    let kind = code::kind(&verdict);
+    let target = problem.target_instructions;
+    eprintln!(
+        "submission judged player={player} problem={}/{} verdict={kind}",
+        submission.domain, submission.problem
+    );
+    blocking(move || {
+        let run = Run {
+            player,
+            domain: &submission.domain,
+            problem: &submission.problem,
+            verdict: kind,
+            elapsed_ms: submission.elapsed_ms,
+            first_submission: submission.first_submission,
+            instructions,
+        };
+        let recorded = state
+            .store
+            .record_run(&run, now_ms(), &state.problems)?
+            .ok_or_else(|| invalid(format!("no player has the id {player}")))?;
+        for earned in &recorded.earned {
+            eprintln!("achievement earned player={player} id={earned}");
+        }
+        let earned = code_achievement_values(&state.problems)
+            .into_iter()
+            .filter(|achievement| recorded.earned.contains(&achievement.id))
+            .collect();
+        let solved = instructions.map(|instructions| CodeSolve {
+            elapsed_ms: submission.elapsed_ms,
+            instructions,
+            efficient: instructions <= target,
+            previous: recorded.previous,
+        });
+        Ok(Json(SubmissionResult {
+            verdict,
+            solved,
+            earned,
+            failing,
+        }))
+    })
+    .await
+}
+
+fn code_achievement_values(problems: &ProblemSet) -> Vec<api::Achievement> {
+    achievements::code_achievements(&problems.refs(), &problems.names())
+}
+
+async fn judge_status(State(state): State<AppState>) -> Json<JudgeStatus> {
+    Json(if state.judge.ready().await {
+        JudgeStatus::Ready
+    } else {
+        JudgeStatus::Unavailable
+    })
+}
+
+async fn player_code(
+    State(state): State<AppState>,
+    Path(id): Path<String>,
+) -> ApiResult<Json<CodeProfile>> {
+    let id = player_id(&id)?;
+    blocking(move || {
+        state.store.player(id)?.ok_or_else(|| unknown_player(id))?;
+        let bests = state.store.code_bests(id)?;
+        let achievements = state.store.code_achievements(id, &state.problems)?;
+        Ok(Json(code::profile(&state.problems, &bests, achievements)))
+    })
+    .await
 }

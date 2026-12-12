@@ -48,6 +48,7 @@ name = "api"
 version = "0.1.0"
 dependencies = [
  "achievements",
+ "coding",
  "corpus",
  "serde",
  "serde_json",
@@ -2017,6 +2018,7 @@ dependencies = [
  "achievements",
  "api",
  "axum",
+ "coding",
  "corpus",
  "rusqlite",
  "serde",

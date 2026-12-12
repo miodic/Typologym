@@ -3,7 +3,7 @@ use std::path::{Path, PathBuf};
 
 use coding::{Domain, Problem};
 
-const DOMAINS: [&str; 3] = ["math", "strings", "lists"];
+const PROBLEMS_PER_DOMAIN: usize = 5;
 
 fn problems_dir() -> PathBuf {
     Path::new(env!("CARGO_MANIFEST_DIR")).join("../../problems")
@@ -36,19 +36,63 @@ fn read_domain(dir: &Path) -> (Domain, Vec<(PathBuf, Problem)>) {
     (domain, problems)
 }
 
-fn all() -> Vec<(Domain, Vec<(PathBuf, Problem)>)> {
-    DOMAINS
-        .iter()
-        .map(|name| read_domain(&problems_dir().join(name)))
+fn domain_dirs() -> Vec<PathBuf> {
+    let root = problems_dir();
+    let entries = fs::read_dir(&root).unwrap_or_else(|e| panic!("{}: {e}", root.display()));
+    let mut dirs: Vec<PathBuf> = entries
+        .map(|entry| {
+            entry
+                .unwrap_or_else(|e| panic!("{}: {e}", root.display()))
+                .path()
+        })
+        .filter(|path| path.join("domain.toml").is_file())
+        .collect();
+    dirs.sort();
+    assert!(!dirs.is_empty(), "{} holds a code domain", root.display());
+    dirs
+}
+
+struct DomainFiles {
+    dir: PathBuf,
+    domain: Domain,
+    problems: Vec<(PathBuf, Problem)>,
+}
+
+fn all() -> Vec<DomainFiles> {
+    domain_dirs()
+        .into_iter()
+        .map(|dir| {
+            let (domain, problems) = read_domain(&dir);
+            DomainFiles {
+                dir,
+                domain,
+                problems,
+            }
+        })
         .collect()
 }
 
 #[test]
 fn problem_files_parse() {
     let mut functions = Vec::new();
-    for (name, (domain, problems)) in DOMAINS.iter().zip(all()) {
-        assert_eq!(domain.id.as_str(), *name);
-        assert_eq!(problems.len(), 5, "{name} holds five problems");
+    for DomainFiles {
+        dir,
+        domain,
+        problems,
+    } in all()
+    {
+        let name = dir.file_name().unwrap().to_str().unwrap();
+        assert_eq!(
+            domain.id.as_str(),
+            name,
+            "{}: id matches its directory",
+            dir.display()
+        );
+        assert_eq!(
+            problems.len(),
+            PROBLEMS_PER_DOMAIN,
+            "{name} holds {PROBLEMS_PER_DOMAIN} problems"
+        );
         for (path, problem) in problems {
             let shown = path.display();
             assert_eq!(
@@ -101,7 +145,7 @@ fn problem_files_parse() {
 
 #[test]
 fn tests_are_small() {
-    for (_, problems) in all() {
+    for DomainFiles { problems, .. } in all() {
         for (path, problem) in problems {
             let shown = path.display();
             assert!(

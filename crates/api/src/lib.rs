@@ -12,6 +12,9 @@ use core::str::FromStr;
 use serde::{Deserialize, Serialize};
 
 pub use achievements::{Achievement, AchievementId};
+pub use coding::{
+    Difficulty, Domain as CodeDomain, DomainId as CodeDomainId, ProblemId, Value, Verdict,
+};
 pub use corpus::{
     Category, Domain, DomainId, InvalidValue, Lang, LocalizedText, ParagraphIdx, Passage, Qid,
     Revision, TopicId, TopicInfo,
@@ -336,6 +339,94 @@ pub struct Resume {
     pub total: u32,
 }
 
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
+pub struct CodeBest {
+    pub time_ms: u64,
+    pub instructions: u64,
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct ProblemSummary {
+    pub id: ProblemId,
+    pub title: LocalizedText,
+    pub difficulty: Difficulty,
+    pub target_instructions: u64,
+    pub best: Option<CodeBest>,
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct CodeDomainSummary {
+    pub domain: CodeDomain,
+    pub problems: Vec<ProblemSummary>,
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct ProblemView {
+    pub domain: CodeDomainId,
+    pub id: ProblemId,
+    pub title: LocalizedText,
+    pub task: LocalizedText,
+    pub difficulty: Difficulty,
+    pub function: String,
+    pub params: Vec<String>,
+    pub starter: String,
+    pub target_instructions: u64,
+    pub tests: u32,
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct Submission {
+    pub player: PlayerId,
+    pub domain: CodeDomainId,
+    pub problem: ProblemId,
+    pub code: String,
+    pub elapsed_ms: u64,
+    pub first_submission: bool,
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
+pub struct CodeSolve {
+    pub elapsed_ms: u64,
+    pub instructions: u64,
+    pub efficient: bool,
+    pub previous: Option<CodeBest>,
+}
+
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
+pub struct FailingTest {
+    pub args: Vec<Value>,
+    pub expected: Value,
+}
+
+#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
+pub struct SubmissionResult {
+    pub verdict: Verdict,
+    pub solved: Option<CodeSolve>,
+    pub earned: Vec<Achievement>,
+    pub failing: Option<FailingTest>,
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(tag = "judge", rename_all = "snake_case")]
+pub enum JudgeStatus {
+    Ready,
+    Unavailable,
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct CodeDomainProgress {
+    pub domain: CodeDomainId,
+    pub solved: u32,
+    pub total: u32,
+    pub bests: Vec<(ProblemId, CodeBest)>,
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct CodeProfile {
+    pub domains: Vec<CodeDomainProgress>,
+    pub achievements: Vec<AchievementState>,
+}
+
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
 pub enum ErrorCode {
@@ -344,6 +435,7 @@ pub enum ErrorCode {
     NotFound,
     InvalidAttempt,
     InvalidChallenge,
+    InvalidSubmission,
     Internal,
 }
 
