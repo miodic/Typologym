@@ -1,0 +1,160 @@
+//! The library: the articles of the player's language grouped by topic, with their length categories and the player's bests.
+
+use alloc::string::String;
+use alloc::vec::Vec;
+
+use api::{ArticleSummary, PassageId, Stats};
+use corpus::{Category, Topic};
+use leptos::either::EitherOf3;
+use leptos::prelude::*;
+
+use crate::app::{Ctx, Screen, category_name};
+use crate::client;
+use crate::figures::{self, DEFAULT_WPM};
+use crate::i18n::{self, Msg};
+use crate::players::muted;
+
+/// The WPM a time estimate assumes: the player's best in any category, or `DEFAULT_WPM`.
+pub(crate) fn estimate_wpm(category_bests: &[(Category, f64)]) -> f64 {
+    category_bests
+        .iter()
+        .map(|&(_, wpm)| wpm)
+        .filter(|wpm| wpm.is_finite() && *wpm >= 1.0)
+        .fold(None, |best: Option<f64>, wpm| {
+            Some(best.map_or(wpm, |b| b.max(wpm)))
+        })
+        .unwrap_or(DEFAULT_WPM)
+}
+
+/// One offered passage of an article as the library shows it.
+#[derive(Debug, Clone, PartialEq)]
+struct Offer {
+    id: PassageId,
+    chars: u32,
+    best: Option<f64>,
+}
+
+pub(crate) fn screen(ctx: Ctx) -> impl IntoView {
+    let articles = LocalResource::new(move || client::articles(ctx.lang.get()));
+    let player = Memo::new(move |_| ctx.player.with(|p| p.as_ref().map(|p| p.id)));
+    let stats = LocalResource::new(move || {
+        let id = player.get();
+        async move {
+            match id {
+                Some(id) => client::stats(id).await.ok(),
+                None => None,
+            }
+        }
+    });
+
+    let content = move || {
+        let stats: Option<Stats> = stats.get().flatten();
+        match articles.get() {
+            None => EitherOf3::A(muted(ctx, Msg::Loading)),
+            Some(Err(f)) => {
+                EitherOf3::B(view! { <p class="error">{move || ctx.failure_text(f)}</p> })
+            }
+            Some(Ok(list)) => EitherOf3::C(topics(ctx, &list, stats.as_ref())),
+        }
+    };
+
+    view! {
+        <main class="page library">
+            <h1>{move || ctx.t(Msg::Library)}</h1>
+            {content}
+        </main>
+    }
+}
+
+fn topics(ctx: Ctx, list: &[ArticleSummary], stats: Option<&Stats>) -> impl IntoView + use<> {
+    let wpm = estimate_wpm(stats.map_or(&[], |s| s.category_bests.as_slice()));
+    let best_of =
+        |id: PassageId| stats.and_then(|s| s.bests.iter().find(|b| b.passage == id).map(|b| b.wpm));
+    Topic::ALL
+        .into_iter()
+        .filter_map(|topic| {
+            let rows: Vec<_> = list
+                .iter()
+                .filter(|a| a.topic == topic)
+                .map(|a| {
+                    let offers: Vec<Offer> = a
+                        .categories
+                        .iter()
+                        .filter(|(category, _)| *category != Category::Marathon)
+                        .map(|&(category, chars)| {
+                            let id = PassageId {
+                                qid: a.qid,
+                                lang: a.lang,
+                                category,
+                            };
+                            Offer {
+                                id,
+                                chars,
+                                best: best_of(id),
+                            }
+                        })
+                        .collect();
+                    article_row(ctx, a.title.clone(), offers, wpm)
+                })
+                .collect();
+            (!rows.is_empty()).then(|| {
+                view! {
+                    <section class="topic">
+                        <h2>{move || ctx.t(i18n::topic(topic))}</h2>
+                        <ul class="articles">{rows}</ul>
+                    </section>
+                }
+            })
+        })
+        .collect_view()
+}
+
+fn article_row(ctx: Ctx, title: String, offers: Vec<Offer>, wpm: f64) -> impl IntoView {
+    let buttons = offers
+        .into_iter()
+        .map(|offer| {
+            let Offer { id, chars, best } = offer;
+            let minutes = figures::minutes_estimate(chars, wpm);
+            view! {
+                <button class="offer" on:click=move |_| ctx.go(Screen::Typing(id))>
+                    <span class="offer-name">{move || category_name(ctx, id.category)}</span>
+                    <span class="offer-meta">
+                        {move || {
+                            let lang = ctx.lang.get();
+                            alloc::format!(
+                                "{}\u{a0}{} · {}",
+                                figures::thousands(chars, lang),
+                                i18n::text(lang, Msg::Characters),
+                                figures::duration_estimate(minutes, lang),
+                            )
+                        }}
+                    </span>
+                    {best.map(|wpm| view! {
+                        <span class="offer-best">{move || alloc::format!("{} {}", ctx.t(Msg::Best), figures::wpm(wpm))}" "{move || ctx.t(Msg::Wpm)}</span>
+                    })}
+                </button>
+            }
+        })
+        .collect_view();
+    view! {
+        <li class="article">
+            <h3 class="article-title">{title}</h3>
+            <div class="offers">{buttons}</div>
+        </li>
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn estimate_uses_the_best_or_forty() {
+        assert_eq!(estimate_wpm(&[]), DEFAULT_WPM);
+        assert_eq!(
+            estimate_wpm(&[(Category::Short, 52.5), (Category::Long, 61.0)]),
+            61.0
+        );
+        assert_eq!(estimate_wpm(&[(Category::Short, 0.0)]), DEFAULT_WPM);
+    }
+}

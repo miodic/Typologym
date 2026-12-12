@@ -1,1 +1,58 @@
-//! The Typologym web UI.
+//! The Typologym web UI: a Leptos client-side app, built to WASM by trunk and served by the server as static files.
+//!
+//! One `Screen` signal selects what the page shows, and no router exists.
+//! Every interface string comes from `i18n`, in German until a player is picked and in the player's language after.
+//! The typing view renders only the cursor's paragraph per token, so the DOM of a passage stays small at any length.
+
+#![no_std]
+
+extern crate alloc;
+
+mod app;
+mod client;
+mod figures;
+mod i18n;
+mod layout;
+mod library;
+mod players;
+mod profile;
+mod result;
+mod runs;
+mod typing_view;
+
+use corpus::Lang;
+use leptos::either::EitherOf5;
+use leptos::prelude::*;
+
+use crate::app::{Ctx, Screen};
+
+#[component]
+pub fn App() -> impl IntoView {
+    let ctx = Ctx {
+        lang: RwSignal::new(Lang::De),
+        player: RwSignal::new(None),
+        screen: RwSignal::new(Screen::Players),
+    };
+    let auto_pick = StoredValue::new(app::remembered());
+    Effect::new(move || {
+        let lang = ctx.lang.get();
+        if let Some(root) = document().document_element() {
+            _ = root.set_attribute("lang", lang.as_str());
+        }
+    });
+    let show_header = Memo::new(move |_| ctx.screen.with(|s| *s != Screen::Players));
+    view! {
+        {move || show_header.get().then(|| untrack(move || app::header(ctx)))}
+        {move || {
+            let screen = ctx.screen.get();
+            // Why: building a screen must not subscribe the screen switch to the signals it reads.
+            untrack(move || match screen {
+                Screen::Players => EitherOf5::A(players::screen(ctx, auto_pick)),
+                Screen::Library => EitherOf5::B(library::screen(ctx)),
+                Screen::Typing(id) => EitherOf5::C(app::typing_screen(ctx, id)),
+                Screen::Result(result) => EitherOf5::D(result::screen(ctx, result)),
+                Screen::Profile => EitherOf5::E(profile::screen(ctx)),
+            })
+        }}
+    }
+}
