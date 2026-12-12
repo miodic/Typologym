@@ -1,0 +1,75 @@
+title: Symbiose
+qid: Q121610
+lang: de
+topic: biology
+revision: 269795164
+url: https://de.wikipedia.org/wiki/Symbiose
+license: CC BY-SA 4.0
+
+Symbiose (von altgriechisch {σύν} syn, deutsch 'zusammen' sowie altgriechisch {βίος} bios, deutsch 'Leben') bezeichnet die Vergesellschaftung von Individuen zweier unterschiedlicher Arten, die für beide Partner vorteilhaft ist.
+
+Ausgehend von seinen Arbeiten an Flechten schlug Anton de Bary 1878 auf der 51. Versammlung Deutscher Naturforscher und Ärzte in Kassel vor, die Bezeichnung Symbiose für jegliches Zusammenleben von artverschiedenen Organismen, also auch für den Parasitismus, in die Biologie einzuführen. In diesem weitgefassten Sinn wird die Bezeichnung Symbiose (englisch symbiosis) noch immer in der US-amerikanischen Literatur für sämtliche Formen des koevolutionär entstandenen Zusammenlebens, vom Mutualismus über den Kommensalismus, den Neutralismus bis hin zum Parasitismus verwendet. In Europa wird die Bezeichnung Symbiose dagegen im eingangs definierten engeren Sinn verwendet.
+
+Bei Symbiosen zwischen Lebewesen, die sich durch ihre Größe erheblich unterscheiden, bezeichnet man den größeren Partner oft als Wirt, den kleineren als Symbiont.
+
+# Häufigkeit von Symbiosen
+
+Der größte Teil der Biomasse auf der Erde besteht aus symbiotischen Systemen, da ein großer Teil der Bäume und Sträucher auf Bestäubung durch andere Spezies angewiesen ist. Hinzu kommen die Flechten, eine symbiotische Lebensgemeinschaft zwischen einem Pilz und Grünalgen oder Cyanobakterien. Viele im flachen Wasser lebende sessile wirbellose Meerestiere wie Feuerkorallen, die meisten Blumentiere sowie die Riesenmuscheln leben mit Fotosynthese betreibenden Zooxanthellen zusammen. Ein weiteres Beispiel sind die Magen- und Darmbakterien der Tiere, die etwa bei Wiederkäuern den Aufschluss zellulosereicher Pflanzennahrung ermöglichen.
+
+# Unterscheidung nach dem Grad der wechselseitigen Abhängigkeit
+
+Eine Unterscheidungsmöglichkeit verschiedener Symbiosenformen ergibt sich aus dem Grad der wechselseitigen Abhängigkeit der beteiligten Arten:
+
+# Unterscheidung auf der Basis der räumlichen Beziehung
+
+Eine Unterscheidung verschiedener Symbioseformen ergibt sich aus der räumlichen oder körperlichen Beziehung der beiden beteiligten Arten:
+
+Eine leicht abweichende Unterteilung findet sich etwa bei Ebert und Rühle (2009-2013): Die Autoren unterscheiden extrazelluläre Exosymbiose, extrazelluläre Endosymbiose, intrazelluläre Symbiose und intranukleäre Symbiose.
+
+# Unterscheidung nach der Art des erzielten Nutzens
+
+Eine Unterscheidung von Symbioseformen ergibt sich aufgrund der Art des erzielten Nutzens für die beiden beteiligten Arten.
+
+# Weitere Beispiele
+
+Nach einer Studie vom Juli 2017 wurden bis zu diesem Zeitpunkt 106 Endosymbiosen allein zwischen 58 Bakterienspezies auf der einen Seite, und 89 eukaryotischen Wirtsspezies (darunter Pflanzen, Pilze, Spinnentiere, Insekten, Mollusken und Würmer) auf der anderen Seite gefunden. Einige Symbionten-Arten sind in mehreren Wirten zu finden, und einige Wirte haben mehrere Symbionten, was zu einer teilweisen Überschneidung von Symbionten und Wirten führt.
+
+# Endosymbiontentheorie
+
+Die Endosymbiontentheorie besagt, dass die Mitochondrien und Chloroplasten (Zellorganellen in Eukaryoten - Pflanzen, Tieren und Pilzen) zu einem frühen Zeitpunkt der Evolution aus endosymbiotisch lebenden Prokaryoten (aeroben, chemotrophen Alphaproteobakterien bzw. photosynthetisch aktiven, autotrophen, Cyanobakterien) entstanden sind. Hierfür sprechen die Übereinstimmungen im strukturellen Aufbau und in den von den Wirtszellen abweichenden, aber mit den Prokaryoten übereinstimmenden, biochemischen Merkmale. Beispiele sind eine eigene DNA und der Aufbau der Ribosomen, soweit vorhanden - im Zellkern finden sich auch bei vollständigem Verlust der DNA noch Gene von alphaproteo- bzw. cyanobakteriellem Ursprung. Des Weiteren vermehren diese Zellorganellen sich durch Teilung, genau wie Bakterien es tun.
+
+# Symbiogenese
+
+Die Aufnahme von Endosymbionten ist ein Beispiel dafür, dass symbiotische Lebensgemeinschaften im Laufe der Evolution so eng werden können, dass es sinnvoll ist, diese als neu gebildete biologische Arten zu betrachten. Dieses Entstehen einer neuen Art durch Verschmelzung von Symbionten wird als Symbiogenese bezeichnet. Die Bedeutung der Symbiogenese wurde in den 1970er Jahren durch die US-amerikanische Evolutionsbiologin Lynn Margulis stark betont. Nach ihrer (in Einzelheiten stark umstrittenen, im Kern aber weitgehend akzeptierten) Theorie gehört Symbiogenese zu den wichtigsten artbildenden Mechanismen überhaupt.
+
+# Wissenschaftliche Beschreibung
+
+Zur wissenschaftlichen Beschreibung und Modellierung symbiotischer Systeme kommen in der Biologie Systeme gewöhnlicher Differentialgleichungen, gelegentlich aber auch kompliziertere mathematische Strukturen zum Einsatz.
+
+Beispielsweise werden, unter Zuhilfenahme einiger idealisierender Vereinfachungen Symbiosen zweier Spezies auf Ebene der Populationsdynamiken beschrieben durch:
+
+~~~
+\frac{\mathrm dX}{\mathrm dt} = (a + cY)X\left(1- \frac{X }{K1}\right)
+~~~
+
+~~~
+\frac{\mathrm dY}{\mathrm dt} = (b +dX)Y\left(1- \frac{Y }{K2}\right)
+~~~
+
+falls ein Effekt der Symbiose in einer Veränderung der intrinsischen Wachstumsrate der beteiligten Populationen besteht
+
+und
+
+~~~
+\frac{\mathrm dX}{\mathrm dt} = aX\left(1- \frac{X }{K1 +cY}\right)
+~~~
+
+~~~
+\frac{\mathrm dY}{\mathrm dt} = bY\left(1- \frac{Y }{K2 + dX}\right)
+~~~
+
+falls der primäre Effekt in einer Anpassung der Kapazitäten liegt.
+
+(Bezeichnungen: X,Y Abundanzen der Spezies; a, b intrinsische Wachstumsraten der Spezies; K1, K2 Kapazitäten; c, d ökologische Interaktionsparameter)
+
+Mischformen dieser beiden simplifizierenden Grenzfälle sind selbstverständlich möglich und dürfen in der Natur regelhaft vermutet werden.

@@ -27,6 +27,31 @@ biology: Mitochondria
 biology: Cellular respiration
 biology: Biodiversity
 biology: Ribosome
+biology: Archaea
+biology: Eukaryote
+biology: Cell nucleus
+biology: Chloroplast
+biology: Genetics
+biology: Allele
+biology: Genome
+biology: Genetic code
+biology: Transcription (biology)
+biology: Translation (biology)
+biology: Lipid
+biology: Carbohydrate
+biology: Amino acid
+biology: Taxonomy (biology)
+biology: Ecology
+biology: Biome
+biology: Symbiosis
+biology: Insect
+biology: Mammal
+biology: Vertebrate
+biology: Flower
+biology: Seed
+biology: Adenosine triphosphate
+biology: Homeostasis
+biology: Algae
 physics: Black hole
 physics: Entropy
 physics: Atom
