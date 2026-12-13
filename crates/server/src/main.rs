@@ -63,6 +63,9 @@ fn run() -> Result<(), Error> {
             skipped.display()
         );
     }
+    for domain in corpus.empty() {
+        eprintln!("warn skipped a corpus domain without articles id={domain}");
+    }
     for domain in corpus.domains() {
         eprintln!(
             "domain loaded id={} topics={} articles={}",

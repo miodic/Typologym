@@ -707,6 +707,14 @@ fn two_domains(test: &str) -> PathBuf {
     fs::create_dir_all(dir.join("en")).expect("the target tmpdir is writable");
     fs::write(dir.join("en").join("stray.txt"), "not an article")
         .expect("the target tmpdir is writable");
+    let empty = dir.join("empty");
+    fs::create_dir_all(empty.join("de")).expect("the target tmpdir is writable");
+    fs::write(
+        empty.join("domain.toml"),
+        POETRY.replace("id = \"poetry\"", "id = \"empty\""),
+    )
+    .expect("the target tmpdir is writable");
+    fs::write(empty.join("sources.txt"), "Q1\n").expect("the target tmpdir is writable");
     dir
 }
 
@@ -730,11 +738,20 @@ async fn domain_layout() {
     let ids: Vec<&str> = index.domains().iter().map(|d| d.id.as_str()).collect();
     assert_eq!(ids, ["poetry", "wikipedia"]);
     assert_eq!(index.skipped(), [dir.join("en")]);
+    let empty: Vec<&str> = index.empty().iter().map(|d| d.as_str()).collect();
+    assert_eq!(empty, ["empty"]);
 
     let store = Store::open_in_memory().unwrap();
     let router = app(&store, &dir);
     let domains: Vec<api::Domain> = get(&router, "/api/domains").await.json();
+    assert_eq!(domains.len(), 2);
     assert_eq!(domains[0].name.en, "Poems");
+    assert_eq!(
+        get(&router, "/api/domains/empty/library?lang=de")
+            .await
+            .status,
+        StatusCode::NOT_FOUND
+    );
     let topics: Vec<&str> = domains[1].topics.iter().map(|t| t.id.as_str()).collect();
     assert_eq!(
         topics,
