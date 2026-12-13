@@ -14,6 +14,7 @@ use serde::{Deserialize, Serialize};
 pub use achievements::{Achievement, AchievementId};
 pub use coding::{
     Difficulty, Domain as CodeDomain, DomainId as CodeDomainId, ProblemId, Value, Verdict,
+    VerdictKind,
 };
 pub use corpus::{
     Category, Domain, DomainId, InvalidValue, Lang, LocalizedText, ParagraphIdx, Passage, Qid,

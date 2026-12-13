@@ -1,7 +1,9 @@
 use alloc::collections::BTreeMap;
 
 use achievements::{CodeCounts, code_achievements, earned_code};
-use api::{AchievementId, AchievementState, CodeBest, CodeDomainId, PlayerId, ProblemId, Verdict};
+use api::{
+    AchievementId, AchievementState, CodeBest, CodeDomainId, PlayerId, ProblemId, VerdictKind,
+};
 use rusqlite::{Connection, OptionalExtension, TransactionBehavior, params};
 
 use super::{Store, grant, parsed};
@@ -12,7 +14,7 @@ pub(crate) struct Run<'a> {
     pub(crate) player: PlayerId,
     pub(crate) domain: &'a CodeDomainId,
     pub(crate) problem: &'a ProblemId,
-    pub(crate) verdict: &'static str,
+    pub(crate) verdict: VerdictKind,
     pub(crate) elapsed_ms: u64,
     pub(crate) instructions: Option<u64>,
 }
@@ -51,7 +53,7 @@ impl Store {
                 player,
                 run.domain.as_str(),
                 run.problem.as_str(),
-                run.verdict,
+                run.verdict.as_str(),
                 run.elapsed_ms,
                 first_submission,
                 now_ms
@@ -133,7 +135,7 @@ fn first_since_solve(connection: &Connection, run: &Run<'_>) -> rusqlite::Result
             run.player.get(),
             run.domain.as_str(),
             run.problem.as_str(),
-            Verdict::Accepted { instructions: 0 }.kind()
+            VerdictKind::Accepted.as_str()
         ],
         |row| row.get(0),
     )
