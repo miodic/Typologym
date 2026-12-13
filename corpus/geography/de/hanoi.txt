@@ -1,0 +1,81 @@
+title: Hanoi
+qid: Q1858
+lang: de
+topic: asia-capitals
+revision: 272746371
+url: https://de.wikipedia.org/wiki/Hanoi
+license: CC BY-SA 4.0
+
+Hanoi (deutsche Aussprache [ha{ˈ}n{ɔʏ}, auch {ˈ}han{ɔʏ}], vietnamesisch Ha N{ộ}i [ha{ː} noj{ˀ}], Han t{ự} {河內}, wörtlich Stadt zwischen den Flüssen) ist die Hauptstadt und nach Ho-Chi-Minh-Stadt die zweitgrößte Stadt Vietnams. Nach der Neugliederung der Verwaltungsgrenzen im Jahr 2008, bei der die gesamte Provinz Ha Tay und Teile weiterer Provinzen Hanoi zugeschlagen wurden, wies die Stadt 2025 rund 8,8 Mio. Einwohner auf.
+
+Hanoi wurde als einzigem Ort im asiatisch-pazifischen Raum am 16. Juli 1999 von der UNESCO der Titel "Stadt des Friedens" verliehen, in Anerkennung seiner Beiträge zum Kampf für den Frieden, seiner Bemühungen zur Förderung der Gleichberechtigung in der Gemeinschaft, zum Schutz der Umwelt und zur Förderung der Kultur und Bildung und Betreuung für jüngere Generationen. Hanoi ist am 31. Oktober 2019 anlässlich des Weltstädtetags als Design City dem Network of Creative Cities der UNESCO beigetreten. Die Stadt war auch Gastgeber zahlreicher internationaler Veranstaltungen, darunter APEC Vietnam 2006, 132. Versammlung der Interparlamentarischen Union (IPU-132), das Gipfeltreffen in Hanoi 2019 zwischen Nordkorea und den Vereinigten Staaten sowie die Südostasienspiele 2003 und 2021 und die Asien-Hallenspiele 2009.
+
+# Geschichte
+
+Hanoi ist die älteste der bestehenden Hauptstädte Südostasiens. Belegt ist sie in ihrem Gründungsjahr 1010 als Zitadelle Thang Long.
+
+Bereits seit der Bronzezeit besiedelt war die nur wenige Kilometer nördlich des heutigen Stadtzentrums gelegene Zitadelle von C{ổ} Loa, aus der viele Relikte aus der Dong-Son-Kultur bis ins siebte vorchristliche Jahrhundert hinein nachweisbar sind. Sie wurde 257 v. Chr. von Th{ụ}c Phan zur Hauptstadt des von ihm gegründeten frühvietnamesischen Königreichs Au L{ạ}c bestimmt.
+
+Im Jahre 866 errichtete die chinesische Tang-Dynastie zur Konsolidierung ihrer Besatzung am Westufer des Roten Flusses eine Zitadelle namens D{ạ}i La, die König Ly Thai T{ổ}, der Begründer der Ly-Dynastie, im Jahre 1010 zu seiner Residenzstadt auserwählte und "Thang Long" (Han t{ự}: {昇龍}, "aufsteigender Drache") nannte.
+
+Zahlreiche Sagen und Legenden umranken Hanois Geschichte.
+
+Im Laufe der Jahrhunderte wurde Hanoi wiederholt von Invasoren erobert, verlor dabei auch seinen Status als Hauptstadt und wurde mehrfach umbenannt.
+
+Während der Ho-Dynastie (1400-1407) trug die Stadt den Namen Dong Do (östliche Hauptstadt), während der Besetzung durch die chinesische Ming-Dynastie hieß sie Dong Quan (östliches Tor). Die Le-Könige benannten sie 1430 wieder in Dong Kinh (östliche Hauptstadt) um; als die Niederländische Ostindien-Kompanie im 17. Jahrhundert hier eine Handelsniederlassung einrichtete, gelangte dieser Name als Tongking ins europäische Schrifttum.
+
+Während der Nguyen-Dynastie (1802-1945) verlor Hanoi seinen Status als Hauptstadt und musste diesen an Hu{ế} abtreten, blieb jedoch administratives Zentrum des Nordens.
+
+Da der Drache als Symbol der kaiserlichen Macht der Hauptstadt Hu{ế} vorbehalten bleiben sollte, wurde die Stadt abermals umbenannt. Der Nguyen-Kaiser Minh M{ạ}ng (1820-1841) gab ihr 1831 ihren heutigen Namen Ha N{ộ}i (Han Nom: {河内}) - die "Stadt innerhalb der Flüsse", der nichts weiter als eine geografische Lage bezeichnet.
+
+1873 wurde Hanoi von den Franzosen erobert. Von 1883 bis 1945 war die Stadt Verwaltungszentrum der Kolonie Französisch-Indochina. Die Franzosen errichteten südlich von Alt-Hanoi eine moderne Verwaltungsstadt, legten breite, rechtwinklig zueinander liegende, baumgesäumte Alleen mit Oper, Kirchen, öffentlichen Bauten und Luxusvillen an, zerstörten aber auch große Teile der Stadt, schütteten Seen und Kanäle zu oder verkleinerten diese; Kaiserpaläste und Zitadelle mussten ebenfalls weichen.
+
+Von 1940 bis 1945 war Hanoi, wie auch der größte Teil von Französisch-Indochina und Südostasien, japanisch besetzt. Am 2. September 1945 rief Ho Chi Minh hier die Demokratische Republik Vietnam (Nordvietnam) aus. Die vietnamesische Nationalversammlung beschloss am 6. Januar 1946, Hanoi zur Hauptstadt der Demokratischen Republik Vietnam zu machen.
+
+Zwischen 1946 und 1954 war die Stadt Schauplatz heftiger Kämpfe zwischen Franzosen und den Vi{ệ}t Minh (Indochinakrieg). Während des Vietnamkrieges wurde Hanoi von den Amerikanern bombardiert; die ersten Bombenangriffe erfolgten 1966, die letzten Ende 1972. Allein zum Weihnachtsfest 1972 trafen 40.000 t Sprengstoff die Stadt und zerstörten sie zu 25 Prozent.
+
+Als nach dem Ende des Krieges Nord- und Südvietnam wieder vereinigt wurden, wurde Hanoi am 2. Juli 1976 zur Hauptstadt von ganz Vietnam.
+
+# Geografie
+
+Die Stadt liegt am fruchtbaren Delta des Roten Flusses (Song H{ồ}ng), etwa 100 km von dessen Mündung in den Golf von Tonkin entfernt.
+
+# Klima
+
+Das Klima ist subtropisch-monsunal mit feucht-heißen Sommern und mild-trockenen Wintern. Die Jahresniederschlagsmenge beträgt 1.682 mm; acht Monate sind humid, vier arid.
+
+# Politik
+
+## Verwaltung
+
+Hanoi ist direkt der Zentralregierung unterstellt und verwaltungstechnisch einer Provinz gleichgestellt. Zum 1. August 2008 wurde Hanoi erweitert. Die Provinz Ha Tay sowie der Bezirk Me Linh der Provinz Vinh Phuc und die Bezirksteile Dong Xuan, Ti{ế}n Xuan, Yen Binh und Yen Trung des Provinzbezirks L{ươ}ng S{ơ}n (Provinz Hoa Binh) wurden dem Verwaltungsgebiet Hanoi hinzugefügt. Durch diese Erweiterung hat sich die Fläche verdreifacht, womit Hanoi heute zu den größten Hauptstädten der Welt gehört.
+
+Die Stadt Ha N{ộ}i hat 126 Verwaltungseinheiten auf Gemeindeebene, darunter 51 Stadtbezirke (ph{ườ}ng) und 75 Gemeinden (xa).
+
+# Wirtschaft
+
+Gemeinsam mit Ho-Chi-Minh-Stadt gehört Hanoi zu den beiden wichtigsten Wirtschaftszentren des Landes. Nach den D{ổ}i-m{ớ}i-Reformen hat die Stadt verstärkte Infrastrukturentwicklung erlebt sowie ausländische Direktinvestitionen angezogen. 2024 lag das Einkommen pro Kopf bei 3.510 US-Dollar, der höchste Wert unter den 34 Städten und Provinzen des Landes noch vor Ho-Chi-Minh-Stadt (3.410 US-Dollar), wobei das Preisniveau im Vergleich zu anderen Städten weltweit relativ niedrig ist, was einem bedeutenden Teil der Bevölkerung bereits einen Mittelklasse-Lebensstil ermöglicht. Außerdem ist die Dynamik der Wirtschaft sehr hoch. Für 2026 liegt das Wachstumsziel bei 11 Prozent.
+
+## Finanzplatz
+
+In der Stadt befindet sich unter anderem eine der beiden nationalen Wertpapierbörsen - die Hanoi Stock Exchange.
+
+# Verkehr
+
+Der Flughafen Hanoi (N{ộ}i Bai International Airport) ist der zweitgrößte Flughafen in Vietnam. Über die Nord-Süd-Schnellstraße ist Hanoi mit Giang verbunden.
+
+Vom Hauptbahnhof (Ga Ha N{ộ}i) fahren meterspurige Züge nach Lao Cai, D{ồ}ng Dang (Grenzübergang nach China, Provinz L{ạ}ng S{ơ}n, durch die ca. 10 km davor gelegene gleichnamige Provinzhauptstadt), H{ả}i Phong und Ho-Chi-Minh-Stadt. Vom Bahnhof Gia Lam verkehrt ein täglicher normalspuriger Nachtreisezug nach Nanning (China). Die 1726 km lange Bahnstrecke Hanoi - Ho-Chi-Minh-Stadt erbringt 85 % des Reisenden-Aufkommens der Vietnamesischen Eisenbahn, die Reisezeit bis Ho-Chi-Minh-Stadt beträgt aber 30 bis 40 Stunden.
+
+Der formalisierte öffentliche Personennahverkehr wird heutzutage größtenteils mit Omnibussen betrieben. Die letzte Straßenbahnlinie wurde 1989 stillgelegt. Ein U-Bahn-System mit acht Linien ist in Planung, bzw. teilweise in Betrieb. Nach mehrfachen Verzögerungen wurde die erste etwa 13 Kilometer lange Linie der Metro Hanoi am 6. November 2021 in Betrieb genommen. Sie hat 12 Stationen und verkehrt zwischen Cat Linh und Ha Dong. Die Linie verläuft vollständig aufgeständert. An einer zweiten Linie wird derzeit gebaut. Neben dem formalisierten öffentlichen Personennahverkehr wickeln auch Motorradtaxen einen Teil des Verkehrs ab.
+
+Die Stadt wird Busfahrten innerhalb der Ring Road 1 vom 1. Juli 2026 bis zum 30. Juni 2027 kostenlos anbieten.
+
+# Trivia
+
+Es gibt ein mathematisches Knobel- und Geduldsspiel namens "Türme von Hanoi".
+
+Die finnische Musikband Hanoi Rocks benannte sich nach der vietnamesischen Hauptstadt.
+
+Halle-Neustadt wird im Volksmund in ironischer Anspielung auf die vietnamesische Hauptstadt auch HaNeu genannt.
+
+Am 2. Februar 1999 wurde der Asteroid (7816) Hanoi nach der Stadt benannt.

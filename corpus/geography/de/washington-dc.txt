@@ -1,0 +1,213 @@
+title: Washington, D.C.
+qid: Q61
+lang: de
+topic: north-america-capitals
+revision: 272844909
+url: https://de.wikipedia.org/wiki/Washington,_D.C.
+license: CC BY-SA 4.0
+
+Washington, D.C. [{ˈ}w{ɑʃɪ}nt{ə}n {ˈ}di{ː} {ˌ}si{ː}] oder District of Columbia ist Bundesdistrikt, Regierungssitz und seit 1800 die Hauptstadt der Vereinigten Staaten. Der Distrikt grenzt an die Bundesstaaten Virginia und Maryland, ist aber selbst kein Bundesstaat und keinem zugehörig. Er ist vielmehr dem Kongress der Vereinigten Staaten direkt unterstellt. Trotz Namensgleichheit mit dem Bundesstaat Washington an der Westküste der Vereinigten Staaten wird Washington, D.C. im deutschen Sprachraum meist nur Washington genannt.
+
+Bei der Volkszählung 2020 hatte Washington, D.C. 689.545 Einwohner. Das war nach einem stetigen Abfall der Einwohnerzahl seit 1950 der erste größere Zuwachs. Der Großraum Washington hatte 6.385.162 Einwohner. Zusammen mit dem benachbarten Großraum Baltimore hatte die Region laut Zensus insgesamt 9.973.383 Einwohner.
+
+Mit dem Weißen Haus als Amts- und Wohnsitz des Präsidenten und dem Kapitol, das den Kongress (bestehend aus Senat und Repräsentantenhaus) beherbergt, sowie dem Obersten Gerichtshof befinden sich die Spitzen aller drei verfassungsmäßigen Gewalten in der Stadt. Washington ist darüber hinaus Sitz des Internationalen Währungsfonds, der Weltbank und der Organisation Amerikanischer Staaten.
+
+# Name
+
+Die offizielle Bezeichnung der US-amerikanischen Hauptstadt ist District of Columbia. Columbia, abgeleitet vom Namen des Seefahrers Kolumbus, war zur Zeit der Namensgebung eine gebräuchliche poetische Bezeichnung für Amerika. Die Stadt Washington ist nach George Washington benannt, dem Oberbefehlshaber im Unabhängigkeitskrieg und ersten Präsidenten der Vereinigten Staaten. Als die Städte Washington und Georgetown sowie das Washington County im District of Columbia Organic Act von 1871 aufgehoben wurden, wurde festgelegt, dass der Teil des Distrikts, in dem die bisherige Stadt Washington lag, weiterhin als Washington bezeichnet werden solle. Als pars pro toto setzte sich Washington, D.C. dann als übliche Bezeichnung für den gesamten Distrikt durch.
+
+# Geographie
+
+Washington, D.C. befindet sich nahe der Ostküste des Landes, etwa 35 km westlich der Chesapeake Bay, einer Bucht des Atlantischen Ozeans. Die Höhe über dem Meeresspiegel variiert zwischen 0 und 125 m. Die Stadt liegt an der Mündung des Anacostia River in den Potomac River, und zwar am linken Ufer des Potomac zwischen den Bundesstaaten Maryland im Nordosten und Virginia im Südwesten.
+
+## Stadtanlage
+
+Der District of Columbia wurde aus von Maryland und Virginia abgetretenem Land gebildet, um die Bundesregierung und den Kongress dem Zugriff der damals noch sehr mächtigen Einzelstaaten zu entziehen und eine städtebaulich durchgeplante, moderne und repräsentative Hauptstadt der neuen Republik zu bilden.
+
+Der ursprüngliche Distrikt hatte eine Fläche von 100 Quadratmeilen (258,9 km{²}), was die in der Verfassung der Vereinigten Staaten vorgeschriebene Obergrenze darstellt. Er war ein Quadrat mit 10 Meilen (16,1 km) Kantenlänge, dessen Ecken genau in die vier Himmelsrichtungen zeigen.
+
+Das auf dem westlichen Ufer des Potomac gelegene Gebiet, das ursprünglich vom Staat Virginia abgetreten worden war, wurde 1846 an diesen zurückgegeben, da die Stadt weniger schnell gewachsen war als erwartet (heute Arlington County und teilweise Alexandria). Hierdurch verkleinerte sich die Fläche auf 177 km{²}. Der Distrikt besteht seitdem nur noch aus Gebieten, die ursprünglich von Maryland kamen.
+
+## Gliederung
+
+Geographisch ist Washington D.C. in die vier Quadranten Northwest (NW), Southwest (SW), Northeast (NE) und Southeast (SE) eingeteilt, deren Grenzen am Kapitol aufeinandertreffen. Politisch ist die Stadt in acht Bezirke (wards) eingeteilt, die jeweils eigene Repräsentanten in den Stadtrat wählen.
+
+Die Straßen sind überwiegend gerade angelegt und durchnummeriert. Die von Ost nach West verlaufenden Straßen sind alphabetisch geordnet (vgl. Mannheimer Quadrate), die in Nord-Süd-Richtung sind durchnummeriert. Die Nummerierung bzw. Alphabetisierung beginnt in allen Richtungen am Kapitol. Die großen diagonal verlaufenden Straßen werden als Avenues bezeichnet und sind zumeist nach Bundesstaaten benannt.
+
+## Stadtbild
+
+Die bekanntesten Gebäude sind das Weiße Haus und das Kapitol. Das ebenso bekannte Pentagon liegt jedoch außerhalb der Stadt in Arlington. Es gibt in Washington keine Wolkenkratzer, weil kein Gebäude höher sein darf als die Breite der angrenzenden Straße plus 6,1 m. Drei Bauwerke fallen jedoch nicht unter diese Regelung, da sie fertiggestellt oder zumindest geplant waren, ehe das Gesetz Anfang des 20. Jahrhunderts in Kraft trat: das Washington Monument, der Turm des Old Post Office und die Washington National Cathedral.
+
+## Klima
+
+Washington befindet sich in der subtropischen Klimazone mit kontinentalen Einflüssen im Winter und hat nach Köppen ein feucht-subtropisches Klima (effektive Klimaklassifikation: Cfa).
+
+Die durchschnittliche Jahrestemperatur beträgt 15,2 {°}C, die Niederschlagssumme 1.062 mm. Die größten Niederschlagsmengen werden im Juni und Juli erreicht. Im Schnitt sind 40,1 Tage heißer als 32 {°}C und 60,0 Nächte kälter als 0 {°}C.
+
+# Geschichte
+
+## Der Weg zur Hauptstadt
+
+Als im 17. Jahrhundert die Europäer erstmals auf dem Gebiet des heutigen District of Columbia ankamen, war es von einem indigenen Stamm, den Nacotchtank, bewohnt, die am Anacostia River siedelten. 1749 wurde am Potomac die Stadt Alexandria als Teil der Kolonie Virginia gegründet, 1751 etwas weiter nördlich und auf der anderen Flussseite die nach König Georg II. benannte Stadt Georgetown als Teil der Kolonie Province of Maryland.
+
+1788 argumentierte James Madison in den Federalist Papers (Nr. 43), dass die zukünftige Bundesregierung die Kontrolle über die Bundeshauptstadt haben müsse. In der Verfassung der Vereinigten Staaten wurde dem Kongress das Recht zugesprochen, einen "District" mit einer Größe von 10 mal 10 Meilen für den Regierungssitz per Gesetz festlegen zu können. Die erste Hauptstadt nach der Ratifizierung der Verfassung war New York City (1788-1790). George Washington legte den Amtseid als erster Präsident der Vereinigten Staaten auf dem Balkon der dortigen Federal Hall ab. Im Residence Act von 1790 wurde beschlossen, Philadelphia für zehn Jahre zur Hauptstadt zu machen und sich in der Zwischenzeit nach einem permanenten Platz am Potomac umzusehen. Präsident Washington wählte ein Gebiet, das sowohl Teile von Maryland als auch von Virginia umschloss. Zu jener Zeit bestand das Gebiet in erster Linie aus Wiesen- und Sumpfland. Außenminister Thomas Jefferson war sehr an der Hauptstadtfrage interessiert und erstellte nach europäischen Vorbildern eine erste planerische Skizze für das Gebiet, wo damals eine Stadt namens Hamburgh lag. Es wurde geplant, dass der Kongress in der neuen Hauptstadt am ersten Montag im Dezember 1800 tagen sollte. Washington ist also eine Planhauptstadt.
+
+1791 wurde das Gebiet des District of Columbia aus den Staaten Maryland und Virginia herausgenommen. Es ist beiderseits des Potomac gelegen und war ursprünglich ein Quadrat mit einer Seitenlänge von genau 10 Meilen, also etwa 16,1 Kilometern. Die Lage kam durch einen Handel von Thomas Jefferson, der aus Virginia stammte, mit Alexander Hamilton, dessen Heimat New York City ursprünglich Sitz der Regierung war, zustande: Jefferson unterstützte Hamiltons Pläne einer Nationalbank, dafür stimmte dieser einer in den Südstaaten gelegenen Hauptstadt zu.
+
+Pierre Charles L'Enfant wurde beauftragt, die "Federal City" zu gestalten. Als Inspiration legte ihm Thomas Jefferson auch verschiedene Stadtpläne vor, die er von seiner Europareise 1788 mitgebracht hatte, darunter Pläne von Frankfurt am Main, Karlsruhe, Amsterdam, Paris, Orleans, Montpellier, Turin und Mailand. L'Enfant entwickelte eine erste Version für einen Stadtplan, überwarf sich dann aber mit den Auftraggebern aus dem Kongress, so dass er von dem Projekt abberufen wurde. Die weitere Planung wurde dann in die Hände des Landvermessers Andrew Ellicott gelegt, der die ursprünglichen Pläne von L'Enfant stark modifizierte.
+
+Der Bau der neuen Hauptstadt wurde mit dem künftigen Amtssitz der US-Präsidenten, dem Weißen Haus, am 13. Oktober 1792 begonnen. Noch heute vermerkt dort eine Gedenktafel: "Dieser Grundstein des Hauses des Präsidenten wurde im 17. Jahr der Unabhängigkeit der Vereinigten Staaten von Amerika am 13. Oktober 1792 gelegt. Präsident: George Washington, Kommissionäre: Thomas Johnson, Doktor Stewart, Daniel Carroll, Architekt: James Hoban, Baumeister: Collen Williamson. Vivat Republica"
+
+Am 11. Juni 1800 wurde Washington ständige Hauptstadt der Vereinigten Staaten. Präsident John Adams siedelte mit seiner Regierung im Juni 1800 nach Washington um. Am 17. November 1800 trat der Kongress zum ersten Mal in der neuen Hauptstadt zusammen.
+
+Mit dem District of Columbia Organic Act von 1801 kam der District of Columbia unter die direkte Verwaltung des Bundeskongresses. Die Städte Alexandria und Georgetown wurden in den District of Columbia integriert, das Gebiet nordöstlich des Potomac wurde als Washington County organisiert, das Gebiet südwestlich des Potomac als Alexandria County.
+
+## 19. Jahrhundert
+
+Da Wahlen damals von den Bundesstaaten organisiert wurden, hatten die Bewohner des District of Columbia keinerlei Wahlrecht. Da es sich zum großen Teil um Beamte bzw. Regierungsangestellte handelte, entsprach dies in gewisser Weise auch dem Prinzip der Gewaltenteilung. Mit dem Wachsen der Stadt Washington und der Zunahme nicht bei der Regierung beschäftigter Einwohner wurde dies aber zunehmend als undemokratischer Anachronismus gesehen.
+
+Am 24. August 1814, während des Britisch-Amerikanischen Krieges, wurde die Stadt von einer 4500 Mann starken britischen Streitmacht aus Armee- und Marineeinheiten erobert. Dabei wurde unter anderem das Kapitol zerstört und das Weiße Haus beschädigt. Präsident James Madison musste mit seiner Regierung nach Virginia fliehen. Die Washington-Kampagne der Briten vom 19. bis 29. August 1814 hatte eher symbolischen Charakter und sollte den Amerikanern verdeutlichen, sich nicht mit Großbritannien anzulegen ("Britain is not a country to mess around with").
+
+Seit den 1830er Jahren gab es Bestrebungen, das westlich des Potomac gelegene Alexandria County wieder Virginia anzugliedern. Gründe waren der Verlust des Wahlrechts durch den besonderen Status des District of Columbia, der wirtschaftliche Niedergang durch den ausschließlichen Bau von Bundesgebäuden auf der Maryland zugewandten Seite des Potomac und die Angst, die wirtschaftlich bedeutende Sklaverei könne im District of Columbia verboten werden. Nachdem die Virginia General Assembly im Februar 1846 zugestimmt hatte, das Gebiet zurückzunehmen, beschloss der Kongress im Juli 1846, ein Referendum über die Rückgabe abzuhalten. Im September 1846 stimmten die Einwohner von Alexandria mit 763 zu 222 für die Rückgabe, die Einwohner des Alexandria County mit 106 zu 29 dagegen; Präsident James K. Polk proklamierte daraufhin die Rückgabe. Wegen Vorbehalten, dass die Einwohner von Alexandria County nicht ausreichend berücksichtigt worden seien, akzeptierte Virginia die Rückgabe erst nach langer Debatte am 13. März 1847.
+
+Im Kompromiss von 1850 wurde für den District of Columbia der Sklavenhandel, nicht aber die Haltung verboten. Im Sezessionskrieg von 1861 bis 1865 stieg die Einwohnerzahl durch den gestiegenen Bedarf an Bundesbeamten und durch geflohene Sklaven stark an. 1862 wurde durch den Compensated Emancipation Act die Sklaverei durch obligatorischen staatlichen Freikauf beendet, noch vor der Emanzipationsproklamation im folgenden Jahr.
+
+Im District of Columbia Organic Act von 1871 wurden die Städte Washington und Georgetown sowie das Washington County aufgehoben und der District of Columbia unter einheitliche Verwaltung gestellt.
+
+## 20. und 21. Jahrhundert
+
+1902 stellte eine Senats-Kommission einen Masterplan für die Entwicklung von Washington vor, der nach dem Vorsitzenden der Kommission, James McMillan aus Michigan als McMillan-Plan bekannt wurde. Dabei wurden insbesondere die bisherigen viktorianischen Parkanlagen durch die National Mall in ihrer heutigen Form als offener Raum mit flankierenden öffentlichen Gebäuden ersetzt. Im Zuge des New Deal wurden in Washington ab den 1930er Jahren zahlreiche neue Gebäude errichtet oder saniert.
+
+Die Stadt hat seit 1974 einen Stadtrat und wählt einen Bürgermeister. Jedoch hat diese Volksvertretung nur eingeschränkte Kompetenzen. Der Kongress hat jederzeit die Möglichkeit, über diese lokale Volksvertretung hinweg Beschlüsse für die Hauptstadt zu fassen. Auch kann er den Stadtrat auflösen.
+
+Die Wahlrechte der Bürger von Washington sind auch auf nationaler Ebene eingeschränkt. Erst seit dem 23. Verfassungszusatz, der 1961 in Kraft trat, dürfen die Einwohner des District of Columbia den Präsidenten mitwählen. Die Zahl der ihnen zustehenden Wahlmänner ist jedoch auf die des bevölkerungsärmsten Staates beschränkt. Dadurch stellt der District of Columbia drei Wahlmänner; allerdings wären es momentan auch ohne diese Klausel nicht mehr. Im Repräsentantenhaus ist der Distrikt seit 1970 mit einem nicht stimmberechtigten Beobachter vertreten, im Senat gar nicht. Dadurch ergibt sich die weltweit einmalige Besonderheit, dass die Bewohner der Hauptstadt eines demokratischen Staates ihr Parlament nicht mitwählen dürfen.
+
+1978 wurde ein Verfassungszusatz vom Kongress verabschiedet, der den Bürgern Washingtons die gleiche Vertretung im Kongress gestattet hätte, als wäre der District of Columbia ein Staat. Statt der erforderlichen Dreiviertelmehrheit von 38 Staaten wurde der Verfassungszusatz aber nur von 16 Staaten innerhalb der siebenjährigen Frist ratifiziert. Im Januar 2009 wurde ein Gesetzesvorschlag für den "District of Columbia House Voting Rights Act of 2009" in den Kongress eingebracht, der den District of Columbia zu einem Wahlkreis für das Repräsentantenhaus machen würde. Eine Repräsentation im Senat ist jedoch nicht vorgesehen. Der Gesetzesvorschlag wurde vom Senat mit deutlicher Mehrheit beschlossen, kam jedoch ins Stocken, als Senator John Ensign aus Nevada einen Gesetzeszusatz vorschlug, der dem District of Columbia das Recht, Waffenbesitz zu beschränken, entziehen würde. Dieser Zusatz wurde ebenso beschlossen. Im Repräsentantenhaus konnte keine Einigkeit darüber erzielt werden, wie mit den beiden Vorschlägen verfahren werden soll.
+
+Im Januar 2021 wurde mit dem Washington, D.C. Admission Act H.R. 51 eine 2020 schon einmal versandete Gesetzesinitiative erneut eingebracht mit dem Ziel, aus Washington, D.C., einen eigenen regulären Bundesstaat mit eigenen Abgeordneten zu machen. Es gehe nicht an, dass 700.000 Einwohner im Kongress nicht stimmberechtigt seien.
+
+Präsident Donald Trump entsandte im August 2025 Soldaten der Nationalgarde und Bundesagenten in die Stadt. Den Einsatz begründete er mit einer Welle der Gewaltkriminalität. Bürgermeisterin Muriel Bowser hielt dem entgegen, dass die Gewaltkriminalität 2024 den niedrigsten Stand seit mehr als drei Jahrzehnten erreicht habe. Demokratische Politiker kritisierten den "ungerechtfertigten Griff nach der Macht".
+
+# Bevölkerung
+
+## Ethnien
+
+Im Jahr 2015 wurde die Bevölkerung auf 672.228 Personen geschätzt, eine Zunahme seit dem letzten Census 2010 von 11,7 %. Washington, D.C. hatte 2010 offiziell 601.723 Einwohner (US Census 2010), davon 50,7 % Schwarze oder Afroamerikaner, 38,5 % Weiße, 3,5 % Asiaten, 0,3 % Indigene, 0,1 % Hawaiianer oder von anderen Pazifikinseln stammend. 2,9 % zwei oder mehr Gruppen zugehörig. 9,1 % der Gesamtbevölkerung waren Hispanics oder Latinos jedweder Ethnie.
+
+## Religion
+
+Die mitgliederstärksten Religionsgemeinschaften waren im Jahr 2000 die römisch-katholische Kirche mit 160.048, die American Baptist Churches USA mit 51.836, die Southern Baptist Convention mit 38.852 und die anglikanische Episcopal Church mit 19.698 Anhängern. 60.479 Einwohner waren islamischen und 25.500 jüdischen Glaubens.
+
+## Bildung
+
+Von den fünf Universitäten der Stadt sind die bekanntesten die Georgetown University (gegründet 1789), die George Washington University (gegründet 1821) und die Howard University (gegründet 1867 und eine der ältesten Universitäten für die afroamerikanische Bevölkerung).
+
+# Politik
+
+Durch seinen einzigartigen Status als Bundesdistrikt ist die Politik von Washington, D.C. und die politische Vertretung der Bewohner durch einige Besonderheiten ausgezeichnet:
+
+## Stadtpolitik
+
+Washington untersteht direkt dem Kongress der Vereinigten Staaten, der die endgültige Entscheidungsgewalt hat.
+
+Von 1802 bis 1871 hatte der Distrikt eine Form der kommunalen Regierung, bei der die Verwaltungsstrukturen von Georgetown, einer zum Stadtteil gewordenen ehemaligen Stadt auf Distriktsgebiet, erhalten blieben. Hierdurch gab es getrennte Verwaltungen für Georgetown, die Stadt Washington, den Bezirk Washington und - bis zur Rückgabe an Virginia - die Stadt Arlington. Bestimmte Aufgaben wurden jedoch gemeinsam übernommen, wie z. B. die Verwaltung der 1861 gegründeten Stadtpolizei. Dies erwies sich als ineffizient, so dass die Infrastruktur mit dem wachsenden Washington nicht mithielt und der Lebensstandard sank.
+
+1871 wurde daher die Stadtregierung durch den Kongress reformiert, bei dem eine gemeinsame Regierung für den gesamten Distrikt geschaffen wurde. Diese bestand aus einem vom Präsidenten ernannten elfköpfigen Oberhaus sowie einem vom Volk gewählten Unterhaus mit 22 Mitgliedern. Weiterhin gab es eine Modernisierungsbehörde. Wie in Bundesstaaten gab es auch einen Gouverneur, der aber vom Präsidenten ernannt wurde. Die umfänglichen Modernisierungsmaßnahmen führten schnell zum finanziellen Kollaps der Stadt, weswegen schon nach zwei Gouverneuren im Jahr 1874 die vom Volk gewählte Regierung abgeschafft wurde.
+
+Von 1874 bis 1967 wurde die Stadt von einem dreiköpfigen Komitee geführt: zwei vom Präsidenten nach Zustimmung des Senats ernannten Kommissaren und einem Ingenieur vom United States Army Corps of Engineers. Einer der drei wurde als Vorsitzender bestimmt und übernahm die vormalige Rolle des Gouverneurs. Ab 1967 ernannte der Präsident einen Bürgermeister und neun Stadträte. Mehrere Versuche, eine echte Volksvertretung einzuführen, scheiterten in den Jahren 1948 bis 1968.
+
+Erst 1973 wurde ein Gesetz verabschiedet, das der Stadt einen Bürgermeister und den Council of the District of Columbia mit 13 Stadträten gab. Die Stadt ist in acht Stimmbezirke aufgeteilt, die jeweils einen Stadtrat wählen. Die restlichen fünf Räte werden von der ganzen Stadt gewählt. Weiterhin gibt es beratende Nachbarschaftskomitees.
+
+Alle Gesetze, die vom Stadtrat beschlossen werden, bedürfen der nachfolgenden Zustimmung des Kongresses. Bestimmte Befugnisse sind dem Stadtrat auch ausdrücklich genommen. So dürfen z. B. die Zuständigkeiten der Gerichte im Distrikt nicht verändert werden. Die gesetzliche Höhenbeschränkung für Gebäude im Distrikt darf ebenso nicht verändert werden.
+
+Im Jahr 2020 waren elf Stadträte Demokraten und zwei parteilos ("Independents"). Die Republikaner stellen seit dem Jahr 2009 keinen Stadtrat mehr.
+
+## Kongress
+
+Der Distrikt wählt einen Delegierten für das Repräsentantenhaus, der zwar in Ausschüssen mitstimmen darf, aber nicht bei allgemeinen Abstimmungen. Im Senat hat der Distrikt keinerlei Vertretung.
+
+## Präsidentschaftswahlen
+
+Die Einwohner Washingtons dürfen seit 1964 an den Wahlen zum Präsidenten (und damit auch zum Vizepräsidenten) teilnehmen. Die Zahl der zu bestimmenden Wahlmänner wird hierbei anhand der Bevölkerung so berechnet, als sei der Distrikt ein Bundesstaat. Jedoch darf er keinesfalls mehr Delegierte haben als der kleinste Staat. Mehr stünden der Stadt bei der derzeitigen Bevölkerungszahl aber auch ohne diese Beschränkung nicht zu.
+
+Für den Fall, dass das Wahlmännerkollegium bei der Wahl zum Präsidenten bzw. Vizepräsidenten keine Mehrheit für einen Kandidaten erzielen kann, verliert die Hauptstadt ihr Stimmrecht wieder, da in diesem Fall das Repräsentantenhaus bzw. der Senat die Wahl durchführen, in denen der Distrikt keine (stimmberechtigte) Vertretung hat.
+
+Washington, D.C. gilt als eine Hochburg der demokratischen Partei. Seit 1964 hat die Mehrheit der Wahlberechtigten stets mit einem Vorsprung von mindestens 56 Prozentpunkten für den Präsidentschaftskandidaten der Demokraten gestimmt. Das höchste Ergebnis eines republikanischen Präsidentschaftsbewerbers in Washington, D.C. erreichte Richard Nixon bei der Wahl 1972 mit 21,56 Prozent. Bei der Wahl 2008 erhielt Barack Obama 92,5 Prozent der abgegebenen Stimmen. Die Bürgermeisterwahlen verlaufen in der Regel ähnlich.
+
+## Status-Reformvorschläge
+
+Mit Ausnahme der Teilnahme an Präsidentschaftswahlen haben die Einwohner Washingtons keine garantierten Wahlrechte und sind im Vergleich zu den Bewohnern der 50 Bundesstaaten erheblich eingeschränkt. Dies wird immer wieder bemängelt, vor allem von den Einwohnern und Kommunalpolitikern in Washington. Auf den Kfz-Kennzeichen Washingtons wurde hierzu auch der Slogan Taxation without representation ("Besteuerung ohne Repräsentation") verwendet. Dieser lehnt sich an den Slogan No taxation without representation aus der amerikanischen Unabhängigkeitsbewegung an, der die fehlende politische Vertretung der britischen Kolonien in Nordamerika anprangerte, obwohl diese genauso Steuern entrichteten. Analog wird hiermit in Washington darauf hingewiesen, dass die Bewohner Washingtons Bundessteuern zahlen, ohne eine politische Vertretung im Bund zu haben.
+
+Daher gab und gibt es immer wieder Vorschläge, diese Ungleichbehandlung zu beseitigen. Ein Hindernis ist, dass der Distrikt eine Hochburg der Demokraten ist, wodurch verbesserte Wahlrechte der Bewohner gleichbedeutend mit einem Stimmengewinn für diese Partei wären, was wiederum nicht im Interesse der anderen großen Partei, der Republikaner, ist.
+
+Eine Variante, die schon zahlreiche Male in den Kongress eingebracht wurde, ist die Herstellung einer Repräsentation per Gesetz. Ein Versuch, den Distrikt wie einen Bundesstaat entsprechender Größe zu behandeln, scheiterte zuletzt 2003 schon früh im Gesetzgebungsprozess. Spätere Vorschläge beschränkten sich darauf, eine Vertretung im Repräsentantenhaus herzustellen. Teilweise wurde versucht, dem Bundesstaat Utah, einer republikanischen Hochburg, weitere Mandate zu geben, um parteipolitische Verschiebungen zu kompensieren. Der letzte Anlauf hierzu wurde 2009 unternommen und scheiterte an Zusätzen, die nicht für beide Kammern des Kongresses annehmbar waren. Zudem ist die Verfassungsmäßigkeit eines solchen Wahlgesetzes umstritten.
+
+Ein verfassungsrechtlich unzweifelhafter Vorschlag ist, einen Verfassungszusatz zu verabschieden, der den Einwohnern des District of Columbia Wahlrechte zum Kongress gibt. Dies wurde schon erfolgreich im Jahr 1961 beim 23. Verfassungszusatz für das Wahlrecht in den Präsidentschaftswahlen durchgeführt.
+
+Ein entsprechender Zusatz wurde 1978 mit großer Mehrheit von beiden Kammern des Kongresses angenommen. Dieser sah die Aufhebung des 23. Verfassungszusatzes vor und eine Gleichstellung des Distrikts bei Wahlen zum Kongress und Präsidentschaftswahlen, indem Washington wie ein Staat entsprechender Größe behandelt worden wäre. Um in Kraft zu treten, bedurfte dies der Zustimmung von drei Vierteln aller Bundesstaaten, also 38 von 50, innerhalb von sieben Jahren. Dies wurde jedoch deutlich verfehlt. Bis zum Stichdatum im Jahr 1985 hatten lediglich 16 Staaten zugestimmt.
+
+Zuletzt wurde 2009 ein solcher Vorschlag von der Senatorin Lisa Murkowski eingebracht.
+
+Es gibt auch die Idee, den District wieder zu einem Teil Marylands zu machen und die Bewohner somit als Bürger Marylands an Wahlen teilnehmen zu lassen. Der District of Columbia wurde ursprünglich aus Teilen der Staaten Virginia und Maryland geformt. 1846 wurde der von Virginia genommene Teil wieder zurückgegeben. Dies könnte auch mit dem von Maryland abgetretenen Land geschehen, wobei man ggf. bestimmte Flächen im Zentrum, auf denen die Regierungsgebäude stehen, ausnehmen könnte. Es gibt allgemein verfassungsrechtliche Bedenken, da ein Distrikt als Regierungssitz in der Verfassung vorgesehen ist, so dass diese Pläne unter Umständen einen Verfassungszusatz benötigen.
+
+Eine andere Variante dieses Vorschlags sieht vor, die Bürger Washingtons bei nationalen Wahlen wie Bürger Marylands zu behandeln und die Zahl der Abgeordneten im Repräsentantenhaus ggf. entsprechend zu erhöhen. Zwischen 1790 und 1801 wurde dies genau so gehandhabt, sodass der Kongress dies beschließen könnte. Ein entsprechender Vorschlag scheiterte 2004 schon früh im Gesetzgebungsprozess.
+
+Ein weiterer Vorschlag ist, den Distrikt in einen Bundesstaat umzuwandeln. Dem Kongress obliegt laut Artikel 4 der Verfassung das Recht, neue Staaten in die Union aufzunehmen. Es gibt nicht zuletzt auch hier verfassungsrechtliche Bedenken, da ein Distrikt als Regierungssitz in der Verfassung vorgesehen ist. In den 1980er Jahren gab es zwei Versuche, eine Verfassung für einen neuen Staat "New Columbia" zu verabschieden. Dies wurde auch von den Einwohnern Washingtons ratifiziert. Im Kongress konnten derartige Pläne keine Zustimmung finden. Das Repräsentantenhaus lehnte 1993 mit deutlicher Mehrheit einen derartigen Vorschlag ab. Der in den 116., 117., 118. und 119. Kongress der Vereinigten Staaten eingebrachte Gesetzesentwurf Washington, D.C. Admission Act H.R. 51 sieht die Gründung und Aufnahme eines Stadtstaates mit dem Namen "Washington, Douglass Commonwealth" vor, während Regierungssitz und Bundesgebäude als kleiner Distrikt "The Capital" davon ausgenommen bleiben sollen. Das Gesetz wurde im April 2021 vom Repräsentantenhaus verabschiedet, aber nicht im Senat behandelt.
+
+## Siegel
+
+Das Siegel des District of Columbia zeigt eine Personifizierung der Göttin Justitia, die einen Kranz an einer Statue des ersten US-Präsidenten George Washington ablegt. Im Hintergrund rechts ist das Kapitol, Sitz der Legislative der Vereinigten Staaten von Amerika, zu sehen. Im Hintergrund links fährt ein Zug über ein Viadukt vor einer aufgehenden Sonne.
+
+Auf einem Spruchband steht das lateinische Motto:
+
+Die Jahreszahl 1871 verweist auf das Jahr, in dem der District of Columbia durch den District of Columbia Organic Act in seiner gegenwärtigen Form eingerichtet wurde.
+
+## Städtepartnerschaften
+
+Washington hat vierzehn Partnerstädte:
+
+## Ort von Protesten und Großveranstaltungen
+
+Die National Mall zwischen dem Kapitol und dem Lincoln Memorial dient des Öfteren zum Aufmarsch von Massenkundgebungen und für andere Großveranstaltungen: Garten und Vorgarten des Weißen Hauses grenzen an die Prachtallee und vom Washington Monument hat man einen guten Blick auf den Amtssitz des Präsidenten.
+
+## Internationale Organisationen
+
+Washington ist Sitz der Organisation Amerikanischer Staaten (OAS), der Weltbank, des Internationalen Währungsfonds (IWF) und des Regionalbüro USA der Weltgesundheitsorganisation (WHO).
+
+# Wirtschaft
+
+Das Bruttoinlandsprodukt pro Kopf im Distrikt betrug 2016 160.472 US-Dollar, womit das BIP pro Kopf höher liegt als in allen Bundesstaaten der USA. Seinen Wohlstand verdankt Washington D.C. vor allem seinem Status als administratives und politisches Zentrum der Vereinigten Staaten. Zu den wichtigsten Bereichen der lokalen Wirtschaft gehören Tourismus, Finanzen, Bildung, Gesundheit und Forschung. Der Staat beschäftigt einen großen Teil der Arbeitnehmer in Washington D.C. Diplomatische Institutionen und private Stiftungen beschäftigen ebenfalls eine hohe Anzahl an Einwohnern. Die Arbeitslosenquote lag im November 2017 bei 6,4 % (Landesdurchschnitt: 4,1 %). In einer Rangliste der wichtigsten Finanzzentren weltweit belegte Washington D.C. den 49. Platz (Stand: 2018).
+
+Trotz des hohen Durchschnittseinkommens ist die Stadt für ihre sozialen Probleme bekannt. 2013 lebten 18,9 % der Bevölkerung in Armut, was an der extrem hohen Einkommensungleichheit liegt. Die Quote der Einwohner, die Lebensmittelhilfen vom Staat beziehen, war im selben Jahr die höchste des Landes. Eine hohe Kriminalitätsrate macht Washington D.C. zudem zu einer der gefährlichsten Großstädte der USA.
+
+In einer Rangliste der Städte nach ihrer Lebensqualität belegte Washington D.C. im Jahre 2019 den 53. Platz unter 231 untersuchten Städten weltweit.
+
+# Verkehr
+
+## Straße
+
+Die Stadt mitsamt einiger Vororte wird von der Ringautobahn Capital Beltway umschlossen, die sich aus den Highways Interstate 495 (Capital Beltway) und Interstate 95 zusammensetzt.
+
+Das öffentliche Personennahverkehrs-System aus Stadt- und Expressbus-Linien heißt Metrobus und wird seit 1973 von der Verkehrsgesellschaft Washington Metropolitan Area Transit Authority (WMATA) betrieben. Es bedient über das Stadtgebiet hinaus auch angrenzende Gebiete in den Bundesstaaten Virginia und Maryland.
+
+Ein unabhängig von der WMATA im Auftrag des Verkehrsamts District Department of Transportation zuletzt durch RATP Dev betriebenes, vorwiegend touristisch ausgerichtetes Busnetz namens DC Circulator bestand von 2005 bis 2024.
+
+## Schiene
+
+Der Hauptbahnhof Washington Union Station wird von Amtrak-Fernzügen auf dem Nordost-Korridor und auf weiteren Linien angefahren. Vorortzüge des von der staatlichen Verkehrsgesellschaft des Bundesstaats Maryland organisierten MARC Train fahren auf drei Linien nach Washington. Vorortzüge des von zwei Körperschaften im Bundesstaat Virginia organisierten Virginia Railway Express fahren auf zwei Linien nur im Berufsverkehr nach Washington.
+
+Der Virginia Avenue Tunnel ist ein innenstadtnaher, von Güterzügen genutzter Eisenbahntunnel, der 1872 eröffnet und bis 2018 für zeitgemäße Anforderungen neu gebaut wurde.
+
+Die Metro Washington wurde 1976 eingeweiht. Das Netz ist im Jahr 2023 mit 208 km das zweitgrößte der USA und hat nach der New York City Subway und der Chicago 'L' die dritthöchste Zahl von Fahrgästen. Seit 2014 besteht es aus sechs Linien, die durch Farbnamen unterschieden werden, und wurde zuletzt im Jahr 2022 verlängert. Die Metro wird von der im Jahr 1967 gegründeten, den District of Columbia und Counties in den angrenzenden Bundesstaaten übergreifenden Washington Metropolitan Area Transit Authority (WMATA) betrieben.
+
+Ein ehemals sehr umfangreiches erstes Straßenbahnsystem wurde 1962 stillgelegt. Von 2016 bis 2026 existierte die aus einer Strecke bestehende zweite Straßenbahn Washington, D.C.
+
+## Luftverkehr
+
+Der nächstgelegene Flughafen ist der Ronald Reagan Washington National Airport. Er liegt am rechten (westlichen) Ufer des Potomac River in Virginia und wird in der Regel nur für den nationalen Flugverkehr verwendet. Washington Dulles International Airport liegt 45 km westlich der Stadt in Virginia und Baltimore-Washington International Airport 65 km nordöstlich in Maryland. Von den beiden letzteren starten sowohl nationale als auch internationale Flüge.
+
+# Kultur
+
+## Sport
+
+In den US-amerikanischen Profi-Ligen kommen fünf Teams aus Washington: Die Washington Commanders (NFL), die Washington Nationals (seit 2005) (MLB) sowie die Washington Capitals (NHL), Washington Wizards (NBA) und D.C. United (MLS). Damit ist Washington in allen jeweiligen Wettkampfklassen der fünf beliebtesten Männersportarten des Landes vertreten. Die Washington Commanders tragen ihre Spiele allerdings in Landover, Maryland aus, bis zur Eröffnung eines neuen Stadions auf dem Grund des abgerissenen Robert F. Kennedy Memorial Stadiums.

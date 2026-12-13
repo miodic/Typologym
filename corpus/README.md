@@ -3,9 +3,9 @@
 The corpus is a set of domains, and each domain is one directory here with its own texts, topics, and license.
 The game offers every domain that the server finds in this directory.
 
-The texts in `wikipedia/` are adapted from articles of the German and the English Wikipedia.
+The texts in `wikipedia/` and `geography/` are adapted from articles of the German and the English Wikipedia.
 They are licensed under the Creative Commons Attribution-ShareAlike 4.0 International license (CC BY-SA 4.0), whose legal code is in `LICENSE`.
-This license covers the texts in `wikipedia/de/` and `wikipedia/en/` only, and the code of Typologym keeps its own license.
+This license covers the texts in `wikipedia/de/`, `wikipedia/en/`, `geography/de/` and `geography/en/` only, and the code of Typologym keeps its own license.
 
 ## Adding a domain
 
