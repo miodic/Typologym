@@ -1,0 +1,4086 @@
+# The articles of the geography domain, one per line: `topic: English Wikipedia title | Wikidata id`.
+# `corpus-fetch geography-index` writes this file from Wikidata, so a change belongs in its queries.
+# The German article comes through the language link of the English one.
+
+europe-countries: Albania | Q222
+europe-countries: Andorra | Q228
+europe-countries: Austria | Q40
+europe-countries: Belarus | Q184
+europe-countries: Belgium | Q31
+europe-countries: Bosnia and Herzegovina | Q225
+europe-countries: Bulgaria | Q219
+europe-countries: Croatia | Q224
+europe-countries: Cyprus | Q229
+europe-countries: Czech Republic | Q213
+europe-countries: Danish Realm | Q756617
+europe-countries: Estonia | Q191
+europe-countries: Finland | Q33
+europe-countries: France | Q142
+europe-countries: Georgia (country) | Q230
+europe-countries: Germany | Q183
+europe-countries: Greece | Q41
+europe-countries: Hungary | Q28
+europe-countries: Iceland | Q189
+europe-countries: Italy | Q38
+europe-countries: Kazakhstan | Q232
+europe-countries: Kingdom of the Netherlands | Q29999
+europe-countries: Kosovo | Q1246
+europe-countries: Latvia | Q211
+europe-countries: Liechtenstein | Q347
+europe-countries: Lithuania | Q37
+europe-countries: Luxembourg | Q32
+europe-countries: Malta | Q233
+europe-countries: Moldova | Q217
+europe-countries: Monaco | Q235
+europe-countries: Montenegro | Q236
+europe-countries: North Macedonia | Q221
+europe-countries: Norway | Q20
+europe-countries: Poland | Q36
+europe-countries: Portugal | Q45
+europe-countries: Republic of Ireland | Q27
+europe-countries: Romania | Q218
+europe-countries: Russia | Q159
+europe-countries: San Marino | Q238
+europe-countries: Serbia | Q403
+europe-countries: Slovakia | Q214
+europe-countries: Slovenia | Q215
+europe-countries: Spain | Q29
+europe-countries: Sweden | Q34
+europe-countries: Switzerland | Q39
+europe-countries: Turkey | Q43
+europe-countries: Ukraine | Q212
+europe-countries: United Kingdom | Q145
+europe-countries: Vatican City | Q237
+
+europe-capitals: Amsterdam | Q727
+europe-capitals: Andorra la Vella | Q1863
+europe-capitals: Ankara | Q3640
+europe-capitals: Astana | Q1520
+europe-capitals: Athens | Q1524
+europe-capitals: Belgrade | Q3711
+europe-capitals: Berlin | Q64
+europe-capitals: Bern | Q70
+europe-capitals: Bratislava | Q1780
+europe-capitals: Bucharest | Q19660
+europe-capitals: Budapest | Q1781
+europe-capitals: Chișinău | Q21197
+europe-capitals: City of Brussels | Q239
+europe-capitals: City of San Marino | Q1848
+europe-capitals: Copenhagen | Q1748
+europe-capitals: Dublin | Q1761
+europe-capitals: Helsinki | Q1757
+europe-capitals: Kyiv | Q1899
+europe-capitals: Lisbon | Q597
+europe-capitals: Ljubljana | Q437
+europe-capitals: London | Q84
+europe-capitals: Luxembourg City | Q1842
+europe-capitals: Madrid | Q2807
+europe-capitals: Minsk | Q2280
+europe-capitals: Moscow | Q649
+europe-capitals: Nicosia | Q3856
+europe-capitals: Oslo | Q585
+europe-capitals: Paris | Q90
+europe-capitals: Podgorica | Q23564
+europe-capitals: Prague | Q1085
+europe-capitals: Pristina | Q25270
+europe-capitals: Reykjavík | Q1764
+europe-capitals: Riga | Q1773
+europe-capitals: Rome | Q220
+europe-capitals: Sarajevo | Q11194
+europe-capitals: Skopje | Q384
+europe-capitals: Sofia | Q472
+europe-capitals: Stockholm | Q1754
+europe-capitals: Tallinn | Q1770
+europe-capitals: Tbilisi | Q994
+europe-capitals: Tirana | Q19689
+europe-capitals: Vaduz | Q1844
+europe-capitals: Valletta | Q23800
+europe-capitals: Vienna | Q1741
+europe-capitals: Vilnius | Q216
+europe-capitals: Warsaw | Q270
+europe-capitals: Zagreb | Q1435
+
+europe-regions: Aargau | Q11972
+europe-regions: Abai Region | Q111279364
+europe-regions: Abruzzo | Q1284
+europe-regions: Acquaviva, San Marino | Q206363
+europe-regions: Adana | Q38545
+europe-regions: Adana Province | Q40549
+europe-regions: Adygea | Q3734
+europe-regions: Adıyaman Province | Q43924
+europe-regions: Aerodrom Municipality, Skopje | Q1992708
+europe-regions: Afyonkarahisar Province | Q45220
+europe-regions: Agder | Q2729021
+europe-regions: Aizkraukle Municipality | Q97229842
+europe-regions: Akershus | Q50615
+europe-regions: Akmenė District Municipality | Q1023041
+europe-regions: Akmola Region | Q485056
+europe-regions: Akrotiri and Dhekelia | Q37362
+europe-regions: Aksaray Province | Q83073
+europe-regions: Aktobe Region | Q485437
+europe-regions: Alba County | Q45868
+europe-regions: Almaty | Q35493
+europe-regions: Almaty Region | Q186466
+europe-regions: Altai Krai | Q5942
+europe-regions: Altai Republic | Q5971
+europe-regions: Alytus District Municipality | Q769940
+europe-regions: Alūksne Municipality | Q3393445
+europe-regions: Amasya Province | Q80036
+europe-regions: Amur Oblast | Q6886
+europe-regions: Andalusia | Q5783
+europe-regions: Andrijevica Municipality | Q2384773
+europe-regions: Anenii Noi District | Q769224
+europe-regions: Anguilla | Q25228
+europe-regions: Ankara Province | Q2297724
+europe-regions: Antalya | Q6487
+europe-regions: Antalya Province | Q40249
+europe-regions: Anykščiai District Municipality | Q2089772
+europe-regions: Aosta Valley | Q1222
+europe-regions: Appenzell Ausserrhoden | Q12079
+europe-regions: Appenzell Innerrhoden | Q12094
+europe-regions: Apulia | Q1447
+europe-regions: Arad County | Q179559
+europe-regions: Aragon | Q4040
+europe-regions: Aračinovo Municipality | Q597345
+europe-regions: Ardahan Province | Q79840
+europe-regions: Argeș County | Q179567
+europe-regions: Arkhangelsk Oblast | Q1875
+europe-regions: Artvin Province | Q43745
+europe-regions: Arue, French Polynesia | Q716412
+europe-regions: Arzanene | Q718259
+europe-regions: Astrakhan Oblast | Q3941
+europe-regions: Asturias | Q3934
+europe-regions: Attica (region) | Q758056
+europe-regions: Atyrau Region | Q427658
+europe-regions: Augšdaugava Municipality | Q97230083
+europe-regions: Autonomous Province of Kosovo and Metohija | Q1255
+europe-regions: Autonomous Republic of Crimea | Q756294
+europe-regions: Auvergne-Rhône-Alpes | Q18338206
+europe-regions: Aveiro District | Q210527
+europe-regions: Aydın | Q170457
+europe-regions: Aydın Province | Q79846
+europe-regions: Azores | Q25263
+europe-regions: Ağrı Province | Q80051
+europe-regions: Bacău County | Q179779
+europe-regions: Baden-Württemberg | Q985
+europe-regions: Baikonur | Q165413
+europe-regions: Baja, Hungary | Q203344
+europe-regions: Balvi Municipality | Q97230143
+europe-regions: Balzers | Q49663
+europe-regions: Balıkesir | Q199723
+europe-regions: Balıkesir Province | Q47117
+europe-regions: Banská Bystrica Region | Q183640
+europe-regions: Bar Municipality | Q2604068
+europe-regions: Baranya County | Q186195
+europe-regions: Bartın Province | Q83342
+europe-regions: Basarabeasca District | Q1980044
+europe-regions: Basel-Landschaft | Q12146
+europe-regions: Basel-Stadt | Q12172
+europe-regions: Bashkortostan | Q5710
+europe-regions: Basilicata | Q1452
+europe-regions: Basque Country (autonomous community) | Q3995
+europe-regions: Batman Province | Q80370
+europe-regions: Bauska Municipality | Q97230156
+europe-regions: Bavaria | Q980
+europe-regions: Bayburt Province | Q483063
+europe-regions: Beja District | Q321455
+europe-regions: Belgorod Oblast | Q3329
+europe-regions: Bender, Moldova | Q192176
+europe-regions: Berane Municipality | Q4853794
+europe-regions: Berat County | Q189296
+europe-regions: Bermuda | Q23635
+europe-regions: Berovo Municipality | Q793727
+europe-regions: Bežigrad District | Q2469185
+europe-regions: Bihor County | Q179588
+europe-regions: Bijelo Polje Municipality | Q4086488
+europe-regions: Bilecik Province | Q46763
+europe-regions: Bingöl Province | Q79760
+europe-regions: Birčna Vas | Q3439382
+europe-regions: Birštonas Municipality | Q2015893
+europe-regions: Biržai District Municipality | Q763504
+europe-regions: Bistrița-Năsăud County | Q181513
+europe-regions: Bitlis Province | Q83239
+europe-regions: Bitola Municipality | Q159380
+europe-regions: Bjelovar-Bilogora County | Q58060
+europe-regions: Blagoevgrad Province | Q804311
+europe-regions: Blekinge County | Q102377
+europe-regions: Bogdanci Municipality | Q1992752
+europe-regions: Bolu Province | Q82089
+europe-regions: Bor District | Q477586
+europe-regions: Bora-Bora (commune) | Q602937
+europe-regions: Borgo Maggiore | Q201368
+europe-regions: Borsod–Abaúj–Zemplén County | Q188895
+europe-regions: Botoșani County | Q178861
+europe-regions: Bourgogne-Franche-Comté | Q18578267
+europe-regions: Braga District | Q326203
+europe-regions: Bragança District | Q373528
+europe-regions: Brandenburg | Q1208
+europe-regions: Braničevo District | Q861539
+europe-regions: Bratislava Region | Q183498
+europe-regions: Brașov County | Q182614
+europe-regions: Bremen (state) | Q1209
+europe-regions: Brest region | Q173822
+europe-regions: Briceni District | Q753795
+europe-regions: British Antarctic Territory | Q165783
+europe-regions: British Indian Ocean Territory | Q43448
+europe-regions: British Virgin Islands | Q25305
+europe-regions: Brittany (administrative region) | Q12130
+europe-regions: Brod-Posavina County | Q58129
+europe-regions: Brussels | Q240
+europe-regions: Bryansk Oblast | Q2810
+europe-regions: Brăila County | Q188503
+europe-regions: Bršljin | Q12786568
+europe-regions: Budva Municipality | Q3739214
+europe-regions: Burdur Province | Q80088
+europe-regions: Burgas Province | Q369220
+europe-regions: Burgenland | Q43210
+europe-regions: Bursa | Q40738
+europe-regions: Bursa Province | Q43690
+europe-regions: Buryatia | Q6809
+europe-regions: Buskerud | Q50618
+europe-regions: Butel Municipality | Q935620
+europe-regions: Buzău County | Q185309
+europe-regions: Bács-Kiskun County | Q181018
+europe-regions: Békés County | Q191616
+europe-regions: Békéscsaba | Q178878
+europe-regions: Bălți | Q37801
+europe-regions: Cahul | Q503469
+europe-regions: Cahul District | Q2128882
+europe-regions: Calabria | Q1458
+europe-regions: Cambrésis | Q558311
+europe-regions: Campania | Q1438
+europe-regions: Canary Islands | Q5813
+europe-regions: Canillo | Q24260
+europe-regions: Cantabria | Q3946
+europe-regions: Cantemir District | Q684183
+europe-regions: Canton of Bern | Q11911
+europe-regions: Canton of Capellen | Q397678
+europe-regions: Canton of Clervaux | Q691793
+europe-regions: Canton of Diekirch | Q691842
+europe-regions: Canton of Echternach | Q720221
+europe-regions: Canton of Esch-sur-Alzette | Q188283
+europe-regions: Canton of Fribourg | Q12640
+europe-regions: Canton of Geneva | Q11917
+europe-regions: Canton of Glarus | Q11922
+europe-regions: Canton of Grevenmacher | Q836002
+europe-regions: Canton of Jura | Q12755
+europe-regions: Canton of Lucerne | Q12121
+europe-regions: Canton of Luxembourg | Q691741
+europe-regions: Canton of Mersch | Q753917
+europe-regions: Canton of Neuchâtel | Q12738
+europe-regions: Canton of Redange | Q835980
+europe-regions: Canton of Remich | Q691781
+europe-regions: Canton of Schaffhausen | Q12697
+europe-regions: Canton of Schwyz | Q12433
+europe-regions: Canton of Solothurn | Q11929
+europe-regions: Canton of St. Gallen | Q12746
+europe-regions: Canton of Uri | Q12404
+europe-regions: Canton of Vianden | Q845600
+europe-regions: Canton of Wiltz | Q550021
+europe-regions: Canton of Zug | Q11933
+europe-regions: Canton of Zurich | Q11943
+europe-regions: Capital Region (Iceland) | Q203304
+europe-regions: Caraș-Severin County | Q187925
+europe-regions: Carinthia | Q37985
+europe-regions: Castelo Branco District | Q273529
+europe-regions: Castile and León | Q5739
+europe-regions: Castilla–La Mancha | Q5748
+europe-regions: Catalonia | Q5705
+europe-regions: Cayman Islands | Q5785
+europe-regions: Ceadîr-Lunga | Q1012924
+europe-regions: Centar Municipality, Skopje | Q1463152
+europe-regions: Center District, Ljubljana | Q2000244
+europe-regions: Central Banat District | Q425782
+europe-regions: Central Bohemian Region | Q188399
+europe-regions: Central Finland | Q5697
+europe-regions: Central Greece (administrative region) | Q199580
+europe-regions: Central Macedonia | Q17152
+europe-regions: Central Ostrobothnia | Q5696
+europe-regions: Centre-Val de Loire | Q13947
+europe-regions: Ceuta | Q5823
+europe-regions: Chechnya | Q5187
+europe-regions: Chelyabinsk Oblast | Q5714
+europe-regions: Cherkasy Oblast | Q161808
+europe-regions: Chernihiv Oblast | Q167874
+europe-regions: Chernivtsi Oblast | Q168856
+europe-regions: Chiesanuova | Q206980
+europe-regions: Chukotka Autonomous Okrug | Q7984
+europe-regions: Chuvashia | Q5466
+europe-regions: Cimișlia District | Q286646
+europe-regions: Cluj County | Q182624
+europe-regions: Coimbra District | Q244517
+europe-regions: Collectivity of Saint Martin | Q126125
+europe-regions: Community of Madrid | Q5756
+europe-regions: Comrat | Q241122
+europe-regions: Constanța County | Q188505
+europe-regions: Cork (city) | Q36647
+europe-regions: Corsica | Q14112
+europe-regions: Covasna County | Q188959
+europe-regions: Crete (Region) | Q1267522
+europe-regions: Criuleni District | Q2128862
+europe-regions: Csongrád-Csanád County | Q193031
+europe-regions: Călărași County | Q188948
+europe-regions: Călărași District | Q2128868
+europe-regions: Căușeni District | Q2128869
+europe-regions: Cēsis Municipality | Q97230394
+europe-regions: Dagestan | Q5118
+europe-regions: Dalarna County | Q103732
+europe-regions: Danilovgrad Municipality | Q3741507
+europe-regions: Daugavpils | Q80021
+europe-regions: Debar Municipality | Q1344996
+europe-regions: Debarca Municipality | Q1323340
+europe-regions: Debrecen | Q79880
+europe-regions: Delčevo Municipality | Q1323322
+europe-regions: Demir Hisar Municipality | Q856278
+europe-regions: Denizli | Q170967
+europe-regions: Denizli Province | Q82096
+europe-regions: Dibër County | Q192866
+europe-regions: Dibër District | Q192123
+europe-regions: District of Ferizaj | Q868964
+europe-regions: District of Gjakova | Q1059386
+europe-regions: District of Gjilan | Q1048355
+europe-regions: District of Mitrovica | Q1046673
+europe-regions: District of Peja | Q609247
+europe-regions: District of Pristina | Q856426
+europe-regions: District of Prizren | Q1048331
+europe-regions: Diyarbakır | Q83387
+europe-regions: Diyarbakır Province | Q83081
+europe-regions: Dnipropetrovsk Oblast | Q170672
+europe-regions: Dobele Municipality | Q97230466
+europe-regions: Dobrich Province | Q907395
+europe-regions: Dolj County | Q191065
+europe-regions: Dolž | Q2176053
+europe-regions: Domagnano | Q202202
+europe-regions: Dondușeni District | Q1061128
+europe-regions: Donetsk Oblast | Q2012050
+europe-regions: Donetsk People's Republic | Q16150196
+europe-regions: Dravlje District | Q12806957
+europe-regions: Drochia District | Q865594
+europe-regions: Druskininkai Municipality | Q669649
+europe-regions: Dubrovnik-Neretva County | Q58289
+europe-regions: Dubăsari District | Q878278
+europe-regions: Dunaújváros | Q187812
+europe-regions: Durrës County | Q192853
+europe-regions: Durrës District | Q37662
+europe-regions: Dâmbovița County | Q188797
+europe-regions: Dún Laoghaire–Rathdown | Q538417
+europe-regions: Düzce Province | Q432391
+europe-regions: East Kazakhstan Region | Q36156
+europe-regions: Eastern Macedonia and Thrace | Q171314
+europe-regions: Eastern Region (Iceland) | Q220663
+europe-regions: Edineț District | Q878290
+europe-regions: Edirne Province | Q83102
+europe-regions: Eger | Q167109
+europe-regions: Elazığ Province | Q483091
+europe-regions: Elbasan County | Q193790
+europe-regions: Elbasan District | Q205247
+europe-regions: Elektrėnai Municipality | Q2089777
+europe-regions: Emilia-Romagna | Q1263
+europe-regions: Encamp | Q24269
+europe-regions: England | Q21
+europe-regions: Epirus (region) | Q180484
+europe-regions: Erzincan Province | Q483173
+europe-regions: Erzurum | Q122803
+europe-regions: Erzurum Province | Q376797
+europe-regions: Escaldes–Engordany | Q24286
+europe-regions: Eschen | Q4540
+europe-regions: Eskişehir | Q168866
+europe-regions: Eskişehir Province | Q483053
+europe-regions: Esztergom | Q171353
+europe-regions: Extremadura | Q5777
+europe-regions: Faetano | Q206356
+europe-regions: Fakarava (commune) | Q1393658
+europe-regions: Falkland Islands | Q9648
+europe-regions: Famagusta District | Q59148
+europe-regions: Faro District | Q244521
+europe-regions: Faʼaʼā | Q1022934
+europe-regions: Federation of Bosnia and Herzegovina | Q11198
+europe-regions: Fejér County | Q187693
+europe-regions: Fier County | Q231900
+europe-regions: Fier District | Q209019
+europe-regions: Fingal | Q520000
+europe-regions: Finnmark | Q50632
+europe-regions: Fiorentino | Q206968
+europe-regions: Flemish Community | Q9331
+europe-regions: Flemish Region | Q9337
+europe-regions: Florești District | Q865726
+europe-regions: French Community of Belgium | Q89959
+europe-regions: French Guiana | Q3769
+europe-regions: French Polynesia | Q30971
+europe-regions: Friuli-Venezia Giulia | Q1250
+europe-regions: Fălești District | Q878375
+europe-regions: Gabrje, Novo Mesto | Q3439500
+europe-regions: Gabrovo Province | Q1007272
+europe-regions: Gagauzia | Q164819
+europe-regions: Galați County | Q188796
+europe-regions: Gali District, Abkhazia | Q620971
+europe-regions: Galicia (Spain) | Q3908
+europe-regions: Gambier (commune) | Q186430
+europe-regions: Gamprin | Q49662
+europe-regions: Gazi Baba Municipality | Q2019836
+europe-regions: Gaziantep | Q93338
+europe-regions: Gaziantep Province | Q483154
+europe-regions: German-speaking Community of Belgium | Q90027
+europe-regions: Gia Định province | Q2681546
+europe-regions: Gibraltar | Q1410
+europe-regions: Giresun Province | Q482779
+europe-regions: Giurgiu County | Q193055
+europe-regions: Gjirokastër County | Q193454
+europe-regions: Gjirokastër District | Q209749
+europe-regions: Gjorče Petrov Municipality | Q924278
+europe-regions: Glodeni District | Q860716
+europe-regions: Golovec District | Q19938007
+europe-regions: Gomel region | Q188732
+europe-regions: Gorj County | Q190406
+europe-regions: Gostivar Municipality | Q521112
+europe-regions: Gotland County | Q103738
+europe-regions: Gotna Vas | Q2008686
+europe-regions: Government of the Autonomous Republic of Abkhazia | Q2914461
+europe-regions: Gramsh District | Q210090
+europe-regions: Grand Est | Q18677983
+europe-regions: Greater Poland Voivodeship | Q54187
+europe-regions: Grisons | Q11925
+europe-regions: Grodno region | Q191061
+europe-regions: Guadeloupe | Q17012
+europe-regions: Guarda District | Q273533
+europe-regions: Gulbene Municipality | Q209187
+europe-regions: Guria | Q19038
+europe-regions: Gusinje Municipality | Q16085370
+europe-regions: Győr–Moson–Sopron County | Q187753
+europe-regions: Gävleborg County | Q103699
+europe-regions: Gümüşhane Province | Q482788
+europe-regions: Hajdú–Bihar County | Q185368
+europe-regions: Hakkâri Province | Q93209
+europe-regions: Halland County | Q103691
+europe-regions: Hamburg | Q1055
+europe-regions: Harghita County | Q190702
+europe-regions: Harju County | Q180200
+europe-regions: Haskovo Province | Q182809
+europe-regions: Hatay Province | Q83274
+europe-regions: Hauts-de-France | Q18677767
+europe-regions: Herceg Novi Municipality | Q3317366
+europe-regions: Hesse | Q1199
+europe-regions: Heves County | Q191604
+europe-regions: Hiiu County | Q1466462
+europe-regions: Hitiaʻa O Te Ra | Q1621155
+europe-regions: Hiva-Oa | Q745311
+europe-regions: Hradec Králové Region | Q193295
+europe-regions: Hunedoara County | Q191071
+europe-regions: Hîncești District | Q878297
+europe-regions: Hódmezővásárhely | Q124375
+europe-regions: Ialomița County | Q193044
+europe-regions: Ialoveni District | Q2128964
+europe-regions: Iași County | Q182888
+europe-regions: Ida-Viru County | Q189963
+europe-regions: Ignalina District Municipality | Q2069330
+europe-regions: Ilfov County | Q191670
+europe-regions: Imereti | Q200045
+europe-regions: Ingushetia | Q5219
+europe-regions: Innlandet | Q56404886
+europe-regions: Ionian Islands (region) | Q1147674
+europe-regions: Irkutsk Oblast | Q6585
+europe-regions: Isparta Province | Q268043
+europe-regions: Istanbul | Q406
+europe-regions: Istanbul Province | Q534799
+europe-regions: Istria County | Q58268
+europe-regions: Ivano-Frankivsk Oblast | Q178269
+europe-regions: Ivanovo Oblast | Q2654
+europe-regions: Iğdır Province | Q125506
+europe-regions: Jablanica District | Q876541
+europe-regions: Jambyl Region | Q486657
+europe-regions: Jarše District | Q6961712
+europe-regions: Jegunovce Municipality | Q431908
+europe-regions: Jelgava | Q179830
+europe-regions: Jelgava Municipality | Q97231093
+europe-regions: Jetisu Region | Q111281411
+europe-regions: Jewish Autonomous Oblast | Q7730
+europe-regions: Jonava District Municipality | Q1351768
+europe-regions: Joniškis District Municipality | Q610133
+europe-regions: Jurbarkas District Municipality | Q2089815
+europe-regions: Jász–Nagykun–Szolnok County | Q189655
+europe-regions: Jämtland County | Q103679
+europe-regions: Järva County | Q188068
+europe-regions: Jõgeva County | Q189974
+europe-regions: Jönköping County | Q103672
+europe-regions: Jēkabpils | Q191120
+europe-regions: Jēkabpils Municipality | Q97231194
+europe-regions: Jūrmala | Q178382
+europe-regions: Kabardino-Balkaria | Q5267
+europe-regions: Kahramanmaraş | Q134703
+europe-regions: Kahramanmaraş Province | Q482834
+europe-regions: Kainuu | Q5694
+europe-regions: Kaišiadorys District Municipality | Q2069320
+europe-regions: Kakheti | Q169674
+europe-regions: Kaliningrad Oblast | Q1749
+europe-regions: Kalmar County | Q103707
+europe-regions: Kalmykia | Q3953
+europe-regions: Kaluga Oblast | Q2842
+europe-regions: Kalvarija Municipality | Q1461987
+europe-regions: Kamchatka Krai | Q7948
+europe-regions: Kanta-Häme | Q5695
+europe-regions: Kaposvár | Q184998
+europe-regions: Karabük Province | Q483168
+europe-regions: Karachay-Cherkessia | Q5328
+europe-regions: Karaganda Region | Q485429
+europe-regions: Karaman Province | Q482975
+europe-regions: Karbinci Municipality | Q1346554
+europe-regions: Kardzhali Province | Q1104675
+europe-regions: Karlovac County | Q57071
+europe-regions: Karlovy Vary Region | Q191091
+europe-regions: Karpoš Municipality | Q1463246
+europe-regions: Kars Province | Q83077
+europe-regions: Kastamonu Province | Q483191
+europe-regions: Kaunas District Municipality | Q1351722
+europe-regions: Kayseri | Q48338
+europe-regions: Kayseri Province | Q483472
+europe-regions: Kazlų Rūda Municipality | Q1461972
+europe-regions: Kecskemét | Q171357
+europe-regions: Kelmė District Municipality | Q1387044
+europe-regions: Kemerovo Oblast | Q6076
+europe-regions: Khabarovsk Krai | Q7788
+europe-regions: Khakassia | Q6543
+europe-regions: Khanty-Mansi Autonomous Okrug | Q6320
+europe-regions: Kharkiv Oblast | Q170666
+europe-regions: Kherson Oblast | Q163271
+europe-regions: Khmelnytskyi Oblast | Q171331
+europe-regions: Kilis Province | Q128978
+europe-regions: Kirov Oblast | Q5387
+europe-regions: Kirovohrad Oblast | Q180981
+europe-regions: Kisela Voda Municipality | Q1386136
+europe-regions: Klaipėda District Municipality | Q141132
+europe-regions: Kocaeli Province | Q83965
+europe-regions: Kolašin Municipality | Q3303233
+europe-regions: Kolonjë District | Q194178
+europe-regions: Kolubara District | Q1048139
+europe-regions: Komi Republic | Q2073
+europe-regions: Komárom-Esztergom County | Q190018
+europe-regions: Konya Province | Q81551
+europe-regions: Koprivnica-Križevci County | Q58026
+europe-regions: Korçë County | Q193464
+europe-regions: Korçë District | Q191491
+europe-regions: Kosovo District | Q1452368
+europe-regions: Kosovo-Pomoravlje District | Q124725
+europe-regions: Kosovska Mitrovica District (Serbia) | Q2017517
+europe-regions: Kostanay Region | Q485605
+europe-regions: Kostroma Oblast | Q2596
+europe-regions: Kotor Municipality | Q4856305
+europe-regions: Kočani Municipality | Q1819289
+europe-regions: Košice Region | Q186295
+europe-regions: Krapina-Zagorje County | Q57056
+europe-regions: Krasnodar Krai | Q3680
+europe-regions: Krasnoyarsk Krai | Q6563
+europe-regions: Kretinga District Municipality | Q156560
+europe-regions: Kriva Palanka Municipality | Q1422453
+europe-regions: Kronoberg County | Q104746
+europe-regions: Krujë District | Q205261
+europe-regions: Krāslava Municipality | Q97231555
+europe-regions: Kukës County | Q231896
+europe-regions: Kukës District | Q123395
+europe-regions: Kuldīga Municipality | Q97231583
+europe-regions: Kupiškis District Municipality | Q2089791
+europe-regions: Kurgan Oblast | Q5741
+europe-regions: Kursk Oblast | Q3178
+europe-regions: Kuyavian–Pomeranian Voivodeship | Q54153
+europe-regions: Kvemo Kartli | Q200048
+europe-regions: Kyiv Oblast | Q170036
+europe-regions: Kymenlaakso | Q5698
+europe-regions: Kyrenia District | Q59146
+europe-regions: Kyustendil Province | Q1112985
+europe-regions: Kyzylorda Region | Q485322
+europe-regions: Kütahya Province | Q126874
+europe-regions: Kėdainiai District Municipality | Q46786
+europe-regions: Kırklareli Province | Q131597
+europe-regions: Kırıkkale Province | Q484392
+europe-regions: Kırşehir Province | Q134187
+europe-regions: La Massana | Q24276
+europe-regions: La Rioja | Q5727
+europe-regions: Lapland (Finland) | Q5700
+europe-regions: Larnaca District | Q59153
+europe-regions: Lazdijai District Municipality | Q2069342
+europe-regions: Lazio | Q1282
+europe-regions: Leiria District | Q244512
+europe-regions: Leningrad Oblast | Q2191
+europe-regions: Leova District | Q1826662
+europe-regions: Lesser Poland Voivodeship | Q54159
+europe-regions: Lezhë County | Q193436
+europe-regions: Lezhë District | Q194185
+europe-regions: Liberec Region | Q193266
+europe-regions: Librazhd District | Q207002
+europe-regions: Liepāja | Q167668
+europe-regions: Liguria | Q1256
+europe-regions: Lika-Senj County | Q58081
+europe-regions: Limassol District | Q59150
+europe-regions: Limbaži Municipality | Q97231916
+europe-regions: Limerick | Q133315
+europe-regions: Lipetsk Oblast | Q3510
+europe-regions: Lipkovo Municipality | Q2041236
+europe-regions: Lisbon District | Q207199
+europe-regions: Lombardy | Q1210
+europe-regions: Lorraine | Q1137
+europe-regions: Lovech Province | Q6587068
+europe-regions: Lower Austria | Q42497
+europe-regions: Lower Saxony | Q1197
+europe-regions: Lower Silesian Voivodeship | Q54150
+europe-regions: Lublin Voivodeship | Q54155
+europe-regions: Lubusz Voivodeship | Q54157
+europe-regions: Ludza Municipality | Q97231943
+europe-regions: Luhansk Oblast | Q171965
+europe-regions: Luhansk People's Republic | Q16746854
+europe-regions: Lushnjë District | Q206994
+europe-regions: Lviv Oblast | Q164193
+europe-regions: Lääne County | Q189968
+europe-regions: Lääne-Viru County | Q189952
+europe-regions: Līvāni Municipality | Q2277489
+europe-regions: Madeira | Q26253
+europe-regions: Madona Municipality | Q97231990
+europe-regions: Magadan Oblast | Q7971
+europe-regions: Malatya | Q165995
+europe-regions: Malatya Province | Q131384
+europe-regions: Mali Slatnik | Q2803448
+europe-regions: Mangystau Region | Q238931
+europe-regions: Manisa Province | Q130553
+europe-regions: Maramureș County | Q188813
+europe-regions: Marche | Q1279
+europe-regions: Mardin | Q188022
+europe-regions: Mardin Province | Q131293
+europe-regions: Mari El | Q5446
+europe-regions: Marijampolė Municipality | Q1931377
+europe-regions: Martinique | Q17054
+europe-regions: Masovian Voivodeship | Q54169
+europe-regions: Mat District | Q202665
+europe-regions: Maupiti (commune) | Q1911201
+europe-regions: Mauren | Q49661
+europe-regions: Mavrovo i Rostuše Municipality | Q1323332
+europe-regions: Mayotte | Q17063
+europe-regions: Mačva District | Q867803
+europe-regions: Mažeikiai District Municipality | Q313132
+europe-regions: Mecklenburg-Vorpommern | Q1196
+europe-regions: Mehedinți County | Q191717
+europe-regions: Melilla | Q5831
+europe-regions: Mersin | Q134291
+europe-regions: Mersin Province | Q132637
+europe-regions: Međimurje County | Q58330
+europe-regions: Michałów Land | Q576596
+europe-regions: Minsk region | Q192959
+europe-regions: Mirditë District | Q236850
+europe-regions: Miskolc | Q102397
+europe-regions: Mogilev region | Q189822
+europe-regions: Mojkovac Municipality | Q3299782
+europe-regions: Molise | Q1443
+europe-regions: Molėtai District Municipality | Q2089785
+europe-regions: Montana Province | Q2012057
+europe-regions: Montegiardino | Q206962
+europe-regions: Montserrat | Q13353
+europe-regions: Moravian-Silesian Region | Q190550
+europe-regions: Moravica District | Q915380
+europe-regions: Mordovia | Q5340
+europe-regions: Moscow Oblast | Q1697
+europe-regions: Moste District | Q6916919
+europe-regions: Moʻorea-Maiʻao | Q613162
+europe-regions: Mtskheta-Mtianeti | Q203339
+europe-regions: Municipality of Ajdovščina | Q331701
+europe-regions: Municipality of Ankaran | Q12042075
+europe-regions: Municipality of Apače | Q3278915
+europe-regions: Municipality of Beltinci | Q778542
+europe-regions: Municipality of Benedikt | Q779018
+europe-regions: Municipality of Bistrica ob Sotli | Q13377731
+europe-regions: Municipality of Bled | Q647572
+europe-regions: Municipality of Bloke | Q164123
+europe-regions: Municipality of Bohinj | Q3661628
+europe-regions: Municipality of Borovnica | Q13377747
+europe-regions: Municipality of Bovec | Q3259688
+europe-regions: Municipality of Braslovče | Q1034410
+europe-regions: Municipality of Brda | Q763400
+europe-regions: Municipality of Brezovica | Q849320
+europe-regions: Municipality of Brežice | Q906879
+europe-regions: Municipality of Cankova | Q13377751
+europe-regions: Municipality of Cerklje na Gorenjskem | Q859679
+europe-regions: Municipality of Cerknica | Q13107298
+europe-regions: Municipality of Cerkno | Q13220435
+europe-regions: Municipality of Cerkvenjak | Q1252438
+europe-regions: Municipality of Cirkulane | Q13370246
+europe-regions: Municipality of Destrnik | Q570618
+europe-regions: Municipality of Divača | Q557216
+europe-regions: Municipality of Dobje | Q1008179
+europe-regions: Municipality of Dobrepolje | Q1009409
+europe-regions: Municipality of Dobrna | Q999579
+europe-regions: Municipality of Dobrova–Polhov Gradec | Q1005208
+europe-regions: Municipality of Dobrovnik | Q13365892
+europe-regions: Municipality of Dol pri Ljubljani | Q998557
+europe-regions: Municipality of Dolenjske Toplice | Q1016840
+europe-regions: Municipality of Domžale | Q13377763
+europe-regions: Municipality of Dornava | Q1003969
+europe-regions: Municipality of Dravograd | Q3503123
+europe-regions: Municipality of Duplek | Q999589
+europe-regions: Municipality of Gorenja Vas–Poljane | Q1005224
+europe-regions: Municipality of Gorišnica | Q632998
+europe-regions: Municipality of Gorje | Q1027062
+europe-regions: Municipality of Gornja Radgona | Q570397
+europe-regions: Municipality of Gornji Grad | Q726548
+europe-regions: Municipality of Gornji Petrovci | Q3435689
+europe-regions: Municipality of Grad | Q1019067
+europe-regions: Municipality of Grosuplje | Q13377778
+europe-regions: Municipality of Hajdina | Q995065
+europe-regions: Municipality of Hodoš | Q13365904
+europe-regions: Municipality of Horjul | Q1005185
+europe-regions: Municipality of Hoče-Slivnica | Q1008102
+europe-regions: Municipality of Hrastnik | Q13377780
+europe-regions: Municipality of Hrpelje-Kozina | Q556206
+europe-regions: Municipality of Idrija | Q3441842
+europe-regions: Municipality of Ig | Q917397
+europe-regions: Municipality of Ilirska Bistrica | Q13377784
+europe-regions: Municipality of Ivančna Gorica | Q1008048
+europe-regions: Municipality of Izola | Q12042076
+europe-regions: Municipality of Jesenice | Q15881
+europe-regions: Municipality of Jezersko | Q1688771
+europe-regions: Municipality of Juršinci | Q1003984
+europe-regions: Municipality of Kamnik | Q3503153
+europe-regions: Municipality of Kanal ob Soči | Q3435496
+europe-regions: Municipality of Kidričevo | Q776770
+europe-regions: Municipality of Kobarid | Q688287
+europe-regions: Municipality of Kobilje | Q927718
+europe-regions: Municipality of Komen | Q15283322
+europe-regions: Municipality of Komenda | Q963986
+europe-regions: Municipality of Kostanjevica na Krki | Q12062190
+europe-regions: Municipality of Kostel | Q3434092
+europe-regions: Municipality of Kozje | Q1009421
+europe-regions: Municipality of Kočevje | Q15884
+europe-regions: Municipality of Kranjska Gora | Q507051
+europe-regions: Municipality of Križevci | Q999563
+europe-regions: Municipality of Kungota | Q998566
+europe-regions: Municipality of Kuzma | Q906636
+europe-regions: Municipality of Laško | Q15887
+europe-regions: Municipality of Lenart | Q13365883
+europe-regions: Municipality of Lendava | Q587328
+europe-regions: Municipality of Litija | Q15891
+europe-regions: Municipality of Ljubno | Q773659
+europe-regions: Municipality of Ljutomer | Q15892
+europe-regions: Municipality of Log-Dragomer | Q1027089
+europe-regions: Municipality of Logatec | Q15893
+europe-regions: Municipality of Lovrenc na Pohorju | Q25110
+europe-regions: Municipality of Loška Dolina | Q999525
+europe-regions: Municipality of Loški Potok | Q999553
+europe-regions: Municipality of Lukovica | Q946766
+europe-regions: Municipality of Luče | Q669648
+europe-regions: Municipality of Majšperk | Q1002371
+europe-regions: Municipality of Makole | Q1808143
+europe-regions: Municipality of Markovci | Q1008095
+europe-regions: Municipality of Medvode | Q15894
+europe-regions: Municipality of Mengeš | Q15895
+europe-regions: Municipality of Metlika | Q3441856
+europe-regions: Municipality of Mežica | Q678147
+europe-regions: Municipality of Miklavž na Dravskem Polju | Q1005165
+europe-regions: Municipality of Miren-Kostanjevica | Q658076
+europe-regions: Municipality of Mirna | Q1515842
+europe-regions: Municipality of Mirna Peč | Q1016805
+europe-regions: Municipality of Mislinja | Q999584
+europe-regions: Municipality of Mokronog-Trebelno | Q1027078
+europe-regions: Municipality of Moravske Toplice | Q3494723
+europe-regions: Municipality of Moravče | Q1012761
+europe-regions: Municipality of Mozirje | Q670975
+europe-regions: Municipality of Muta | Q6309297
+europe-regions: Municipality of Naklo | Q1569014
+europe-regions: Municipality of Nazarje | Q954987
+europe-regions: Municipality of Odranci | Q924698
+europe-regions: Municipality of Oplotnica | Q1587261
+europe-regions: Municipality of Ormož | Q15900
+europe-regions: Municipality of Osilnica | Q778147
+europe-regions: Municipality of Pesnica | Q995048
+europe-regions: Municipality of Piran | Q565170
+europe-regions: Municipality of Pivka | Q252154
+europe-regions: Municipality of Podlehnik | Q1002247
+europe-regions: Municipality of Podvelka | Q1016800
+europe-regions: Municipality of Podčetrtek | Q999540
+europe-regions: Municipality of Poljčane | Q594852
+europe-regions: Municipality of Polzela | Q938443
+europe-regions: Municipality of Postojna | Q2242799
+europe-regions: Municipality of Prebold | Q1016698
+europe-regions: Municipality of Preddvor | Q539864
+europe-regions: Municipality of Prevalje | Q650009
+europe-regions: Municipality of Puconci | Q921092
+europe-regions: Municipality of Radenci | Q338743
+europe-regions: Municipality of Radeče | Q13377986
+europe-regions: Municipality of Radlje ob Dravi | Q1005364
+europe-regions: Municipality of Radovljica | Q15910
+europe-regions: Municipality of Ravne na Koroškem | Q13378051
+europe-regions: Municipality of Razkrižje | Q3435117
+europe-regions: Municipality of Rače-Fram | Q731093
+europe-regions: Municipality of Renče–Vogrsko | Q612216
+europe-regions: Municipality of Rečica ob Savinji | Q13378058
+europe-regions: Municipality of Ribnica | Q15912
+europe-regions: Municipality of Ribnica na Pohorju | Q1009413
+europe-regions: Municipality of Rogatec | Q1027245
+europe-regions: Municipality of Rogaška Slatina | Q15913
+europe-regions: Municipality of Rogašovci | Q599480
+europe-regions: Municipality of Ruše | Q3346841
+europe-regions: Municipality of Selnica ob Dravi | Q919934
+europe-regions: Municipality of Semič | Q1587704
+europe-regions: Municipality of Sevnica | Q11214302
+europe-regions: Municipality of Sežana | Q554854
+europe-regions: Municipality of Slovenska Bistrica | Q11211457
+europe-regions: Municipality of Slovenske Konjice | Q13378155
+europe-regions: Municipality of Sodražica | Q1008079
+europe-regions: Municipality of Solčava | Q1313614
+europe-regions: Municipality of Središče ob Dravi | Q3441796
+europe-regions: Municipality of Starše | Q1016826
+europe-regions: Municipality of Straža | Q1784972
+europe-regions: Municipality of Sveta Ana | Q990063
+europe-regions: Municipality of Sveta Trojica v Slovenskih Goricah | Q1016820
+europe-regions: Municipality of Sveti Andraž v Slovenskih Goricah | Q925149
+europe-regions: Municipality of Sveti Jurij ob Ščavnici | Q920353
+europe-regions: Municipality of Sveti Jurij v Slovenskih Goricah | Q1008144
+europe-regions: Municipality of Sveti Tomaž | Q1016831
+europe-regions: Municipality of Tabor | Q999530
+europe-regions: Municipality of Tišina | Q1276793
+europe-regions: Municipality of Tolmin | Q15924
+europe-regions: Municipality of Trbovlje | Q15925
+europe-regions: Municipality of Trebnje | Q13378243
+europe-regions: Municipality of Trnovska Vas | Q999559
+europe-regions: Municipality of Trzin | Q773160
+europe-regions: Municipality of Tržič | Q15927
+europe-regions: Municipality of Turnišče | Q201074
+europe-regions: Municipality of Velika Polana | Q995101
+europe-regions: Municipality of Velike Lašče | Q13378281
+europe-regions: Municipality of Veržej | Q1008086
+europe-regions: Municipality of Videm | Q1002863
+europe-regions: Municipality of Vipava | Q1002229
+europe-regions: Municipality of Vitanje | Q13378288
+europe-regions: Municipality of Vodice | Q13378292
+europe-regions: Municipality of Vojnik | Q2134561
+europe-regions: Municipality of Vransko | Q13378299
+europe-regions: Municipality of Vrhnika | Q9014817
+europe-regions: Municipality of Vuzenica | Q370390
+europe-regions: Municipality of Zagorje ob Savi | Q13378328
+europe-regions: Municipality of Zavrč | Q167001
+europe-regions: Municipality of Zreče | Q227163
+europe-regions: Municipality of Črenšovci | Q341658
+europe-regions: Municipality of Črna na Koroškem | Q279072
+europe-regions: Municipality of Črnomelj | Q3482211
+europe-regions: Municipality of Šalovci | Q13378373
+europe-regions: Municipality of Šempeter-Vrtojba | Q391428
+europe-regions: Municipality of Šentilj | Q391446
+europe-regions: Municipality of Šentjernej | Q1016812
+europe-regions: Municipality of Šentjur | Q13378384
+europe-regions: Municipality of Šentrupert | Q3487128
+europe-regions: Municipality of Šenčur | Q2346638
+europe-regions: Municipality of Škocjan | Q391800
+europe-regions: Municipality of Škofja Loka | Q2318898
+europe-regions: Municipality of Škofljica | Q392103
+europe-regions: Municipality of Šmarje pri Jelšah | Q392173
+europe-regions: Municipality of Šmarješke Toplice | Q3509893
+europe-regions: Municipality of Šmartno ob Paki | Q392188
+europe-regions: Municipality of Šmartno pri Litiji | Q13378453
+europe-regions: Municipality of Šoštanj | Q15923
+europe-regions: Municipality of Štore | Q392468
+europe-regions: Municipality of Žalec | Q15931
+europe-regions: Municipality of Železniki | Q15932
+europe-regions: Municipality of Žetale | Q393910
+europe-regions: Municipality of Žiri | Q394087
+europe-regions: Municipality of Žirovnica | Q394103
+europe-regions: Municipality of Žužemberk | Q13377798
+europe-regions: Mureș County | Q190711
+europe-regions: Murmansk Oblast | Q1759
+europe-regions: Muğla | Q216912
+europe-regions: Muğla Province | Q123934
+europe-regions: Muş Province | Q131387
+europe-regions: Mykolaiv Oblast | Q181633
+europe-regions: Møre og Romsdal | Q50627
+europe-regions: Māhina | Q530692
+europe-regions: Mārupe Municipality | Q97232200
+europe-regions: Nagykanizsa | Q14424
+europe-regions: Navarre | Q4018
+europe-regions: Neamț County | Q188661
+europe-regions: Nenets Autonomous Okrug | Q2164
+europe-regions: Neringa Municipality | Q9305847
+europe-regions: Nevşehir Province | Q430693
+europe-regions: New Caledonia | Q33788
+europe-regions: Nicosia District | Q59147
+europe-regions: Nidwalden | Q12592
+europe-regions: Nikšić Municipality | Q4865016
+europe-regions: Nisporeni District | Q878266
+europe-regions: Nitra Region | Q184548
+europe-regions: Nizhny Novgorod Oblast | Q2246
+europe-regions: Niğde Province | Q155219
+europe-regions: Nišava District | Q1061076
+europe-regions: Nordland | Q50630
+europe-regions: Normandy (administrative region) | Q18677875
+europe-regions: Norrbotten County | Q103686
+europe-regions: North Aegean | Q173620
+europe-regions: North Banat District | Q728041
+europe-regions: North Bačka District | Q648758
+europe-regions: North Karelia | Q5703
+europe-regions: North Kazakhstan Region | Q485088
+europe-regions: North Ossetia–Alania | Q5237
+europe-regions: North Ostrobothnia | Q5704
+europe-regions: North Rhine-Westphalia | Q1198
+europe-regions: North Savo | Q5706
+europe-regions: Northeastern Region (Iceland) | Q241551
+europe-regions: Northern Ireland | Q26
+europe-regions: Northwestern Region (Iceland) | Q210866
+europe-regions: Nouvelle-Aquitaine | Q18678082
+europe-regions: Novgorod Oblast | Q2240
+europe-regions: Novo Mesto | Q5266
+europe-regions: Novo Selo Municipality | Q1946579
+europe-regions: Novosibirsk Oblast | Q5851
+europe-regions: Nuku-Hiva | Q932909
+europe-regions: Nyíregyháza | Q171223
+europe-regions: Nógrád County | Q194273
+europe-regions: Obwalden | Q12573
+europe-regions: Occitania (administrative region) | Q18678265
+europe-regions: Ocnița District | Q266444
+europe-regions: Odesa Oblast | Q171852
+europe-regions: Offenburg | Q4044
+europe-regions: Ogre Municipality | Q97232220
+europe-regions: Ogre, Latvia | Q731915
+europe-regions: Ohrid Municipality | Q1125333
+europe-regions: Olaine Municipality | Q2451375
+europe-regions: Old Royal Capital Cetinje | Q3305075
+europe-regions: Olomouc Region | Q193307
+europe-regions: Olt County | Q188945
+europe-regions: Omsk Oblast | Q5835
+europe-regions: Opole Voivodeship | Q54171
+europe-regions: Ordino | Q24272
+europe-regions: Ordu | Q184539
+europe-regions: Ordu Province | Q483180
+europe-regions: Orenburg Oblast | Q5338
+europe-regions: Orhei | Q423258
+europe-regions: Orhei District | Q2112462
+europe-regions: Oryol Oblast | Q3129
+europe-regions: Osijek-Baranja County | Q58159
+europe-regions: Osmaniye Province | Q281206
+europe-regions: Ostrobothnia (administrative region) | Q5702
+europe-regions: Otočec | Q1909540
+europe-regions: Pagėgiai Municipality | Q2283574
+europe-regions: Pakruojis District Municipality | Q1657116
+europe-regions: Palanga City Municipality | Q3685410
+europe-regions: Panevėžys District Municipality | Q1351758
+europe-regions: Panevėžys urban area | Q3685412
+europe-regions: Paparā | Q1970268
+europe-regions: Papeete | Q130800
+europe-regions: Paphos District | Q59133
+europe-regions: Pardubice Region | Q193317
+europe-regions: Pasvalys District Municipality | Q1461920
+europe-regions: Pavlodar Region | Q486144
+europe-regions: Pays de la Loire | Q16994
+europe-regions: Pazardzhik Province | Q2012227
+europe-regions: Peloponnese (region) | Q202484
+europe-regions: Penza Oblast | Q5545
+europe-regions: Perm Krai | Q5400
+europe-regions: Pernik Province | Q2012234
+europe-regions: Pest County | Q188612
+europe-regions: Petnjica Municipality | Q15630696
+europe-regions: Peć District (Serbia) | Q2510536
+europe-regions: Picardy | Q1249603
+europe-regions: Piedmont | Q1216
+europe-regions: Pirkanmaa | Q5701
+europe-regions: Pirot District | Q580069
+europe-regions: Pitcairn Islands | Q35672
+europe-regions: Planken | Q49660
+europe-regions: Plasnica Municipality | Q2018921
+europe-regions: Plav Municipality | Q4859821
+europe-regions: Pleven Province | Q2012242
+europe-regions: Pljevlja Municipality | Q3299950
+europe-regions: Plovdiv Province | Q187874
+europe-regions: Plungė District Municipality | Q404943
+europe-regions: Plužine Municipality | Q4864476
+europe-regions: Plzeň Region | Q46070
+europe-regions: Podgorica Capital City | Q3305250
+europe-regions: Podgrad, Novo Mesto | Q1839296
+europe-regions: Podkarpackie Voivodeship | Q54175
+europe-regions: Podlaskie Voivodeship | Q54177
+europe-regions: Podunavlje District | Q778561
+europe-regions: Pogradec District | Q202197
+europe-regions: Polje District | Q5308710
+europe-regions: Poltava Oblast | Q169501
+europe-regions: Pomeranian Voivodeship | Q54180
+europe-regions: Pomoravlje District | Q867816
+europe-regions: Portalegre District | Q225189
+europe-regions: Porto District | Q322792
+europe-regions: Posavje District, Ljubljana | Q5308834
+europe-regions: Posof | Q1004613
+europe-regions: Požega-Slavonia County | Q58111
+europe-regions: Prahova County | Q188665
+europe-regions: Preiļi Municipality | Q97232413
+europe-regions: Prečna | Q2123447
+europe-regions: Prešov Region | Q189001
+europe-regions: Prienai District Municipality | Q47090
+europe-regions: Primorje-Gorski Kotar County | Q58071
+europe-regions: Primorsky Krai | Q4341
+europe-regions: Prizren District (Serbia) | Q201085
+europe-regions: Provence-Alpes-Côte d'Azur | Q15104
+europe-regions: Pskov Oblast | Q2218
+europe-regions: Pukë District | Q206997
+europe-regions: Punaʻauia | Q1969812
+europe-regions: Päijät-Häme | Q5708
+europe-regions: Pärnu County | Q185036
+europe-regions: Pécs | Q45779
+europe-regions: Përmet District | Q121074
+europe-regions: Põlva County | Q191813
+europe-regions: Pāʻea | Q1788505
+europe-regions: Pčinja District | Q1061099
+europe-regions: Pīraʻe | Q1788497
+europe-regions: Racha-Lechkhumi and Kvemo Svaneti | Q38893
+europe-regions: Radviliškis District Municipality | Q1755961
+europe-regions: Rangiroa (commune) | Q654431
+europe-regions: Rankovce Municipality | Q1475001
+europe-regions: Rapla County | Q192352
+europe-regions: Raseiniai District Municipality | Q2069355
+europe-regions: Rasina District | Q1043446
+europe-regions: Razgrad Province | Q2790675
+europe-regions: Raška District | Q1061082
+europe-regions: Region of Murcia | Q5772
+europe-regions: Republic of Crimea (Russia) | Q15966495
+europe-regions: Republic of Karelia | Q1914
+europe-regions: Republika Srpska | Q11196
+europe-regions: Rezina District | Q878317
+europe-regions: Rhineland-Palatinate | Q1200
+europe-regions: Rietavas Municipality | Q712011
+europe-regions: Rivne Oblast | Q174187
+europe-regions: Rize Province | Q483481
+europe-regions: Rogaland | Q50624
+europe-regions: Rokiškis District Municipality | Q766969
+europe-regions: Ropaži Municipality | Q97232560
+europe-regions: Rostov Oblast | Q3573
+europe-regions: Rožaje Municipality | Q3296677
+europe-regions: Rožnik District | Q6961265
+europe-regions: Rudnik District | Q5101452
+europe-regions: Ruggell | Q49659
+europe-regions: Ruse Province | Q1251933
+europe-regions: Ryazan Oblast | Q2753
+europe-regions: Réunion | Q17070
+europe-regions: Rîșcani District | Q611656
+europe-regions: Rēzekne | Q180379
+europe-regions: Rēzekne Municipality | Q97232589
+europe-regions: Saare County | Q203272
+europe-regions: Saarland | Q1201
+europe-regions: Saint Barthélemy | Q25362
+europe-regions: Saint Helena, Ascension and Tristan da Cunha | Q192184
+europe-regions: Saint Petersburg | Q656
+europe-regions: Saint Pierre and Miquelon | Q34617
+europe-regions: Sakarya Province | Q83069
+europe-regions: Sakha Republic | Q6605
+europe-regions: Sakhalin Oblast | Q7797
+europe-regions: Salaspils Municipality | Q2140753
+europe-regions: Saldus Municipality | Q97232673
+europe-regions: Salgótarján | Q189769
+europe-regions: Salzburg (state) | Q43325
+europe-regions: Samara Oblast | Q1727
+europe-regions: Samegrelo-Zemo Svaneti | Q200309
+europe-regions: Samsun | Q160450
+europe-regions: Samsun Province | Q483040
+europe-regions: Samtskhe–Javakheti | Q19039
+europe-regions: Sant Julià de Lòria | Q24282
+europe-regions: Santarém District | Q244510
+europe-regions: Saraj Municipality | Q1309481
+europe-regions: Sarandë District | Q748235
+europe-regions: Saratov Oblast | Q5334
+europe-regions: Sardinia | Q1462
+europe-regions: Satakunta | Q5709
+europe-regions: Satu Mare County | Q165459
+europe-regions: Saulkrasti Municipality | Q97232692
+europe-regions: Saxony | Q1202
+europe-regions: Saxony-Anhalt | Q1206
+europe-regions: Schaan | Q49657
+europe-regions: Schellenberg | Q49655
+europe-regions: Schleswig-Holstein | Q1194
+europe-regions: Scotland | Q22
+europe-regions: Serravalle, San Marino | Q185412
+europe-regions: Setúbal District | Q274109
+europe-regions: Sevastopol | Q7525
+europe-regions: Shida Kartli | Q200047
+europe-regions: Shkodër County | Q193438
+europe-regions: Shkodër District | Q194176
+europe-regions: Shumen Province | Q184981
+europe-regions: Shymkent | Q485496
+europe-regions: Sibiu County | Q184797
+europe-regions: Sicily | Q1460
+europe-regions: Sigulda Municipality | Q97232700
+europe-regions: Siirt Province | Q482825
+europe-regions: Silesian Voivodeship | Q54181
+europe-regions: Silistra Province | Q2012423
+europe-regions: Sinop Province | Q134413
+europe-regions: Sisak-Moslavina County | Q57060
+europe-regions: Sivas Province | Q483100
+europe-regions: Skrapar District | Q194381
+europe-regions: Skuodas District Municipality | Q219115
+europe-regions: Skåne County | Q103659
+europe-regions: Sliven Province | Q113120
+europe-regions: Smiltene Municipality | Q97232760
+europe-regions: Smolensk Oblast | Q2347
+europe-regions: Smolyan Province | Q2012430
+europe-regions: Sofia City Province | Q1585725
+europe-regions: Sofia Province | Q202904
+europe-regions: Somogy County | Q190522
+europe-regions: Sopron | Q168648
+europe-regions: Soroca | Q853785
+europe-regions: Soroca District | Q2129022
+europe-regions: Sostro District | Q12806958
+europe-regions: South Aegean | Q173616
+europe-regions: South Banat District | Q720030
+europe-regions: South Bačka District | Q648718
+europe-regions: South Bohemian Region | Q188373
+europe-regions: South Dublin | Q822865
+europe-regions: South Georgia and the South Sandwich Islands | Q35086
+europe-regions: South Karelia | Q5691
+europe-regions: South Kurzeme Municipality | Q97230452
+europe-regions: South Moravian Region | Q192697
+europe-regions: South Ostrobothnia | Q5692
+europe-regions: South Savo | Q5693
+europe-regions: Southern Peninsula (Iceland) | Q212768
+europe-regions: Southern Region (Iceland) | Q204796
+europe-regions: Southwest Finland | Q5712
+europe-regions: Split-Dalmatia County | Q58253
+europe-regions: Srem District | Q217331
+europe-regions: Stara Zagora Province | Q2012583
+europe-regions: Stavropol Krai | Q5207
+europe-regions: Stockholm County | Q104231
+europe-regions: Stopiče | Q2295757
+europe-regions: Storojineț County | Q7620324
+europe-regions: Struga Municipality | Q749618
+europe-regions: Strășeni | Q2006102
+europe-regions: Strășeni District | Q878308
+europe-regions: Styria | Q41358
+europe-regions: Suceava County | Q181209
+europe-regions: Sumy Oblast | Q170446
+europe-regions: Sverdlovsk Oblast | Q5462
+europe-regions: Szabolcs–Szatmár–Bereg County | Q190518
+europe-regions: Szeged | Q81581
+europe-regions: Szekszárd | Q189761
+europe-regions: Szolnok | Q181276
+europe-regions: Szombathely | Q42007
+europe-regions: Székesfehérvár | Q130212
+europe-regions: Sîngerei District | Q1796621
+europe-regions: Södermanland County | Q106915
+europe-regions: Sălaj County | Q190690
+europe-regions: Tahaʻa | Q926768
+europe-regions: Taiʻarapu-Est | Q2304334
+europe-regions: Taiʻarapu-Ouest | Q2304257
+europe-regions: Talsi Municipality | Q97232890
+europe-regions: Tambov Oblast | Q3550
+europe-regions: Taputapuatea | Q1649742
+europe-regions: Taraclia District | Q865884
+europe-regions: Targovishte Province | Q2012589
+europe-regions: Tartu County | Q192370
+europe-regions: Tatabánya | Q187821
+europe-regions: Tatarstan | Q5481
+europe-regions: Tauragė District Municipality | Q2071640
+europe-regions: Tearce Municipality | Q2282274
+europe-regions: Tekirdağ Province | Q129387
+europe-regions: Telemark | Q2254
+europe-regions: Telenești District | Q2129025
+europe-regions: Teleorman County | Q191653
+europe-regions: Telšiai District Municipality | Q588916
+europe-regions: Tepelenë District | Q202656
+europe-regions: Ternopil Oblast | Q173407
+europe-regions: Teva I Uta | Q2304273
+europe-regions: Thessaly Periphery | Q22807284
+europe-regions: Thurgau | Q12713
+europe-regions: Thuringia | Q1205
+europe-regions: Ticino | Q12724
+europe-regions: Timiș County | Q185586
+europe-regions: Tirana County | Q229892
+europe-regions: Tirana District | Q201073
+europe-regions: Tiraspol | Q132572
+europe-regions: Tivat Municipality | Q3738564
+europe-regions: Tkvarcheli District | Q114966
+europe-regions: Tokat Province | Q483195
+europe-regions: Tolna County | Q191625
+europe-regions: Tomsk Oblast | Q5884
+europe-regions: Toplica District | Q1048184
+europe-regions: Trabzon | Q45301
+europe-regions: Trabzon Province | Q388995
+europe-regions: Trakai District Municipality | Q1987743
+europe-regions: Trentino-Alto Adige/Südtirol | Q1237
+europe-regions: Trenčín Region | Q183139
+europe-regions: Triesen | Q49654
+europe-regions: Triesenberg | Q49651
+europe-regions: Trnava Region | Q181342
+europe-regions: Trnovo District | Q4863552
+europe-regions: Troms | Q50631
+europe-regions: Tropojë District | Q123615
+europe-regions: Trøndelag | Q127676
+europe-regions: Tukums Municipality | Q97232977
+europe-regions: Tula Oblast | Q2792
+europe-regions: Tulcea County | Q191078
+europe-regions: Tumaraa | Q1543922
+europe-regions: Tunceli Province | Q620742
+europe-regions: Turkistan Region | Q815330
+europe-regions: Turks and Caicos Islands | Q18221
+europe-regions: Tuscany | Q1273
+europe-regions: Tuva | Q960
+europe-regions: Tuzi Municipality | Q12750439
+europe-regions: Tver Oblast | Q2292
+europe-regions: Tyrol (state) | Q42880
+europe-regions: Tyumen Oblast | Q5824
+europe-regions: Târnava-Mare County | Q1787552
+europe-regions: Udmurtia | Q5422
+europe-regions: Ukmergė District Municipality | Q68929
+europe-regions: Ulcinj Municipality | Q3305169
+europe-regions: Ulyanovsk Oblast | Q5634
+europe-regions: Ulytau Region | Q111830286
+europe-regions: Umbria | Q1280
+europe-regions: Ungheni | Q858713
+europe-regions: Ungheni District | Q854443
+europe-regions: Upper Austria | Q41967
+europe-regions: Uppsala County | Q104926
+europe-regions: Urban Municipality of Celje | Q3441823
+europe-regions: Urban Municipality of Koper | Q556203
+europe-regions: Urban Municipality of Kranj | Q3441893
+europe-regions: Urban Municipality of Krško | Q3484655
+europe-regions: Urban Municipality of Ljubljana | Q3434113
+europe-regions: Urban Municipality of Maribor | Q3435104
+europe-regions: Urban Municipality of Murska Sobota | Q9273677
+europe-regions: Urban Municipality of Nova Gorica | Q3435478
+europe-regions: Urban Municipality of Novo Mesto | Q398116
+europe-regions: Urban Municipality of Ptuj | Q3441808
+europe-regions: Urban Municipality of Slovenj Gradec | Q3441817
+europe-regions: Urban Municipality of Velenje | Q3441849
+europe-regions: Urfa | Q133118
+europe-regions: Uršna Sela | Q1872971
+europe-regions: Utena District Municipality | Q2089798
+europe-regions: Uturoa | Q2119874
+europe-regions: Uusimaa | Q5711
+europe-regions: Uşak Province | Q483078
+europe-regions: Valais | Q834
+europe-regions: Valencian Community | Q5720
+europe-regions: Valga County | Q192362
+europe-regions: Valka Municipality | Q1945263
+europe-regions: Valmiera | Q108037
+europe-regions: Valmiera Municipality | Q97233086
+europe-regions: Van Province | Q80550
+europe-regions: Van, Turkey | Q83061
+europe-regions: Varaždin County | Q57967
+europe-regions: Varna Province | Q183487
+europe-regions: Varėna District Municipality | Q1351747
+europe-regions: Vas County | Q187677
+europe-regions: Vaslui County | Q167199
+europe-regions: Vaud | Q12771
+europe-regions: Veles Municipality | Q2088561
+europe-regions: Veliko Tarnovo Province | Q2012621
+europe-regions: Veneto | Q1243
+europe-regions: Ventspils | Q104036
+europe-regions: Ventspils Municipality | Q1345325
+europe-regions: Vestfold | Q50619
+europe-regions: Vestland | Q56407177
+europe-regions: Veszprém | Q146317
+europe-regions: Veszprém County | Q188890
+europe-regions: Viana do Castelo District | Q326214
+europe-regions: Vidin Province | Q2012772
+europe-regions: Vila Real District | Q379372
+europe-regions: Viljandi County | Q192061
+europe-regions: Vilkaviškis District Municipality | Q2021318
+europe-regions: Vilnius City Municipality | Q923117
+europe-regions: Vilnius District Municipality | Q118903
+europe-regions: Vinnytsia Oblast | Q166709
+europe-regions: Virovitica-Podravina County | Q58092
+europe-regions: Visaginas Municipality | Q2558824
+europe-regions: Viseu District | Q273525
+europe-regions: Vitebsk region | Q185700
+europe-regions: Vič District | Q7938065
+europe-regions: Vladimir Oblast | Q2702
+europe-regions: Vlorë County | Q192849
+europe-regions: Vlorë District | Q158601
+europe-regions: Vojvodina | Q44749
+europe-regions: Volgograd Oblast | Q3819
+europe-regions: Vologda Oblast | Q2015
+europe-regions: Volyn Oblast | Q167859
+europe-regions: Vorarlberg | Q38981
+europe-regions: Voronezh Oblast | Q3447
+europe-regions: Vrancea County | Q182778
+europe-regions: Vratsa Province | Q2012785
+europe-regions: Vukovar-Srijem County | Q58225
+europe-regions: Vysočina Region | Q190930
+europe-regions: Vâlcea County | Q186838
+europe-regions: Värmland County | Q106789
+europe-regions: Västerbotten County | Q104877
+europe-regions: Västernorrland County | Q104891
+europe-regions: Västmanland County | Q105075
+europe-regions: Västra Götaland County | Q103093
+europe-regions: Võru County | Q188076
+europe-regions: Wales | Q25
+europe-regions: Wallis and Futuna | Q35555
+europe-regions: Wallonia | Q231
+europe-regions: Warmian–Masurian Voivodeship | Q54184
+europe-regions: Waterford | Q183551
+europe-regions: West Bačka District | Q735169
+europe-regions: West Kazakhstan Region | Q486007
+europe-regions: West Pomeranian Voivodeship | Q54188
+europe-regions: Western Greece | Q170291
+europe-regions: Western Macedonia | Q165408
+europe-regions: Western Region (Iceland) | Q221791
+europe-regions: Westfjords | Q727267
+europe-regions: Yalova Province | Q483083
+europe-regions: Yamalo-Nenets Autonomous Okrug | Q6407
+europe-regions: Yambol Province | Q220736
+europe-regions: Yaroslavl Oblast | Q2448
+europe-regions: Yozgat Province | Q75445
+europe-regions: Zabaykalsky Krai | Q6838
+europe-regions: Zadar County | Q58146
+europe-regions: Zagreb County | Q27038
+europe-regions: Zaječar District | Q967339
+europe-regions: Zakarpattia Oblast | Q170213
+europe-regions: Zala County | Q185374
+europe-regions: Zalaegerszeg | Q60037
+europe-regions: Zaporizhzhia Oblast | Q171334
+europe-regions: Zarasai District Municipality | Q664415
+europe-regions: Zhytomyr Oblast | Q40637
+europe-regions: Zlatibor District | Q478278
+europe-regions: Zlín Region | Q192536
+europe-regions: Zonguldak Province | Q219956
+europe-regions: Åland | Q5689
+europe-regions: Çanakkale Province | Q47813
+europe-regions: Çankırı Province | Q272662
+europe-regions: Çorum Province | Q272947
+europe-regions: Érd | Q193050
+europe-regions: Évora District | Q274118
+europe-regions: Île-de-France | Q13917
+europe-regions: Örebro County | Q104257
+europe-regions: Östergötland County | Q104940
+europe-regions: Østfold | Q50614
+europe-regions: Ústí nad Labem Region | Q192702
+europe-regions: Ādaži Municipality | Q97233421
+europe-regions: Čair Municipality | Q1419314
+europe-regions: Čaška Municipality | Q1994547
+europe-regions: Čegrane Municipality | Q19460911
+europe-regions: Češinovo-Obleševo Municipality | Q281898
+europe-regions: Črnuče District | Q9009660
+europe-regions: İzmir | Q35997
+europe-regions: İzmir Province | Q344490
+europe-regions: Ķekava Municipality | Q97233440
+europe-regions: Łódź Voivodeship | Q54158
+europe-regions: Świętokrzyskie Voivodeship | Q54183
+europe-regions: Şanlıurfa Province | Q388469
+europe-regions: Şırnak Province | Q647378
+europe-regions: Šakiai District Municipality | Q2021307
+europe-regions: Šalčininkai District Municipality | Q1799182
+europe-regions: Šavnik Municipality | Q13365880
+europe-regions: Šentvid District | Q12068719
+europe-regions: Šiauliai District Municipality | Q1417346
+europe-regions: Šibenik-Knin County | Q58194
+europe-regions: Šilalė District Municipality | Q677400
+europe-regions: Šilutė District Municipality | Q282098
+europe-regions: Širvintos District Municipality | Q58882
+europe-regions: Šiška District | Q2354591
+europe-regions: Šmarna Gora District | Q14481713
+europe-regions: Šmihel pri Novem Mestu | Q8082836
+europe-regions: Šumadija District | Q544118
+europe-regions: Šuto Orizari Municipality | Q1020859
+europe-regions: Švenčionys District Municipality | Q1813849
+europe-regions: Žabljak Municipality | Q3304454
+europe-regions: Žilina Region | Q184228
+europe-regions: Șoldănești District | Q865639
+europe-regions: Ștefan Vodă District | Q2129061
+
+asia-countries: Afghanistan | Q889
+asia-countries: Armenia | Q399
+asia-countries: Azerbaijan | Q227
+asia-countries: Bahrain | Q398
+asia-countries: Bangladesh | Q902
+asia-countries: Bhutan | Q917
+asia-countries: Brunei | Q921
+asia-countries: Cambodia | Q424
+asia-countries: China | Q148
+asia-countries: India | Q668
+asia-countries: Indonesia | Q252
+asia-countries: Iran | Q794
+asia-countries: Iraq | Q796
+asia-countries: Israel | Q801
+asia-countries: Japan | Q17
+asia-countries: Jordan | Q810
+asia-countries: Kuwait | Q817
+asia-countries: Kyrgyzstan | Q813
+asia-countries: Laos | Q819
+asia-countries: Lebanon | Q822
+asia-countries: Malaysia | Q833
+asia-countries: Maldives | Q826
+asia-countries: Mongolia | Q711
+asia-countries: Myanmar | Q836
+asia-countries: Nepal | Q837
+asia-countries: North Korea | Q423
+asia-countries: Oman | Q842
+asia-countries: Pakistan | Q843
+asia-countries: Palestine | Q219060
+asia-countries: Philippines | Q928
+asia-countries: Qatar | Q846
+asia-countries: Saudi Arabia | Q851
+asia-countries: Singapore | Q334
+asia-countries: South Korea | Q884
+asia-countries: Sri Lanka | Q854
+asia-countries: Syria | Q858
+asia-countries: Taiwan | Q865
+asia-countries: Tajikistan | Q863
+asia-countries: Thailand | Q869
+asia-countries: Timor-Leste | Q574
+asia-countries: Turkmenistan | Q874
+asia-countries: United Arab Emirates | Q878
+asia-countries: Uzbekistan | Q265
+asia-countries: Vietnam | Q881
+asia-countries: Yemen | Q805
+
+asia-capitals: Abu Dhabi | Q1519
+asia-capitals: Aden | Q131694
+asia-capitals: Amman | Q3805
+asia-capitals: Ashgabat | Q23438
+asia-capitals: Baghdad | Q1530
+asia-capitals: Baku | Q9248
+asia-capitals: Bandar Seri Begawan | Q9279
+asia-capitals: Bangkok | Q1861
+asia-capitals: Beijing | Q956
+asia-capitals: Beirut | Q3820
+asia-capitals: Bishkek | Q9361
+asia-capitals: Colombo | Q35381
+asia-capitals: Damascus | Q3766
+asia-capitals: Dhaka | Q1354
+asia-capitals: Dili | Q9310
+asia-capitals: Doha | Q3861
+asia-capitals: Dushanbe | Q9365
+asia-capitals: East Jerusalem | Q212938
+asia-capitals: Hanoi | Q1858
+asia-capitals: Islamabad | Q1362
+asia-capitals: Jakarta | Q3630
+asia-capitals: Jerusalem | Q1218
+asia-capitals: Kabul | Q5838
+asia-capitals: Kathmandu | Q3037
+asia-capitals: Kuala Lumpur | Q1865
+asia-capitals: Kuwait City | Q35178
+asia-capitals: Malé | Q9347
+asia-capitals: Manama | Q3882
+asia-capitals: Manila | Q1461
+asia-capitals: Muscat | Q3826
+asia-capitals: Naypyidaw | Q37400
+asia-capitals: New Delhi | Q987
+asia-capitals: Phnom Penh | Q1850
+asia-capitals: Putrajaya | Q182378
+asia-capitals: Pyongyang | Q18808
+asia-capitals: Ramallah | Q158119
+asia-capitals: Riyadh | Q3692
+asia-capitals: Sanaa | Q2471
+asia-capitals: Seoul | Q8684
+asia-capitals: Sri Jayawardenepura Kotte | Q41963
+asia-capitals: Taipei | Q1867
+asia-capitals: Tashkent | Q269
+asia-capitals: Tehran | Q3616
+asia-capitals: Thimphu | Q9270
+asia-capitals: Tokyo | Q1490
+asia-capitals: Ulaanbaatar | Q23430
+asia-capitals: Vientiane | Q9326
+asia-capitals: Yerevan | Q1953
+
+asia-regions: 'Amran Governorate | Q275720
+asia-regions: Abra (province) | Q13711
+asia-regions: Absheron District | Q179538
+asia-regions: Abyan Governorate | Q241774
+asia-regions: Aceh | Q1823
+asia-regions: Ad Dakhiliyah Governorate | Q792550
+asia-regions: Aden Governorate | Q275729
+asia-regions: Agdash District | Q275784
+asia-regions: Aghdam District | Q201647
+asia-regions: Aghdara District | Q2025789
+asia-regions: Aghjabadi District | Q330818
+asia-regions: Aghstafa District | Q275744
+asia-regions: Agsu District | Q330800
+asia-regions: Agusan del Norte | Q13714
+asia-regions: Agusan del Sur | Q13721
+asia-regions: Ahal Region | Q399899
+asia-regions: Ahmadi Governorate | Q552354
+asia-regions: Aichi Prefecture | Q80434
+asia-regions: Aileu Municipality | Q405100
+asia-regions: Ainaro Municipality | Q405926
+asia-regions: Ajloun Governorate | Q506658
+asia-regions: Akita Prefecture | Q81863
+asia-regions: Akkar Governorate | Q556146
+asia-regions: Aklan | Q13723
+asia-regions: Al Anbar Governorate | Q187334
+asia-regions: Al Batinah North Governorate | Q4703564
+asia-regions: Al Batinah South Governorate | Q4703565
+asia-regions: Al Buraimi Governorate | Q852039
+asia-regions: Al Daayen | Q310786
+asia-regions: Al Dhahirah Governorate | Q1468596
+asia-regions: Al Khor | Q1156471
+asia-regions: Al Rayyan | Q311272
+asia-regions: Al Shamal | Q310872
+asia-regions: Al Wakrah (municipality) | Q22811096
+asia-regions: Al Wusta Governorate (Oman) | Q958518
+asia-regions: Al-Baha Province | Q852774
+asia-regions: Al-Bayda Governorate | Q221212
+asia-regions: Al-Jawf Governorate | Q328128
+asia-regions: Al-Jouf Province | Q1471266
+asia-regions: Al-Mahrah Governorate | Q275752
+asia-regions: Al-Mahwit Governorate | Q388280
+asia-regions: Al-Qassim Province | Q1105411
+asia-regions: Al-Qādisiyyah Governorate | Q62987
+asia-regions: Al-Shahaniya | Q12188815
+asia-regions: Albay | Q13726
+asia-regions: Alborz province | Q392522
+asia-regions: Aleppo Governorate | Q214064
+asia-regions: Alif Alif Atoll | Q775323
+asia-regions: Alif Dhaalu Atoll | Q2316922
+asia-regions: Amman Governorate | Q472788
+asia-regions: Amnat Charoen province | Q243791
+asia-regions: An Giang province | Q36592
+asia-regions: Andaman and Nicobar Islands | Q40888
+asia-regions: Andhra Pradesh | Q1159
+asia-regions: Andijan Region | Q487384
+asia-regions: Ang Thong province | Q243795
+asia-regions: Anhui | Q40956
+asia-regions: Antique (province) | Q13727
+asia-regions: Aomori Prefecture | Q71699
+asia-regions: Apayao | Q13728
+asia-regions: Aqaba Governorate | Q260796
+asia-regions: Aragatsotn Province | Q17915
+asia-regions: Ararat Province | Q199880
+asia-regions: Ardabil province | Q134228
+asia-regions: Arkhangai Province | Q207809
+asia-regions: Armavir Province | Q201147
+asia-regions: Arunachal Pradesh | Q1162
+asia-regions: Ash Sharqiyah North Governorate | Q4501876
+asia-regions: Ash Sharqiyah South Governorate | Q4501894
+asia-regions: Asir | Q779855
+asia-regions: Assam | Q1164
+asia-regions: Astara District | Q269680
+asia-regions: Atauro | Q753794
+asia-regions: Attapeu province | Q503004
+asia-regions: Aurora (province) | Q13730
+asia-regions: Ayeyarwady Region | Q47047
+asia-regions: Baa Atoll | Q949513
+asia-regions: Baalbek-Hermel Governorate | Q787753
+asia-regions: Babek District | Q643895
+asia-regions: Babylon Governorate | Q59202
+asia-regions: Badakhshan Province | Q165376
+asia-regions: Badghis Province | Q172052
+asia-regions: Baghdad Governorate | Q191075
+asia-regions: Baghlan Province | Q170309
+asia-regions: Bagmati Province | Q25104015
+asia-regions: Bago Region | Q800124
+asia-regions: Balakan District | Q330850
+asia-regions: Bali | Q3125978
+asia-regions: Balkan Region | Q486073
+asia-regions: Balkh Province | Q121104
+asia-regions: Balochistan, Pakistan | Q163239
+asia-regions: Balqa Governorate | Q721431
+asia-regions: Bamyan Province | Q171382
+asia-regions: Bangka Belitung Islands | Q1866
+asia-regions: Bangsamoro | Q806550
+asia-regions: Banteay Meanchey province | Q3817
+asia-regions: Banten | Q3540
+asia-regions: Barda District | Q330857
+asia-regions: Barisal Division | Q459723
+asia-regions: Basilan | Q13737
+asia-regions: Basra Governorate | Q193551
+asia-regions: Bataan | Q13739
+asia-regions: Batanes | Q13740
+asia-regions: Batangas | Q13744
+asia-regions: Batken Region | Q487631
+asia-regions: Battambang province | Q810923
+asia-regions: Baucau Municipality | Q811132
+asia-regions: Bayan-Ölgii Province | Q191792
+asia-regions: Bayankhongor Province | Q276200
+asia-regions: Beirut Governorate | Q651688
+asia-regions: Belait District | Q40395
+asia-regions: Bengkulu | Q1890
+asia-regions: Benguet | Q13750
+asia-regions: Beqaa Governorate | Q319632
+asia-regions: Bethlehem Governorate | Q247037
+asia-regions: Beylagan District | Q330807
+asia-regions: Bicol Region | Q13662
+asia-regions: Bihar | Q1165
+asia-regions: Bilasuvar District | Q330834
+asia-regions: Biliran | Q13751
+asia-regions: Bobonaro Municipality | Q860913
+asia-regions: Bohol | Q13752
+asia-regions: Bokeo province | Q334884
+asia-regions: Bolikhamsai province | Q2403514
+asia-regions: Brunei–Muara District | Q153009
+asia-regions: Bueng Kan province | Q1001862
+asia-regions: Bukhara Region | Q487372
+asia-regions: Bukidnon | Q13753
+asia-regions: Bulacan | Q13755
+asia-regions: Bulgan Province | Q209774
+asia-regions: Bumthang District | Q463242
+asia-regions: Buriram province | Q327510
+asia-regions: Busan | Q16520
+asia-regions: Bushehr province | Q132945
+asia-regions: Bắc Ninh | Q33408
+asia-regions: Cagayan | Q13759
+asia-regions: Cagayan Valley | Q13615
+asia-regions: Calabarzon | Q13650
+asia-regions: Camarines Norte | Q13763
+asia-regions: Camarines Sur | Q13767
+asia-regions: Camiguin | Q13769
+asia-regions: Cao Bằng province | Q36865
+asia-regions: Capital Governorate (Kuwait) | Q1046645
+asia-regions: Capital Governorate, Bahrain | Q528953
+asia-regions: Capiz | Q13772
+asia-regions: Caraga | Q13704
+asia-regions: Catanduanes | Q13778
+asia-regions: Cavite | Q13785
+asia-regions: Cebu | Q13786
+asia-regions: Central District (Israel) | Q188785
+asia-regions: Central Java | Q3557
+asia-regions: Central Kalimantan | Q3891
+asia-regions: Central Luzon | Q13617
+asia-regions: Central Papua | Q12486766
+asia-regions: Central Province, Sri Lanka | Q190716
+asia-regions: Central Singapore Community Development Council | Q2544592
+asia-regions: Central Sulawesi | Q5065
+asia-regions: Central Visayas | Q13669
+asia-regions: Chachoengsao province | Q334906
+asia-regions: Chagang Province | Q272406
+asia-regions: Chaharmahal and Bakhtiari province | Q171702
+asia-regions: Chai Nat province | Q459759
+asia-regions: Chaiyaphum province | Q275377
+asia-regions: Champasak province | Q334888
+asia-regions: Changhua County | Q133865
+asia-regions: Chanthaburi province | Q327730
+asia-regions: Chhattisgarh | Q1168
+asia-regions: Chiang Mai province | Q233588
+asia-regions: Chiang Rai province | Q236419
+asia-regions: Chiayi | Q249995
+asia-regions: Chiayi County | Q166977
+asia-regions: Chiba Prefecture | Q80011
+asia-regions: Chin State | Q46910
+asia-regions: Chittagong Division | Q158087
+asia-regions: Chonburi province | Q207068
+asia-regions: Chongqing | Q11725
+asia-regions: Chukha District | Q652754
+asia-regions: Chumphon province | Q244695
+asia-regions: Chüy Region | Q486370
+asia-regions: Cordillera Administrative Region | Q13606
+asia-regions: Cotabato | Q13791
+asia-regions: Cova Lima Municipality | Q165575
+asia-regions: Cà Mau province | Q33354
+asia-regions: Cần Thơ | Q216075
+asia-regions: Da Nang | Q25282
+asia-regions: Dadra and Nagar Haveli and Daman and Diu | Q77997266
+asia-regions: Daegu | Q20927
+asia-regions: Daejeon | Q20921
+asia-regions: Dagana District | Q735146
+asia-regions: Daikundi Province | Q181220
+asia-regions: Damascus Governorate | Q2007044
+asia-regions: Daraa Governorate | Q1689560
+asia-regions: Darkhan-Uul Province | Q18827
+asia-regions: Dashkasan District | Q457494
+asia-regions: Davao Occidental | Q3656379
+asia-regions: Davao Oriental | Q13806
+asia-regions: Davao Region | Q13694
+asia-regions: Davao de Oro | Q13789
+asia-regions: Davao del Norte | Q13792
+asia-regions: Davao del Sur | Q13794
+asia-regions: Daşoguz Region | Q487393
+asia-regions: Deir al-Balah Governorate | Q592249
+asia-regions: Deir ez-Zor Governorate | Q232387
+asia-regions: Dhaalu Atoll | Q2290784
+asia-regions: Dhaka Division | Q330158
+asia-regions: Dhale Governorate | Q328187
+asia-regions: Dhamar Governorate | Q328193
+asia-regions: Dhi Qar Governorate | Q215649
+asia-regions: Dhofar | Q1207752
+asia-regions: Dili Municipality | Q860901
+asia-regions: Dinagat Islands | Q13807
+asia-regions: Districts under Central Government Jurisdiction | Q633490
+asia-regions: Diyala Governorate | Q217075
+asia-regions: Doha (municipality) | Q594208
+asia-regions: Dornod Province | Q207795
+asia-regions: Dornogovi Province | Q213272
+asia-regions: Duhok Governorate | Q189541
+asia-regions: Dundgovi Province | Q211835
+asia-regions: East Azerbaijan province | Q176081
+asia-regions: East Java | Q3586
+asia-regions: East Kalimantan | Q3899
+asia-regions: East Nusa Tenggara | Q5061
+asia-regions: Eastern Province, Saudi Arabia | Q953508
+asia-regions: Eastern Province, Sri Lanka | Q1046126
+asia-regions: Eastern Samar | Q13809
+asia-regions: Eastern Visayas | Q13675
+asia-regions: Ehime Prefecture | Q123376
+asia-regions: Emirate of Abu Dhabi | Q187712
+asia-regions: Emirate of Ajman | Q159477
+asia-regions: Emirate of Dubai | Q613
+asia-regions: Emirate of Fujairah | Q4091
+asia-regions: Emirate of Ras Al Khaimah | Q170024
+asia-regions: Emirate of Sharjah | Q188810
+asia-regions: Emirate of Umm Al Quwain | Q175021
+asia-regions: Erbil Governorate | Q213189
+asia-regions: Ermera Municipality | Q668171
+asia-regions: Faafu Atoll | Q2469227
+asia-regions: Farah Province | Q180330
+asia-regions: Fars province | Q1004666
+asia-regions: Farwaniya Governorate | Q1072757
+asia-regions: Faryab Province | Q173830
+asia-regions: Federal territories of Malaysia | Q1008803
+asia-regions: Fergana Region | Q487089
+asia-regions: Fujian | Q41705
+asia-regions: Fukui Prefecture | Q133879
+asia-regions: Fukuoka Prefecture | Q123258
+asia-regions: Fukushima Prefecture | Q71707
+asia-regions: Fuzuli District | Q331687
+asia-regions: Gaafu Alifu Atoll | Q1116203
+asia-regions: Gaafu Dhaalu Atoll | Q2640183
+asia-regions: Gadabay District | Q330749
+asia-regions: Gandaki Province | Q25104016
+asia-regions: Gangwon Province, South Korea | Q41071
+asia-regions: Ganja, Azerbaijan | Q131290
+asia-regions: Gansu | Q42392
+asia-regions: Gasa District | Q578294
+asia-regions: Gaza Governorate | Q762573
+asia-regions: Gegharkunik Province | Q199905
+asia-regions: Ghazni Province | Q180415
+asia-regions: Ghor Province | Q186392
+asia-regions: Gia Lai province | Q36662
+asia-regions: Gifu Prefecture | Q131277
+asia-regions: Gilan province | Q928828
+asia-regions: Gnaviyani Atoll | Q1811116
+asia-regions: Goa | Q1171
+asia-regions: Gobustan District | Q457508
+asia-regions: Golestan province | Q170041
+asia-regions: Goranboy District | Q330843
+asia-regions: Gorkhaland movement | Q260713
+asia-regions: Gorno-Badakhshan | Q207319
+asia-regions: Gorontalo | Q5067
+asia-regions: Govi-Altai Province | Q192945
+asia-regions: Govisümber Province | Q236333
+asia-regions: Goychay District | Q477163
+asia-regions: Goygol District | Q388087
+asia-regions: Guangdong | Q15175
+asia-regions: Guangxi | Q15176
+asia-regions: Guimaras | Q13810
+asia-regions: Guizhou | Q47097
+asia-regions: Gujarat | Q1061
+asia-regions: Gunma Prefecture | Q129499
+asia-regions: Gyeonggi Province | Q20937
+asia-regions: Haa Alif Atoll | Q2360912
+asia-regions: Haa Dhaalu Atoll | Q2360368
+asia-regions: Haa District | Q754448
+asia-regions: Hadhramaut Governorate | Q241135
+asia-regions: Haifa District | Q185845
+asia-regions: Hail Province, Saudi Arabia | Q243656
+asia-regions: Hainan | Q42200
+asia-regions: Haiphong | Q72818
+asia-regions: Hajigabul District | Q476690
+asia-regions: Hajjah Governorate | Q328158
+asia-regions: Halabja Governorate | Q15631321
+asia-regions: Hama Governorate | Q232355
+asia-regions: Hamadan province | Q187373
+asia-regions: Haryana | Q1174
+asia-regions: Hasakah Governorate | Q233914
+asia-regions: Hawalli Governorate | Q747432
+asia-regions: Hebei | Q21208
+asia-regions: Hebron Governorate | Q264180
+asia-regions: Heilongjiang | Q19206
+asia-regions: Helmand Province | Q173821
+asia-regions: Henan | Q43684
+asia-regions: Herat Province | Q182844
+asia-regions: Highland Papua | Q112810104
+asia-regions: Himachal Pradesh | Q1177
+asia-regions: Hiroshima Prefecture | Q617375
+asia-regions: Ho Chi Minh City | Q1854
+asia-regions: Hodeidah Governorate | Q275755
+asia-regions: Homs Governorate | Q214094
+asia-regions: Hong Kong | Q8646
+asia-regions: Hormozgan province | Q633659
+asia-regions: Houaphanh province | Q502997
+asia-regions: Hsinchu | Q249994
+asia-regions: Hsinchu County | Q74054
+asia-regions: Hualien County | Q249868
+asia-regions: Hubei | Q46862
+asia-regions: Hunan | Q45761
+asia-regions: Huế | Q36399
+asia-regions: Hyōgo Prefecture | Q130290
+asia-regions: Hà Tĩnh province | Q33351
+asia-regions: Hưng Yên province | Q36235
+asia-regions: Hải Hưng province | Q2107381
+asia-regions: Ibaraki Prefecture | Q83273
+asia-regions: Ibb Governorate | Q388274
+asia-regions: Idlib Governorate | Q233218
+asia-regions: Ifugao | Q13812
+asia-regions: Ilam province | Q170570
+asia-regions: Ilocos Norte | Q13813
+asia-regions: Ilocos Region | Q12933
+asia-regions: Ilocos Sur | Q12741
+asia-regions: Iloilo | Q13825
+asia-regions: Imishli District | Q343908
+asia-regions: Incheon | Q20934
+asia-regions: Inner Mongolia | Q41079
+asia-regions: Irbid Governorate | Q721441
+asia-regions: Isabela (province) | Q13826
+asia-regions: Isfahan province | Q1367759
+asia-regions: Ishikawa Prefecture | Q131281
+asia-regions: Ismayilli District | Q344252
+asia-regions: Issyk-Kul Region | Q487413
+asia-regions: Iwate Prefecture | Q48326
+asia-regions: Jabrayil District | Q457491
+asia-regions: Jahra Governorate | Q405701
+asia-regions: Jalal-Abad Region | Q487640
+asia-regions: Jalilabad District (Azerbaijan) | Q372795
+asia-regions: Jambi | Q2051
+asia-regions: Jammu and Kashmir (union territory) | Q66278313
+asia-regions: Jazan Province | Q269973
+asia-regions: Jeju Province | Q41164
+asia-regions: Jenin Governorate | Q519311
+asia-regions: Jeonnam-Gwangju | Q138870299
+asia-regions: Jerash Governorate | Q750270
+asia-regions: Jericho Governorate | Q658527
+asia-regions: Jerusalem District | Q192232
+asia-regions: Jerusalem Governorate | Q941828
+asia-regions: Jharkhand | Q1184
+asia-regions: Jiangsu | Q16963
+asia-regions: Jiangxi | Q57052
+asia-regions: Jilin | Q45208
+asia-regions: Jizzakh Region | Q488811
+asia-regions: Johor | Q183032
+asia-regions: Judea and Samaria Area | Q513200
+asia-regions: Julfa District | Q644035
+asia-regions: Juzjan Province | Q183036
+asia-regions: Kaafu Atoll | Q1468407
+asia-regions: Kabul Province | Q188933
+asia-regions: Kachin State | Q140646
+asia-regions: Kagawa Prefecture | Q161454
+asia-regions: Kagoshima Prefecture | Q15701
+asia-regions: Kalasin province | Q382144
+asia-regions: Kalbajar District | Q457513
+asia-regions: Kalinga (province) | Q13827
+asia-regions: Kamphaeng Phet province | Q273807
+asia-regions: Kampong Cham province | Q142258
+asia-regions: Kampong Chhnang province | Q877468
+asia-regions: Kampong Speu province | Q652867
+asia-regions: Kampong Thom province | Q502148
+asia-regions: Kampot province | Q748470
+asia-regions: Kanagawa Prefecture | Q127513
+asia-regions: Kanchanaburi province | Q275740
+asia-regions: Kandahar Province | Q173808
+asia-regions: Kandal province | Q466031
+asia-regions: Kangarli District | Q734030
+asia-regions: Kangwon Province, North Korea | Q41416
+asia-regions: Kaohsiung | Q181557
+asia-regions: Kapisa Province | Q173816
+asia-regions: Karak Governorate | Q735245
+asia-regions: Karbala Governorate | Q214104
+asia-regions: Karnali Province | Q25104017
+asia-regions: Karnataka | Q1185
+asia-regions: Kayah State | Q652845
+asia-regions: Kayin State | Q495342
+asia-regions: Kedah | Q188947
+asia-regions: Keelung | Q249996
+asia-regions: Kelantan | Q185944
+asia-regions: Kep province | Q852089
+asia-regions: Kerala | Q1186
+asia-regions: Kerman province | Q165352
+asia-regions: Kermanshah province | Q174010
+asia-regions: Keserwan-Jbeil Governorate | Q56345291
+asia-regions: Khachmaz District | Q6398826
+asia-regions: Khammouane province | Q506641
+asia-regions: Khan Yunis Governorate | Q948026
+asia-regions: Khatlon Region | Q633511
+asia-regions: Khentii Province | Q239040
+asia-regions: Khizi District | Q476708
+asia-regions: Khojaly District | Q330790
+asia-regions: Khojavend District | Q330813
+asia-regions: Khon Kaen province | Q327533
+asia-regions: Khorazm Region | Q487561
+asia-regions: Khost Province | Q185752
+asia-regions: Khovd Province | Q194098
+asia-regions: Khulna Division | Q501696
+asia-regions: Khuzestan province | Q241119
+asia-regions: Khyber Pakhtunkhwa | Q183314
+asia-regions: Khánh Hòa province | Q33369
+asia-regions: Khövsgöl Province | Q244788
+asia-regions: Kinmen | Q249870
+asia-regions: Kirkuk Governorate | Q193268
+asia-regions: Koh Kong province | Q466000
+asia-regions: Kohgiluyeh and Boyer-Ahmad province | Q180068
+asia-regions: Koshi Province | Q25104008
+asia-regions: Kotayk Province | Q4511
+asia-regions: Krabi province | Q236769
+asia-regions: Kratié province | Q785896
+asia-regions: Kumamoto Prefecture | Q130308
+asia-regions: Kunar Province | Q188147
+asia-regions: Kunduz Province | Q186418
+asia-regions: Kurdamir District | Q688589
+asia-regions: Kurdistan province | Q134386
+asia-regions: Kyoto Prefecture | Q120730
+asia-regions: Kōchi Prefecture | Q134093
+asia-regions: La Union | Q13829
+asia-regions: Laamu Atoll | Q1996432
+asia-regions: Lachin District | Q301832
+asia-regions: Ladakh | Q200667
+asia-regions: Laghman Province | Q185442
+asia-regions: Laguna (province) | Q13840
+asia-regions: Lahej Governorate | Q388318
+asia-regions: Lai Châu province | Q36409
+asia-regions: Lakshadweep | Q26927
+asia-regions: Lampang province | Q240495
+asia-regions: Lamphun province | Q240540
+asia-regions: Lampung | Q2110
+asia-regions: Lanao del Norte | Q13841
+asia-regions: Lanao del Sur | Q13843
+asia-regions: Lankaran | Q228811
+asia-regions: Lankaran District | Q269986
+asia-regions: Latakia Governorate | Q233236
+asia-regions: Lautém Municipality | Q686554
+asia-regions: Lebap Region | Q487389
+asia-regions: Lerik District | Q688626
+asia-regions: Leyte (province) | Q13844
+asia-regions: Lhaviyani Atoll | Q1390048
+asia-regions: Lhuntse District | Q598793
+asia-regions: Liaoning | Q43934
+asia-regions: Liquiçá Municipality | Q860897
+asia-regions: Loei province | Q275388
+asia-regions: Logar Province | Q6667298
+asia-regions: Lopburi province | Q336122
+asia-regions: Lorestan province | Q1131727
+asia-regions: Lori Province | Q200350
+asia-regions: Luang Namtha province | Q948691
+asia-regions: Luang Prabang province | Q747881
+asia-regions: Lumbini province | Q25104014
+asia-regions: Lào Cai province | Q36446
+asia-regions: Lâm Đồng province | Q36721
+asia-regions: Lạng Sơn province | Q33403
+asia-regions: Ma'an Governorate | Q606340
+asia-regions: Macau | Q14773
+asia-regions: Madaba Governorate | Q750447
+asia-regions: Madhesh Province | Q25104009
+asia-regions: Madhya Pradesh | Q1188
+asia-regions: Mae Hong Son province | Q269270
+asia-regions: Mafraq Governorate | Q854871
+asia-regions: Magway Region | Q833013
+asia-regions: Maha Sarakham province | Q468554
+asia-regions: Maharashtra | Q1191
+asia-regions: Maidan Wardak Province | Q183056
+asia-regions: Malacca | Q185221
+asia-regions: Maluku (province) | Q5093
+asia-regions: Manatuto Municipality | Q860630
+asia-regions: Mandalay Region | Q119494
+asia-regions: Manipur | Q1193
+asia-regions: Manufahi Municipality | Q629934
+asia-regions: Marib Governorate | Q498465
+asia-regions: Marinduque | Q13846
+asia-regions: Markazi province | Q134417
+asia-regions: Mary Region | Q487401
+asia-regions: Masally District | Q476695
+asia-regions: Masbate | Q13847
+asia-regions: Maysan Governorate | Q213170
+asia-regions: Mazandaran province | Q308864
+asia-regions: Mecca Province | Q234167
+asia-regions: Medina Province, Saudi Arabia | Q236027
+asia-regions: Meemu Atoll | Q2210716
+asia-regions: Meghalaya | Q1195
+asia-regions: Metro Manila | Q13580
+asia-regions: Miaoli County | Q63706
+asia-regions: Mie Prefecture | Q128196
+asia-regions: Mimaropa | Q13658
+asia-regions: Mingachevir | Q230932
+asia-regions: Misamis Occidental | Q13857
+asia-regions: Misamis Oriental | Q13860
+asia-regions: Miyagi Prefecture | Q47896
+asia-regions: Miyazaki Prefecture | Q130300
+asia-regions: Mizoram | Q1502
+asia-regions: Mon State | Q818742
+asia-regions: Mondulkiri province | Q652830
+asia-regions: Mongar District | Q389734
+asia-regions: Mount Lebanon Governorate | Q216945
+asia-regions: Mountain Province | Q13861
+asia-regions: Mubarak Al-Kabeer (governorate) | Q913370
+asia-regions: Muharraq Governorate | Q375630
+asia-regions: Mukdahan province | Q335119
+asia-regions: Musandam Governorate | Q372144
+asia-regions: Muscat Governorate | Q544762
+asia-regions: Muthanna Governorate | Q212761
+asia-regions: Mymensingh Division | Q19594930
+asia-regions: Nabatieh Governorate | Q458417
+asia-regions: Nablus Governorate | Q1074138
+asia-regions: Naftalan, Azerbaijan | Q152825
+asia-regions: Nagaland | Q1599
+asia-regions: Nagano Prefecture | Q127877
+asia-regions: Nagasaki Prefecture | Q169376
+asia-regions: Najaf Governorate | Q192882
+asia-regions: Najran Province | Q464718
+asia-regions: Nakhchivan (city) | Q230104
+asia-regions: Nakhon Nayok province | Q466212
+asia-regions: Nakhon Pathom province | Q334841
+asia-regions: Nakhon Phanom province | Q468547
+asia-regions: Nakhon Ratchasima province | Q271737
+asia-regions: Nakhon Sawan province | Q239844
+asia-regions: Nakhon Si Thammarat province | Q244691
+asia-regions: Namangan Region | Q474876
+asia-regions: Nan province | Q244698
+asia-regions: Nangarhar Province | Q178471
+asia-regions: Nanjing | Q16666
+asia-regions: Nantou County | Q82357
+asia-regions: Nara Prefecture | Q131287
+asia-regions: Narathiwat province | Q271442
+asia-regions: Naryn Region | Q486375
+asia-regions: Navoiy Region | Q487570
+asia-regions: Neftchala District | Q688633
+asia-regions: Negeri Sembilan | Q213893
+asia-regions: Negros Island Region | Q17081785
+asia-regions: Negros Occidental | Q13862
+asia-regions: Negros Oriental | Q13863
+asia-regions: New Taipei City | Q244898
+asia-regions: Nghệ An province | Q36587
+asia-regions: Niigata Prefecture | Q132705
+asia-regions: Nimruz Province | Q183021
+asia-regions: Nineveh Governorate | Q189352
+asia-regions: Ningxia | Q57448
+asia-regions: Ninh Bình province | Q36900
+asia-regions: Nong Bua Lamphu province | Q261241
+asia-regions: Nong Khai province | Q327737
+asia-regions: Nonthaburi province | Q242932
+asia-regions: Noonu Atoll | Q2406322
+asia-regions: North Central Province, Sri Lanka | Q1057124
+asia-regions: North Chungcheong Province | Q41066
+asia-regions: North East Community Development Council | Q3710534
+asia-regions: North Gaza Governorate | Q181636
+asia-regions: North Governorate | Q390267
+asia-regions: North Gyeongsang Province | Q41154
+asia-regions: North Hamgyong Province | Q109361
+asia-regions: North Hwanghae Province | Q109342
+asia-regions: North Jeolla Province | Q41157
+asia-regions: North Kalimantan | Q3903
+asia-regions: North Khorasan province | Q180075
+asia-regions: North Maluku | Q5094
+asia-regions: North Pyongan Province | Q109348
+asia-regions: North Sulawesi | Q5068
+asia-regions: North Sumatra | Q2140
+asia-regions: North West Community Development Council | Q5784118
+asia-regions: North Western Province, Sri Lanka | Q876339
+asia-regions: Northern Borders Province | Q201781
+asia-regions: Northern District (Israel) | Q189942
+asia-regions: Northern Governorate | Q840445
+asia-regions: Northern Mindanao | Q13690
+asia-regions: Northern Province, Sri Lanka | Q598745
+asia-regions: Northern Samar | Q13864
+asia-regions: Nueva Ecija | Q13865
+asia-regions: Nueva Vizcaya | Q13866
+asia-regions: Nuristan Province | Q167485
+asia-regions: Occidental Mindoro | Q13867
+asia-regions: Oddar Meanchey province | Q629538
+asia-regions: Odisha | Q22048
+asia-regions: Oecusse | Q860639
+asia-regions: Oghuz District | Q643989
+asia-regions: Okayama Prefecture | Q132936
+asia-regions: Okinawa Prefecture | Q766445
+asia-regions: Ordubad District | Q512623
+asia-regions: Oriental Mindoro | Q13868
+asia-regions: Orkhon Province | Q234710
+asia-regions: Osaka Prefecture | Q122723
+asia-regions: Osh Region | Q231987
+asia-regions: Oudomxay province | Q465961
+asia-regions: Pahang | Q191346
+asia-regions: Pailin province | Q506646
+asia-regions: Paktia Province | Q182493
+asia-regions: Paktika Province | Q185575
+asia-regions: Palawan | Q13869
+asia-regions: Pampanga | Q13870
+asia-regions: Pangasinan | Q13871
+asia-regions: Panjshir Province | Q181235
+asia-regions: Papua (province) | Q5095
+asia-regions: Paro District | Q652784
+asia-regions: Parwan Province | Q188157
+asia-regions: Pathum Thani province | Q459748
+asia-regions: Pattani province | Q236781
+asia-regions: Pemagatshel District | Q167279
+asia-regions: Penang | Q188096
+asia-regions: Penghu County | Q198525
+asia-regions: Perak | Q188953
+asia-regions: Perlis | Q213467
+asia-regions: Phang Nga province | Q273306
+asia-regions: Phatthalung province | Q243808
+asia-regions: Phayao province | Q244618
+asia-regions: Phetchabun province | Q240520
+asia-regions: Phetchaburi province | Q244699
+asia-regions: Phichit province | Q237874
+asia-regions: Phitsanulok province | Q275781
+asia-regions: Phongsaly province | Q334868
+asia-regions: Phra Nakhon Si Ayutthaya province | Q476222
+asia-regions: Phrae province | Q244652
+asia-regions: Phuket province | Q182565
+asia-regions: Phú Thọ province | Q36610
+asia-regions: Pingtung County | Q194989
+asia-regions: Prachinburi province | Q321324
+asia-regions: Prachuap Khiri Khan province | Q244628
+asia-regions: Preah Sihanouk province | Q220966
+asia-regions: Preah Vihear province | Q502151
+asia-regions: Prey Veng province | Q856788
+asia-regions: Puducherry (union territory) | Q66743
+asia-regions: Punakha District | Q587062
+asia-regions: Punjab, India | Q22424
+asia-regions: Punjab, Pakistan | Q4478
+asia-regions: Pursat province | Q834464
+asia-regions: Qabala District | Q593872
+asia-regions: Qakh District | Q330796
+asia-regions: Qalqiliya Governorate | Q1074443
+asia-regions: Qashqadaryo Region | Q487577
+asia-regions: Qazax District | Q389381
+asia-regions: Qazvin province | Q1105893
+asia-regions: Qinghai | Q45833
+asia-regions: Qom province | Q131664
+asia-regions: Quba District (Azerbaijan) | Q457499
+asia-regions: Qubadli District | Q644048
+asia-regions: Quezon | Q13872
+asia-regions: Quirino | Q13873
+asia-regions: Quneitra Governorate | Q219690
+asia-regions: Qusar District | Q386506
+asia-regions: Quảng Ngãi province | Q33304
+asia-regions: Quảng Ninh | Q33396
+asia-regions: Quảng Trị province | Q36579
+asia-regions: Raa Atoll | Q1457965
+asia-regions: Rafah Governorate | Q1074341
+asia-regions: Rajasthan | Q1437
+asia-regions: Rajshahi Division | Q379382
+asia-regions: Rakhine State | Q233838
+asia-regions: Ramallah and al-Bireh Governorate | Q1093166
+asia-regions: Rangpur Division | Q876023
+asia-regions: Ranong province | Q236802
+asia-regions: Raqqa Governorate | Q235563
+asia-regions: Ratanakiri province | Q747846
+asia-regions: Ratchaburi province | Q335492
+asia-regions: Raymah Governorate | Q475033
+asia-regions: Rayong province | Q335221
+asia-regions: Razavi Khorasan province | Q587090
+asia-regions: Riau | Q2175
+asia-regions: Riau Islands | Q2223
+asia-regions: Rif Dimashq Governorate | Q232399
+asia-regions: Riyadh Province | Q1249255
+asia-regions: Rizal (province) | Q13874
+asia-regions: Roi Et province | Q625463
+asia-regions: Romblon | Q13875
+asia-regions: Ryanggang Province | Q110171
+asia-regions: Sa Kaeo province | Q381889
+asia-regions: Saada Governorate | Q275732
+asia-regions: Saatly District | Q601105
+asia-regions: Sabah | Q179029
+asia-regions: Sabaragamuwa Province | Q853272
+asia-regions: Sabirabad District | Q382132
+asia-regions: Sadarak District | Q641468
+asia-regions: Saga Prefecture | Q160420
+asia-regions: Sagaing Region | Q847289
+asia-regions: Sainyabuli province | Q465929
+asia-regions: Saitama Prefecture | Q128186
+asia-regions: Sakon Nakhon province | Q382125
+asia-regions: Saladin Governorate | Q190131
+asia-regions: Salavan province | Q302656
+asia-regions: Salfit Governorate | Q926530
+asia-regions: Salyan District (Azerbaijan) | Q457485
+asia-regions: Samangan Province | Q183015
+asia-regions: Samar (province) | Q13876
+asia-regions: Samarkand Region | Q487532
+asia-regions: Samdrup Jongkhar District | Q728929
+asia-regions: Samtse District | Q728917
+asia-regions: Samukh District | Q498437
+asia-regions: Samut Prakan province | Q271529
+asia-regions: Samut Sakhon province | Q334686
+asia-regions: Samut Songkhram province | Q459742
+asia-regions: Sanaa Governorate | Q388291
+asia-regions: Sar-e-Pol Province | Q182487
+asia-regions: Saraburi province | Q337627
+asia-regions: Sarangani | Q13877
+asia-regions: Sarawak | Q170462
+asia-regions: Sarpang District | Q728947
+asia-regions: Satun province | Q236263
+asia-regions: Savannakhet province | Q465940
+asia-regions: Seenu Atoll | Q353375
+asia-regions: Sejong City | Q20929
+asia-regions: Sekong province | Q585707
+asia-regions: Selangor | Q189710
+asia-regions: Selenge Province | Q234680
+asia-regions: Semnan province | Q168949
+asia-regions: Shaanxi | Q47974
+asia-regions: Shabran District | Q387994
+asia-regions: Shabwah Governorate | Q328180
+asia-regions: Shahbuz District | Q388081
+asia-regions: Shaki District | Q330864
+asia-regions: Shaki, Azerbaijan | Q234783
+asia-regions: Shamakhi District | Q330839
+asia-regions: Shamkir District | Q467491
+asia-regions: Shan State | Q456847
+asia-regions: Shandong | Q43407
+asia-regions: Shanghai | Q8686
+asia-regions: Shanxi | Q46913
+asia-regions: Sharur District | Q390820
+asia-regions: Shaviyani Atoll | Q2190334
+asia-regions: Shiga Prefecture | Q131358
+asia-regions: Shimane Prefecture | Q132751
+asia-regions: Shirak Province | Q201063
+asia-regions: Shizuoka Prefecture | Q131320
+asia-regions: Shusha District | Q388960
+asia-regions: Sichuan | Q19770
+asia-regions: Siem Reap province | Q652818
+asia-regions: Sikkim | Q1505
+asia-regions: Sindh | Q37211
+asia-regions: Sing Buri province | Q334836
+asia-regions: Siquijor | Q13879
+asia-regions: Sirdaryo Region | Q487547
+asia-regions: Sisaket province | Q380761
+asia-regions: Sistan and Baluchestan province | Q939575
+asia-regions: Siyazan District | Q820940
+asia-regions: Soccsksargen | Q13701
+asia-regions: Socotra Governorate | Q15728745
+asia-regions: Songkhla province | Q235574
+asia-regions: Sorsogon | Q13881
+asia-regions: South Chungcheong Province | Q41070
+asia-regions: South Cotabato | Q13882
+asia-regions: South East Community Development Council | Q1687545
+asia-regions: South Governorate | Q223643
+asia-regions: South Gyeongsang Province | Q41151
+asia-regions: South Hamgyong Province | Q109368
+asia-regions: South Hwanghae Province | Q626052
+asia-regions: South Kalimantan | Q3906
+asia-regions: South Khorasan province | Q171551
+asia-regions: South Papua | Q61439296
+asia-regions: South Pyongan Province | Q109380
+asia-regions: South Sulawesi | Q5078
+asia-regions: South Sumatra | Q2271
+asia-regions: South West Community Development Council | Q5784126
+asia-regions: Southeast Sulawesi | Q5075
+asia-regions: Southern District (Israel) | Q188781
+asia-regions: Southern Governorate | Q838532
+asia-regions: Southern Leyte | Q13884
+asia-regions: Southern Province, Sri Lanka | Q876308
+asia-regions: Southwest Papua | Q115253263
+asia-regions: Special Region of Yogyakarta | Q3741
+asia-regions: Stepanakert | Q129352
+asia-regions: Stung Treng province | Q837889
+asia-regions: Sudurpashchim Province | Q25104019
+asia-regions: Sughd Region | Q241582
+asia-regions: Sukhothai province | Q380764
+asia-regions: Sulaymaniyah Governorate | Q213182
+asia-regions: Sultan Kudarat | Q13885
+asia-regions: Sulu | Q13887
+asia-regions: Sumgait | Q179833
+asia-regions: Suphan Buri province | Q272247
+asia-regions: Surat Thani province | Q240463
+asia-regions: Surigao del Norte | Q13889
+asia-regions: Surigao del Sur | Q13891
+asia-regions: Surin province | Q380757
+asia-regions: Surxondaryo Region | Q487537
+asia-regions: Suwayda Governorate | Q236797
+asia-regions: Svay Rieng province | Q751864
+asia-regions: Sylhet Division | Q459732
+asia-regions: Syunik Province | Q2523428
+asia-regions: Sükhbaatar Province | Q244804
+asia-regions: Sơn La province | Q33379
+asia-regions: Tabuk Province | Q1315953
+asia-regions: Tafilah Governorate | Q750259
+asia-regions: Taichung | Q245023
+asia-regions: Tainan | Q140631
+asia-regions: Taitung County | Q249904
+asia-regions: Taiz Governorate | Q388330
+asia-regions: Tak province | Q275758
+asia-regions: Takhar Province | Q186395
+asia-regions: Takéo province | Q613345
+asia-regions: Talas Region | Q109838
+asia-regions: Tamil Nadu | Q1445
+asia-regions: Tanintharyi Region | Q843954
+asia-regions: Taoyuan, Taiwan | Q115256
+asia-regions: Tarlac | Q13892
+asia-regions: Tartar District | Q477168
+asia-regions: Tartus Governorate | Q232382
+asia-regions: Tashkent Region | Q487585
+asia-regions: Tavush Province | Q201140
+asia-regions: Tawi-Tawi | Q13893
+asia-regions: Tboung Khmum province | Q15623578
+asia-regions: Tehran province | Q590866
+asia-regions: Tel Aviv District | Q192811
+asia-regions: Telangana | Q677037
+asia-regions: Temburong District | Q263285
+asia-regions: Terengganu | Q189701
+asia-regions: Thaa Atoll | Q2709118
+asia-regions: Thanh Hóa province | Q36512
+asia-regions: Thimphu District | Q254889
+asia-regions: Thái Nguyên province | Q26575
+asia-regions: Tianjin | Q11736
+asia-regions: Tibet Autonomous Region | Q17269
+asia-regions: Tochigi Prefecture | Q44843
+asia-regions: Tokushima Prefecture | Q160734
+asia-regions: Tottori Prefecture | Q133935
+asia-regions: Tovuz District | Q388980
+asia-regions: Toyama Prefecture | Q132929
+asia-regions: Trang province | Q243805
+asia-regions: Trashigang District | Q652773
+asia-regions: Trashiyangtse District | Q600200
+asia-regions: Trat province | Q241884
+asia-regions: Tripura | Q1363
+asia-regions: Trongsa District | Q728938
+asia-regions: Tsirang District | Q728922
+asia-regions: Tubas Governorate | Q948228
+asia-regions: Tulkarm Governorate | Q1093157
+asia-regions: Tutong District | Q40398
+asia-regions: Tuyên Quang province | Q2332060
+asia-regions: Tây Ninh province | Q36608
+asia-regions: Töv Province | Q276195
+asia-regions: Ubon Ratchathani province | Q629024
+asia-regions: Udon Thani province | Q380752
+asia-regions: Ujar District | Q476703
+asia-regions: Ulsan | Q41278
+asia-regions: Umm Salal | Q990414
+asia-regions: Uruzgan Province | Q183028
+asia-regions: Uthai Thani province | Q244649
+asia-regions: Uttar Pradesh | Q1498
+asia-regions: Uttaradit province | Q273794
+asia-regions: Uttarakhand | Q1499
+asia-regions: Uva Province | Q876293
+asia-regions: Uvs Province | Q192942
+asia-regions: Vaavu Atoll | Q2709111
+asia-regions: Vayots Dzor Province | Q200124
+asia-regions: Vientiane Prefecture | Q390377
+asia-regions: Vientiane province | Q720066
+asia-regions: Viqueque Municipality | Q610726
+asia-regions: Vĩnh Long province | Q7333405
+asia-regions: Wakayama Prefecture | Q131314
+asia-regions: Wangdue Phodrang District | Q728933
+asia-regions: Wasit Governorate | Q189747
+asia-regions: West Azerbaijan province | Q134411
+asia-regions: West Bengal | Q1356
+asia-regions: West Java | Q3724
+asia-regions: West Kalimantan | Q3916
+asia-regions: West Nusa Tenggara | Q5062
+asia-regions: West Papua (province) | Q5096
+asia-regions: West Sulawesi | Q5082
+asia-regions: West Sumatra | Q2772
+asia-regions: Western Province, Sri Lanka | Q856686
+asia-regions: Western Visayas | Q13665
+asia-regions: Xaisomboun province | Q20202028
+asia-regions: Xiangkhouang | Q465947
+asia-regions: Xinjiang | Q34800
+asia-regions: Yala province | Q242977
+asia-regions: Yamagata Prefecture | Q125863
+asia-regions: Yamaguchi Prefecture | Q127264
+asia-regions: Yamanashi Prefecture | Q132720
+asia-regions: Yangon Region | Q856781
+asia-regions: Yardimli District | Q127255
+asia-regions: Yasothon province | Q506598
+asia-regions: Yazd province | Q170568
+asia-regions: Yevlakh | Q175459
+asia-regions: Yevlakh District | Q458524
+asia-regions: Yilan County, Taiwan | Q237258
+asia-regions: Yunlin County | Q153221
+asia-regions: Yunnan | Q43194
+asia-regions: Zabul Province | Q139126
+asia-regions: Zagatala District | Q147553
+asia-regions: Zambales | Q13895
+asia-regions: Zamboanga Peninsula | Q13682
+asia-regions: Zamboanga Sibugay | Q13902
+asia-regions: Zamboanga del Norte | Q13899
+asia-regions: Zamboanga del Sur | Q13900
+asia-regions: Zangilan District | Q249252
+asia-regions: Zanjan province | Q146726
+asia-regions: Zardab District | Q249293
+asia-regions: Zarqa Governorate | Q721445
+asia-regions: Zavkhan Province | Q167764
+asia-regions: Zhejiang | Q16967
+asia-regions: Zhemgang District | Q197564
+asia-regions: Ömnögovi Province | Q235579
+asia-regions: Övörkhangai Province | Q234713
+asia-regions: Điện Biên province | Q36955
+asia-regions: Đắk Lắk province | Q36690
+asia-regions: Đồng Nai | Q33271
+asia-regions: Đồng Tháp province | Q36676
+asia-regions: Ōita Prefecture | Q133924
+asia-regions: Şirvan, Azerbaijan | Q241116
+
+africa-countries: Algeria | Q262
+africa-countries: Angola | Q916
+africa-countries: Benin | Q962
+africa-countries: Botswana | Q963
+africa-countries: Burkina Faso | Q965
+africa-countries: Burundi | Q967
+africa-countries: Cameroon | Q1009
+africa-countries: Cape Verde | Q1011
+africa-countries: Central African Republic | Q929
+africa-countries: Chad | Q657
+africa-countries: Comoros | Q970
+africa-countries: Democratic Republic of the Congo | Q974
+africa-countries: Djibouti | Q977
+africa-countries: Egypt | Q79
+africa-countries: Equatorial Guinea | Q983
+africa-countries: Eritrea | Q986
+africa-countries: Eswatini | Q1050
+africa-countries: Ethiopia | Q115
+africa-countries: Gabon | Q1000
+africa-countries: Ghana | Q117
+africa-countries: Guinea | Q1006
+africa-countries: Guinea-Bissau | Q1007
+africa-countries: Ivory Coast | Q1008
+africa-countries: Kenya | Q114
+africa-countries: Lesotho | Q1013
+africa-countries: Liberia | Q1014
+africa-countries: Libya | Q1016
+africa-countries: Madagascar | Q1019
+africa-countries: Malawi | Q1020
+africa-countries: Mali | Q912
+africa-countries: Mauritania | Q1025
+africa-countries: Mauritius | Q1027
+africa-countries: Morocco | Q1028
+africa-countries: Mozambique | Q1029
+africa-countries: Namibia | Q1030
+africa-countries: Niger | Q1032
+africa-countries: Nigeria | Q1033
+africa-countries: Republic of the Congo | Q971
+africa-countries: Rwanda | Q1037
+africa-countries: Senegal | Q1041
+africa-countries: Seychelles | Q1042
+africa-countries: Sierra Leone | Q1044
+africa-countries: Somalia | Q1045
+africa-countries: South Africa | Q258
+africa-countries: South Sudan | Q958
+africa-countries: Sudan | Q1049
+africa-countries: São Tomé and Príncipe | Q1039
+africa-countries: Tanzania | Q924
+africa-countries: The Gambia | Q1005
+africa-countries: Togo | Q945
+africa-countries: Tunisia | Q948
+africa-countries: Uganda | Q1036
+africa-countries: Zambia | Q953
+africa-countries: Zimbabwe | Q954
+
+africa-capitals: Abuja | Q3787
+africa-capitals: Accra | Q3761
+africa-capitals: Addis Ababa | Q3624
+africa-capitals: Algiers | Q3561
+africa-capitals: Antananarivo | Q3915
+africa-capitals: Asmara | Q3642
+africa-capitals: Bamako | Q3703
+africa-capitals: Bangui | Q3832
+africa-capitals: Banjul | Q3726
+africa-capitals: Bissau | Q3739
+africa-capitals: Bloemfontein | Q37701
+africa-capitals: Brazzaville | Q3844
+africa-capitals: Cairo | Q85
+africa-capitals: Cape Town | Q5465
+africa-capitals: Ciudad de la Paz | Q1140136
+africa-capitals: Conakry | Q3733
+africa-capitals: Cotonou | Q43595
+africa-capitals: Dakar | Q3718
+africa-capitals: Djibouti City | Q3604
+africa-capitals: Dodoma | Q3866
+africa-capitals: Freetown | Q3780
+africa-capitals: Gaborone | Q3919
+africa-capitals: Gitega | Q167551
+africa-capitals: Harare | Q3921
+africa-capitals: Juba | Q1947
+africa-capitals: Kampala | Q3894
+africa-capitals: Khartoum | Q1963
+africa-capitals: Kigali | Q3859
+africa-capitals: Kinshasa | Q3838
+africa-capitals: Libreville | Q3825
+africa-capitals: Lilongwe | Q3876
+africa-capitals: Lobamba | Q101418
+africa-capitals: Lomé | Q3792
+africa-capitals: Luanda | Q3897
+africa-capitals: Lusaka | Q3881
+africa-capitals: Maputo | Q3889
+africa-capitals: Maseru | Q3909
+africa-capitals: Mbabane | Q3904
+africa-capitals: Mogadishu | Q2449
+africa-capitals: Monrovia | Q3748
+africa-capitals: Moroni, Comoros | Q3901
+africa-capitals: N'Djamena | Q3659
+africa-capitals: Nairobi | Q3870
+africa-capitals: Niamey | Q3674
+africa-capitals: Nouakchott | Q3688
+africa-capitals: Ouagadougou | Q3777
+africa-capitals: Port Louis | Q3929
+africa-capitals: Porto-Novo | Q3799
+africa-capitals: Praia | Q3751
+africa-capitals: Pretoria | Q3926
+africa-capitals: Rabat | Q3551
+africa-capitals: São Tomé | Q3932
+africa-capitals: Tripoli, Libya | Q3579
+africa-capitals: Tunis | Q3572
+africa-capitals: Victoria, Seychelles | Q3940
+africa-capitals: Windhoek | Q3935
+africa-capitals: Yamoussoukro | Q3768
+africa-capitals: Yaoundé | Q3808
+
+africa-regions: Abia State | Q320852
+africa-regions: Abyei | Q336494
+africa-regions: Adamawa Region | Q351514
+africa-regions: Adamawa State | Q337514
+africa-regions: Adrar Province | Q188166
+africa-regions: Adrar region | Q366626
+africa-regions: Afar Region | Q193494
+africa-regions: Aflou Province | Q136956694
+africa-regions: Agadez Region | Q389944
+africa-regions: Ahafo Region | Q48804007
+africa-regions: Ajdabiya District | Q1640928
+africa-regions: Akwa Ibom State | Q424388
+africa-regions: Al Qadarif State | Q309478
+africa-regions: Al Wahat District | Q26000
+africa-regions: Alaotra-Mangoro | Q1352996
+africa-regions: Alexandria Governorate | Q29943
+africa-regions: Algiers Province | Q141026
+africa-regions: Ali Sabieh Region | Q821008
+africa-regions: Alibori Department | Q29165
+africa-regions: Amhara Region | Q203009
+africa-regions: Amoron'i Mania | Q474134
+africa-regions: Analamanga | Q484625
+africa-regions: Analanjirofo | Q178449
+africa-regions: Anambra State | Q117714
+africa-regions: Androy | Q218981
+africa-regions: Anjouan | Q231324
+africa-regions: Annaba Province | Q213944
+africa-regions: Anse Boileau | Q569453
+africa-regions: Anse Etoile | Q387293
+africa-regions: Anse Royale | Q3241674
+africa-regions: Anse aux Pins | Q569458
+africa-regions: Anseba region | Q569468
+africa-regions: Anôsy | Q16045730
+africa-regions: Ariana Governorate | Q233116
+africa-regions: Arta Region | Q705941
+africa-regions: Aru Territory | Q4801978
+africa-regions: Arusha Region | Q329261
+africa-regions: Ashanti Region | Q398417
+africa-regions: Assaba region | Q738546
+africa-regions: Aswan Governorate | Q29937
+africa-regions: Asyut Governorate | Q29965
+africa-regions: Atacora Department | Q29154
+africa-regions: Atlantique Department | Q29147
+africa-regions: Atsimo-Andrefana | Q757781
+africa-regions: Atsimo-Atsinanana | Q757782
+africa-regions: Atsinanana | Q757783
+africa-regions: Au Cap | Q2667004
+africa-regions: Aïn Defla Province | Q168953
+africa-regions: Aïn Oussera Province | Q136806466
+africa-regions: Aïn Témouchent Province | Q233670
+africa-regions: Bahr el Gazel (province of Chad) | Q1050621
+africa-regions: Baie Lazare | Q2494551
+africa-regions: Baie Saint Anne | Q803716
+africa-regions: Bamingui-Bangoran | Q741025
+africa-regions: Bandiagara Region | Q130581074
+africa-regions: Bani Walid District | Q1366684
+africa-regions: Bankui Region | Q527093
+africa-regions: Barika Province | Q131588587
+africa-regions: Baringo County | Q808201
+africa-regions: Bas-Sassandra District | Q20980352
+africa-regions: Bas-Uélé | Q652056
+africa-regions: Basse-Kotto | Q810484
+africa-regions: Batha (region) | Q180414
+africa-regions: Batna Province | Q215452
+africa-regions: Bauchi State | Q503936
+africa-regions: Bayelsa State | Q532153
+africa-regions: Beau Vallon, Seychelles | Q7479348
+africa-regions: Beheira Governorate | Q30630
+africa-regions: Bel Air, Seychelles | Q815077
+africa-regions: Bel Ombre, Seychelles | Q3245439
+africa-regions: Ben Arous Governorate | Q238555
+africa-regions: Benghazi District | Q33507
+africa-regions: Bengo Province | Q191299
+africa-regions: Benguela Province | Q212786
+africa-regions: Beni Mellal-Khenifra | Q19953016
+africa-regions: Beni Suef Governorate | Q30683
+africa-regions: Beni Territory | Q2895850
+africa-regions: Benishangul-Gumuz Region | Q207635
+africa-regions: Benue State | Q429908
+africa-regions: Berea District | Q737086
+africa-regions: Betsiboka | Q832223
+africa-regions: Bioko Norte | Q845834
+africa-regions: Bioko Sur | Q845817
+africa-regions: Bir El Ater Province | Q136956698
+africa-regions: Biskra Province | Q458402
+africa-regions: Bizerte Governorate | Q241129
+africa-regions: Bié Province | Q213977
+africa-regions: Blida Province | Q233637
+africa-regions: Blue Nile State | Q309489
+africa-regions: Boeny | Q740164
+africa-regions: Boké Region | Q862611
+africa-regions: Bomet County | Q891952
+africa-regions: Bomi County | Q844127
+africa-regions: Bondo, Democratic Republic of the Congo | Q2909998
+africa-regions: Bong County | Q877578
+africa-regions: Bongolava | Q679739
+africa-regions: Bono East Region | Q60764358
+africa-regions: Bono Region | Q64685186
+africa-regions: Bordj Badji Mokhtar Province | Q76592938
+africa-regions: Bordj Bou Arréridj Province | Q266411
+africa-regions: Borgou Department | Q29136
+africa-regions: Borkou (region of Chad) | Q1139666
+africa-regions: Borno State | Q130626
+africa-regions: Bou Saâda Province | Q131925452
+africa-regions: Bouenza Department | Q827015
+africa-regions: Bougouni Region | Q130390762
+africa-regions: Boumerdès Province | Q236752
+africa-regions: Bouïra Province | Q233655
+africa-regions: Brakna region | Q12632
+africa-regions: Brong-Ahafo region | Q397737
+africa-regions: Bujumbura Province | Q15478219
+africa-regions: Bungoma County | Q2928204
+africa-regions: Burunga | Q131844612
+africa-regions: Busia County | Q1017519
+africa-regions: Butha-Buthe District | Q535632
+africa-regions: Butnan District | Q25931
+africa-regions: Béchar Province | Q215467
+africa-regions: Béja Governorate | Q276576
+africa-regions: Béjaïa Province | Q233665
+africa-regions: Béni Abbès Province | Q21606902
+africa-regions: Cabinda Province | Q168787
+africa-regions: Cabo Delgado Province | Q466538
+africa-regions: Cairo Governorate | Q30805
+africa-regions: Casablanca-Settat | Q19843788
+africa-regions: Cascade, Seychelles | Q1928685
+africa-regions: Central Darfur | Q4116493
+africa-regions: Central District (Botswana) | Q57525
+africa-regions: Central Equatoria | Q487709
+africa-regions: Central Ethiopia Regional State | Q122415622
+africa-regions: Central Province, Zambia | Q190718
+africa-regions: Central Region (Ghana) | Q846323
+africa-regions: Central Region, Malawi | Q860758
+africa-regions: Central Region, Uganda | Q429685
+africa-regions: Central River Division | Q824431
+africa-regions: Central region (Eritrea) | Q27710
+africa-regions: Centrale Region, Togo | Q316220
+africa-regions: Centre Region (Cameroon) | Q739951
+africa-regions: Centro Sur | Q845823
+africa-regions: Chari-Baguirmi (province) | Q843975
+africa-regions: Chlef Province | Q231752
+africa-regions: Chobe District | Q165536
+africa-regions: Collines Department | Q29141
+africa-regions: Comoé District | Q16629374
+africa-regions: Constantine Province | Q232043
+africa-regions: Copperbelt Province | Q1131523
+africa-regions: Couffo Department | Q29173
+africa-regions: Cross River State | Q739676
+africa-regions: Cuando Cubango Province | Q215268
+africa-regions: Cuando Province | Q131753762
+africa-regions: Cuanza Norte Province | Q216834
+africa-regions: Cuanza Sul Province | Q216998
+africa-regions: Cubango Province | Q131759114
+africa-regions: Cunene Province | Q216987
+africa-regions: Cuvette Department | Q780884
+africa-regions: Cuvette-Ouest Department | Q125711
+africa-regions: Dakahlia Governorate | Q31068
+africa-regions: Dakar region | Q856268
+africa-regions: Dakhla-Oued Ed-Dahab | Q21235104
+africa-regions: Dakhlet Nouadhibou region | Q859573
+africa-regions: Damietta Governorate | Q30644
+africa-regions: Dar es Salaam Region | Q557539
+africa-regions: Delta State | Q503910
+africa-regions: Denguélé District | Q20980374
+africa-regions: Derna District | Q26124
+africa-regions: Diana Region | Q1143947
+africa-regions: Diffa Region | Q1053302
+africa-regions: Dikhil Region | Q283979
+africa-regions: Diourbel region | Q856261
+africa-regions: Dioïla Region | Q131468014
+africa-regions: Dire Dawa | Q193486
+africa-regions: Djanet Province | Q77101547
+africa-regions: Djelfa Province | Q233233
+africa-regions: Djibloho | Q28814758
+africa-regions: Djugu territory | Q22697696
+africa-regions: Djôrô Region | Q429149
+africa-regions: Dodoma Region | Q213268
+africa-regions: Donga Department | Q29161
+africa-regions: Dosso Region | Q850055
+africa-regions: Douentza Region | Q130755512
+africa-regions: Draa-Tafilalet | Q19950954
+africa-regions: East Darfur | Q3545641
+africa-regions: East Region (Cameroon) | Q845168
+africa-regions: East, Guinea-Bissau | Q13378473
+africa-regions: Eastern Cape | Q130840
+africa-regions: Eastern Equatoria | Q488519
+africa-regions: Eastern Province, Rwanda | Q853152
+africa-regions: Eastern Province, Sierra Leone | Q1050497
+africa-regions: Eastern Province, Zambia | Q823810
+africa-regions: Eastern Region (Ghana) | Q405670
+africa-regions: Eastern Region, Uganda | Q2559220
+africa-regions: Ebonyi State | Q506808
+africa-regions: Edo State | Q682704
+africa-regions: Ekiti State | Q534917
+africa-regions: El Abiodh Sidi Cheikh Province | Q136956700
+africa-regions: El Bayadh Province | Q235703
+africa-regions: El Kantara Province | Q136956697
+africa-regions: El M'Ghair Province | Q77103173
+africa-regions: El Menia Province | Q76520264
+africa-regions: El Oued Province | Q233651
+africa-regions: El Taref Province | Q236788
+africa-regions: Elgeyo-Marakwet County | Q15216433
+africa-regions: Embu County | Q1335242
+africa-regions: English River, Seychelles | Q1819963
+africa-regions: Ennedi Est (province) | Q16632169
+africa-regions: Ennedi Ouest (province) | Q16632172
+africa-regions: Enugu State | Q3817714
+africa-regions: Erongo Region | Q648753
+africa-regions: Estuaire Province | Q281109
+africa-regions: Faiyum Governorate | Q30656
+africa-regions: Far North Region (Cameroon) | Q823976
+africa-regions: Faranah Region | Q870166
+africa-regions: Fatick region | Q856282
+africa-regions: Federal Capital Territory (Nigeria) | Q509300
+africa-regions: Fez-Meknes | Q19951027
+africa-regions: Fizi Territory | Q1006022
+africa-regions: Flacq District | Q911651
+africa-regions: Free State (province) | Q160284
+africa-regions: Gabès Governorate | Q242263
+africa-regions: Gafsa Governorate | Q269968
+africa-regions: Gambela Region | Q207638
+africa-regions: Gao Region | Q332392
+africa-regions: Garissa County | Q1494292
+africa-regions: Gash-Barka region | Q873012
+africa-regions: Gauteng | Q133083
+africa-regions: Gaza Province | Q466526
+africa-regions: Gbarpolu County | Q592251
+africa-regions: Geita Region | Q1848521
+africa-regions: Gezira State | Q309469
+africa-regions: Ghadames District | Q185227
+africa-regions: Ghanzi District | Q57571
+africa-regions: Gharbia Governorate | Q30835
+africa-regions: Ghardaïa Province | Q17601
+africa-regions: Ghat District | Q48236
+africa-regions: Gitega Province | Q720843
+africa-regions: Giza Governorate | Q30832
+africa-regions: Glacis, Seychelles | Q3241696
+africa-regions: Gombe State | Q376241
+africa-regions: Gorgol region | Q859831
+africa-regions: Goulmou Region | Q850088
+africa-regions: Grand Bassa County | Q1047895
+africa-regions: Grand Cape Mount County | Q1047921
+africa-regions: Grand Gedeh County | Q950841
+africa-regions: Grand Kru County | Q574952
+africa-regions: Grand Port District | Q911635
+africa-regions: Grand'Anse Mahé | Q3241690
+africa-regions: Grand'Anse Praslin | Q1231388
+africa-regions: Grande Comore | Q244978
+africa-regions: Greater Accra Region | Q431729
+africa-regions: Greater Banjul Area | Q1544417
+africa-regions: Greater Pibor Administrative Area | Q23058316
+africa-regions: Guelma Province | Q235727
+africa-regions: Guelmim-Oued Noun | Q19951051
+africa-regions: Guidimaka region | Q768119
+africa-regions: Guiriko Region | Q845303
+africa-regions: Guéra (province) | Q175706
+africa-regions: Gôh-Djiboua District | Q21003640
+africa-regions: Hadjer-Lamis (region) | Q1042437
+africa-regions: Harare Province | Q16928358
+africa-regions: Harari Region | Q1033855
+africa-regions: Hardap Region | Q752676
+africa-regions: Haut-Katanga Province | Q130268
+africa-regions: Haut-Lomami | Q605672
+africa-regions: Haut-Mbomou | Q848578
+africa-regions: Haut-Ogooué Province | Q654438
+africa-regions: Haut-Uélé | Q751632
+africa-regions: Haute Matsiatra | Q1440747
+africa-regions: Haute-Kotto | Q848596
+africa-regions: Hhohho Region | Q735570
+africa-regions: Hizam al Akhdar District | Q209772
+africa-regions: Hodh Ech Chargui region | Q12621
+africa-regions: Hodh El Gharbi region | Q850435
+africa-regions: Homa Bay County | Q1625834
+africa-regions: Huambo Province | Q218848
+africa-regions: Huíla Province | Q214572
+africa-regions: Icolo e Bengo Province | Q131747739
+africa-regions: Ihorombe | Q1513970
+africa-regions: Illizi Province | Q233659
+africa-regions: Imo State | Q842939
+africa-regions: In Guezzam Province | Q77102475
+africa-regions: In Salah Province | Q76593022
+africa-regions: Inchiri region | Q850022
+africa-regions: Inhambane Province | Q466547
+africa-regions: Insular Region (Equatorial Guinea) | Q3040071
+africa-regions: Iringa Region | Q309352
+africa-regions: Irumu Territory | Q3154580
+africa-regions: Isiolo County | Q1499046
+africa-regions: Ismailia Governorate | Q31067
+africa-regions: Itasy Region | Q573931
+africa-regions: Ituri Province | Q24909562
+africa-regions: Jabal al Akhdar | Q32841
+africa-regions: Jabal al Gharbi District | Q25632
+africa-regions: Jafara | Q329060
+africa-regions: Jendouba Governorate | Q276580
+africa-regions: Jigawa State | Q682691
+africa-regions: Jijel Province | Q235718
+africa-regions: Jonglei State | Q488904
+africa-regions: Jufra District | Q48247
+africa-regions: Kadiogo Region | Q515655
+africa-regions: Kaduna State | Q878284
+africa-regions: Kaffrine region | Q1059694
+africa-regions: Kafr El Sheikh Governorate | Q30946
+africa-regions: Kagera Region | Q309190
+africa-regions: Kairouan Governorate | Q276574
+africa-regions: Kajiado County | Q285072
+africa-regions: Kakamega County | Q1721867
+africa-regions: Kalehe Territory | Q6351942
+africa-regions: Kanem (region) | Q849841
+africa-regions: Kankan Region | Q870191
+africa-regions: Kano State | Q682571
+africa-regions: Kaolack region | Q847671
+africa-regions: Kara Region | Q316216
+africa-regions: Kasaï Province | Q6373961
+africa-regions: Kasaï-Central | Q6702952
+africa-regions: Kasaï-Oriental | Q917992
+africa-regions: Kasaï-Oriental (former province) | Q80953
+africa-regions: Kassala State | Q954963
+africa-regions: Kasserine Governorate | Q388047
+africa-regions: Katavi Region | Q2682731
+africa-regions: Katsina State | Q657821
+africa-regions: Kavango East | Q14824032
+africa-regions: Kavango West | Q14824027
+africa-regions: Kayes Region | Q332113
+africa-regions: Kebbi State | Q748523
+africa-regions: Kebili Governorate | Q286063
+africa-regions: Kef Governorate | Q328199
+africa-regions: Kericho County | Q1739252
+africa-regions: Kgalagadi District | Q57581
+africa-regions: Kgatleng District | Q57593
+africa-regions: Khartoum State | Q310385
+africa-regions: Khenchela Province | Q213950
+africa-regions: Khomas Region | Q834508
+africa-regions: Kiambu County | Q2575594
+africa-regions: Kidal Region | Q338988
+africa-regions: Kigoma Region | Q747943
+africa-regions: Kilifi County | Q1741307
+africa-regions: Kilimanjaro Region | Q328922
+africa-regions: Kimvula Territory | Q6410276
+africa-regions: Kindia Region | Q868520
+africa-regions: Kirinyaga County | Q2230311
+africa-regions: Kisii County | Q1743730
+africa-regions: Kisumu County | Q1743809
+africa-regions: Kita Region | Q131447789
+africa-regions: Kitui County | Q1722597
+africa-regions: Kié-Ntem | Q853393
+africa-regions: Kogi State | Q387745
+africa-regions: Kolda region | Q738081
+africa-regions: Kongo Central | Q1043494
+africa-regions: Kouilou Department | Q855327
+africa-regions: Koulikoro Region | Q287789
+africa-regions: Koutiala Region | Q131522025
+africa-regions: Ksar Chellala Province | Q136956695
+africa-regions: Ksar El Boukhari Province | Q136956696
+africa-regions: Kufra District | Q48200
+africa-regions: Kuilsé Region | Q850064
+africa-regions: Kunene Region | Q834513
+africa-regions: KwaZulu-Natal | Q81725
+africa-regions: Kwale County | Q952571
+africa-regions: Kwango | Q24205498
+africa-regions: Kwara State | Q464953
+africa-regions: Kweneng District | Q57599
+africa-regions: Kwilu Province | Q559537
+africa-regions: Kédougou region | Q1046666
+africa-regions: Kémo | Q848572
+africa-regions: La Digue and Inner Islands | Q1094917
+africa-regions: Laayoune-Sakia El Hamra | Q19951088
+africa-regions: Labé Region | Q868515
+africa-regions: Lac (province) | Q867869
+africa-regions: Lacs District | Q20980363
+africa-regions: Laghouat Province | Q231748
+africa-regions: Lagos State | Q815913
+africa-regions: Lagunes District | Q20980365
+africa-regions: Laikipia County | Q1800699
+africa-regions: Lakes State | Q491096
+africa-regions: Lamu County | Q1951652
+africa-regions: Leribe District | Q819987
+africa-regions: Les Mamelles | Q2280357
+africa-regions: Likouala Department | Q863554
+africa-regions: Lim-Pendé | Q113895415
+africa-regions: Limpopo | Q134907
+africa-regions: Lindi Region | Q309339
+africa-regions: Liptako Region | Q665514
+africa-regions: Litoral (Equatorial Guinea) | Q203873
+africa-regions: Littoral (Benin) | Q29158
+africa-regions: Littoral Region (Cameroon) | Q845172
+africa-regions: Lobaye | Q821037
+africa-regions: Lofa County | Q870130
+africa-regions: Logone Occidental (region) | Q305257
+africa-regions: Logone Oriental (region) | Q167514
+africa-regions: Lomami Province | Q241886
+africa-regions: Louga region | Q738061
+africa-regions: Lower River Division | Q824421
+africa-regions: Lualaba Province | Q1159531
+africa-regions: Luanda Province | Q190066
+africa-regions: Luapula Province | Q386667
+africa-regions: Lubero Territory | Q6695186
+africa-regions: Lubombo Region | Q856657
+africa-regions: Lunda Norte Province | Q214221
+africa-regions: Lunda Sul Province | Q219648
+africa-regions: Lusaka Province | Q819998
+africa-regions: Luxor Governorate | Q30797
+africa-regions: Lékoumou Department | Q862753
+africa-regions: M'Sila Province | Q240870
+africa-regions: Machakos County | Q1882639
+africa-regions: Mafeteng District | Q817342
+africa-regions: Mahagi (territory) | Q3277502
+africa-regions: Mahdia Governorate | Q328164
+africa-regions: Mai-Ndombe Province | Q1163429
+africa-regions: Makueni County | Q473717
+africa-regions: Malanje Province | Q219072
+africa-regions: Mambéré | Q113896904
+africa-regions: Mambéré-Kadéï | Q848567
+africa-regions: Mamou Region | Q1043650
+africa-regions: Mandera County | Q1477874
+africa-regions: Mandoul (province) | Q597410
+africa-regions: Manica Province | Q622792
+africa-regions: Manicaland Province | Q465847
+africa-regions: Maniema | Q130566
+africa-regions: Manouba Governorate | Q734328
+africa-regions: Manyara Region | Q331117
+africa-regions: Manzini Region | Q305395
+africa-regions: Maputo Province | Q379658
+africa-regions: Mara Region | Q458406
+africa-regions: Maradi Region | Q850036
+africa-regions: Margibi County | Q1052737
+africa-regions: Maritime Region, Togo | Q316291
+africa-regions: Marj District | Q26023
+africa-regions: Marrakesh-Safi | Q19951125
+africa-regions: Marsabit County | Q1323683
+africa-regions: Maryland County | Q870138
+africa-regions: Mascara Province | Q236776
+africa-regions: Maseru District | Q844921
+africa-regions: Mashonaland Central Province | Q596156
+africa-regions: Mashonaland East Province | Q465853
+africa-regions: Mashonaland West Province | Q457189
+africa-regions: Masisi Territory | Q3297274
+africa-regions: Masvingo Province | Q498351
+africa-regions: Matabeleland North Province | Q456562
+africa-regions: Matabeleland South Province | Q498355
+africa-regions: Matam region | Q856275
+africa-regions: Matrouh Governorate | Q30682
+africa-regions: Mayo-Kebbi Est | Q911421
+africa-regions: Mayo-Kebbi Ouest | Q910393
+africa-regions: Mbanza-Ngungu | Q857577
+africa-regions: Mbeya Region | Q458382
+africa-regions: Mbomou | Q848582
+africa-regions: Medenine Governorate | Q327087
+africa-regions: Melaky | Q1514040
+africa-regions: Menabe | Q1344087
+africa-regions: Meru County | Q15045704
+africa-regions: Messaad Province | Q131588980
+africa-regions: Midlands Province | Q456556
+africa-regions: Migori County | Q429955
+africa-regions: Mila Province | Q235723
+africa-regions: Minya Governorate | Q30675
+africa-regions: Misrata District | Q32845
+africa-regions: Mizda District | Q1474013
+africa-regions: Mjini Magharibi Region | Q180822
+africa-regions: Mobayi-Mbongo | Q2338437
+africa-regions: Mohale's Hoek District | Q839074
+africa-regions: Mohéli | Q271797
+africa-regions: Moka District | Q911643
+africa-regions: Mokhotlong District | Q817340
+africa-regions: Mombasa County | Q1112885
+africa-regions: Monastir Governorate | Q318102
+africa-regions: Mongala | Q847527
+africa-regions: Mono Department | Q29135
+africa-regions: Mont Buxton | Q3241682
+africa-regions: Mont Fleuri | Q1945413
+africa-regions: Montserrado County | Q862608
+africa-regions: Monufia Governorate | Q30786
+africa-regions: Mopti Region | Q214155
+africa-regions: Morogoro Region | Q458388
+africa-regions: Mostaganem Province | Q221445
+africa-regions: Moxico Leste Province | Q131747679
+africa-regions: Moxico Province | Q173988
+africa-regions: Moyen-Chari (region) | Q177799
+africa-regions: Moyen-Ogooué Province | Q590802
+africa-regions: Mpumalanga | Q132410
+africa-regions: Mtwara Region | Q499465
+africa-regions: Muchinga Province | Q6714242
+africa-regions: Murang'a County | Q1781723
+africa-regions: Murqub District | Q209778
+africa-regions: Murzuq District | Q48239
+africa-regions: Mushie | Q1102126
+africa-regions: Mwanza Region | Q331153
+africa-regions: Mwenga Territory | Q3331112
+africa-regions: Médéa Province | Q235810
+africa-regions: Ménaka Region | Q3455550
+africa-regions: Nabeul Governorate | Q328145
+africa-regions: Nairobi City County | Q3335223
+africa-regions: Nakambé Region | Q543006
+africa-regions: Nakuru County | Q1852202
+africa-regions: Nalut District | Q27659
+africa-regions: Namibe Province | Q216819
+africa-regions: Nampula Province | Q622794
+africa-regions: Nana-Grébizi | Q856227
+africa-regions: Nana-Mambéré | Q742455
+africa-regions: Nandi County | Q1964569
+africa-regions: Nando Region | Q850075
+africa-regions: Narok County | Q1852220
+africa-regions: Nasarawa State | Q836645
+africa-regions: Nazinon Region | Q853405
+africa-regions: Naâma Province | Q233675
+africa-regions: New Valley Governorate | Q30650
+africa-regions: Ngounié Province | Q823774
+africa-regions: Niari Department | Q969317
+africa-regions: Niassa Province | Q622799
+africa-regions: Niger State | Q503932
+africa-regions: Nimba County | Q868497
+africa-regions: Nioro Region | Q131314964
+africa-regions: Njombe Region | Q2086273
+africa-regions: Nord-Ubangi | Q843312
+africa-regions: North Bank Division | Q846161
+africa-regions: North Darfur | Q688306
+africa-regions: North East Region, Ghana | Q60764359
+africa-regions: North Kivu | Q130625
+africa-regions: North Kordofan | Q864093
+africa-regions: North Region (Cameroon) | Q502341
+africa-regions: North Sinai Governorate | Q30662
+africa-regions: North West (South African province) | Q165956
+africa-regions: North West Province, Sierra Leone | Q43371075
+africa-regions: North, Guinea-Bissau | Q13378475
+africa-regions: North-East District (Botswana) | Q57636
+africa-regions: North-West District (Botswana) | Q57617
+africa-regions: North-Western Province, Zambia | Q846320
+africa-regions: Northern Bahr el Ghazal | Q491111
+africa-regions: Northern Cape | Q132418
+africa-regions: Northern Province, Rwanda | Q845807
+africa-regions: Northern Province, Sierra Leone | Q912359
+africa-regions: Northern Province, Zambia | Q778738
+africa-regions: Northern Red Sea region | Q27910
+africa-regions: Northern Region (Ghana) | Q502215
+africa-regions: Northern Region, Malawi | Q868827
+africa-regions: Northern Region, Uganda | Q2559686
+africa-regions: Northern State (Sudan) | Q310118
+africa-regions: Northwest Region (Cameroon) | Q823946
+africa-regions: Nouakchott-Nord region | Q20669647
+africa-regions: Nouakchott-Ouest region | Q20669651
+africa-regions: Nouakchott-Sud region | Q20669653
+africa-regions: Nuqat al Khams | Q26161
+africa-regions: Nyamira County | Q1569613
+africa-regions: Nyandarua County | Q1714352
+africa-regions: Nyanga Province | Q846017
+africa-regions: Nyeri County | Q749665
+africa-regions: Nyiragongo Territory | Q3346668
+africa-regions: Nzérékoré Region | Q870146
+africa-regions: Obock Region | Q844929
+africa-regions: Ogooué-Ivindo Province | Q823822
+africa-regions: Ogooué-Lolo Province | Q823762
+africa-regions: Ogooué-Maritime Province | Q823751
+africa-regions: Ogun State | Q836657
+africa-regions: Ohangwena Region | Q845702
+africa-regions: Omaheke Region | Q838775
+africa-regions: Ombella-M'Poko | Q378970
+africa-regions: Omusati Region | Q764385
+africa-regions: Ondo State | Q836654
+africa-regions: Oran Province | Q231331
+africa-regions: Oriental (Morocco) | Q23048167
+africa-regions: Oromia | Q202107
+africa-regions: Oshana Region | Q534528
+africa-regions: Oshikoto Region | Q876512
+africa-regions: Osun State | Q682721
+africa-regions: Oti Region | Q48804004
+africa-regions: Otjozondjupa Region | Q876506
+africa-regions: Ouaddaï (region) | Q841338
+africa-regions: Ouaka | Q848560
+africa-regions: Ouargla Province | Q235709
+africa-regions: Oubri Region | Q862606
+africa-regions: Ouham | Q726620
+africa-regions: Ouham-Fafa | Q113897006
+africa-regions: Ouham-Pendé | Q848591
+africa-regions: Ouled Djellal Province | Q77105251
+africa-regions: Oum El Bouaghi Province | Q235705
+africa-regions: Outer Islands (Seychelles) | Q1547337
+africa-regions: Ouémé Department | Q29169
+africa-regions: Oyo State | Q503905
+africa-regions: Pamplemousses District | Q934126
+africa-regions: Pemba North Region | Q498073
+africa-regions: Pemba South Region | Q498067
+africa-regions: Plaines Wilhems District | Q1053595
+africa-regions: Plaisance, Seychelles | Q2199897
+africa-regions: Plateau Department | Q32108
+africa-regions: Plateau State | Q503928
+africa-regions: Plateaux Department (Republic of the Congo) | Q765370
+africa-regions: Plateaux Region, Togo | Q316306
+africa-regions: Pointe La Rue | Q2877260
+africa-regions: Pool Department | Q864647
+africa-regions: Port Glaud | Q1808165
+africa-regions: Port Louis District | Q960645
+africa-regions: Port Said Governorate | Q31079
+africa-regions: Pwani Region | Q458412
+africa-regions: Qacha's Nek District | Q850423
+africa-regions: Qalyubiyya Governorate | Q31075
+africa-regions: Qena Governorate | Q31065
+africa-regions: Quba District (Libya) | Q1366672
+africa-regions: Quthing District | Q839060
+africa-regions: Rabat-Salé-Kenitra | Q19951239
+africa-regions: Red Sea Governorate | Q30831
+africa-regions: Red Sea State | Q310120
+africa-regions: Relizane Province | Q236758
+africa-regions: River Gee County | Q1047875
+africa-regions: River Nile State | Q849297
+africa-regions: Rivercess County | Q955095
+africa-regions: Rivers State | Q503923
+africa-regions: Rivière Noire District | Q873740
+africa-regions: Rivière du Rempart District | Q1053565
+africa-regions: Roche Caiman | Q2718315
+africa-regions: Rukwa Region | Q153329
+africa-regions: Rumonge Province | Q20669646
+africa-regions: Rutshuru Territory | Q7383535
+africa-regions: Ruvuma Region | Q115318
+africa-regions: Ruweng Administrative Area | Q25101090
+africa-regions: Río Muni | Q845368
+africa-regions: Sabha District | Q26132
+africa-regions: Sabratha wa Sorman District | Q1544730
+africa-regions: Saint Louis, Seychelles | Q2278695
+africa-regions: Saint-Louis region | Q178872
+africa-regions: Salamat (region) | Q385584
+africa-regions: Samburu County | Q2096419
+africa-regions: San Region | Q131522532
+africa-regions: Sangha Department (Republic of the Congo) | Q775410
+africa-regions: Sangha-Mbaéré | Q856237
+africa-regions: Sankuru | Q209829
+africa-regions: Sassandra-Marahoué District | Q20365127
+africa-regions: Sava Region | Q1143915
+africa-regions: Savanes District | Q21002161
+africa-regions: Savanes Region, Togo | Q279945
+africa-regions: Savannah Region | Q60764352
+africa-regions: Savanne District | Q1053600
+africa-regions: Saïda Province | Q233640
+africa-regions: Sennar State | Q865534
+africa-regions: Sfax Governorate | Q241145
+africa-regions: Sharqia Governorate | Q31074
+africa-regions: Shinyanga Region | Q153339
+africa-regions: Shiselweni Region | Q845934
+africa-regions: Siaya County | Q3482913
+africa-regions: Sidama Region | Q1070673
+africa-regions: Sidi Bel Abbès Province | Q235714
+africa-regions: Sidi Bouzid Governorate | Q327097
+africa-regions: Sikasso Region | Q461298
+africa-regions: Sila (region) | Q1149611
+africa-regions: Siliana Governorate | Q328115
+africa-regions: Simiyu Region | Q2787568
+africa-regions: Sine-Saloum | Q1572262
+africa-regions: Singida Region | Q153326
+africa-regions: Sinoe County | Q1043644
+africa-regions: Sirte District | Q26417
+africa-regions: Skikda Province | Q234227
+africa-regions: Sofala Province | Q622801
+africa-regions: Sofia Region | Q1165783
+africa-regions: Sohag Governorate | Q30669
+africa-regions: Sokoto State | Q503941
+africa-regions: Somali Region | Q202800
+africa-regions: Songwe Region | Q25618976
+africa-regions: Souk Ahras Province | Q236772
+africa-regions: Souss-Massa | Q20652586
+africa-regions: Sousse Governorate | Q276565
+africa-regions: South Darfur | Q838778
+africa-regions: South Ethiopia Regional State | Q122148951
+africa-regions: South Kivu | Q488326
+africa-regions: South Kordofan | Q465490
+africa-regions: South Region (Cameroon) | Q857122
+africa-regions: South Sinai Governorate | Q30815
+africa-regions: South West Ethiopia Peoples' Region | Q109788993
+africa-regions: South, Guinea-Bissau | Q13378476
+africa-regions: South-East District (Botswana) | Q57695
+africa-regions: Southern District (Botswana) | Q57609
+africa-regions: Southern Province, Rwanda | Q853162
+africa-regions: Southern Province, Sierra Leone | Q772185
+africa-regions: Southern Province, Zambia | Q738382
+africa-regions: Southern Red Sea region | Q27928
+africa-regions: Southern Region, Malawi | Q868784
+africa-regions: Southern region (Eritrea) | Q27728
+africa-regions: Southwest Region (Cameroon) | Q607499
+africa-regions: Sud-Ubangi | Q834551
+africa-regions: Suez Governorate | Q31070
+africa-regions: Sédhiou region | Q589848
+africa-regions: Ségou Region | Q656845
+africa-regions: Sétif Province | Q237164
+africa-regions: Tabora Region | Q153335
+africa-regions: Tadjourah Region | Q645896
+africa-regions: Tagant region | Q843903
+africa-regions: Tahoua Region | Q871083
+africa-regions: Taita–Taveta County | Q7193788
+africa-regions: Tajura wa Arbaʽ District | Q209753
+africa-regions: Takamaka, Seychelles | Q2287379
+africa-regions: Tamanrasset Province | Q229467
+africa-regions: Tambacounda region | Q848554
+africa-regions: Tana River County | Q383150
+africa-regions: Tandjilé (region) | Q867856
+africa-regions: Tanga Region | Q389737
+africa-regions: Tanganyika Province | Q826585
+africa-regions: Tangier-Tétouan-Al Hoceima | Q19951300
+africa-regions: Tannounyan Region | Q850043
+africa-regions: Taoudénit Region | Q2424657
+africa-regions: Tapoa Province | Q621983
+africa-regions: Taraba State | Q463959
+africa-regions: Tarhuna wa Msalata District | Q1544750
+africa-regions: Tataouine Governorate | Q327045
+africa-regions: Tete Province | Q605787
+africa-regions: Thaba-Tseka District | Q817327
+africa-regions: Tharaka-Nithi County | Q2189432
+africa-regions: Thiès region | Q847682
+africa-regions: Tiaret Province | Q233258
+africa-regions: Tibesti (region) | Q737711
+africa-regions: Tigray Region | Q200127
+africa-regions: Tillabéri Region | Q861914
+africa-regions: Timimoun Province | Q21606903
+africa-regions: Tindouf Province | Q231151
+africa-regions: Tipaza Province | Q235814
+africa-regions: Tiris Zemmour region | Q859567
+africa-regions: Tissemsilt Province | Q235805
+africa-regions: Tizi Ouzou Province | Q233645
+africa-regions: Tlemcen Province | Q233632
+africa-regions: Tombouctou Region | Q339462
+africa-regions: Touggourt Province | Q77103880
+africa-regions: Tozeur Governorate | Q388059
+africa-regions: Trans-Nzoia County | Q1278653
+africa-regions: Trarza region | Q859581
+africa-regions: Tripoli District, Libya | Q32837
+africa-regions: Tshopo | Q630900
+africa-regions: Tshuapa | Q427246
+africa-regions: Tunis Governorate | Q328109
+africa-regions: Turkana County | Q1633078
+africa-regions: Tébessa Province | Q267224
+africa-regions: Uasin Gishu County | Q1121429
+africa-regions: Unguja North Region | Q147116
+africa-regions: Unguja South Region | Q643120
+africa-regions: Unity State | Q319965
+africa-regions: Upper East Region | Q712828
+africa-regions: Upper Nile (state) | Q487702
+africa-regions: Upper River Division | Q824373
+africa-regions: Upper West Region | Q715805
+africa-regions: Uíge Province | Q216972
+africa-regions: Vakaga | Q848585
+africa-regions: Vakinankaratra | Q1463029
+africa-regions: Vallée du Bandama District | Q21002356
+africa-regions: Vihiga County | Q1313202
+africa-regions: Volta Region | Q712832
+africa-regions: Wadi Fira (region) | Q860813
+africa-regions: Wadi al Hayaa District | Q48233
+africa-regions: Wadi al Shatii District | Q48232
+africa-regions: Wajir County | Q1852209
+africa-regions: Walikale Territory | Q1576183
+africa-regions: Walungu Territory | Q1342567
+africa-regions: Warrap (state) | Q491138
+africa-regions: Wele-Nzas | Q853400
+africa-regions: West Coast Region (The Gambia) | Q846158
+africa-regions: West Darfur | Q846331
+africa-regions: West Kordofan | Q536396
+africa-regions: West Pokot County | Q590860
+africa-regions: West Region (Cameroon) | Q165784
+africa-regions: Western Area | Q1050475
+africa-regions: Western Bahr el Ghazal | Q332095
+africa-regions: Western Cape | Q127167
+africa-regions: Western Equatoria | Q319979
+africa-regions: Western North Region | Q60764360
+africa-regions: Western Province, Rwanda | Q737354
+africa-regions: Western Province, Zambia | Q748486
+africa-regions: Western Region (Ghana) | Q870155
+africa-regions: Western Region, Uganda | Q2559188
+africa-regions: White Nile State | Q311371
+africa-regions: Woleu-Ntem Province | Q823800
+africa-regions: Woroba District | Q20980371
+africa-regions: Yaadga Region | Q502320
+africa-regions: Yafran District | Q965665
+africa-regions: Yakoma, Democratic Republic of the Congo | Q8047135
+africa-regions: Yobe State | Q682777
+africa-regions: Zaghouan Governorate | Q27916
+africa-regions: Zaire Province | Q196674
+africa-regions: Zambezi Region | Q473190
+africa-regions: Zambezia Province | Q622803
+africa-regions: Zamfara State | Q145793
+africa-regions: Zawiya District | Q26153
+africa-regions: Ziguinchor region | Q822692
+africa-regions: Zinder Region | Q204367
+africa-regions: Zou Department | Q29172
+africa-regions: Équateur Province | Q988104
+africa-regions: ǁKharas Region | Q573467
+
+north-america-countries: Antigua and Barbuda | Q781
+north-america-countries: Barbados | Q244
+north-america-countries: Belize | Q242
+north-america-countries: Canada | Q16
+north-america-countries: Costa Rica | Q800
+north-america-countries: Cuba | Q241
+north-america-countries: Dominica | Q784
+north-america-countries: Dominican Republic | Q786
+north-america-countries: El Salvador | Q792
+north-america-countries: Grenada | Q769
+north-america-countries: Guatemala | Q774
+north-america-countries: Haiti | Q790
+north-america-countries: Honduras | Q783
+north-america-countries: Jamaica | Q766
+north-america-countries: Mexico | Q96
+north-america-countries: Nicaragua | Q811
+north-america-countries: Panama | Q804
+north-america-countries: Saint Kitts and Nevis | Q763
+north-america-countries: Saint Lucia | Q760
+north-america-countries: Saint Vincent and the Grenadines | Q757
+north-america-countries: The Bahamas | Q778
+north-america-countries: Trinidad and Tobago | Q754
+north-america-countries: United States | Q30
+
+north-america-capitals: Basseterre | Q41295
+north-america-capitals: Belmopan | Q3043
+north-america-capitals: Bridgetown | Q36168
+north-america-capitals: Castries | Q41699
+north-america-capitals: Guatemala City | Q1555
+north-america-capitals: Havana | Q1563
+north-america-capitals: Kingston, Jamaica | Q34692
+north-america-capitals: Kingstown | Q41474
+north-america-capitals: Mexico City | Q1489
+north-america-capitals: Nassau, Bahamas | Q2467
+north-america-capitals: Ottawa | Q1930
+north-america-capitals: Panama City | Q3306
+north-america-capitals: Port of Spain | Q39178
+north-america-capitals: Port-au-Prince | Q34261
+north-america-capitals: Roseau | Q36281
+north-america-capitals: San José, Costa Rica | Q3070
+north-america-capitals: San Salvador | Q3110
+north-america-capitals: Santo Domingo | Q34820
+north-america-capitals: St. George's, Grenada | Q41547
+north-america-capitals: St. John's, Antigua and Barbuda | Q36262
+north-america-capitals: Tegucigalpa | Q3238
+north-america-capitals: Washington, D.C. | Q61
+
+north-america-regions: Aguascalientes | Q79952
+north-america-regions: Ahuachapán Department | Q572993
+north-america-regions: Alabama | Q173
+north-america-regions: Alajuela Province | Q502188
+north-america-regions: Alaska | Q797
+north-america-regions: Alberta | Q1951
+north-america-regions: Alta Verapaz | Q504637
+north-america-regions: American Samoa | Q16641
+north-america-regions: Andros, The Bahamas | Q514070
+north-america-regions: Anse la Raye District | Q1676934
+north-america-regions: Arima | Q661405
+north-america-regions: Arizona | Q816
+north-america-regions: Arkansas | Q1612
+north-america-regions: Artemisa Province | Q115325
+north-america-regions: Artibonite (department) | Q844024
+north-america-regions: Atlántida Department | Q622619
+north-america-regions: Azua Province | Q794239
+north-america-regions: Baja California | Q58731
+north-america-regions: Baja California Sur | Q46508
+north-america-regions: Baja Verapaz Department | Q504647
+north-america-regions: Baker Island | Q46879
+north-america-regions: Baoruco Province | Q807079
+north-america-regions: Barahona Province | Q1137551
+north-america-regions: Barbuda | Q238752
+north-america-regions: Bay Islands Department | Q751725
+north-america-regions: Belize District | Q506056
+north-america-regions: Berry Islands | Q827173
+north-america-regions: Bimini | Q863476
+north-america-regions: Boaco Department | Q280973
+north-america-regions: Bocas del Toro Province | Q217138
+north-america-regions: British Columbia | Q1973
+north-america-regions: Cabañas Department | Q914058
+north-america-regions: California | Q99
+north-america-regions: Camagüey Province | Q215147
+north-america-regions: Campeche | Q80908
+north-america-regions: Carazo Department | Q461133
+north-america-regions: Cartago Province | Q502181
+north-america-regions: Castries District | Q1049867
+north-america-regions: Cat Island, Bahamas | Q1050154
+north-america-regions: Cayo District | Q508773
+north-america-regions: Centre (department) | Q844528
+north-america-regions: Chaguanas | Q1444575
+north-america-regions: Chalatenango Department | Q522221
+north-america-regions: Charlotte Parish, Saint Vincent and the Grenadines | Q2075188
+north-america-regions: Chiapas | Q60123
+north-america-regions: Chihuahua (state) | Q655
+north-america-regions: Chimaltenango Department | Q765975
+north-america-regions: Chinandega Department | Q644024
+north-america-regions: Chiquimula Department | Q753037
+north-america-regions: Chiriquí Province | Q739651
+north-america-regions: Choiseul District | Q1075816
+north-america-regions: Choluteca Department | Q899272
+north-america-regions: Chontales Department | Q498443
+north-america-regions: Christ Church Nichola Town Parish | Q176164
+north-america-regions: Christ Church, Barbados | Q1626524
+north-america-regions: Ciego de Ávila Province | Q220692
+north-america-regions: Cienfuegos Province | Q115444
+north-america-regions: Clarendon Parish, Jamaica | Q1095557
+north-america-regions: Coahuila | Q53079
+north-america-regions: Coclé Province | Q825799
+north-america-regions: Colima | Q61309
+north-america-regions: Colorado | Q1261
+north-america-regions: Colón Department (Honduras) | Q867117
+north-america-regions: Colón Province | Q820514
+north-america-regions: Comayagua Department | Q823443
+north-america-regions: Connecticut | Q779
+north-america-regions: Copán Department | Q843984
+north-america-regions: Corozal District | Q512273
+north-america-regions: Cortés Department | Q767244
+north-america-regions: Couva–Tabaquite–Talparo | Q2679127
+north-america-regions: Crooked Island, Bahamas | Q1140993
+north-america-regions: Cuscatlán Department | Q1130677
+north-america-regions: Dajabón Province | Q1138575
+north-america-regions: Darién Province | Q688660
+north-america-regions: Delaware | Q1393
+north-america-regions: Dennery District | Q1188890
+north-america-regions: Diego Martin (region) | Q2679107
+north-america-regions: Duarte Province | Q1262745
+north-america-regions: Durango | Q79918
+north-america-regions: El Paraíso Department | Q867108
+north-america-regions: El Progreso Department | Q795591
+north-america-regions: El Seibo Province | Q1774831
+north-america-regions: Elías Piña Province | Q1137545
+north-america-regions: Escuintla Department | Q795587
+north-america-regions: Espaillat Province | Q530231
+north-america-regions: Estelí Department | Q728015
+north-america-regions: Exuma | Q1385577
+north-america-regions: Florida | Q812
+north-america-regions: Francisco Morazán Department | Q867126
+north-america-regions: Freeport, Bahamas | Q867573
+north-america-regions: Georgia (U.S. state) | Q1428
+north-america-regions: Gracias a Dios Department | Q867112
+north-america-regions: Granada Department | Q258405
+north-america-regions: Grand'Anse (department) | Q913231
+north-america-regions: Granma Province | Q115046
+north-america-regions: Grenadines Parish | Q2545297
+north-america-regions: Gros Islet District | Q953557
+north-america-regions: Guam | Q16635
+north-america-regions: Guanacaste Province | Q690026
+north-america-regions: Guanajuato | Q46475
+north-america-regions: Guantánamo Province | Q115319
+north-america-regions: Guatemala Department | Q695660
+north-america-regions: Guerrero | Q60158
+north-america-regions: Hanover Parish | Q1131779
+north-america-regions: Hato Mayor Province | Q937217
+north-america-regions: Hawaii | Q782
+north-america-regions: Heredia Province | Q502192
+north-america-regions: Hermanas Mirabal Province | Q549386
+north-america-regions: Herrera Province | Q842886
+north-america-regions: Hidalgo (state) | Q80903
+north-america-regions: Holguín Province | Q115302
+north-america-regions: Howland Island | Q131305
+north-america-regions: Huehuetenango Department | Q842266
+north-america-regions: Idaho | Q1221
+north-america-regions: Illinois | Q1204
+north-america-regions: Inagua | Q1353668
+north-america-regions: Independencia Province | Q1424401
+north-america-regions: Indiana | Q1415
+north-america-regions: Intibucá Department | Q262125
+north-america-regions: Iowa | Q1546
+north-america-regions: Izabal Department | Q693658
+north-america-regions: Jalapa Department | Q795441
+north-america-regions: Jalisco | Q13160
+north-america-regions: Jarvis Island | Q62218
+north-america-regions: Jinotega Department | Q728120
+north-america-regions: Johnston Atoll | Q131008
+north-america-regions: Jutiapa Department | Q765984
+north-america-regions: Kansas | Q1558
+north-america-regions: Kentucky | Q1603
+north-america-regions: Kingman Reef | Q130895
+north-america-regions: Kingston Parish | Q1473680
+north-america-regions: La Altagracia Province | Q1323353
+north-america-regions: La Libertad Department (El Salvador) | Q930820
+north-america-regions: La Paz Department (El Salvador) | Q1129788
+north-america-regions: La Paz Department (Honduras) | Q866886
+north-america-regions: La Romana Province | Q1140742
+north-america-regions: La Unión Department | Q1130688
+north-america-regions: La Vega Province | Q594405
+north-america-regions: Laborie District | Q599347
+north-america-regions: Las Tunas Province | Q115334
+north-america-regions: Lempira Department | Q744138
+north-america-regions: León Department | Q586818
+north-america-regions: Limón Province | Q642644
+north-america-regions: Los Santos Province | Q911278
+north-america-regions: Louisiana | Q1588
+north-america-regions: Madriz Department | Q728056
+north-america-regions: Maine | Q724
+north-america-regions: Managua Department | Q260009
+north-america-regions: Manchester Parish | Q920496
+north-america-regions: Manitoba | Q1948
+north-america-regions: Maryland | Q1391
+north-america-regions: María Trinidad Sánchez Province | Q1949656
+north-america-regions: Masaya Department | Q570358
+north-america-regions: Massachusetts | Q771
+north-america-regions: Matagalpa Department | Q728099
+north-america-regions: Matanzas Province | Q115438
+north-america-regions: Mayabeque Province | Q115310
+north-america-regions: Mayaro–Rio Claro | Q2487249
+north-america-regions: Michigan | Q1166
+north-america-regions: Michoacán | Q79861
+north-america-regions: Micoud District | Q1240193
+north-america-regions: Midway Atoll | Q47863
+north-america-regions: Minnesota | Q1527
+north-america-regions: Mississippi | Q1494
+north-america-regions: Missouri | Q1581
+north-america-regions: Monseñor Nouel Province | Q1295496
+north-america-regions: Montana | Q1212
+north-america-regions: Monte Cristi Province | Q592624
+north-america-regions: Monte Plata Province | Q1772745
+north-america-regions: Morazán Department | Q1122836
+north-america-regions: Morelos | Q66117
+north-america-regions: Navassa Island | Q25359
+north-america-regions: Nayarit | Q79920
+north-america-regions: Nebraska | Q1553
+north-america-regions: Nevada | Q1227
+north-america-regions: New Brunswick | Q1965
+north-america-regions: New Hampshire | Q759
+north-america-regions: New Jersey | Q1408
+north-america-regions: New Mexico | Q1522
+north-america-regions: New York (state) | Q1384
+north-america-regions: Newfoundland and Labrador | Q2003
+north-america-regions: Nippes | Q125232
+north-america-regions: Nord (Haitian department) | Q943932
+north-america-regions: Nord-Est (department) | Q928694
+north-america-regions: Nord-Ouest (department) | Q608361
+north-america-regions: North Caribbean Coast Autonomous Region | Q498452
+north-america-regions: North Carolina | Q1454
+north-america-regions: North Dakota | Q1207
+north-america-regions: Northern Mariana Islands | Q16644
+north-america-regions: Northwest Territories | Q2007
+north-america-regions: Nova Scotia | Q1952
+north-america-regions: Nueva Segovia Department | Q728022
+north-america-regions: Nuevo León | Q15282
+north-america-regions: Nunavut | Q2023
+north-america-regions: Oaxaca | Q34110
+north-america-regions: Ocotepeque Department | Q867084
+north-america-regions: Ohio | Q1397
+north-america-regions: Oklahoma | Q1649
+north-america-regions: Olancho Department | Q867089
+north-america-regions: Ontario | Q1904
+north-america-regions: Orange Walk District | Q506036
+north-america-regions: Oregon | Q824
+north-america-regions: Ouest (department) | Q1434621
+north-america-regions: Palmyra Atoll | Q123076
+north-america-regions: Panamá Oeste Province | Q16250688
+north-america-regions: Panamá Province | Q557506
+north-america-regions: Pedernales Province | Q1352533
+north-america-regions: Penal–Debe | Q2056273
+north-america-regions: Pennsylvania | Q1400
+north-america-regions: Peravia Province | Q1331932
+north-america-regions: Petén Department | Q466061
+north-america-regions: Pinar del Río Province | Q115497
+north-america-regions: Portland Parish | Q125148
+north-america-regions: Prince Edward Island | Q1978
+north-america-regions: Princes Town (region) | Q2228167
+north-america-regions: Puebla | Q79923
+north-america-regions: Puerto Plata Province | Q693487
+north-america-regions: Puerto Rico | Q1183
+north-america-regions: Puntarenas Province | Q502170
+north-america-regions: Quebec | Q176
+north-america-regions: Querétaro | Q79754
+north-america-regions: Quetzaltenango Department | Q844502
+north-america-regions: Quiché Department | Q669802
+north-america-regions: Quintana Roo | Q80245
+north-america-regions: Ragged Island, Bahamas | Q1532634
+north-america-regions: Redonda | Q457261
+north-america-regions: Retalhuleu Department | Q888307
+north-america-regions: Rhode Island | Q1387
+north-america-regions: Rivas Department | Q728127
+north-america-regions: Río San Juan Department | Q728155
+north-america-regions: Sacatepéquez Department | Q508804
+north-america-regions: Saint Andrew Parish, Dominica | Q732322
+north-america-regions: Saint Andrew Parish, Grenada | Q977183
+north-america-regions: Saint Andrew Parish, Jamaica | Q2212935
+north-america-regions: Saint Andrew Parish, Saint Vincent and the Grenadines | Q2305115
+north-america-regions: Saint Andrew, Barbados | Q1647439
+north-america-regions: Saint Ann Parish | Q1326284
+north-america-regions: Saint Anne Sandy Point Parish | Q1473654
+north-america-regions: Saint Catherine Parish | Q1473663
+north-america-regions: Saint David Parish, Dominica | Q1431129
+north-america-regions: Saint David Parish, Grenada | Q2087806
+north-america-regions: Saint David Parish, Saint Vincent and the Grenadines | Q2412394
+north-america-regions: Saint Elizabeth Parish | Q1473646
+north-america-regions: Saint George Basseterre Parish | Q1540744
+north-america-regions: Saint George Gingerland Parish | Q1472520
+north-america-regions: Saint George Parish, Dominica | Q617801
+north-america-regions: Saint George Parish, Grenada | Q576651
+north-america-regions: Saint George Parish, Saint Vincent and the Grenadines | Q2300294
+north-america-regions: Saint George, Antigua and Barbuda | Q1770796
+north-america-regions: Saint George, Barbados | Q1647443
+north-america-regions: Saint James Parish, Jamaica | Q1421939
+north-america-regions: Saint James Windward Parish | Q1342139
+north-america-regions: Saint James, Barbados | Q592141
+north-america-regions: Saint John Capisterre Parish | Q668498
+north-america-regions: Saint John Figtree Parish | Q657318
+north-america-regions: Saint John Parish, Dominica | Q1476285
+north-america-regions: Saint John Parish, Grenada | Q1476289
+north-america-regions: Saint John, Antigua and Barbuda | Q548816
+north-america-regions: Saint John, Barbados | Q1626540
+north-america-regions: Saint Joseph Parish, Dominica | Q1476302
+north-america-regions: Saint Joseph, Barbados | Q550249
+north-america-regions: Saint Lucy, Barbados | Q1647447
+north-america-regions: Saint Luke Parish, Dominica | Q1431099
+north-america-regions: Saint Mark Parish, Dominica | Q1431115
+north-america-regions: Saint Mark Parish, Grenada | Q1291077
+north-america-regions: Saint Mary Cayon Parish | Q1538034
+north-america-regions: Saint Mary Parish, Jamaica | Q633565
+north-america-regions: Saint Mary, Antigua and Barbuda | Q1999872
+north-america-regions: Saint Michael, Barbados | Q819170
+north-america-regions: Saint Patrick Parish, Dominica | Q1431108
+north-america-regions: Saint Patrick Parish, Grenada | Q1476309
+north-america-regions: Saint Patrick Parish, Saint Vincent and the Grenadines | Q1864637
+north-america-regions: Saint Paul Capisterre Parish | Q952735
+north-america-regions: Saint Paul Charlestown Parish | Q1752127
+north-america-regions: Saint Paul Parish, Dominica | Q339063
+north-america-regions: Saint Paul, Antigua and Barbuda | Q386093
+north-america-regions: Saint Peter Basseterre Parish | Q1725609
+north-america-regions: Saint Peter Parish, Dominica | Q1476294
+north-america-regions: Saint Peter, Antigua and Barbuda | Q1952603
+north-america-regions: Saint Peter, Barbados | Q932723
+north-america-regions: Saint Philip, Antigua and Barbuda | Q1996895
+north-america-regions: Saint Philip, Barbados | Q1647436
+north-america-regions: Saint Thomas Lowland Parish | Q1752122
+north-america-regions: Saint Thomas Middle Island Parish | Q1752101
+north-america-regions: Saint Thomas Parish, Jamaica | Q1422332
+north-america-regions: Saint Thomas, Barbados | Q1647432
+north-america-regions: Samaná Province | Q1145487
+north-america-regions: San Cristóbal Province | Q1366107
+north-america-regions: San Fernando, Trinidad and Tobago | Q1023712
+north-america-regions: San José Province | Q647808
+north-america-regions: San José de Ocoa Province | Q1424391
+north-america-regions: San Juan Province (Dominican Republic) | Q2001793
+north-america-regions: San Juan–Laventille | Q979608
+north-america-regions: San Luis Potosí | Q78980
+north-america-regions: San Marcos Department | Q883907
+north-america-regions: San Miguel Department (El Salvador) | Q930804
+north-america-regions: San Pedro de Macorís Province | Q1366119
+north-america-regions: San Salvador Department | Q1543219
+north-america-regions: San Salvador Island | Q845540
+north-america-regions: San Vicente Department | Q1130180
+north-america-regions: Sancti Spíritus Province | Q115441
+north-america-regions: Sangre Grande (region) | Q290292
+north-america-regions: Santa Ana Department | Q671158
+north-america-regions: Santa Bárbara Department, Honduras | Q591139
+north-america-regions: Santa Rosa Department, Guatemala | Q885656
+north-america-regions: Santiago Province (Dominican Republic) | Q1772983
+north-america-regions: Santiago Rodríguez Province | Q2021942
+north-america-regions: Santiago de Cuba Province | Q234200
+north-america-regions: Santo Domingo Province | Q1352536
+north-america-regions: Saskatchewan | Q1989
+north-america-regions: Sinaloa | Q80252
+north-america-regions: Siparia (region) | Q2679119
+north-america-regions: Sololá Department | Q178136
+north-america-regions: Sonora | Q46422
+north-america-regions: Sonsonate Department | Q212540
+north-america-regions: South Caribbean Coast Autonomous Region | Q291279
+north-america-regions: South Carolina | Q1456
+north-america-regions: South Dakota | Q1211
+north-america-regions: Stann Creek District | Q502652
+north-america-regions: State of Mexico | Q82112
+north-america-regions: Suchitepéquez Department | Q883734
+north-america-regions: Sud (department) | Q936704
+north-america-regions: Sud-Est (department) | Q936717
+north-america-regions: Sánchez Ramírez Province | Q1836903
+north-america-regions: Tabasco | Q80914
+north-america-regions: Tamaulipas | Q80007
+north-america-regions: Tennessee | Q1509
+north-america-regions: Texas | Q1439
+north-america-regions: Tlaxcala | Q82681
+north-america-regions: Toledo District | Q506049
+north-america-regions: Totonicapán Department | Q885644
+north-america-regions: Trelawny Parish | Q1123340
+north-america-regions: Trinity Palmetto Point Parish | Q376738
+north-america-regions: Tunapuna–Piarco | Q1899163
+north-america-regions: United States Minor Outlying Islands | Q16645
+north-america-regions: United States Virgin Islands | Q11703
+north-america-regions: Usulután Department | Q1122748
+north-america-regions: Utah | Q829
+north-america-regions: Valle Department | Q867097
+north-america-regions: Valverde Province | Q1774848
+north-america-regions: Veracruz | Q60130
+north-america-regions: Veraguas Province | Q593137
+north-america-regions: Vermont | Q16551
+north-america-regions: Villa Clara Province | Q115434
+north-america-regions: Virginia | Q1370
+north-america-regions: Wake Island | Q43296
+north-america-regions: Washington (state) | Q1223
+north-america-regions: West Virginia | Q1371
+north-america-regions: Westmoreland Parish | Q1440250
+north-america-regions: Wisconsin | Q1537
+north-america-regions: Wyoming | Q1214
+north-america-regions: Yoro Department | Q1123380
+north-america-regions: Yucatán | Q60176
+north-america-regions: Yukon | Q2009
+north-america-regions: Zacapa Department | Q780784
+north-america-regions: Zacatecas | Q80269
+
+south-america-countries: Argentina | Q414
+south-america-countries: Bolivia | Q750
+south-america-countries: Brazil | Q155
+south-america-countries: Chile | Q298
+south-america-countries: Colombia | Q739
+south-america-countries: Ecuador | Q736
+south-america-countries: Guyana | Q734
+south-america-countries: Paraguay | Q733
+south-america-countries: Peru | Q419
+south-america-countries: Suriname | Q730
+south-america-countries: Uruguay | Q77
+south-america-countries: Venezuela | Q717
+
+south-america-capitals: Asunción | Q2933
+south-america-capitals: Bogotá | Q2841
+south-america-capitals: Brasília | Q2844
+south-america-capitals: Buenos Aires | Q1486
+south-america-capitals: Caracas | Q1533
+south-america-capitals: Georgetown, Guyana | Q10717
+south-america-capitals: La Paz | Q1491
+south-america-capitals: Lima | Q2868
+south-america-capitals: Montevideo | Q1335
+south-america-capitals: Paramaribo | Q3001
+south-america-capitals: Quito | Q2900
+south-america-capitals: Santiago | Q2887
+south-america-capitals: Sucre | Q2907
+
+south-america-regions: Acre (state) | Q40780
+south-america-regions: Alagoas | Q40885
+south-america-regions: Alto Paraguay Department | Q682642
+south-america-regions: Alto Paraná Department | Q682654
+south-america-regions: Amambay Department | Q686586
+south-america-regions: Amapá | Q40130
+south-america-regions: Amazonas (Brazilian state) | Q40040
+south-america-regions: Amazonas (Venezuelan state) | Q170453
+south-america-regions: Amazonas Department, Colombia | Q44724
+south-america-regions: Antioquia Department | Q123304
+south-america-regions: Antofagasta Region | Q2118
+south-america-regions: Anzoátegui | Q190922
+south-america-regions: Apure | Q41146
+south-america-regions: Aragua | Q190687
+south-america-regions: Arauca Department | Q230223
+south-america-regions: Araucanía Region | Q2176
+south-america-regions: Arica y Parinacota Region | Q2109
+south-america-regions: Artigas Department | Q16603
+south-america-regions: Atacama Region | Q2120
+south-america-regions: Atlántico Department | Q230882
+south-america-regions: Aysén Region | Q2181
+south-america-regions: Azuay Province | Q220451
+south-america-regions: Bahia | Q40430
+south-america-regions: Barima-Waini | Q537740
+south-america-regions: Barinas (state) | Q43271
+south-america-regions: Beni Department | Q233169
+south-america-regions: Biobío Region | Q2170
+south-america-regions: Bolívar (state) | Q191164
+south-america-regions: Bolívar Department | Q230597
+south-america-regions: Bolívar Province (Ecuador) | Q261165
+south-america-regions: Boquerón Department | Q741017
+south-america-regions: Boyacá Department | Q121233
+south-america-regions: Brokopondo District | Q847680
+south-america-regions: Buenos Aires Province | Q44754
+south-america-regions: Caaguazú Department | Q880399
+south-america-regions: Caazapá Department | Q881839
+south-america-regions: Caldas Department | Q230607
+south-america-regions: Canelones Department | Q16577
+south-america-regions: Canindeyú Department | Q279085
+south-america-regions: Caquetá Department | Q13985
+south-america-regions: Carabobo | Q191186
+south-america-regions: Carchi Province | Q321729
+south-america-regions: Casanare Department | Q13984
+south-america-regions: Catamarca Province | Q44756
+south-america-regions: Cauca Department | Q230602
+south-america-regions: Cañar Province | Q335471
+south-america-regions: Ceará | Q40123
+south-america-regions: Central Department | Q372461
+south-america-regions: Cerro Largo Department | Q16575
+south-america-regions: Cesar Department | Q234916
+south-america-regions: Chaco Province | Q44757
+south-america-regions: Chimborazo Province | Q238492
+south-america-regions: Chocó Department | Q230584
+south-america-regions: Chubut Province | Q45007
+south-america-regions: Chuquisaca Department | Q235110
+south-america-regions: Cochabamba Department | Q233917
+south-america-regions: Cojedes (state) | Q205460
+south-america-regions: Colonia Department | Q16580
+south-america-regions: Commewijne District | Q952510
+south-america-regions: Concepción Department, Paraguay | Q741009
+south-america-regions: Coquimbo Region | Q2121
+south-america-regions: Cordillera Department | Q755121
+south-america-regions: Coronie District | Q1130141
+south-america-regions: Corrientes Province | Q44758
+south-america-regions: Cotopaxi Province | Q241140
+south-america-regions: Cundinamarca Department | Q232564
+south-america-regions: Cuyuni-Mazaruni | Q1146777
+south-america-regions: Córdoba Department | Q234912
+south-america-regions: Córdoba Province, Argentina | Q44759
+south-america-regions: Delta Amacuro | Q201137
+south-america-regions: Demerara-Mahaica | Q1185362
+south-america-regions: Department of Amazonas (Peru) | Q201162
+south-america-regions: Department of Ancash | Q205089
+south-america-regions: Department of Apurímac | Q208185
+south-america-regions: Department of Arequipa | Q205068
+south-america-regions: Department of Ayacucho | Q205112
+south-america-regions: Department of Cajamarca | Q205078
+south-america-regions: Department of Cusco | Q205057
+south-america-regions: Department of Huancavelica | Q505220
+south-america-regions: Department of Huánuco | Q215221
+south-america-regions: Department of Ica | Q208186
+south-america-regions: Department of Junín | Q207973
+south-america-regions: Department of La Libertad | Q205126
+south-america-regions: Department of Lambayeque | Q210061
+south-america-regions: Department of Lima | Q211795
+south-america-regions: Department of Loreto | Q200938
+south-america-regions: Department of Madre de Dios | Q210896
+south-america-regions: Department of Moquegua | Q208182
+south-america-regions: Department of Pasco | Q211208
+south-america-regions: Department of Piura | Q208183
+south-america-regions: Department of Puno | Q205104
+south-america-regions: Department of San Martín | Q211793
+south-america-regions: Department of Tacna | Q207413
+south-america-regions: Department of Tumbes | Q209597
+south-america-regions: Department of Ucayali | Q207424
+south-america-regions: Durazno Department | Q16591
+south-america-regions: East Berbice-Corentyne | Q1277758
+south-america-regions: El Oro Province | Q466019
+south-america-regions: Entre Ríos Province | Q44762
+south-america-regions: Esmeraldas Province | Q335526
+south-america-regions: Espírito Santo | Q43233
+south-america-regions: Essequibo Islands-West Demerara | Q1368802
+south-america-regions: Falcón | Q202071
+south-america-regions: Federal District (Brazil) | Q119158
+south-america-regions: Flores Department | Q16578
+south-america-regions: Florida Department | Q16593
+south-america-regions: Formosa Province | Q44761
+south-america-regions: Galápagos Province | Q475038
+south-america-regions: Goiás | Q41587
+south-america-regions: Guainía Department | Q238645
+south-america-regions: Guairá Department | Q755116
+south-america-regions: Guaviare Department | Q272885
+south-america-regions: Guayas Province | Q335464
+south-america-regions: Guárico | Q202075
+south-america-regions: Huila Department | Q234920
+south-america-regions: Imbabura Province | Q321863
+south-america-regions: Itapúa Department | Q222564
+south-america-regions: Jujuy Province | Q44764
+south-america-regions: La Guaira (state) | Q205843
+south-america-regions: La Guajira Department | Q272747
+south-america-regions: La Pampa Province | Q44795
+south-america-regions: La Paz Department (Bolivia) | Q272784
+south-america-regions: La Rioja Province, Argentina | Q44796
+south-america-regions: Lara (state) | Q205796
+south-america-regions: Lavalleja Department | Q460435
+south-america-regions: Loja Province | Q504238
+south-america-regions: Los Lagos Region | Q2178
+south-america-regions: Los Ríos Province | Q504260
+south-america-regions: Los Ríos Region | Q2177
+south-america-regions: Magallanes Region | Q2189
+south-america-regions: Magdalena Department | Q199910
+south-america-regions: Mahaica-Berbice | Q1466671
+south-america-regions: Maldonado Department | Q331196
+south-america-regions: Manabí Province | Q504666
+south-america-regions: Maranhão | Q42362
+south-america-regions: Marowijne District | Q1140897
+south-america-regions: Mato Grosso | Q42824
+south-america-regions: Mato Grosso do Sul | Q43319
+south-america-regions: Maule Region | Q2166
+south-america-regions: Mendoza Province | Q44797
+south-america-regions: Meta Department | Q238629
+south-america-regions: Minas Gerais | Q39109
+south-america-regions: Miranda (state) | Q191174
+south-america-regions: Misiones Department | Q591194
+south-america-regions: Misiones Province | Q44798
+south-america-regions: Monagas | Q205776
+south-america-regions: Montevideo Department | Q16594
+south-america-regions: Morona-Santiago Province | Q549522
+south-america-regions: Mérida (state) | Q165582
+south-america-regions: Napo Province | Q211900
+south-america-regions: Nariño Department | Q230217
+south-america-regions: Neuquén Province | Q44800
+south-america-regions: Nickerie District | Q1147515
+south-america-regions: Norte de Santander Department | Q233058
+south-america-regions: Nueva Esparta | Q204876
+south-america-regions: O'Higgins Region | Q2133
+south-america-regions: Orellana Province | Q499475
+south-america-regions: Oruro Department | Q1061368
+south-america-regions: Pando Department | Q235362
+south-america-regions: Para District | Q1140891
+south-america-regions: Paraguarí Department | Q240014
+south-america-regions: Paramaribo District | Q1130134
+south-america-regions: Paraná (state) | Q15499
+south-america-regions: Paraíba | Q38088
+south-america-regions: Pará | Q39517
+south-america-regions: Pastaza Province | Q214814
+south-america-regions: Paysandú Department | Q16576
+south-america-regions: Pernambuco | Q40942
+south-america-regions: Piauí | Q42722
+south-america-regions: Pichincha Province | Q272586
+south-america-regions: Pomeroon-Supenaam | Q680382
+south-america-regions: Portuguesa (state) | Q205784
+south-america-regions: Potaro-Siparuni | Q1454035
+south-america-regions: Potosí Department | Q238079
+south-america-regions: Presidente Hayes Department | Q750551
+south-america-regions: Putumayo Department | Q232953
+south-america-regions: Quindío Department | Q13995
+south-america-regions: Rio Grande do Norte | Q43255
+south-america-regions: Rio Grande do Sul | Q40030
+south-america-regions: Rio de Janeiro (state) | Q41428
+south-america-regions: Risaralda Department | Q13993
+south-america-regions: Rivera Department | Q16609
+south-america-regions: Rocha Department | Q16582
+south-america-regions: Rondônia | Q43235
+south-america-regions: Roraima | Q42508
+south-america-regions: Río Negro Department | Q16596
+south-america-regions: Río Negro Province | Q44802
+south-america-regions: Salta Province | Q44803
+south-america-regions: Salto Department | Q16595
+south-america-regions: San Andrés and Providencia | Q26855
+south-america-regions: San José Department | Q16579
+south-america-regions: San Juan Province, Argentina | Q44805
+south-america-regions: San Luis Province | Q44818
+south-america-regions: San Pedro Department, Paraguay | Q526176
+south-america-regions: Santa Catarina (state) | Q41115
+south-america-regions: Santa Cruz Department | Q235106
+south-america-regions: Santa Cruz Province, Argentina | Q44821
+south-america-regions: Santa Elena Province | Q1124125
+south-america-regions: Santa Fe Province | Q44823
+south-america-regions: Santander Department | Q235166
+south-america-regions: Santiago Metropolitan Region | Q2131
+south-america-regions: Santiago del Estero Province | Q44827
+south-america-regions: Santo Domingo de los Tsáchilas Province | Q1123208
+south-america-regions: Saramacca District | Q1351157
+south-america-regions: Sergipe | Q43783
+south-america-regions: Sipaliwini District | Q1130138
+south-america-regions: Soriano Department | Q16584
+south-america-regions: Sucre (state) | Q205824
+south-america-regions: Sucre Department | Q235188
+south-america-regions: Sucumbíos Province | Q499456
+south-america-regions: São Paulo (state) | Q175
+south-america-regions: Tacuarembó Department | Q16587
+south-america-regions: Tarapacá Region | Q2114
+south-america-regions: Tarija Department | Q233933
+south-america-regions: Tierra del Fuego Province, Argentina | Q44832
+south-america-regions: Tocantins | Q43695
+south-america-regions: Tolima Department | Q234501
+south-america-regions: Treinta y Tres Department | Q16610
+south-america-regions: Trujillo (state) | Q202068
+south-america-regions: Tucumán Province | Q44829
+south-america-regions: Tungurahua Province | Q504252
+south-america-regions: Táchira | Q41144
+south-america-regions: Upper Demerara-Berbice | Q1309042
+south-america-regions: Upper Takutu-Upper Essequibo | Q1516381
+south-america-regions: Valle del Cauca Department | Q13990
+south-america-regions: Valparaíso Region | Q219458
+south-america-regions: Vaupés Department | Q234505
+south-america-regions: Vichada Department | Q268729
+south-america-regions: Wanica District | Q1147524
+south-america-regions: Yaracuy | Q201121
+south-america-regions: Zamora-Chinchipe Province | Q744670
+south-america-regions: Zulia | Q43269
+south-america-regions: Ñeembucú Department | Q755115
+south-america-regions: Ñuble Region | Q24076693
+
+oceania-countries: Australia | Q408
+oceania-countries: Federated States of Micronesia | Q702
+oceania-countries: Fiji | Q712
+oceania-countries: Kiribati | Q710
+oceania-countries: Marshall Islands | Q709
+oceania-countries: Nauru | Q697
+oceania-countries: New Zealand | Q664
+oceania-countries: Palau | Q695
+oceania-countries: Papua New Guinea | Q691
+oceania-countries: Samoa | Q683
+oceania-countries: Solomon Islands | Q685
+oceania-countries: Tonga | Q678
+oceania-countries: Tuvalu | Q672
+oceania-countries: Vanuatu | Q686
+
+oceania-capitals: Apia | Q36260
+oceania-capitals: Canberra | Q3114
+oceania-capitals: Funafuti | Q34126
+oceania-capitals: Honiara | Q40921
+oceania-capitals: Majuro | Q12919
+oceania-capitals: Ngerulmud | Q515229
+oceania-capitals: Nukuʻalofa | Q38834
+oceania-capitals: Palikir | Q42751
+oceania-capitals: Port Moresby | Q36526
+oceania-capitals: Port Vila | Q37806
+oceania-capitals: South Tarawa | Q131233
+oceania-capitals: Suva | Q38807
+oceania-capitals: Wellington | Q23661
+oceania-capitals: Yaren | Q31026
+
+oceania-regions: Aiga-i-le-Tai | Q1144488
+oceania-regions: Aimeliik | Q405589
+oceania-regions: Airai | Q407967
+oceania-regions: Aiwo | Q240017
+oceania-regions: Anabar district | Q328735
+oceania-regions: Anetan district | Q378813
+oceania-regions: Angaur | Q530813
+oceania-regions: Anibare district | Q328733
+oceania-regions: Atua (district) | Q1154332
+oceania-regions: Auckland Region | Q726917
+oceania-regions: Australian Capital Territory | Q3258
+oceania-regions: Aʻana | Q1154121
+oceania-regions: Baitsi | Q328727
+oceania-regions: Bay of Plenty Region | Q2192924
+oceania-regions: Boe district | Q378829
+oceania-regions: Buada district | Q202747
+oceania-regions: Canterbury Region | Q657004
+oceania-regions: Central Division, Fiji | Q1053789
+oceania-regions: Central Province (Papua New Guinea) | Q874942
+oceania-regions: Central Province (Solomon Islands) | Q293722
+oceania-regions: Chimbu Province | Q599448
+oceania-regions: Choiseul Province | Q399063
+oceania-regions: Chuuk State | Q221684
+oceania-regions: Denigomodu | Q1187200
+oceania-regions: East New Britain Province | Q753702
+oceania-regions: East Sepik Province | Q690880
+oceania-regions: Eastern Division, Fiji | Q182169
+oceania-regions: Eastern Highlands Province | Q849812
+oceania-regions: Enga Province | Q862584
+oceania-regions: Ewa, Nauru | Q274381
+oceania-regions: Faʻasaleleaga | Q1154134
+oceania-regions: Gagaʻemauga | Q1193143
+oceania-regions: Gagaʻifomauga | Q1193134
+oceania-regions: Gilbert Islands | Q271876
+oceania-regions: Gisborne District | Q140246
+oceania-regions: Guadalcanal Province | Q760888
+oceania-regions: Gulf Province | Q874980
+oceania-regions: Hatohobei | Q3516752
+oceania-regions: Hawke's Bay | Q251825
+oceania-regions: Hela Province | Q1382499
+oceania-regions: Ijuw district | Q328738
+oceania-regions: Isabel Province | Q1139082
+oceania-regions: Jervis Bay Territory | Q15577
+oceania-regions: Jiwaka Province | Q1400625
+oceania-regions: Kayangel | Q871222
+oceania-regions: Koror | Q189426
+oceania-regions: Madang Province | Q326254
+oceania-regions: Makira-Ulawa Province | Q1116700
+oceania-regions: Malaita Province | Q1190896
+oceania-regions: Malampa Province | Q740656
+oceania-regions: Manawatū-Whanganui | Q139907
+oceania-regions: Manus Province | Q874935
+oceania-regions: Marlborough District | Q140083
+oceania-regions: Melekeok | Q12898552
+oceania-regions: Meneng district | Q327788
+oceania-regions: Milne Bay Province | Q874962
+oceania-regions: Morobe Province | Q853664
+oceania-regions: Nanumanga | Q367027
+oceania-regions: Nanumea | Q174618
+oceania-regions: New Ireland Province | Q838690
+oceania-regions: New South Wales | Q3224
+oceania-regions: Ngaraard | Q1154127
+oceania-regions: Ngarchelong | Q1070185
+oceania-regions: Ngardmau | Q1144496
+oceania-regions: Ngatpang | Q430385
+oceania-regions: Ngchesar | Q1070180
+oceania-regions: Ngeremlengui | Q975076
+oceania-regions: Ngiwal | Q1154101
+oceania-regions: Nibok | Q378780
+oceania-regions: Niua Islands | Q1200954
+oceania-regions: Norfolk Island | Q31057
+oceania-regions: Northern Division, Fiji | Q1062430
+oceania-regions: Northland Region | Q59596
+oceania-regions: Nui (atoll) | Q547997
+oceania-regions: Nukufetau | Q745924
+oceania-regions: Nukulaelae | Q128654
+oceania-regions: Oro Province | Q753686
+oceania-regions: Otago | Q692912
+oceania-regions: Palauli | Q1147216
+oceania-regions: Peleliu | Q497981
+oceania-regions: Penama Province | Q836649
+oceania-regions: Phoenix Islands | Q271674
+oceania-regions: Pohnpei State | Q7771127
+oceania-regions: Queensland | Q36074
+oceania-regions: Rennell and Bellona Province | Q1051475
+oceania-regions: Rotuma | Q459763
+oceania-regions: Sandaun Province | Q753689
+oceania-regions: Sanma Province | Q740640
+oceania-regions: Satupaʻitea | Q651573
+oceania-regions: Shefa Province | Q650617
+oceania-regions: Sonsorol | Q866699
+oceania-regions: South Australia | Q35715
+oceania-regions: Southern Highlands Province | Q849801
+oceania-regions: Southland Region | Q864971
+oceania-regions: Tafea Province | Q576417
+oceania-regions: Taranaki | Q140207
+oceania-regions: Tasman District | Q666142
+oceania-regions: Tasmania | Q34366
+oceania-regions: Temotu Province | Q936088
+oceania-regions: Torba Province | Q822514
+oceania-regions: Tuamasaga | Q1144482
+oceania-regions: Uaboe | Q473764
+oceania-regions: Vaisigano | Q1193139
+oceania-regions: Vaitupu | Q632495
+oceania-regions: Vaʻa-o-Fonoti | Q1154109
+oceania-regions: Victoria (state) | Q36687
+oceania-regions: Waikato | Q139918
+oceania-regions: Wellington Region | Q856010
+oceania-regions: West Coast Region | Q541468
+oceania-regions: West New Britain Province | Q667468
+oceania-regions: Western Australia | Q3206
+oceania-regions: Western Division, Fiji | Q1062451
+oceania-regions: Western Highlands Province | Q849807
+oceania-regions: Western Province (Papua New Guinea) | Q849790
+oceania-regions: Western Province (Solomon Islands) | Q150325
+oceania-regions: Yap State | Q11342951

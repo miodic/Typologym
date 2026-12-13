@@ -1,0 +1,149 @@
+title: Chemisches Gleichgewicht
+qid: Q189520
+lang: de
+topic: chemistry
+revision: 271224300
+url: https://de.wikipedia.org/wiki/Chemisches_Gleichgewicht
+license: CC BY-SA 4.0
+
+Das chemische Gleichgewicht ist das thermodynamische Gleichgewicht, dem eine Mischung aus miteinander reagierenden chemischen Stoffen im Verlauf der betreffenden chemischen Reaktion zustrebt. Im chemischen Gleichgewicht wird das thermodynamische Potenzial, das auf die betrachtete chemische Reaktion anzuwenden ist, minimal.
+
+Im chemischen Gleichgewicht erscheint die Gesamtreaktion äußerlich betrachtet ruhend; die Reaktionsmischung zeigt also keine Veränderungen mehr, die auf makroskopischer Ebene erkennbar wären. Die äußerlich beobachtbare Reaktionsgeschwindigkeit ist null. Trotzdem laufen die chemischen Reaktionen ("Hin"- und "Rückreaktion") weiterhin ab, und zwar gleich schnell in beide Richtungen (siehe Kinetik (Chemie)). Es handelt sich daher nicht um ein statisches Gleichgewicht, wie es äußerlich betrachtet erscheint, sondern um ein dynamisches Gleichgewicht, d. h. beide Richtungen der Reaktion finden gleichhäufig statt, weshalb die Konzentrationen gleich bleiben.
+
+# Der Gleichgewichtszustand
+
+Eine Reaktionsmischung ändert ihre Zusammensetzung freiwillig in jene Richtung, in der die Entropie von Reaktionsmischung und Umgebung zunimmt (Zweiter Hauptsatz der Thermodynamik). Der Gleichgewichtszustand ist bei jener Zusammensetzung erreicht, bei der die Gesamtentropie von Reaktionsmischung und Umgebung den größten möglichen Wert und das für die chemische Reaktion anzuwendende thermodynamische Potenzial den kleinsten möglichen Wert annimmt. Nähert sich die Zusammensetzung einer Reaktionsmischung im Verlauf einer chemischen Reaktion vom Anfangszustand dem Gleichgewichtszustand, nimmt das für die chemische Reaktion anzuwendende thermodynamische Potenzial ab, bis das chemische Gleichgewicht erreicht ist.
+
+Die Zahl der phänomenologisch beobachtbaren Formelumsätze der Hinreaktion (genauer: der Betrag der Zahl, die erhalten wird, wenn die Zahl der Formelumsätze der Rückreaktion von der Zahl der Formelumsätze der Hinreaktion abgezogen wird) sei $\xi$. Wird eine bei konstantem Druck und konstanter Temperatur durchgeführte Reaktion betrachtet, ist die Gibbs-Energie $G$ das anzuwendende thermodynamische Potenzial. Die Änderung der Gibbs-Energie der Reaktionsmischung $\operatorname{d}\!G$ pro Änderung der Zahl der Formelumsätze $\operatorname{d}\!\xi$ wird in Form partieller Differentialquotienten formuliert, da die Variablen Druck und Temperatur, von denen $G$ ebenfalls abhängt, konstant gehalten werden. Wenn sich eine Reaktionsmischung im Verlauf einer chemischen Reaktion dem chemischen Gleichgewicht annähert, gilt:
+
+~~~
+\left ( \frac{\partial G}{\partial \xi} \right )_{p,T} < 0
+~~~
+
+Für den (meist vorliegenden) Fall, dass die Reaktion bei konstanter Temperatur (isotherm) und konstantem Druck (isobar) abläuft und das System keine Arbeit außer eventuell Volumenänderungsarbeit leistet, ist die Bedingung maximaler Entropie des Systems und der Umgebung gleichbedeutend mit der Bedingung minimaler Gibbs-Energie des Systems. Sobald das chemische Gleichgewicht erreicht ist und $G$ ein Minimum durchläuft, gilt entsprechend:
+
+~~~
+\left ( \frac{\partial G}{\partial \xi} \right )_{p,T} = 0
+~~~
+
+Die Konzentration der Reaktionspartner im Gleichgewicht wird Gleichgewichtskonzentration genannt. Obwohl Hin- und Rückreaktion beständig ablaufen, also Edukte in Produkte und diese wiederum in Edukte umgewandelt werden, verändern sich im Gleichgewicht die Konzentrationen der Edukte und Produkte nicht. Dies liegt daran, dass im Gleichgewicht die Geschwindigkeiten von Hin- und Rückreaktion genau gleich groß sind, also pro Zeitintervall ebenso viel Edukt zu Produkt wie Produkt von Edukt reagiert.
+
+Liefe die Reaktion über den Gleichgewichtszustand hinaus, würde die Gibbs-Energie des Reaktionsgemisches wieder zunehmen und die Gesamtentropie von Reaktionsmischung und Umgebung wieder abnehmen:
+
+~~~
+\left ( \frac{\partial G}{\partial \xi} \right )_{p,T} > 0
+~~~
+
+Dies wäre ein Verstoß gegen den Zweiten Hauptsatz der Thermodynamik.
+
+# Freie Reaktionsenthalpie
+
+Als freie Reaktionsenthalpie beziehungsweise Gibbs-Reaktionsenthalpie $\Delta_R G$ bezeichnet man die Summe der freien Bildungsenthalpien $\Delta_f G_i$ über die Anzahl $z$ der an der betrachteten Reaktion beteiligten Stoffe $i$, jeweils multipliziert mit deren stöchiometrischen Zahlen $\nu_i$:
+
+~~~
+\Delta_R G = \displaystyle \sum_{i=1}^z \left ( \nu_i \cdot \Delta_f G_i \right )
+~~~
+
+Hierbei ist zu berücksichtigen, dass die stöchiometrischen Zahlen der Ausgangsstoffe konventionsgemäß ein negatives Vorzeichen und die stöchiometrischen Zahlen der Produkte konventionsgemäß ein positives Vorzeichen besitzen.
+
+# Das Massenwirkungsgesetz
+
+## Gleichgewichtskonstante
+
+Im Gleichgewichtszustand ist das Produkt der Konzentrationen der an einer betrachteten Reaktion beteiligten Stoffe potenziert mit den jeweiligen stöchiometrischen Zahlen konstant. Dieses Produkt wird als Gleichgewichtskonstante $K$ bezeichnet. $K$ wird mittels der dimensionslosen Stoffmengenanteile beziehungsweise der aus diesen erhaltenen Aktivitäten berechnet und ist eine Zahl ohne Einheit. Weiterhin ist $K$ temperaturabhängig (siehe van-'t-hoffsche Reaktionsisobare) und für jede Reaktion charakteristisch. Bei homogenen Reaktionen in Lösungen ist $K$ auch davon abhängig, in welchem Lösungsmittel die Reaktion abläuft (siehe Lösungsmitteleinfluss). $K$ und die durch entsprechende Umrechnung für Molalitäten, Molaritäten oder Partialdrücke erhaltenen Formen der Gleichgewichtskonstante werden durch die freie Reaktionsenthalpie $\Delta_R G$ bestimmt:
+
+~~~
+K=\exp\biggl(-\frac{\Delta_R G}{R T}\biggr)
+~~~
+
+Entlogarithmieren ergibt entsprechend:
+
+~~~
+\Delta_R G = -R \cdot T \cdot \ln K
+~~~
+
+mit
+
+~~~
+R
+~~~
+
+~~~
+K
+~~~
+
+~~~
+T
+~~~
+
+Häufig wird das Massenwirkungsgesetz mit Molaritäten, also volumenbezogenen Stoffmengenkonzentrationen, formuliert. Die in diesem Fall resultierende Gleichgewichtskonstante $K_c$ kann eine Dimension und damit eine Einheit besitzen. Das Massenwirkungsgesetz wird zum Beispiel für die Reaktion (mit hinreichend kleinen Teilchenwechselwirkungen)
+
+~~~
+\mathrm{\alpha\,A + \beta\,B \ \rightleftharpoons \ \gamma\,C + \delta\,D}
+~~~
+
+wie folgt formuliert (die stöchiometrischen Zahlen der Ausgangsstoffe haben konventionsgemäß ein negatives Vorzeichen):
+
+~~~
+K_c = c(\mathrm{A})^{\mathrm{\alpha}} \cdot c(\mathrm{B})^\mathrm{\beta} \cdot c(\mathrm{C})^\mathrm{\gamma} \cdot c(\mathrm{D})^\mathrm{\delta} = \frac{c(\mathrm{C})^\mathrm{\gamma} \cdot c(\mathrm{D})^\mathrm{\delta}}{c(\mathrm{A})^{\left \vert {\mathrm{\alpha}} \right \vert} \cdot c(\mathrm{B})^{\left \vert \mathrm{\beta} \right \vert}}
+~~~
+
+Im Gleichgewichtszustand sind die Reaktionsgeschwindigkeiten r von Hinreaktion (H) und Rückreaktion (R) gleich groß, weswegen pro Zeiteinheit von jedem Reaktanden gleich viel Stoffmenge gebildet wie verbraucht wird. Daher bleiben die Stoffmengenkonzentrationen ab Erreichung des Gleichgewichtszustandes (Gleichgewichts-Umsatzvariable $\xi_{GG}$ bzw. $\Phi_{GG}$) gleich groß. Die Gleichgewichtskonstante ist zugleich der Quotient der beiden Reaktionsgeschwindigkeitskonstanten k von Hinreaktion und Rückreaktion:
+
+~~~
+K_c=\frac{k_H}{k_R}
+~~~
+
+Die Definitionsgleichung der Gleichgewichtskonstante folgte also aus der festgelegten Gleichgewichtsbedingung gleicher Reaktionsgeschwindigkeiten für den erreichten Gleichgewichtszustand mit den zugehörigen Gleichgewichtskonzentrationen:
+
+~~~
+r_H=k_H\cdot (c_A)^\alpha \cdot (c_B)^\beta=r_R=k_R\cdot (c_C)^\gamma \cdot (c_D)^\delta
+~~~
+
+## Gleichgewichtslage
+
+Die Lage eines Gleichgewichts - und damit die Gleichgewichtskonstante - ist durch die Reaktionsbedingungen Temperatur, Druck und Stoffmengenkonzentration festgelegt:
+
+Die Gleichgewichtskonstante sagt etwas darüber aus, auf welcher Seite der chemischen Gleichung sich das Gleichgewicht befindet: Eine Zunahme der Gleichgewichtskonstante $K_c$ bedeutet eine Verschiebung des Gleichgewichts auf die Seite der Produkte, eine Abnahme von $K_c$ bedeutet eine Verschiebung des Gleichgewichts auf die Seite der Edukte.
+
+# Entropie in Reaktionen
+
+Ob eine Reaktion von den Edukten in Richtung der Produkte verläuft (und wie weit), das hängt davon ab, ob sich dabei die Entropie erhöht. Das ist z. B. bereits dann der Fall, wenn sich ein gasförmiges Produkt über einen größeren Raum ausbreiten kann. Es zählt aber nicht nur die Entropieänderung $\Delta_RS$ der reagierenden Komponenten. Im Verlauf einer Reaktion wird meist auch Wärme (Reaktionsenthalpie $\Delta_RH$) mit der Umgebung ausgetauscht und dies bewirkt dort ebenfalls eine Entropieänderung: Dividiert man die Gibbs-Helmholtz-Gleichung
+
+~~~
+\Delta_R G = \Delta_R H - T \cdot \Delta_R S
+~~~
+
+durch die absolute Temperatur $T$, dann erhält man einen Zusammenhang zwischen drei Größen mit der Dimension einer Entropie (J/K):
+
+~~~
+\frac{\Delta_R G}{T} = \frac{\Delta_R H}{T} - \Delta_R S
+~~~
+
+$\tfrac{\Delta H_R }{T}$ ist dem Betrag nach die Entropieänderung der Umgebung, die die Reaktionsenthalpie $\Delta_R H$ aufgenommen oder abgegeben hat. Dass ein negatives $\tfrac{\Delta_R G}{T}$ einer Netto-Zunahme der gesamten Entropie entspricht, liegt an den Vorzeichen, die sich am reagierenden System orientieren: Gibt dieses z. B. Wärme ab, dann wird $\Delta_RH$ negativ gerechnet und der Beitrag zu $\tfrac{\Delta_R G }{T}$ ist ebenfalls negativ (Aber in der Umgebung nimmt die Entropie um den gleichen, positiven Betrag zu). Ist außerdem die Entropieänderung des reagierenden Systems $\Delta_R S$ positiv, dann erhält man durch das Minuszeichen in der Gleichung einen weiteren negativen Beitrag. Die Reaktion läuft, solange $G$ abnimmt oder $(\partial G/\partial \xi)_{p,T}$ negativ ist. Im Minimum der Gibbs-Energie/Freien Enthalpie $G$ der Reaktionsmischung befinden sich dann Hin- und Rückreaktionen im Gleichgewicht.
+
+# Einfluss eines Katalysators
+
+Ein Katalysator beschleunigt bzw. verlangsamt Hin- und Rückreaktion auf die gleiche Weise. Er verändert damit nicht die Gleichgewichtskonzentrationen der Edukte und Produkte, bewirkt aber, dass sich der Gleichgewichtszustand schneller einstellt. Die Funktion eines Katalysators beruht auf der Eröffnung eines neuen Reaktionsweges, der über andere Elementarreaktionen läuft als die unkatalysierte Reaktion. An diesen Elementarreaktionen ist der Katalysator zwar selbst beteiligt, jedoch verlässt er selbst den Vorgang (chemisch) unverändert. Den Einfluss eines Katalysators erkennt man bei der Betrachtung des Reaktionsprofils. Er setzt die Aktivierungsenergie herab.
+
+# Störung des Gleichgewichtes - Prinzip von Le Chatelier
+
+Wird ein chemisches Gleichgewicht durch Änderung von Zustandsgrößen gestört, dann laufen solche Prozesse ab, die die Reaktionsmischung wieder in den durch das Massenwirkungsgesetz definierten Gleichgewichtszustand versetzen. Konzentrationsänderungen beziehungsweise Änderungen von Stoffmengen durch Zugabe oder Entfernen von am Gleichgewicht beteiligten Stoffen führen zu keiner Änderung des Gleichgewichtszustands. Dies kann zur Erhöhung präparativer Ausbeuten chemischer Reaktionen ausgenutzt werden: Ein gewünschtes Produkt wird beispielsweise durch azeotrope Destillation kontinuierlich aus dem Reaktionsgemisch entfernt, so dass dieses gleichfalls kontinuierlich nachgebildet wird. Änderungen des Druckes, des Volumens oder der Temperatur führen hingegen zu einer Verschiebung des Gleichgewichts; auch in diesem Fall laufen Prozesse ab, die das reagierende System in den neuen Gleichgewichtszustand überführen.
+
+# Erweiterung auf elektrochemische Gleichgewichte
+
+Für Redoxreaktionen (bei denen zwischen Elektroden eine Spannung anliegt), beschreibt das Elektrochemische Gleichgewicht die Stoffzusammensetzung der Zelle, die von der angelegten Spannung abhängt. Es gilt folgender Zusammenhang:
+
+~~~
+\Delta G^\circ = (\varepsilon_\text{I}^\circ - \varepsilon_\text{II}^\circ) \cdot F
+~~~
+
+mit
+
+Für eine elektrochemische Redoxreaktion ergibt sich die freie Enthalpie aus der umgesetzten Stoffmenge n (üblicherweise in mol angegeben), der Faraday-Konstanten und der Potentialdifferenz $\Delta E$:
+
+~~~
+\Delta G = -n \cdot F \cdot \Delta E
+~~~
+
+Energie wird so lange geliefert, bis das elektrochemische Gleichgewicht erreicht ist:

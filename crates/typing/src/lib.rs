@@ -9,6 +9,7 @@ extern crate alloc;
 
 use alloc::boxed::Box;
 use alloc::vec;
+use core::cmp::Ordering;
 use core::time::Duration;
 
 use corpus::{ParagraphIdx, Passage, Token};
@@ -54,6 +55,66 @@ impl Counts {
         }
     }
 }
+
+#[derive(Debug, Clone, Copy)]
+pub struct Score {
+    typed: u32,
+    errors: u32,
+    wpm: f64,
+}
+
+impl Score {
+    #[must_use]
+    pub fn of(counts: &Counts) -> Self {
+        Self {
+            typed: counts.typed,
+            errors: counts.errors,
+            wpm: counts.wpm(),
+        }
+    }
+
+    #[must_use]
+    pub const fn wpm(&self) -> f64 {
+        self.wpm
+    }
+
+    #[must_use]
+    pub fn accuracy(&self) -> f64 {
+        Counts {
+            typed: self.typed,
+            errors: self.errors,
+            elapsed: Duration::ZERO,
+        }
+        .accuracy()
+    }
+
+    const fn keystrokes_or_one(&self) -> u64 {
+        let keystrokes = self.typed as u64 + self.errors as u64;
+        if keystrokes == 0 { 1 } else { keystrokes }
+    }
+}
+
+impl Ord for Score {
+    fn cmp(&self, other: &Self) -> Ordering {
+        let lhs = u128::from(self.typed) * u128::from(other.keystrokes_or_one());
+        let rhs = u128::from(other.typed) * u128::from(self.keystrokes_or_one());
+        lhs.cmp(&rhs).then_with(|| self.wpm.total_cmp(&other.wpm))
+    }
+}
+
+impl PartialOrd for Score {
+    fn partial_cmp(&self, other: &Self) -> Option<Ordering> {
+        Some(self.cmp(other))
+    }
+}
+
+impl PartialEq for Score {
+    fn eq(&self, other: &Self) -> bool {
+        self.cmp(other) == Ordering::Equal
+    }
+}
+
+impl Eq for Score {}
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]
 pub struct Summary {
@@ -182,7 +243,7 @@ mod tests {
     use super::*;
     use alloc::string::ToString;
     use alloc::vec::Vec;
-    use corpus::{Article, Block, Category, Header, HeadingLevel, Lang, Revision, Span, Topic};
+    use corpus::{Article, Block, Category, Header, HeadingLevel, Lang, Revision, Span};
 
     fn article(blocks: Vec<Block>) -> Article {
         Article {
@@ -190,7 +251,7 @@ mod tests {
                 title: "Test".to_string(),
                 qid: "Q1".parse().unwrap(),
                 lang: Lang::En,
-                topic: Topic::Physics,
+                topic: "physics".parse().unwrap(),
                 revision: Revision::from(1),
                 url: "https://example.org".to_string(),
                 license: "CC BY-SA 4.0".to_string(),
@@ -329,6 +390,55 @@ mod tests {
                 counts.accuracy()
             );
         }
+    }
+
+    fn score(typed: u32, errors: u32, wpm: f64) -> Score {
+        Score::of(&Counts {
+            typed,
+            errors,
+            elapsed: Duration::from_secs_f64(f64::from(typed) / 5.0 / wpm * 60.0),
+        })
+    }
+
+    #[test]
+    fn score_order() {
+        let ranked = [
+            score(1_000, 0, 2.0),
+            score(999, 1, 90.0),
+            score(992, 8, 60.0),
+            score(992, 8, 59.0),
+        ];
+        for pair in ranked.windows(2) {
+            assert!(pair[0] > pair[1], "{:?} > {:?}", pair[0], pair[1]);
+        }
+        let half = Score::of(&Counts {
+            typed: 1,
+            errors: 1,
+            elapsed: Duration::from_secs(2),
+        });
+        let also_half = Score::of(&Counts {
+            typed: 2,
+            errors: 2,
+            elapsed: Duration::from_secs(4),
+        });
+        assert_eq!(half.wpm(), also_half.wpm());
+        assert_eq!(half, also_half);
+        assert_eq!(half.cmp(&also_half), core::cmp::Ordering::Equal);
+        let nothing = Score::of(&Counts {
+            typed: 0,
+            errors: 0,
+            elapsed: Duration::ZERO,
+        });
+        assert!(nothing < half);
+        assert!(score(1, 3, 10.0) > nothing);
+        assert!(score(1, 1, 7.0) > half);
+        let huge = Score::of(&Counts {
+            typed: u32::MAX,
+            errors: u32::MAX - 1,
+            elapsed: Duration::from_secs(1),
+        });
+        assert!(huge > half);
+        assert!(score(u32::MAX, 0, 1.0) > huge);
     }
 
     #[test]

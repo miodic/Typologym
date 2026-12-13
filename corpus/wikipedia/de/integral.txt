@@ -1,0 +1,665 @@
+title: Integralrechnung
+qid: Q80091
+lang: de
+topic: mathematics
+revision: 272382761
+url: https://de.wikipedia.org/wiki/Integralrechnung
+license: CC BY-SA 4.0
+
+Die Integralrechnung bildet gemeinsam mit der Differentialrechnung die Infinitesimalrechnung, einen zentralen Teilbereich der Analysis. Die Integralrechnung ist aus der Aufgabe entstanden, Flächeninhalte oder Volumina zu berechnen, die durch gekrümmte Linien bzw. Flächen begrenzt sind. Unter dem Oberbegriff Integral werden das unbestimmte und das bestimmte Integral einer Funktion zusammengefasst. Die Berechnung von Integralen heißt Integration.
+
+Insoweit sind Integration und Differentiation Umkehrungen voneinander. Im Gegensatz zur Differentiation existiert für die Integration auch elementarer Funktionen aber kein einfacher und kein alle Fälle abdeckender Algorithmus. Integration erfordert trainiertes Raten, das Benutzen spezieller Umformungen (Integration durch Substitution, partielle Integration), Nachschlagen in einer Integraltafel oder das Verwenden spezieller Computer-Software. Oft erfolgt die Integration nur näherungsweise mittels numerischer Quadratur.
+
+# Geschichte
+
+Flächenberechnungen werden seit der Antike untersucht. Im 5. Jahrhundert vor Christus entwickelte Eudoxos von Knidos nach einer Idee von Antiphon die Exhaustionsmethode, die darin besteht, Verhältnisse von Flächeninhalten mittels enthaltener oder überdeckender Polygone abzuschätzen. Er konnte durch diese Methode sowohl Flächeninhalte als auch Volumina einiger einfacher Körper bestimmen. Archimedes (287-212 v. Chr.) verbesserte diesen Ansatz, und so gelang ihm die exakte Bestimmung des Flächeninhalts einer von einem Parabelbogen und einer Sekante begrenzten Fläche ohne Rückgriff auf den Grenzwertbegriff, der damals noch nicht vorhanden war; dieses Ergebnis lässt sich leicht in das heute bekannte Integral einer quadratischen Funktion umformen. Zudem schätzte er das Verhältnis vom Umfang eines Kreises zu dessen Durchmesser, also die Kreiszahl $\pi$, als Wert zwischen $\textstyle{3\frac{10}{71}}$ und $\textstyle{3\frac{10}{70}}$ ab.
+
+Diese Methode wurde auch im Mittelalter benutzt. Im 17. Jahrhundert stellte Bonaventura Francesco Cavalieri das Prinzip von Cavalieri auf, wonach zwei Körper das gleiche Volumen haben, wenn alle parallelen ebenen Schnittflächen den gleichen Flächeninhalt haben. Johannes Kepler benutzte in seinem Werk Astronomia Nova (1609) bei der Berechnung der Marsbahn Methoden, die heute als numerische Integration bezeichnet würden. Er versuchte ab 1612, den Rauminhalt von Weinfässern zu berechnen. 1615 veröffentlichte er die Stereometria Doliorum Vinariorum ("Stereometrie der Weinfässer"), später auch als keplersche Fassregel bekannt.
+
+Ende des 17. Jahrhunderts gelang es Isaac Newton und Gottfried Wilhelm Leibniz unabhängig voneinander, Kalküle zur Differentialrechnung zu entwickeln und so den Fundamentalsatz der Analysis zu entdecken (zur Entdeckungsgeschichte und zum Prioritätsstreit siehe den Artikel Infinitesimalrechnung; zum Integralzeichen und dessen Geschichte siehe Integralzeichen). Ihre Arbeiten erlaubten das Abstrahieren von rein geometrischer Vorstellung und werden deshalb als Beginn der Analysis betrachtet. Bekannt wurden sie vor allem durch das Buch des Adligen Guillaume Francois Antoine, Marquis de L'Hospital, der bei Johann I Bernoulli Privatunterricht nahm und darin dessen Forschung zur Analysis publizierte. Der Begriff Integral geht auf Johann Bernoulli zurück.
+
+Im 19. Jahrhundert wurde die gesamte Analysis auf ein solideres Fundament gestellt. 1823 entwickelte Augustin-Louis Cauchy erstmals einen Integralbegriff, der den heutigen Ansprüchen an mathematische Strenge genügt. Später entstanden die Begriffe des Riemann-Integrals und des Lebesgue-Integrals. Schließlich folgte die Entwicklung der Maßtheorie Anfang des 20. Jahrhunderts.
+
+# Integral für kompakte Intervalle
+
+"Kompakt" bedeutet hier beschränkt und abgeschlossen, es werden also nur Funktionen auf Intervallen der Form $[a,b]$ betrachtet. Offene oder unbeschränkte Intervalle sind nicht zugelassen.
+
+## Motivation
+
+Ein Ziel der Integralrechnung ist die Berechnung von Flächeninhalten krummlinig begrenzter Bereiche der Ebene. In den meisten in der Praxis auftretenden Fällen sind derartige Flächen beschrieben durch zwei stetige Funktionen $f,g$ auf einem kompakten Intervall $[a,b]$, deren Graphen die Fläche begrenzen (linkes Bild).
+
+Der Flächeninhalt der grauen Fläche im linken Bild ist gleich der Differenz der grauen Bereiche in den beiden rechten Bildern. Es genügt also, sich auf den einfacheren Fall einer Fläche zu beschränken, die begrenzt wird von
+
+Auf Grund seiner fundamentalen Bedeutung erhält dieser Typ Flächeninhalt eine spezielle Bezeichnung:
+
+~~~
+\int_a^b f(x)\,\mathrm dx
+~~~
+
+gelesen als Integral von $a$ bis $b$ von $f$ von $x$, $\mathrm dx$. Das Symbol $\mathrm dx$ steht für das Differential auf der $x$-Achse und gibt an, dass $x$ die Integrationsvariable ist, was vor allem bei Funktionen mit mehreren infragekommenden Symbolen von Variablen wichtig ist. Statt $x$ kann die Integrationsvariable im Differential und in der Funktion auch durch ein beliebiges anderes Symbol bezeichnet werden, abgesehen von denen für die Grenzen $a$ und $b$, zum Beispiel mit $t$ oder $s$. Der Wert des Integrals wird dadurch nicht geändert.
+
+Verschiebt man den Graphen einer Funktion in Richtung der $y$-Achse um ein Stück $c$, so kommt zu der betrachteten Fläche ein Rechteck hinzu:
+
+Das Integral ändert sich um den Flächeninhalt dieses Rechtecks der Breite $b-a$ und der Höhe $c$, in Formeln
+
+~~~
+\int_a^b(f(x)+c)\,\mathrm dx=\int_a^b f(x)\,\mathrm dx+(b-a)\cdot c.
+~~~
+
+Betrachtet man eine stetige Funktion, deren Werte negativ sind, so kann man stets ein $c \in \mathbb{R}$ finden, sodass die Werte $f(x)+c$ im Intervall alle positiv sind ($c$ muss größer als der Betrag des Minimums von $f$ in $[a,b]$ sein). Mit der vorhergehenden Überlegung erhält man
+
+~~~
+\int_a^bf(x)\,\mathrm dx=\int_a^b(f(x)+c)\,\mathrm dx-(b-a)\cdot c,
+~~~
+
+das heißt, das Integral von $f$ ist die Differenz der Flächeninhalte des weißen Bereichs in der Mitte und dem umgebenden Rechteck. Diese Differenz ist aber negativ, das heißt, soll die obige Formel für beliebige Funktionen korrekt sein, so muss man Flächen unterhalb der $x$-Achse negativ zählen. Man spricht deshalb von einem orientierten bzw. gerichteten Flächeninhalt.
+
+Wenn eine oder mehrere Nullstellen im zu untersuchenden Intervall vorliegen, gibt das Integral nicht mehr den Flächeninhalt an, sondern die Summe aus den (positiven) Flächeninhalten der Teilflächen oberhalb der $x$-Achse und den (negativen) Flächeninhalten der Teilflächen unterhalb der $x$-Achse. Benötigt man in einem solchen Intervall die Fläche zwischen $x$-Achse und Graph der Funktion, muss das Integral an den Nullstellen aufgeteilt werden.
+
+## Axiomatischer Zugang
+
+Es ist nicht einfach, den Begriff des Flächeninhaltes mathematisch präzise zu fassen. Im Laufe der Zeit wurden dafür verschiedene Konzepte entwickelt. Für die meisten Anwendungen sind deren Details jedoch unerheblich, da sie unter anderem auf der Klasse der stetigen Funktionen übereinstimmen. Im Folgenden werden einige Eigenschaften des Integrals aufgelistet, die oben motiviert wurden und unabhängig von der genauen Konstruktion für jedes Integral gelten. Außerdem legen sie das Integral stetiger Funktionen eindeutig fest.
+
+Es seien $a<b$ reelle Zahlen, und es sei $\mathcal F$ ein Vektorraum von Funktionen $[a,b]\to\mathbb R$, der die stetigen Funktionen umfasst. Funktionen in $\mathcal F$ werden "integrierbar" genannt. Dann ist ein Integral eine Abbildung
+
+~~~
+\mathcal F\to\mathbb R,
+~~~
+
+geschrieben
+
+~~~
+f\mapsto\int_a^b f(x)\,\mathrm dx,
+~~~
+
+mit den folgenden Eigenschaften:
+
+~~~
+\chi_I(x)=\begin{cases}1\ ,&\mathrm{falls}\ x\in I\ ,\\0\ ,&\mathrm{falls}\ x\notin I\ ,\end{cases}
+~~~
+
+~~~
+\int_a^b \chi_I(x)\,\mathrm dx
+~~~
+
+~~~
+I
+~~~
+
+## Bezeichnungen
+
+~~~
+{\textstyle\int\limits_a^b} f(x)\,{\rm d}x
+\int\nolimits_a^b f(x)\,{\rm d}x
+~~~
+
+~~~
+\int_a^b f(x)\,\mathrm dx
+~~~
+
+~~~
+\int_a^b f(t)\,\mathrm dt
+\int_a^b f(\xi)\,\mathrm d\xi
+~~~
+
+schreiben. In dem obigen Beispiel führt es zu unerwünschten Mehrdeutigkeiten, wenn man die Buchstaben $a$ oder $b$ verwendet, da sie bereits als Bezeichner für die Integrationsgrenzen fungieren. Daher sollte man darauf achten, dass das für die Integrationsvariable verwendete Zeichen nicht schon mit einer anderen Bedeutung belegt ist.
+
+## Herkunft der Notation
+
+Die symbolische Schreibweise von Integralen geht auf den Miterstbeschreiber der Differential- und Integralrechnung, Gottfried Wilhelm Leibniz, zurück. Das Integralzeichen {∫} ist aus dem Buchstaben langes s (s) für lateinisch summa abgeleitet. Die multiplikativ zu lesende Notation $f(x)\,\mathrm{d}x$ deutet an, wie sich das Integral - dem Riemann-Integral folgend - aus Streifen der Höhe $f(x)$ und der infinitesimalen Breite $\mathrm{d}x$ zusammensetzt.
+
+## Alternative Schreibweise in der Physik
+
+In der theoretischen Physik wird aus pragmatischen Gründen oft eine leicht andere Schreibweise für Integrale benutzt (vor allem bei Mehrfachintegralen). Dort wird statt
+
+~~~
+\int_a^b f(x)\,\mathrm dx
+~~~
+
+oft
+
+~~~
+\int_a^b \mathrm dx f(x)
+~~~
+
+geschrieben, manchmal werden an verschiedenen Stellen sogar beide Schreibweisen benutzt.
+
+Die zweite Schreibweise hat den Nachteil, dass die zu integrierende Funktion $f(x)$ nicht mehr durch $\textstyle \int_a^b$ und $\mathrm dx$ eingeklammert wird. Zudem können Missverständnisse zum Beispiel beim Lebesgue-Integral auftreten. Die alternative Schreibweise hat jedoch auch einige Vorzüge:
+
+~~~
+\int_{a_1}^{a_2}\mathrm dt \int_{b_1}^{b_2}\mathrm dx_1\int_{c_1}^{c_2}\mathrm dx_2\int_{d_1}^{d_2} \mathrm dx_3 \,f(x_1,x_2,x_3,t)
+~~~
+
+statt
+
+~~~
+\int_{a_1}^{a_2}\int_{b_1}^{b_2}\int_{c_1}^{c_2}\int_{d_1}^{d_2} f(x_1,x_2,x_3,t)\,\mathrm dx_3\mathrm dx_2\mathrm dx_1\mathrm dt
+~~~
+
+## Einfache Folgerungen aus den Axiomen
+
+~~~
+\int_a^bf(x)\,\mathrm dx\leq\int_a^bg(x)\,\mathrm dx.
+~~~
+
+~~~
+\left|\int_a^b f(x)\,\mathrm dx\right|\leq (b-a)\cdot\|f\|_\infty.
+~~~
+
+~~~
+\left|\int_a^b f(x)\,\mathrm dx-\int_a^b g(x)\,\mathrm dx \right|\leq(b-a)\cdot\varepsilon.
+~~~
+
+~~~
+(f_n)_{n\in\mathbb{N}}
+f
+~~~
+
+~~~
+\lim_{n\to\infty}\int_a^b f_n(x)\,\mathrm dx=\int_a^b f(x)\,\mathrm dx.
+~~~
+
+Mit anderen Worten: Das Integral ist ein stetiges Funktional für die Supremumsnorm.
+
+~~~
+\int_a^bf(x)\,\mathrm dx=\sum_{k=1}^n L_k\cdot c_k.
+~~~
+
+Das Integral ist somit gleich der Summe der orientierten Flächeninhalte der Rechtecke zwischen dem Funktionsgraphen von $f$ und der $x$-Achse.
+
+# Stammfunktionen und der Hauptsatz der Differential- und Integralrechnung
+
+Die Integration ist eine nicht-eindeutige Umkehrung der Differentiation. Um dies zu präzisieren, wird der Begriff der Stammfunktion benötigt: Ist $f$ eine Funktion, so heißt eine Funktion $F$ eine Stammfunktion von $f$, wenn die Ableitung von $F$ gleich $f$ ist:
+
+~~~
+F' = f
+~~~
+
+Nicht-eindeutig ist diese Umkehrung, weil verschiedene Funktionen, die sich nur um einen konstanten Summanden unterscheiden, ein und dieselbe Ableitung haben. Daraus folgt, dass eine Funktion, zu der es eine Stammfunktion gibt, dann gleich unendlich viele Stammfunktionen hat.
+
+Der Hauptsatz der Differential- und Integralrechnung stellt eine Beziehung zwischen Stammfunktionen und Integralen her. Er besagt: Ist $f$ eine stetige Funktion auf einem Intervall $[a,b]$ und ist $F$ eine Stammfunktion von $f$, so gilt
+
+~~~
+\int_a^bf(x)\,\mathrm dx=F(b) - F(a).
+~~~
+
+Die rechte Seite wird oft abkürzend als
+
+~~~
+\Big[F(x)\Big]_a^b = \Big[F(x)\Big]_{x=a}^{x=b} = F(x)\Big|_a^b = F(x)\Big|_{x=a}^{x=b}
+~~~
+
+geschrieben.
+
+Dieser Zusammenhang ist die hauptsächliche Methode zur expliziten Auswertung von Integralen. Die Schwierigkeit liegt meist im Auffinden einer Stammfunktion.
+
+Die bloße Existenz ist theoretisch gesichert: Die Integralfunktion
+
+~~~
+x\mapsto F_a(x) := \int_a^xf(t)\,\mathrm dt
+~~~
+
+ist für jedes $a$ eine Stammfunktion von $f$.
+
+## Eigenschaften von Stammfunktionen
+
+Man kann zu einer Stammfunktion eine Konstante addieren und erhält wieder eine Stammfunktion: Ist $F$ eine Stammfunktion zu einer Funktion $f$ und ist $c\in\R$ eine Konstante, so ist
+
+~~~
+(F+c)'=F\!\,'+0=F'=f.
+~~~
+
+Zwei Stammfunktionen derselben auf einem Intervall definierten Funktion unterscheiden sich um eine Konstante: Sind $F$ und $G$ Stammfunktionen einer Funktion $f$, so ist
+
+~~~
+(F-G)\!\,'=F'-G'=f-f=0,
+~~~
+
+also ist die Differenz $F-G$ eine Konstante. Ist der Definitionsbereich von $f$ kein Intervall, so ist die Differenz zweier Stammfunktionen lediglich lokal konstant.
+
+## Unbestimmtes Integral
+
+Eine Stammfunktion wird auch als unbestimmtes Integral von $f(x)$ bezeichnet - manchmal ist damit aber auch die Menge aller Stammfunktionen gemeint. Ist $F(x)$ eine Stammfunktion, so schreibt man häufig unpräzise
+
+~~~
+\int f(x)\,\mathrm{d}x = F(x) + C,
+~~~
+
+um anzudeuten, dass jede Stammfunktion von $f$ die Form $F(x)+C$ mit einer Konstante $C$ hat. Die Konstante $C$ heißt Integrationskonstante.
+
+Man beachte, dass die Schreibweise
+
+~~~
+\int f(x)\,\mathrm dx
+~~~
+
+jedoch auch häufig in Formeln benutzt wird, um anzudeuten, dass Gleichungen für beliebige, konsistent gewählte Grenzen gelten; beispielsweise ist mit
+
+~~~
+\int cf(x)\,\mathrm dx=c\int f(x)\,\mathrm dx
+~~~
+
+gemeint, dass
+
+~~~
+\int_a^b cf(x)\,\mathrm dx=c\int_a^b f(x)\,\mathrm dx
+~~~
+
+für beliebige $a,b$ gilt.
+
+## Bestimmung von Stammfunktionen
+
+Siehe dazu den Artikel: Tabelle von Ableitungs- und Stammfunktionen oder unbestimmte Integrale in der Formelsammlung Mathematik.
+
+Im Gegensatz zur Ableitungsfunktion ist die explizite Berechnung einer Stammfunktion bei vielen Funktionen sehr schwierig oder nicht möglich. Oft schlägt man Integrale deshalb in Tabellenwerken (z. B. einer Integraltafel) nach. Zur manuellen Berechnung einer Stammfunktion ist häufig die geschickte Anwendung der folgenden Standardtechniken hilfreich.
+
+Die partielle Integration ist die Umkehrung der Produktregel der Differentialrechnung. Sie lautet:
+
+~~~
+\int f'(x)\cdot g(x)\,\mathrm{d}x = f(x)\cdot g(x) - \int f(x)\cdot g'(x)\,\mathrm{d}x
+~~~
+
+Diese Regel ist dann von Vorteil, wenn die Funktion $f(x)\cdot g'(x)$ einfacher als die Funktion $f'(x)\cdot g(x)$ zu integrieren ist. Hierbei sind jedoch die Produkte und nicht die Faktoren selbst zu bewerten.
+
+Beispiel:
+
+~~~
+\int x \ln(x)\,\mathrm dx
+~~~
+
+Setzt man
+
+~~~
+f'(x)=x\,
+g(x) = \ln(x)\,
+~~~
+
+so ist
+
+~~~
+f(x) = \frac{x^2}2
+g'(x)=\frac 1x
+~~~
+
+und man erhält
+
+~~~
+\begin{align} \int x\ln(x)\,\mathrm dx &= \frac{x^2}2 \ln(x) - \int \frac{x^2}2\cdot\frac 1x\,\mathrm dx\\ &= \frac{x^2}2 \left(\ln(x)-\frac 12\right) . \end{align}
+~~~
+
+Die Substitutionsregel ist ein wichtiges Hilfsmittel, um einige schwierige Integrale zu berechnen, da sie bestimmte Änderungen der zu integrierenden Funktion bei gleichzeitiger Änderung der Integrationsgrenzen erlaubt. Sie ist das Gegenstück zur Kettenregel in der Differentialrechnung.
+
+Sei $\varphi(x) = f(g(x)) \cdot g'(x)$ mit $g'\ne 0$ und $F$ eine Stammfunktion von $f$, so ist $\Phi(x) = F(g(x))$ eine Stammfunktion von $\varphi$, denn es gilt
+
+~~~
+\frac{\varphi(x)}{g'(x)} = f(g(x))
+~~~
+
+und mit der Substitution
+
+~~~
+z = g(x),\quad\mathrm dz = g'(x)\mathrm dx
+~~~
+
+schließlich
+
+~~~
+\begin{align} \int_a^b f(g(x)) g'(x) \mathrm dx &= \int_{g(a)}^{g(b)}f(z)\mathrm dz\\ &= F(g(b))-F(g(a))\\ &= \Phi(b)-\Phi(a). \end{align}
+~~~
+
+Bei gebrochenrationalen Funktionen führt häufig eine Polynomdivision oder eine Partialbruchzerlegung zu einer Umformung der Funktion, die es erlaubt, eine der Integrationsregeln anzuwenden.
+
+Oft ist es möglich, unter Ausnutzung der speziellen Form des Integranden die Stammfunktion zu bestimmen.
+
+Eine weitere Möglichkeit besteht darin, bei einem bekannten Integral zu beginnen und dieses durch Integrationstechniken solange umzuformen, bis das gewünschte Integral entsteht. Beispiel:
+
+Um $\textstyle \int\frac{\mathrm dx}{(1+x^2)^2}$ zu bestimmen, wird ein bekanntes ähnliches Integral partiell integriert:
+
+~~~
+\begin{align} \arctan x &= \int 1\cdot\frac{1}{1+x^2}\,\mathrm dx\\ &= x\cdot\frac{1}{1+x^2} + \int x\cdot\frac{2x}{(1+x^2)^2}\,\mathrm dx \\ &= \frac{x}{1+x^2} + \int\left(\frac{2x^2}{(1+x^2)^2}+\frac{2}{(1+x^2)^2}\right)\,\mathrm dx - \int\frac{2}{(1+x^2)^2}\,\mathrm dx \\ &= \frac{x}{1+x^2} + 2\int\frac{1+x^2}{(1+x^2)^2}\,\mathrm dx - 2\int\frac{1}{(1+x^2)^2}\,\mathrm dx \\ &= \frac{x}{1+x^2} + 2\arctan x - 2\int\frac{\mathrm dx}{(1+x^2)^2} \end{align}
+~~~
+
+Durch Umstellen erhält man
+
+~~~
+\int\frac{\mathrm dx}{(1+x^2)^2} = \frac12\left(\frac{x}{1+x^2} + \arctan x\right).
+~~~
+
+## Mehrfache Integration
+
+Soll eine Funktion $f$ mehrfach integriert werden, liefert die Cauchy-Formel für mehrfache Integration für das $n$-te iterierte Integral von $f$ am Punkt $x$
+
+~~~
+I^n(x) = \int_a^x \int_a^{\sigma_1} \cdots \int_a^{\sigma_{n-1}} f(\sigma_{n}) \, \mathrm{d}\sigma_{n} \cdots \, \mathrm{d}\sigma_2 \, \mathrm{d}\sigma_1
+~~~
+
+das Integral
+
+~~~
+I^n(x) = \frac{1}{(n-1)!} \int_a^x \left(x-t\right)^{n-1} f(t)\,\mathrm{d}t
+~~~
+
+# Anwendungen
+
+## Mittelwert einer Funktion
+
+Es soll der "mittlere Wert" $m$ ermittelt werden, den eine auf einem Intervall definierte Funktion $f$ annimmt. Da $f$ im Allgemeinen unendlich viele verschiedene Werte annimmt, wird man diesen mittleren Wert dadurch annähern, dass man $f$ zunächst nur an endlich vielen Stellen $\{x_1, x_2, \dots, x_n\}$ auswertet, die gleichmäßig über $[a,b]$ verteilt sind, und dann das arithmetische Mittel
+
+~~~
+\frac{f(x_1)+ \cdots + f(x_n)}{n}
+~~~
+
+bildet. Mit $\Delta x=(b-a)/n$ erhält man somit als Annäherung für den mittleren Wert von $f$
+
+~~~
+m \approx \frac{1}{b-a} \sum_{k=1}^n f(x_k)\Delta x
+~~~
+
+Die Approximation wird umso genauer, je größer die Anzahl der Stellen $n$ ist, die in diese Summe einfließen. Für $n \rightarrow \infty$ erhält man schließlich als genaue Formel für den Mittelwert der Funktion
+
+~~~
+m=\lim_{n \to\infty} \left(\frac{1}{b-a}\sum_{k=1}^n f(x_k) \Delta x\right).
+~~~
+
+Existiert der Grenzwert auf der rechten Seite, so handelt es sich um das Integral der Funktion über $[a,b].$ Deshalb ist der Mittelwert einer Funktion definiert als
+
+~~~
+m=\frac{1}{b-a}\int_a^b f(x) \,\mathrm{d}x.
+~~~
+
+Diese Definition stimmt für Treppenfunktionen mit dem üblichen Mittelwertbegriff übereinstimmt und ist somit eine Verallgemeinerung der arithmetischen Mittels.
+
+## Beispiel aus der Physik
+
+Ein physikalisches Phänomen, an dem der Integralbegriff erklärt werden kann, ist der freie Fall eines Körpers im Schwerefeld der Erde. Die Geschwindigkeit $v$ eines Körpers zur Zeit $t$ wird durch die Formel
+
+~~~
+v = g \cdot t
+~~~
+
+beschrieben. Dabei ist $g$ die konstante Erdbeschleunigung, die in Mitteleuropa ca. 9,81 m/s{²} beträgt.
+
+Nun soll aber die Wegstrecke $l$ berechnet werden, die der fallende Körper bis zu einer bestimmten Zeit $T$ zurücklegt. Die Formel $l = v \cdot T$ ("Weg = Geschwindigkeit x Zeit") ist nur bei einer konstanten Geschwindigkeit gültig. Unter dem Einfluss der Erdbeschleunigung nimmt die Geschwindigkeit $v$ des Körpers jedoch stetig mit der Zeit zu. Um das Problem zu lösen, zerlegt man den gesamten Zeitraum in sehr kurze Zeitintervalle $\Delta t$; während jedes Zeitintervalls ändert sich die Geschwindigkeit nur wenig, so dass die Formel "Weg = Geschwindigkeit x Zeit" zumindest näherungsweise gilt. Die innerhalb eines kurzen Zeitraums $\Delta t$ zurückgelegte Teilstrecke $\Delta l$ beträgt daher
+
+~~~
+\Delta l \approx g \cdot t\,\cdot\Delta t
+~~~
+
+Die gesamte Wegstrecke erhält man näherungsweise als Summe aller Teilstrecken:
+
+~~~
+l \approx \sum g \cdot t \,\cdot\Delta t .
+~~~
+
+Wenn man nun die Zeitdifferenzen $\Delta t$ gegen Null streben lässt, verschwinden die Approximationsfehler und man erhält die exakte Wegstrecke als
+
+~~~
+l = \lim_{\Delta t \to 0} \sum g \cdot t \,\cdot \Delta t.
+~~~
+
+Die rechte Seite der Gleichung ist gerade das Integral über $g \cdot t$. Also ist die Wegstrecke das Integral der Geschwindigkeit über die Zeit:
+
+~~~
+l = \int_0^T g \cdot t\;\mathrm{d}t.
+~~~
+
+Das Integral lässt sich z. B. mit dem Hauptsatz der Analysis auswerten:
+
+~~~
+l =\, \frac g 2 \cdot T^2.
+~~~
+
+Die allgemeine Lösung führt zur Bewegungsgleichung des im konstanten Schwerefeld fallenden Körpers:
+
+~~~
+l = \frac g 2 \cdot t^2.
+~~~
+
+Weitere Beispiele sind:
+
+# Konstruktionen
+
+## Cauchy-Integral
+
+Eine Regelfunktion ist eine Funktion, die sich gleichmäßig durch Treppenfunktionen approximieren lässt. Aufgrund der erwähnten Kompatibilität des Integrals mit gleichmäßigen Limites kann man für eine Regelfunktion $f$, die gleichmäßiger Limes einer Folge $t_n$ von Treppenfunktionen ist, das Integral definieren als
+
+~~~
+\int_a^b f(x)\,\mathrm dx=\lim_{n\to\infty}\int_a^b t_n(x)\,\mathrm dx,
+~~~
+
+wobei das Integral für Treppenfunktionen durch die oben angegebene Formel definiert wird.
+
+Die Klasse der Regelfunktionen umfasst alle stetigen Funktionen und alle monotonen Funktionen, ebenso alle Funktionen $f$, für die sich $[a,b]$ in endlich viele Intervalle $I_k$ unterteilen lässt, sodass die Einschränkung von $f$ auf $I_k$ eine stetige oder monotone Funktion auf dem abgeschlossenen Intervall $\bar I_k$ ist, d. h. alle stückweise stetigen Funktionen. Sie umfasst außerdem Funktionen von beschränkter Variation, da sich so eine Funktion als Differenz zweier monoton steigender Funktionen darstellen lässt. Für viele praktische Zwecke ist diese Integralkonstruktion völlig ausreichend.
+
+Es gibt auch stetige Funktionen mit unendlicher Variation wie z. B. die durch $0\mapsto 0$ und $t\mapsto t\cos\tfrac{\pi/2}t$ für $0<t\leq 1$ auf dem Intervall $[0,\ 1]$ definierte Funktion (siehe Variation).
+
+## Riemann-Integral
+
+Ein Ansatz zur Berechnung des Integrals nach Riemann ist die Approximation der zu integrierenden Funktion durch eine Treppenfunktion; allerdings nicht durch gleichmäßige Approximation der Funktion selbst, sondern durch Approximation des Flächeninhalts durch Rechtecksummen.
+
+Die Fläche wird durch die Summe der Flächeninhalte der einzelnen Rechtecke unter den einzelnen "Treppenstufen" angenähert. Zu jeder Zerlegung des Integrationsintervalls kann man dazu einen beliebigen Funktionswert innerhalb jedes Teilintervalls als Höhe der Stufe wählen.
+
+Dies sind die nach dem deutschen Mathematiker Bernhard Riemann bezeichneten Riemann-Summen. Wählt man in jedem Teilintervall der Zerlegung gerade das Supremum der Funktion als Höhe des Rechtecks, so ergibt sich die Obersumme, mit dem Infimum die Untersumme.
+
+Das Riemannsche Integral lässt sich mit Hilfe von Ober- und Untersummen definieren, siehe Riemannsches Integral. Konvergieren Ober- und Untersummen gegen den gleichen Grenzwert, so ist dieser Grenzwert das Integral im Sinne von Riemann. Integrierbar in diesem Sinne sind z. B. sämtliche Funktionen, für die das Cauchy-Integral existiert.
+
+Das Riemann-Integral existiert z. B. nicht für die Indikatorfunktion der rationalen Zahlen im Intervall $[0,\ 1]$, d. h. für die Dirichlet-Funktion. Deshalb wurden erweiterte Integralbegriffe von Henri Leon Lebesgue (Lebesgue-Integral), Thomas Jean Stieltjes (Stieltjesintegral) und Alfred Haar eingeführt, die für stetige Integranden das Riemann-Integral reproduzieren.
+
+## Stieltjes-Integral
+
+Beim Stieltjes-Integral geht man von monotonen Funktionen $g$ aus, oder von solchen mit endlicher Variation, das sind Differenzen von zwei monotonen Funktionen, und definiert für stetige Funktionen $f$ Riemann-Stieltjes'sche Summen als
+
+~~~
+\sum_{i=0}^{n-1}\,f(x_i)\,\left(g(x_{i+1})-g(x_i)\right).
+~~~
+
+Durch Limesbildung in der üblichen Weise erhält man dann das sogenannte Riemann-Stieltjes-Integral $\textstyle \int_I\, f\, \mathrm dg$.
+
+Solche Integrale sind auch dann definiert, wenn die Funktion $g$ nicht differenzierbar ist (andernfalls gilt $\mathrm dg(x) = g'(x)\,\mathrm dx$). Ein bekanntes Gegenbeispiel ist die sogenannte Heaviside-Funktion $\Theta$, deren Wert gleich null für negative Argumente, eins für positive Argumente und z. B. $\textstyle \frac{1}{2}$ an der Stelle $0$ ist. Man schreibt, für $g=\Theta$, $\mathrm dg(x) = \delta(x)\mathrm dx$ und erhält so die "verallgemeinerte Funktion" $\delta$, das sogenannte Diracmaß, als ein nur im Punkt $0$ definiertes Maß.
+
+## Lebesgue-Integral
+
+Einen moderneren und - in vielerlei Hinsicht - besseren Integralbegriff als den des Riemann'schen Integrals liefert das Lebesgue-Integral. Es erlaubt zum Beispiel die Integration über allgemeine Maßräume. Das bedeutet, dass man Mengen ein Maß zuordnen kann, das nicht notwendig mit ihrer geometrischen Länge bzw. ihrem Rauminhalt übereinstimmen muss, so zum Beispiel Wahrscheinlichkeitsmaße in der Wahrscheinlichkeitstheorie. Das Maß, das dem intuitiven Längen- bzw. Volumenbegriff entspricht, ist das Lebesgue-Maß. In der Regel wird das Integral über dieses Maß als Lebesgue-Integral bezeichnet. Für jede Funktion, die über einem kompakten Intervall Riemann-integrierbar ist, existiert auch das entsprechende Lebesgue-Integral und die Werte beider Integrale stimmen überein. Umgekehrt sind aber nicht alle Lebesgue-integrierbaren Funktionen auch Riemann-integrierbar. Das bekannteste Beispiel dafür ist die Dirichlet-Funktion, also die Funktion, die für rationale Zahlen den Wert Eins, aber für irrationale Zahlen den Wert Null hat. Neben der größeren Klasse an integrierbaren Funktionen zeichnet sich das Lebesgue-Integral gegenüber dem Riemann-Integral vor allem durch die besseren Konvergenzsätze aus (Satz von der monotonen Konvergenz, Satz von der majorisierten Konvergenz) und die besseren Eigenschaften der durch das Lebesgue-Integral normierten Funktionenräume (etwa Vollständigkeit).
+
+In der modernen Mathematik versteht man unter Integral oder Integrationstheorie häufig den lebesgueschen Integralbegriff.
+
+# Uneigentliches Integral
+
+Das Riemann-Integral ist (im eindimensionalen Raum) nur für kompakte, also beschränkte und abgeschlossene, Intervalle definiert. Eine Verallgemeinerung auf unbeschränkte Definitionsbereiche oder Funktionen mit Singularitäten bietet das uneigentliche Integral. Auch in der Lebesgue-Theorie können uneigentliche Integrale betrachtet werden, jedoch ist dies nicht so ergiebig, da man mit dem Lebesgue-Integral schon viele Funktionen mit Singularitäten oder unbeschränktem Definitionsbereich integrieren kann.
+
+# Verfahren zur Berechnung bestimmter und uneigentlicher Integrale
+
+## Numerische Verfahren
+
+Oft ist es schwierig oder nicht möglich, eine Stammfunktion explizit anzugeben. Allerdings reicht es in vielen Fällen auch aus, das bestimmte Integral näherungsweise zu berechnen. Man spricht dann von numerischer Quadratur oder numerischer Integration. Viele Verfahren zur numerischen Quadratur bauen auf einer Approximation der Funktion durch einfacher integrierbare Funktionen auf, zum Beispiel durch Polynome. Die Trapezregel oder auch die simpsonsche Formel (deren Spezialfall als keplersche Fassregel bekannt ist) sind Beispiele dafür, hier wird durch die Funktion ein Interpolationspolynom gelegt und dann integriert.
+
+Bereits lange vor der Verbreitung von Computern wurden für die numerische Integration Verfahren zur automatischen Schrittweitensteuerung entwickelt. Heute bietet die Computeralgebra die Möglichkeit, komplexe Integrale numerisch in immer kürzeren Zeiten bzw. immer genauer zu lösen, wobei auch bei leistungsfähigen Systemen noch Schwierigkeiten bei uneigentlichen Integralen bestehen, für deren Berechnung oft spezielle Verfahren wie Gauß-Kronrod angewendet werden müssen. Ein Beispiel für ein solches hartes Integral ist:
+
+~~~
+\int_0^{\infty}\frac{\ln(1+x)}{\ln^2 x + \pi^2}\cdot\frac{\mathrm{d}x}{x^2} = \gamma
+~~~
+
+Klassische Verfahren sind z. B. die Eulersche Summenformel, bei der das bestimmte Integral durch eine im Allgemeinen asymptotische Reihe approximiert wird. Weitere Methoden basieren auf der Theorie der Differenzenrechnung, als wichtiges Beispiel ist hier die Gregorysche Integrationsformel zu nennen.
+
+## Exakte Verfahren
+
+Es gibt eine Reihe von Verfahren, mit denen bestimmte und uneigentliche Integrale exakt in symbolischer Form berechnet werden können.
+
+Falls $f$ stetig und zu $f$ eine Stammfunktion $F$ bekannt ist, lässt sich das bestimmte Integral
+
+~~~
+\int_a^b f(x)\,\mathrm dx = F(b)-F(a)
+~~~
+
+durch den Hauptsatz berechnen. Problematisch ist, dass die Operation des unbestimmten Integrierens zu einer Erweiterung vorgegebener Funktionsklassen führt. Z. B. ist das Integrieren innerhalb der Klasse der rationalen Funktionen nicht abgeschlossen und führt auf die Funktionen $\ln$ und $\arctan$. Auch die Klasse der so genannten elementaren Funktionen ist nicht abgeschlossen. So hat Joseph Liouville bewiesen, dass die Funktion $e^{-x^2}$ keine elementare Stammfunktion besitzt. Leonhard Euler war einer der ersten, die Methoden zur exakten Berechnung bestimmter und uneigentlicher Integrale ohne Bestimmung einer Stammfunktion entwickelten. Im Laufe der Zeit sind zahlreiche allgemeinere und speziellere Methoden zur bestimmten Integration entstanden:
+
+Bis zum Ende des 20. Jahrhunderts sind zahlreiche (teils mehrbändige) Integraltafeln mit bestimmten Integralen entstanden. Zur Illustration der Problematik einige Beispiele:
+
+~~~
+\int_0^1\frac{\ln(1+x)}{x^2+1}\,\mathrm dx = \frac{\pi}8\ln2
+~~~
+
+~~~
+\int_0^\pi\ln\sin x\,\mathrm dx = -\pi\ln2
+~~~
+
+## Besondere Integrale
+
+Es gibt eine Reihe von bestimmten und uneigentlichen Integralen, die eine gewisse Bedeutung für die Mathematik haben und daher einen eigenen Namen tragen:
+
+~~~
+\int_{-\infty}^{\infty}e^{-t^2}\,\mathrm{d}t = \sqrt{\pi}
+~~~
+
+~~~
+\int_0^{\infty}\cos t^2\,\mathrm{d}t = \int_0^{\infty}\sin t^2\,\mathrm{d}t = \tfrac14\sqrt{2\pi}
+~~~
+
+~~~
+\int\limits_a^{a+1}\log\Gamma(t)\,\mathrm dt = \tfrac12\log2\pi + a\log a - a,\quad a\ge0,
+a=0
+a = e
+\int_0^1\log\Gamma(t)\,\mathrm dt = \tfrac12\log2\pi
+~~~
+
+~~~
+\int_0^{\infty}\frac{f(ax)-f(bx)}{x}\,\mathrm dx
+~~~
+
+# Mehrdimensionale Integration
+
+## Wegintegrale
+
+Ist $\gamma\colon[a,b]\to\mathbb R^n$ ein Weg, also eine stetige Abbildung, und $f\colon\mathbb R^n\to\mathbb R$ eine skalare Funktion, so ist das Wegintegral von $f$ entlang $\gamma$ definiert als
+
+~~~
+\int_\gamma f(x)\,\mathrm dx=\int_a^b f(\gamma(t))\,\|\dot\gamma(t)\|\,\mathrm dt.
+~~~
+
+Ist $f \equiv 1$, so erhalten wir aus der obigen Formel die Länge der Kurve $\gamma\colon[a,b]\to\mathbb R^2$ (physikalisch gesprochen) als das Integral der Geschwindigkeit über die Zeit:
+
+~~~
+L(\gamma)=\int_a^b\|\dot\gamma(t)\|\,\mathrm dt=\int_a^b\sqrt{\dot x(t)^2+\dot y(t)^2}\,\mathrm dt
+~~~
+
+In der Physik werden häufig Wegintegrale der folgenden Form verwendet: $\vec f$ ist eine Vektorfunktion $\mathbb R^n\to\mathbb R^n$, und es wird das Integral
+
+~~~
+\int_\gamma \vec f(x)\cdot\mathrm dx = \int_a^b\langle \vec f(\gamma(t)),\dot\gamma(t)\rangle\,\mathrm dt
+~~~
+
+betrachtet, wobei der Ausdruck in den gewinkelten Klammern ein Skalarprodukt darstellt.
+
+In der Funktionentheorie, also der Erweiterung der Analysis auf Funktionen einer komplexen Veränderlichen, genügt es nicht mehr, untere und obere Integrationsgrenzen anzugeben. Zwei Punkte der komplexen Ebene können, anders als zwei Punkte auf der Zahlengeraden, durch viele Wege miteinander verbunden werden. Deshalb ist das bestimmte Integral in der Funktionentheorie grundsätzlich ein Wegintegral. Für geschlossene Wege gilt der Residuensatz, ein wichtiges Resultat von Cauchy: Das Integral einer meromorphen Funktion entlang eines geschlossenen Weges hängt allein von der Anzahl der umschlossenen Singularitäten ab. Es ist Null, falls sich im Integrationsgebiet keine Singularitäten befinden.
+
+## Oberflächenintegrale
+
+Als Beispiel wird das Volumen unter dem Graphen der Funktion $f \colon \R^2 \to \R$ mit $f(x,y) := x^2+y$ über dem Einheitsquadrat $I := [0,1]\times[0,1]$ berechnet. Dazu teilt man das Integral über $I$ auf zwei Integrale auf, eines für die $x$- und eines für die $y$-Koordinate:
+
+~~~
+\begin{align} \int_{[0,\ 1]\times[0,\ 1]} f(x,y)\,\mathrm d(x,y) &= \int_0^1\int_0^1 f(x,y)\,\mathrm dx\,\mathrm dy = \int_0^1\int_0^1 (x^2+y)\,\mathrm dx\,\mathrm dy\\ &= \int_0^1\left[\tfrac13 x^3 + yx\right]_{x=0}^1\,\mathrm dy = \int_0^1\left(\tfrac13 + y\right) \mathrm dy = \left[\tfrac13 y + \tfrac12 y^2\right]_{y=0}^1 = \tfrac56 \end{align}
+~~~
+
+Für $f \equiv 1$ ergibt das Oberflächenintegral den Flächeninhalt der Integrationsfläche.
+
+## Volumenintegrale
+
+Für $f \equiv 1$ berechnet das Volumenintegral den Volumeninhalt des Integrationsbereiches.
+
+## Integration über mehr- und höherdimensionale Bereiche
+
+Den Integralbegriff kann man auf den Fall verallgemeinern, dass die Menge, auf der der Integrand $f$ operiert, nicht die Zahlengerade $\R$, sondern der $n$-dimensionale euklidische Raum $\R^n$ ist.
+
+Für mehrdimensionale Integrale, also auch Flächen- und Volumenintegrale, findet der Satz von Fubini Anwendung, der es erlaubt, die Integrale in beliebiger Reihenfolge über die einzelnen Koordinaten aufzuspalten und sie nacheinander abzuarbeiten:
+
+~~~
+\begin{align} \int_V f\left(\vec r\right) \mathrm d^3 r &= \iiint f(x,y,z) \mathrm dz\,\mathrm dy\,\mathrm dx\\ &= \int\left(\int\left(\int f(x,y,z)\mathrm dz\right) \mathrm dy\right) \mathrm dx \end{align}
+~~~
+
+Die Integrationsgrenzen der eindimensionalen Integrale in $x$, $y$ und $z$ muss man aus der Begrenzung des Volumens $V$ ermitteln. Analog zu den uneigentlichen Integralen im Eindimensionalen (siehe oben) kann man aber auch Integrale über den gesamten, unbeschränkten $n$-dimensionalen Raum betrachten.
+
+Die Verallgemeinerung der Substitutionsregel im Mehrdimensionalen ist der Transformationssatz. Sei $\Omega\subset\R^d$ offen und $\Phi\colon \Omega \to \R^d$ eine injektive, stetig differenzierbare Abbildung, für deren Funktionaldeterminante $\det(D\Phi(x)) \neq 0$ für alle $x \in \Omega$ gilt. Dann ist
+
+~~~
+\int_{\Phi(\Omega)} f(y)\,\mathrm dy = \int_\Omega f(\Phi(x)) \left|\det(D\Phi(x))\right| \mathrm dx.
+~~~
+
+Insbesondere in vielen physikalischen Anwendungen ist die Integration über die Oberfläche eines Gebiets interessant. Solche Oberflächen werden üblicherweise durch Mannigfaltigkeiten beschrieben. Diese werden durch sogenannte Karten beschrieben.
+
+Sei $M$ eine $d$-dimensionale Untermannigfaltigkeit des $\R^n$ und $U$ ein Kartengebiet in $M$, also eine offene Teilmenge in $M$, für die es eine Karte gibt, die sie diffeomorph auf eine offene Teilmenge des $\R^d$ abbildet. Ferner sei $\gamma\colon\Omega \to U$ eine Parametrisierung von $U$, also eine stetig differenzierbare Abbildung, deren Ableitung vollen Rang hat, die $\Omega$ homöomorph auf $\gamma (\Omega)$ abbildet. Dann ist das Integral einer Funktion auf dem Kartengebiet $U$ folgendermaßen definiert:
+
+~~~
+\int_U f\mathrm ds:= \int_\Omega f(\gamma(u)) \sqrt{g^\gamma(u)}\mathrm du,
+~~~
+
+wobei $g^{\gamma}(u) = \det((\gamma'(u))^{\mathsf T}\cdot \gamma'(u))$ die Gramsche Determinante ist. Das rechte Integral kann mit den oben beschriebenen Methoden der mehrdimensionalen Integration ausgerechnet werden. Die Gleichheit folgt im Wesentlichen aus dem Transformationssatz.
+
+Ist eine Zerlegung der 1 gegeben, die mit den Karten der Untermannigfaltigkeit verträglich ist, kann einfach getrennt über die Kartengebiete integriert und aufsummiert werden.
+
+Für spezielle Funktionen lassen sich die Integrale über Untermannigfaltigkeiten einfacher ausrechnen. In der Physik besonders wichtig sind hierbei zwei Aussagen:
+
+Zum einen der gaußsche Integralsatz, nach dem das Volumenintegral über die Divergenz eines Vektorfeldes gleich dem Oberflächenintegral über das Vektorfeld (dem Fluss des Feldes durch die Oberfläche) ist: Sei $V \subset \R^n$ kompakt mit abschnittsweise glattem Rand $\partial V$. Der Rand sei orientiert durch ein äußeres Normalen-Einheitsfeld $\vec n$. Sei ferner $\vec F$ ein stetig differenzierbares Vektorfeld auf einer offenen Umgebung von $V$. Dann gilt
+
+~~~
+\int_V\operatorname{div}\vec F\,\mathrm d^{(n)}V = \oint_{\partial V}\vec F \cdot \mathrm d^{(n-1)}\vec S
+~~~
+
+mit der Abkürzung $\mathrm d^{(n-1)}\vec S = \vec n\,\mathrm d^{(n-1)}S$.
+
+Durch diesen Satz wird die Divergenz als sogenannte Quellendichte des Vektorfeldes interpretiert. Durch die Indizes $(n)$ bzw. $(n-1)$ am $\mathrm d$-Operator wird die Dimension der jeweiligen Integrationsmannigfaltigkeit zusätzlich betont.
+
+Bei expliziter Verwendung von Mehrfachintegralen wird (unter Verzicht auf die Indizierung) für $n=3$:
+
+~~~
+\iiint_V\operatorname{div}\,\vec F(\vec x)\,\mathrm dV =\iint_{\partial V} \vec F\cdot\mathrm{d}\vec S
+~~~
+
+Es folgt: Das Integral der Divergenz über das gesamte Volumen ist gleich dem Integral des Flusses aus der Oberfläche.
+
+Zum zweiten der Satz von Stokes, der eine Aussage der Differentialgeometrie ist und sich im Spezialfall des dreidimensionalen Raums direkt mit Mehrfachintegralen schreiben lässt.
+
+Ist $M$ eine zweidimensionale Untermannigfaltigkeit des dreidimensionalen euklidischen Raumes $\R^3$, so gilt
+
+~~~
+\iint_M\operatorname{rot}\vec F \cdot \mathrm d\vec S = \int_{\partial M}\vec F \cdot \mathrm d\vec r,
+~~~
+
+wobei $\operatorname{rot}\vec F$ die Rotation des Vektorfeldes $\vec F$ bezeichnet.
+
+Durch diesen Satz wird die Rotation eines Vektorfeldes als sogenannte Wirbeldichte des Vektorfeldes interpretiert; dabei ist $\mathrm d\vec r$ der dreikomponentige Vektor $(\mathrm dx,\mathrm dy,\mathrm dz)$ und der Rand $\partial M$ von $M$ eine geschlossene Kurve im $\R^3$.
+
+## Integration von vektorwertigen Funktionen
+
+Die Integration von Funktionen, die nicht reell- oder komplexwertig sind, sondern Werte in einem allgemeineren Vektorraum annehmen, ist ebenfalls auf verschiedenste Arten möglich.
+
+Die direkte Verallgemeinerung des Lebesgue-Integrals auf Banachraum-wertige Funktionen ist das Bochner-Integral. Viele Ergebnisse der eindimensionalen Theorie übertragen sich dabei wortwörtlich auf Banachräume.
+
+Auch die Definition des Riemann-Integrals mittels Riemann'scher Summen auf vektorwertige Funktionen $f \colon [a,b]\to V$ zu übertragen, fällt nicht schwer. Ein entscheidender Unterschied ist hierbei jedoch, dass dann nicht mehr jede Riemann-integrierbare Funktion Bochner-integrierbar ist.
+
+Eine gemeinsame Verallgemeinerung des Bochner- und Riemann-Integrals, die diesen Mangel behebt, ist das McShane-Integral, das sich am einfachsten über verallgemeinerte Riemann'sche Summen definieren lässt.
+
+Auch das Birkhoff-Integral ist eine gemeinsame Verallgemeinerung des Bochner- und Riemann-Integrals. Im Gegensatz zum McShane-Integral benötigt die Definition des Birkhoff-Integrals jedoch keine topologische Struktur im Definitionsbereich der Funktionen. Sind jedoch die Voraussetzungen für die McShane-Integration erfüllt, so ist jede Birkhoff-integrierbare Funktion auch McShane-integrierbar.
+
+Außerdem ist noch das Pettis-Integral als nächster Verallgemeinerungsschritt erwähnenswert. Es nutzt eine funktionalanalytische Definition, bei der die Integrierbarkeit auf den eindimensionalen Fall zurückgeführt wird: Sei dafür $(\Omega,\mathcal{A},\mu)$ ein Maßraum. Eine Funktion $f \colon \Omega\to V$ heißt dabei Pettis-integrierbar, wenn für jedes stetige Funktional $\lambda\in V'$ die Funktion $\lambda\circ f \colon \Omega\to\mathbb{R}$ Lebesgue-integrierbar ist und für jede messbare Menge $A\in\mathcal{A}$ ein Vektor $x_A\in V$ existiert, sodass
+
+~~~
+\forall\lambda\in V'\colon\ \lambda(x_A)=\int_{A}{\lambda\circ f}\, \mathrm d\mu
+~~~
+
+gilt. Der Vektor $x_A$ wird dann passenderweise mit $\textstyle \int_{A} f\, \mathrm d\mu$ bezeichnet.
+
+Für Funktionen $f \colon [a,b]\to V$, die Werte in einem separablen Banachraum $V$ annehmen, stimmt das Pettis-Integral mit dem McShane- und dem Bochner-Integral überein. Wichtigster Spezialfall all dieser Definitionen ist der Fall von Funktionen in den $\mathbb{R}^n$, die bei allen diesen Definitionen einfach komponentenweise integriert werden.
+
+# Verallgemeinerungen
+
+Der Integralbegriff wurde vielfältig ausgeweitet, einige Varianten sind:
+
+## Haarsches Maß
+
+Das Haarsche Maß, nach Alfred Haar, stellt eine Verallgemeinerung des Lebesgue-Maßes für lokalkompakte topologische Gruppen dar und induziert damit auch ein Integral als Verallgemeinerung des Lebesgue-Integrals.
+
+## Integration auf Mannigfaltigkeiten
+
+Siehe: Integration von Differentialformen
+
+Schließlich kann Integration auch dazu verwendet werden, Oberflächen von gegebenen Körpern zu messen. Dies führt in das Gebiet der Differentialgeometrie.

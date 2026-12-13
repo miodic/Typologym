@@ -10,6 +10,7 @@ extern crate alloc;
 
 mod adapt;
 mod article;
+mod domain;
 mod format;
 mod passage;
 
@@ -22,6 +23,7 @@ use serde::{Deserialize, Serialize};
 
 pub use adapt::{adapt, normalize_latex};
 pub use article::{Article, Block, Header, HeadingLevel, Span};
+pub use domain::{Domain, DomainId, LocalizedText, SLUG_MAX_CHARS, TopicId, TopicInfo};
 pub use format::{ParseError, ParseErrorKind, parse, parse_header, write};
 pub use passage::{Passage, Style, Token};
 
@@ -103,57 +105,6 @@ impl FromStr for Lang {
 }
 
 impl fmt::Display for Lang {
-    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
-        f.write_str(self.as_str())
-    }
-}
-
-#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize, Deserialize)]
-#[serde(rename_all = "kebab-case")]
-pub enum Topic {
-    Biology,
-    Physics,
-    Chemistry,
-    EarthScience,
-    Mathematics,
-    ComputerScience,
-}
-
-impl Topic {
-    pub const ALL: [Self; 6] = [
-        Self::Biology,
-        Self::Physics,
-        Self::Chemistry,
-        Self::EarthScience,
-        Self::Mathematics,
-        Self::ComputerScience,
-    ];
-
-    #[must_use]
-    pub const fn as_str(self) -> &'static str {
-        match self {
-            Self::Biology => "biology",
-            Self::Physics => "physics",
-            Self::Chemistry => "chemistry",
-            Self::EarthScience => "earth-science",
-            Self::Mathematics => "mathematics",
-            Self::ComputerScience => "computer-science",
-        }
-    }
-}
-
-impl FromStr for Topic {
-    type Err = InvalidValue;
-
-    fn from_str(s: &str) -> Result<Self, Self::Err> {
-        Self::ALL
-            .into_iter()
-            .find(|topic| topic.as_str() == s)
-            .ok_or_else(|| InvalidValue::new("topic", s))
-    }
-}
-
-impl fmt::Display for Topic {
     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
         f.write_str(self.as_str())
     }
@@ -296,9 +247,6 @@ mod tests {
     fn names_round_trip() {
         for lang in Lang::ALL {
             assert_eq!(lang.as_str().parse(), Ok(lang));
-        }
-        for topic in Topic::ALL {
-            assert_eq!(topic.as_str().parse(), Ok(topic));
         }
         for category in Category::ALL {
             assert_eq!(category.as_str().parse(), Ok(category));

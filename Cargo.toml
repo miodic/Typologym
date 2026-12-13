@@ -1,9 +1,12 @@
 [workspace]
 resolver = "3"
 members = [
+    "crates/achievements",
     "crates/api",
+    "crates/coding",
     "crates/corpus",
     "crates/fetch",
+    "crates/judge",
     "crates/server",
     "crates/typing",
     "crates/web",
@@ -20,17 +23,24 @@ publish = false
 # workspace appears here, with its version. A member claims one with
 # `DEP.workspace = true`.
 [workspace.dependencies]
+achievements = { path = "crates/achievements" }
 api = { path = "crates/api" }
 axum = { version = "0.8", default-features = false, features = ["http1", "json", "query", "tokio"] }
+coding = { path = "crates/coding" }
 corpus = { path = "crates/corpus" }
 ego-tree = "0.11"
 gloo-net = { version = "0.6", default-features = false, features = ["http", "json"] }
+landlock = "0.4"
 leptos = { version = "0.8.23", features = ["csr"] }
+libc = "0.2"
 rusqlite = { version = "0.37", features = ["bundled"] }
 scraper = { version = "0.29", default-features = false }
+seccompiler = "0.5"
 serde = { version = "1", default-features = false, features = ["derive", "alloc"] }
 serde_json = "1"
+sha2 = "0.10"
 tokio = { version = "1", default-features = false, features = ["rt", "net", "signal", "time"] }
+toml = "1"
 tower = { version = "0.5", default-features = false }
 tower-http = { version = "0.6", default-features = false, features = ["fs"] }
 typing = { path = "crates/typing" }

@@ -1,0 +1,327 @@
+title: Quadratwurzel
+qid: Q134237
+lang: de
+topic: mathematics
+revision: 271038805
+url: https://de.wikipedia.org/wiki/Quadratwurzel
+license: CC BY-SA 4.0
+
+Die Quadratwurzel (umgangssprachlich Wurzel; englisch square root, kurz sqrt) einer nichtnegativen Zahl $y$ ist jene (eindeutig bestimmte) nichtnegative Zahl, deren Quadrat gleich der gegebenen Zahl $y$ ist. Das Symbol für die Quadratwurzel ist das Wurzelzeichen $\sqrt{}$, die Quadratwurzel der Zahl $y$ wird also durch $\sqrt{y}$ dargestellt. Dabei wird die Zahl beziehungsweise der Term $y$ unter der Wurzel $\sqrt{y}$ als Radikand bezeichnet. Weniger verbreitet ist die ausführlichere Schreibweise $\sqrt[2]{y}$. Außerdem kann man die Quadratwurzel als Potenz ausdrücken: $y^{\frac{1}{2}}$ ist gleichwertig mit $\sqrt{y}$. Zum Beispiel ist wegen $3^2 = 3 \cdot 3 = 9$ und $3\geq 0$ die Quadratwurzel von $9$ gleich $3$.
+
+Da die Gleichung $x^2=y$ für $y > 0$ zwei Lösungen hat, definiert man die Quadratwurzel als die nichtnegative der beiden Lösungen, d. h., es gilt immer $\sqrt{y}\geq 0$. Damit erreicht man, dass der Begriff der Quadratwurzel eindeutig ist. Die beiden Lösungen der Gleichung sind somit $x_1=\sqrt{y}$ und $x_2=-\sqrt{y}$.
+
+# Vorbemerkung zu den Definitionen
+
+Bei der formalen Definition der Quadratwurzel sind zwei Probleme zu berücksichtigen:
+
+Das Symbol für die Quadratwurzel wurde zum ersten Mal während des 16. Jahrhunderts benutzt. Es wird vermutet, dass das Zeichen eine modifizierte Form des kleinen r ist, das als Abkürzung für das lateinische Wort "radix" (Wurzel) steht. Ursprünglich wurde das Symbol dem Radikanden vorangestellt; die waagerechte Verlängerung fehlte. Noch Carl Friedrich Gauß verwendete daher Klammern für kompliziertere Wurzelausdrücke und schrieb zum Beispiel $\sqrt{}(b^2-4ac)$ anstelle von $\sqrt{b^2-4ac}$.
+
+Im Englischen wird die Quadratwurzel als "square root" bezeichnet, weshalb in vielen Programmiersprachen die Bezeichnung "sqrt" für die Quadratwurzelfunktion verwendet wird.
+
+# Quadratwurzeln aus reellen Zahlen
+
+Definition: Die Quadratwurzel $\sqrt{y}$ einer nichtnegativen reellen Zahl $y$ ist diejenige nichtnegative reelle Zahl $x$, deren Quadrat $x^2 = x \cdot x$ gleich $y$ ist.
+
+Gleichwertig dazu kann die reelle Quadratwurzel als Funktion so definiert werden: Sei
+
+~~~
+\begin{align} q\colon [0;\infty{[} &\rightarrow [0;\infty{[}\\ x&\mapsto y=x^2 \end{align}
+~~~
+
+die (bijektive) Einschränkung der Quadratfunktion auf die Menge der nichtnegativen reellen Zahlen. Die Umkehrfunktion dieser Funktion $q$ heißt Quadratwurzelfunktion $y \mapsto x=\sqrt{y}$.
+
+## Beispiele
+
+Die Quadratwurzel einer natürlichen Zahl ist entweder ganzzahlig oder irrational. Der Beweis erfolgt analog zum Beweis der Irrationalität der Wurzel aus 2 bei Euklid.
+
+## Eigenschaften und Rechenregeln
+
+Die Eigenschaften der Quadratwurzelfunktion ergeben sich aus den Eigenschaften der auf die Menge der nichtnegativen reellen Zahlen eingeschränkten Quadratfunktion:
+
+# Berechnung von Quadratwurzeln aus reellen Zahlen
+
+Selbst dann, wenn die Quadratwurzel aus einer natürlichen Zahl gezogen werden soll, ist das Ergebnis häufig eine irrationale Zahl, deren Dezimalbruchentwicklung also ein nichtperiodischer, nicht abbrechender Dezimalbruch ist (nämlich genau dann, wenn das Ergebnis nicht natürlich ist). Die Berechnung einer Quadratwurzel, die keine rationale Zahl ist, besteht also darin, einen Näherungswert ausreichender Genauigkeit zu bestimmen. Dazu gibt es eine Reihe von Möglichkeiten:
+
+# Quadratwurzel aus reellen Zahlen mit Zirkel und Lineal
+
+Die Quadratwurzel kann auch - so wie der Potenzwert, die Multiplikation und die Division - als Konstruktion mit Zirkel und Lineal dargestellt werden. Es ist dabei zu unterscheiden, ob eine Zahl $a$ größer oder kleiner als die Zahl $1$ ist. Im Folgenden werden beide Möglichkeiten beschrieben sowie je ein Beispiel einer Quadratwurzel aus einem Produkt.
+
+Konstruktion für $a>1$ Eine Möglichkeit bietet der Kathetensatz (Bild 1).
+
+Zunächst werden die Zahl $a$ und die Länge gleich $1$ auf einer Zahlengeraden ausgehend von $0$ aufgetragen. Es folgt ein Halbkreis (Thaleskreis) über $a=\overline{AB}$ mit Radius $r=\tfrac{a}{2}$. Nun wird eine Senkrechte auf $a$ in $1$ errichtet, die den Halbkreis in $C$ schneidet. Die abschließende Verbindung des Punktes $A$ mit $C$ liefert die Quadratwurzel von $a$ (Kathete eines rechtwinkligen Dreiecks $ABC$).
+
+Gleiches erreicht man mit dem Höhensatz (Bild 2).
+
+Auf einer Geraden werden zunächst die Länge gleich $1$ und die Zahl $a$ nebeneinander aufgetragen. Es folgt der Halbkreis über die Länge $1+a$. Die abschließende Senkrechte zur Grundlinie in $1$ schneidet den Halbkreis. Die Länge dieser Senkrechten - Höhe eines rechtwinkligen Dreiecks - ist die Quadratwurzel von $a$.
+
+Konstruktion für $a<1$ Hierzu wird der Kathetensatz verwendet (Bild 3).
+
+Auf einer Zahlengeraden werden zuerst, jeweils ausgehend von $0$, die Zahl $a$ sowie die Länge gleich $1$ aufgetragen. Nach dem Einzeichnen des Halbkreises über der Länge $a+1$ folgt eine Senkrechte auf die Zahlengerade in $B,$ die den Halbkreis in $C$ schneidet. Schließlich ist die Verbindung des Punktes $A$ mit $C$ - eine Kathete eines rechtwinkligen Dreiecks $A1C$ - die Quadratwurzel von $a$.
+
+Soll die Quadratwurzel aus einem Produkt ermittelt werden, ist dabei zu unterscheiden, ob dieses Produkt durch Subtraktion oder durch Addition der Faktoren entstanden ist. Zum besseren Verständnis wurden in den folgenden Beispielen Zahlen für die Längen $a$ (hellgrün) bzw. $b$ (dunkelblau) eingesetzt.
+
+Produkt aus Addition der Faktoren mithilfe des Höhensatzes oder des geometrischen Mittels (Bild 4):
+
+Auf einer Zahlengeraden werden zuerst, jeweils ausgehend von $0$, die Faktoren $6$ und $4$ hintereinander aufgetragen. Es folgt das Einzeichnen des Halbkreises über der Strecke $\overline{0\;10}$. Die abschließende Senkrechte auf die Zahlengerade in $6$ liefert als Länge das Ergebnis $\sqrt{24}$.
+
+Produkt durch Subtraktion der Faktoren und mithilfe des Kathetensatzes (Bild 5):
+
+Auf einer Zahlengeraden wird zuerst, ausgehend von $0$, der Faktor $6$ aufgetragen und anschließend der Faktor $-4$, ausgehend von $6$, in Richtung $0$ bestimmt; dadurch wird der Faktor 6 (hellgrün) teilweise überdeckt. Es folgt die Senkrechte auf die Zahlengerade in der Differenz $2$, sie schneidet den Halbkreis. Die abschließende Verbindung des Faktors $6$ mit dem Schnittpunkt der Senkrechten mit dem Halbkreis liefert als Länge das Ergebnis $\sqrt{24}$.
+
+# Quadratwurzeln aus komplexen Zahlen
+
+Ist $z$ eine von Null verschiedene komplexe Zahl, so besitzt die Gleichung
+
+~~~
+w^2 = z
+~~~
+
+genau zwei Lösungen für $w$, die man auch als Wurzeln oder Quadratwurzeln von $z$ bezeichnet. Diese liegen in der Gaußschen Zahlenebene auf den beiden Schnittpunkten des Kreises um 0 mit dem Radius $\sqrt{|z|}$ und der Winkelhalbierenden des Winkels zwischen den von $0$ ausgehenden Strahlen durch $1$ bzw. $z$. Diejenige der beiden Wurzeln, die in der rechten Halbebene liegt, nennt man den Hauptwert (engl. principal value) der Wurzel. Für negatives (reelles) $z$ ist die Wurzel mit positivem Imaginärteil der Hauptwert.
+
+Schreibt man die komplexe Zahl $z$ in der Form
+
+~~~
+z=r\cdot \mathrm e^{\mathrm i\varphi},
+~~~
+
+wobei $\varphi$ und $r$ reell sind mit $r > 0$ und $-\pi < \varphi \le \pi$, so gilt für den Hauptwert der Wurzel:
+
+~~~
+w_1=\sqrt{r}\cdot \mathrm e^{\mathrm i\varphi/2}
+~~~
+
+Der zweite Wurzelwert (der Nebenwert) ergibt sich durch Punktspiegelung (180{°}-Drehung) am Nullpunkt:
+
+~~~
+w_2 = \sqrt{r} \cdot \mathrm e^{\mathrm i (\varphi / 2 + \pi)}
+~~~
+
+## Definition
+
+Die komplexe Funktion "Quadriere z", $q\colon \mathbb{C}\rightarrow \mathbb{C}; z\mapsto z^2$, besitzt genau wie die reelle Quadratfunktion keine Umkehrfunktion, denn sie ist nicht injektiv, aber im Gegensatz zu den reellen Zahlen surjektiv, das heißt, jede komplexe Zahl ist das Quadrat einer komplexen Zahl. Man kann daher analog zu den reellen (nichtnegativen) Quadratwurzeln komplexe Quadratwurzelfunktionen definieren, indem man eine Einschränkung des Definitionsbereichs von $q$ auf eine Teilmenge $D$ der komplexen Zahlen vornimmt, auf der $q$ injektiv ist und surjektiv bleibt. Je nachdem, welche Teilmenge man dafür auswählt, erhält man als Umkehrung unterschiedliche Zweige der Quadratwurzelfunktion.
+
+Der Hauptzweig der komplexen Quadratwurzelfunktion ergibt sich, wenn man als Definitionsbereich von $q$
+
+~~~
+D_\mathrm{H}:=\{x+ \mathrm i\, y\in\mathbb{C} \mid x>0 \text{ oder } (x=0 \text{ und } y\geq 0)\}
+~~~
+
+zugrunde legt, dies ist die rechte Halbebene der komplexen Zahlenebene, wobei von deren Rand nur die Zahlen mit nichtnegativem Imaginärteil zu $D_\mathrm{H}$ gehören. Die Einschränkung von $q$ auf $D_\mathrm{H}$ ist eine bijektive Abbildung von $D_\mathrm{H}$ auf die komplexen Zahlen, daher ist ihre Umkehrfunktion, der Hauptzweig der Quadratwurzel auf ganz $\Complex$ definiert. Den Wert $\sqrt{z}$ dieser Umkehrfunktion nennt man den Hauptwert der Quadratwurzel von $z$. Wenn mit $\sqrt{z}$ eine bestimmte komplexe Zahl gemeint ist, dann ist es dieser Hauptwert.
+
+Ist $z$ in kartesischen Koordinaten gegeben, also $z = x + \mathrm i y$ mit reellen Zahlen $x$ und $y$, dann ergibt sich
+
+~~~
+\sqrt{z} = \sqrt{x+\mathrm iy} = \sqrt{\tfrac{|z|+x}{2}} + \mathrm{i}\cdot \operatorname{sgn^+}(y) \cdot\sqrt{\tfrac{|z|-x}{2}}
+~~~
+
+für den Hauptwert der Quadratwurzel, wobei die Funktion $\operatorname{sgn^+}$ für negative $y$ den Wert -1 und ansonsten (also auch für $y=0$ und damit anders als bei der Vorzeichenfunktion $\operatorname{sgn}$) den Wert 1 hat:
+
+~~~
+\operatorname{sgn}^+(y)=\begin{cases} +1&\text{ für } y\ge 0\\ -1&\text{ für } y<0 \end{cases}
+~~~
+
+Der einzige Nebenzweig von $q$ ist $-\sqrt{z}$.
+
+Ist $z$ in Polarkoordinaten gegeben, $z=|z| \cdot \mathrm e^{\mathrm i\cdot \arg(z)}$ mit $\arg(z) \in (-\pi,\pi]$, dann ist der Hauptwert der Quadratwurzel durch
+
+~~~
+\sqrt{z} = \sqrt{|z|} \mathrm e^{\mathrm i \cdot \arg(z)/2}
+~~~
+
+gegeben, wobei $\sqrt{|z|}$ die reelle (nichtnegative) Quadratwurzel von $|z|$ ist. Der Nebenwert ergibt sich wieder als
+
+~~~
+-\sqrt{z} = \sqrt{|z|} \mathrm e^{\mathrm i \cdot (\arg(z)/2 +\pi)}
+~~~
+
+Der Betrag der beiden Wurzeln ergibt sich demnach als die Wurzel aus dem Betrag der komplexen Zahl. Beim Hauptwert wird das Argument $\arg(z)$ ("der Winkel von z", s. u.) halbiert. Die andere Lösung ergibt sich geometrisch durch Punktspiegelung dieses Hauptwerts am Ursprung.
+
+Das Argument einer komplexen Zahl $z=x+\mathrm i\, y$ ist der orientierte Winkel $\angle(EOZ)$ in der komplexen Zahlenebene, die Punkte sind $E(1|0),$ $O(0|0)$ und $Z(x|y)$ in reellen Koordinaten. Im Bild zum folgenden Beispiel sind das Argument von $z$ und das Argument von $w_1$ farbig gekennzeichnet.
+
+## Beispiel: Berechnung einer komplexen Quadratwurzel
+
+Gesucht sind die Quadratwurzeln aus $z = -1+\mathrm i\,\sqrt{3}$. Zunächst wird der Betrag des Radikanden ermittelt:
+
+~~~
+|z| = \left|-1+\mathrm i\sqrt{3} \right| = \sqrt{(-1)^2 + (\sqrt{3})^2} = \sqrt{1+3} = \sqrt{4} = 2
+~~~
+
+Damit ergibt sich der Hauptwert der Quadratwurzel zu
+
+~~~
+\begin{align} w_1 &= \sqrt{\tfrac{2+(-1)}{2}} + \mathrm i \cdot \operatorname{sgn^+}(\sqrt{3}) \cdot \sqrt{\tfrac{2-(-1)}{2}} \\[0.3em] &= \sqrt{\tfrac{1}{2}} + \mathrm i \cdot (+1) \cdot \sqrt{\tfrac{3}{2}} = \sqrt{2} \cdot \left(\tfrac{1}{2} + \mathrm i \cdot \tfrac{1}{2}\sqrt{3} \right) \end{align}
+~~~
+
+Die andere Wurzel erhält man durch Vorzeichenumkehr:
+
+~~~
+w_2 = -w_1 = \sqrt{2} \cdot \left( -\tfrac{1}{2} - \mathrm i \cdot \tfrac{1}{2}\sqrt{3} \right)
+~~~
+
+## Potenzgesetz
+
+Das Potenzgesetz
+
+~~~
+(a\cdot b)^r = a^r\cdot b^r \qquad \qquad \qquad \qquad \qquad \qquad \quad \text{(P)}
+~~~
+
+gilt bei $r=1/2$ nicht für alle $a, b \in \Complex$, auch nicht für die Hauptwerte der Wurzeln. Das sieht man schon an dem sich durch die weitere Spezifizierung $a=b=:z$ ergebenden Spezialfall
+
+~~~
+\sqrt{z^2} = \left(\sqrt{z}\right)^2,
+~~~
+
+der sich wegen der Identität $\left(\sqrt{z}\right)^2=z$ zu
+
+~~~
+\sqrt{z^2} = z
+~~~
+
+vereinfachen lässt, wonach offenbar schon jede negative Zahl ein Gegenbeispiel liefert, etwa $z=-1$:
+
+Wegen $(-1)^2 = 1$ und $\arg(1) = 0$ hat der Hauptwert von $\sqrt{(-1)^2}$ das Argument $\arg(\sqrt{1}) = 0/2 = 0$, während der Hauptwert von $-1$ das Argument $\arg(-1) = \pi$ hat.
+
+# Quadratwurzeln modulo n
+
+Auch im Restklassenring $\mathbb{Z} / n \mathbb{Z}$ lassen sich Quadratwurzeln definieren. Ganz analog zu den reellen und komplexen Zahlen heißt $q$ eine Quadratwurzel von $x$, wenn gilt:
+
+~~~
+q^2 \equiv x \bmod n
+~~~
+
+Allerdings muss man sich zur Berechnung von Quadratwurzeln modulo $n$ anderer Methoden bedienen als beim Berechnen reeller oder komplexer Quadratwurzeln. Um die Quadratwurzeln von $x$ modulo $n$ zu bestimmen, kann man folgendermaßen vorgehen:
+
+Zuerst bestimmt man die Primfaktorzerlegung
+
+~~~
+n = p_1^{m_1} \cdot p_2^{m_2} \dotsm p_{k}^{m_k}
+~~~
+
+des Moduls $n$ und anschließend die Lösungen modulo der einzelnen Primzahlpotenzen $p^m$. Diese Lösungen setzt man schließlich unter Anwendung des Chinesischen Restsatzes zur gesuchten Lösung zusammen.
+
+## Berechnung von Quadratwurzeln modulo einer Primzahl p
+
+Der Fall $p=2$ ist einfach: Wegen $0^2=0, \, 1^2=1$ und $1 \not \equiv 0 \bmod 2$ hat modulo 2 jede Zahl eine eindeutig bestimmte Quadratwurzel, nämlich sich selbst. Für Primzahlen $p$ ungleich 2 geschieht das Berechnen der Quadratwurzeln von $x$ so:
+
+Um zu testen, ob $x$ überhaupt eine Quadratwurzel in $\mathbb Z/p \mathbb Z$ hat, berechnet man den Wert des Legendre-Symbols
+
+~~~
+\left(\frac xp\right) \equiv x^{\frac{p-1}2} \bmod p
+~~~
+
+denn es gilt:
+
+~~~
+\left(\frac xp\right) = \begin{cases} -1, & \text{wenn }x \text{ quadratischer Nichtrest modulo }p \text{ ist}\\ 0, & \text{wenn }x \text{ und }p \text{ nicht teilerfremd sind }\\ 1, & \text{wenn }x \text{ ein quadratischer Rest modulo }p \text{ ist} \end{cases}
+~~~
+
+Im ersten Falle besitzt $x$ keine Quadratwurzel in $\mathbb Z/p \mathbb Z$ und im zweiten Fall nur die Quadratwurzel 0. Der interessante Fall ist also der dritte Fall, und daher nehmen wir im Folgenden an, dass $\bigl(\tfrac{x}{p}\bigr) = 1$ gilt.
+
+Ist das Legendre-Symbol $\bigl(\tfrac{x}{p}\bigr)$ gleich 1, dann sind
+
+~~~
+q \equiv \pm x^{\frac{p+1}{4}} \bmod p
+~~~
+
+die beiden Quadratwurzeln von $x$ modulo $p$.
+
+Ist das Legendre-Symbol $\bigl(\tfrac{x}{p}\bigr)$ gleich 1, dann sind
+
+~~~
+q \equiv \pm \frac{x}{2r}\left(W_\frac{p-1}{4} + W_\frac{p+3}{4} \right) \bmod p
+~~~
+
+die beiden Quadratwurzeln von $x$ modulo $p$. Hierbei wählt man $r$ so, dass
+
+~~~
+\left(\frac{r^2-4x}{p}\right) = -1
+~~~
+
+gilt. Dazu kann man einfach verschiedene Werte von $r$ testen. Die Folge $W_n$ ist rekursiv durch
+
+~~~
+W_n = \begin{cases} r^2/x-2, & \text{ wenn }n = 1\\ W_{n/2}^2-2, & \text{ wenn }n \text{ gerade}\\ W_{(n+1)/2}W_{(n-1)/2}-W_1, & \text{ wenn }n > 1 \text{ ungerade} \end{cases}
+~~~
+
+definiert.
+
+Rechenbeispiel für $x=3$ und $p=37$:
+
+Nach obiger Formel sind die Quadratwurzeln von $x$ durch
+
+~~~
+q \equiv \pm \frac{x}{2r}\left(W_9 + W_{10} \right) \bmod 37
+~~~
+
+gegeben. Für $r$ findet man durch Probieren den Wert $r = 2$, denn es gilt:
+
+~~~
+\left(\frac{r^2-4x}{p}\right) \equiv (r^2-4x)^\frac{p-1}2 \equiv (-8)^{18} \equiv 36 \equiv -1 \bmod 37
+~~~
+
+Die Werte für $W_9$ und $W_{10}$ ergeben sich so:
+
+~~~
+\begin{matrix} W_1 &\equiv& r^2/x-2 &\equiv& 4/3-2 &\equiv& 24 & \bmod 37 \\ W_2 &\equiv& W_1^2-2 &\equiv& 24^2-2 &\equiv& 19 & \bmod 37 \\ W_3 &\equiv& W_1 W_2 - W_1 &\equiv& 24\cdot 19 - 24 &\equiv& 25 & \bmod 37 \\ W_4 &\equiv& W_2^2-2 &\equiv& 19^2-2 &\equiv& 26 & \bmod 37 \\ W_5 &\equiv& W_2 W_3 - W_1 &\equiv& 19\cdot 25 - 24 &\equiv& 7 & \bmod 37 \\ W_9 &\equiv& W_4 W_5 - W_1 &\equiv& 26\cdot 7 - 24 &\equiv& 10 & \bmod 37 \\ W_{10}&\equiv& W_5^2-2 &\equiv& 7^2-2 &\equiv& 10 & \bmod 37 \\ \end{matrix}
+~~~
+
+Einsetzen dieser Werte ergibt
+
+~~~
+q \equiv \pm \frac{x}{2r}\left(W_9 + W_{10} \right) \equiv \pm \frac{3}{4}(10 + 10) \equiv \pm 15 \bmod 37.
+~~~
+
+Das heißt: 15 und 22 sind die beiden Quadratwurzeln von 3 modulo 37.
+
+# Quadratwurzeln aus Matrizen
+
+Als Wurzel einer quadratischen Matrix $A$ bezeichnet man alle Matrizen $B$, die mit sich selbst multipliziert $A$ ergeben:
+
+~~~
+A = B\cdot B \Leftrightarrow B \text{ ist Wurzel von } A
+~~~
+
+Wie schon bei der Wurzel aus reellen oder komplexen Zahlen ist die Wurzel aus Matrizen nicht unbedingt eindeutig. Betrachtet man aber nur positiv definite symmetrische Matrizen, so ist die Wurzelbildung eindeutig: Jede positiv definite symmetrische Matrix $A$ besitzt eine eindeutig bestimmte positiv definite symmetrische Wurzel $A^\frac{1}{2}$. Man erhält sie, indem man $A$ mithilfe einer orthogonalen Matrix diagonalisiert (dies ist nach dem Spektralsatz stets möglich) und dann die Diagonalelemente durch ihre Wurzeln ersetzt; dabei ist jedoch stets die positive Wurzel zu wählen. Siehe auch Cholesky-Zerlegung. Die Eindeutigkeit folgt daraus, dass die Exponentialabbildung ein Diffeomorphismus vom Vektorraum der symmetrischen Matrizen auf die Teilmenge der positiv definiten symmetrischen Matrizen ist.
+
+# Quadratwurzel aus einem genäherten Integraloperator
+
+Man kann die bestimmte Integral-Funktion $G, \, g_i:=g(x_i)$ von 0 bis $x_i$ mit $x_i=i\Delta x$ und $i = 0, 1, \dotsc, n-1$ einer vorgegebenen Funktion $F, \, f_i:=f(x_i)$, die an den äquidistanten Stützstellen $x_i$ die Werte $f_i$ annimmt, als Matrizenmultiplikation $G=FI$ wie folgt numerisch nähern (für $n=4$):
+
+~~~
+G = F I = \begin{pmatrix} g_0 & g_1 & g_2 & g_3 \\ 0 & g_0 & g_1 & g_2 \\ 0 & 0 & g_0 & g_1 \\ 0 & 0 & 0 & g_0 \end{pmatrix} = \begin{pmatrix} f_0 & f_1 & f_2 & f_3 \\ 0 & f_0 & f_1 & f_2 \\ 0 & 0 & f_0 & f_1 \\ 0 & 0 & 0 & f_0 \end{pmatrix} \begin{pmatrix} \Delta x & \Delta x & \Delta x & \Delta x \\ 0 & \Delta x & \Delta x & \Delta x \\ 0 & 0 & \Delta x & \Delta x \\ 0 & 0 & 0 & \Delta x \end{pmatrix}
+~~~
+
+Es ist anschaulich klar, dass man diese Operation wiederholen kann und damit das Doppelintegral $H, \, h_i:=h(x_i)$ erhält:
+
+~~~
+H = G I = F I I = F I^2
+~~~
+
+So kann man die Matrix $I$ als numerisch genäherten Integraloperator auffassen.
+
+Die Matrix $I$ ist nicht diagonalisierbar und ihre jordansche Normalform lautet:
+
+~~~
+\begin{pmatrix} \Delta x & 1 & 0 & 0 \\ 0 & \Delta x & 1 & 0 \\ 0 & 0 & \Delta x & 1 \\ 0 & 0 & 0 & \Delta x \end{pmatrix}
+~~~
+
+Um eine Quadratwurzel daraus zu ziehen, könnte man so vorgehen wie bei den nicht diagonalisierbaren Matrizen beschrieben. Es gibt jedoch in diesem Fall eine direktere formale Lösung wie folgt:
+
+~~~
+I^\beta = \begin{pmatrix} \alpha_0 & \alpha_1 & \alpha_2 & \alpha_3 \\ 0 & \alpha_0 & \alpha_1 & \alpha_2 \\ 0 & 0 & \alpha_0 & \alpha_1 \\ 0 & 0 & 0 & \alpha_0 \end{pmatrix}
+~~~
+
+mit $\alpha_0 = (\Delta x)^\beta$, $\alpha_k=\sum_{j=1}^{k} \frac{\Gamma(\beta + 1)(-1)^{j+1}\alpha_{k-j}} {\Gamma(j+1)\Gamma(\beta-j+1)}$ und $k=1, 2, \dotsc, n-1$.
+
+Darin bezeichnen die Indizes von $\alpha$ die Subdiagonalen (0 ist die Diagonale) und der Exponent $\beta$ ist gleich $\tfrac{1}{2}$. Setzt man $\Delta x$ als reell und positiv voraus, so ist $(\Delta x)^\frac{1}{2}$ reell und definitionsgemäß positiv.
+
+Damit kann man ein "halbes" bestimmtes Integral $L, \, l_i:=l(x_i)$ von 0 bis $x_i$ der Funktion $f(x)$ wie folgt numerisch nähern:
+
+~~~
+L = F I^\beta = \begin{pmatrix} l_0 & l_1 & l_2 & l_3 \\ 0 & l_0 & l_1 & l_2 \\ 0 & 0 & l_0 & l_1 \\ 0 & 0 & 0 & l_0 \end{pmatrix} = \begin{pmatrix} f_0 & f_1 & f_2 & f_3 \\ 0 & f_0 & f_1 & f_2 \\ 0 & 0 & f_0 & f_1 \\ 0 & 0 & 0 & f_0 \end{pmatrix} \begin{pmatrix} \alpha_0 & \alpha_1 & \alpha_2 & \alpha_3 \\ 0 & \alpha_0 & \alpha_1 & \alpha_2 \\ 0 & 0 & \alpha_0 & \alpha_1 \\ 0 & 0 & 0 & \alpha_0 \end{pmatrix}
+~~~
+
+Sucht man alle Operatoren, die mit sich selbst multipliziert den angenäherten Integraloperator $I$ ergeben, so muss man zusätzlich das negative Vorzeichen einsetzen, das heißt, es gibt zwei Lösungen $\pm I^\frac{1}{2}$.
+
+Zum Herleiten der Formel kann man zunächst $I$ invertieren, das Resultat mit $\beta$ potenzieren und zuletzt nochmals invertieren.

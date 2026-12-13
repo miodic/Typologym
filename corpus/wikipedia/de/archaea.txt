@@ -1,0 +1,117 @@
+title: Archaeen
+qid: Q10872
+lang: de
+topic: biology
+revision: 271656228
+url: https://de.wikipedia.org/wiki/Archaeen
+license: CC BY-SA 4.0
+
+Die Archaeen (Archaea, Singular: Archaeon; von altgriechisch {ἀρχαῖος} archaios, deutsch 'uralt', 'ursprünglich'), früher auch Archaebakterien, Archebakterien oder Urbakterien genannt, bilden eine der drei Domänen, in die alle zellulären Lebewesen eingeteilt werden. Die anderen beiden Domänen sind die Bakterien (Bacteria), die mit den Archaeen zu den Prokaryoten zusammengefasst werden, und die Eukaryoten (Eukaryota), die im Unterschied zu den Prokaryoten einen Zellkern mit Kernmembran besitzen. Archaeen hingegen haben (wie auch die Bakterien) in sich geschlossene DNA-Moleküle (zirkuläre Chromosomen), die im Zellplasma als Kernäquivalent ohne Hülle vorliegen. Die Archaea sind einzellige Organismen.
+
+Bislang sind keine Krankheitserreger aus der Gruppe der Archaeen bekannt.
+
+# Eigenschaften
+
+In vielen molekularbiologischen Eigenschaften sind die Archaeen den Eukaryoten ähnlicher als den Bakterien. Dennoch besitzen sie typisch bakterielle Eigenschaften, z. B. die Zellgröße, das Fehlen eines Zellkerns, die Art der Zellteilung, sie besitzen ein in sich geschlossenes DNA-Molekül, ebenfalls verhältnismäßig einfach aufgebaute Fortbewegungsorgane (Flagellen) und - wie die Bakterien - Ribosomen mit dem Sedimentationskoeffizienten 70S (allerdings sind die Archaeen-Ribosomen komplexer in ihrer Struktur). Die Gene beider Domänen sind in sogenannten Operons organisiert. Archaeen können auch Plasmide tragen, wie beispielsweise ein Archaeon (mit der vorläufigen Bezeichnung Sulfolobus NOB8H2) der Familie Sulfolobaceae im Phylum Crenarchaeota.
+
+Die zentralen molekularen Prozesse, zum Beispiel Translation und Transkription, sind dagegen denjenigen der Eukaryoten recht ähnlich: Archaeen benutzen ähnliche, aus mehreren Proteinuntereinheiten zusammengesetzte RNA-Polymerasen (Rifampicin- und Streptolydigin-resistent), bei der Translation kommen sehr ähnliche Initiations- und Elongationsfaktoren vor, der Beginn der Transkription wird durch eine sogenannte TATA-Box markiert.
+
+Die Archaeen besitzen jedoch auch viele einzigartige Eigenschaften, besonders der Aufbau der Zellwand zeigt deutliche Unterschiede zu den anderen Domänen: Die Archaeen-Zellwände enthalten Pseudopeptidoglycan (Pseudomurein) und sind generell sehr vielfältig in ihrem Aufbau: Manchen Archaeen fehlt eine Zellwand völlig (Thermoplasma), andere besitzen hochkomplexe, aus vielen Schichten bestehende Zellwände (Methanospirillum). Aufgrund des anderen Aufbaus sind Archaeen generell gegen Zellwandantibiotika resistent. Auch die Zusammensetzung der Archaeen-Plasmamembran unterscheidet sich: In Bakterien und Eukaryoten sind Fettsäuren über eine Esterbindung an die Glycerolmoleküle gebunden, bei Archaeen findet man Glyceroldiether oder sogar Bis-Glycerol-Tetraether (einschichtige Membran, Monolayer) und verzweigte Isopreneinheiten statt einfacher Fettsäuren. Hyperthermophile Archaeen besitzen häufig derart stabilisierte Zellmembranen (Glycerol-Tetraether), die nicht nur thermostabiler sind, sondern auch Anpassungen an saure Umgebungen darstellen können.
+
+Einige Archaeenarten können sich in Relation zu ihrer Größe sehr schnell fortbewegen. Mit 400 bis 500 "Körperlängen pro Sekunde" (englisch bodies per second, abgekürzt "bps") sind M. jannaschii und M. villosus der Gattung Methanocaldococcus die schnellsten bislang vermessenen Lebewesen. Zum Vergleich: Ein Sportwagen mit 400 bps käme auf eine Geschwindigkeit von über 6000 km/h (nahezu Hyperschallgeschwindigkeit). Das Bakterium Escherichia coli bewegt sich dagegen mit rund 20 bps fort, ähnlich schnell wie ein Gepard.
+
+Viele kultivierte Arten der Archaeen sind an extreme Milieubedingungen angepasst. So gibt es Arten, die bevorzugt bei Temperaturen von über 80 {°}C wachsen (hyper-thermophil), andere leben in hoch konzentrierten Salzlösungen (halophil) oder in stark saurem Milieu (pH-Wert zuweilen sogar unterhalb 0; acidophil) bzw. stark basischem Milieu (pH-Wert oberhalb von 10; alkaliphil). Thermoplasmatales der Gattung Picrophilus (P. oshimae und P. torridus) haben ein Wachstumsoptimum bei einem pH-Wert von 0,7 und können sogar bei einem pH-Wert von -0,06 noch überleben.
+
+Archaeen sind in der Forschung von Interesse, da in ihnen vielleicht Merkmale des frühen Lebens auf der Erde erhalten geblieben sind. Aber auch ihr außergewöhnlicher Stoffwechsel ist von Interesse, zum Beispiel die Fähigkeit, bei 110 {°}C zu wachsen.
+
+## Stoffwechsel
+
+Die meisten der bisher bekannten Archaeenarten sind autotroph, d. h., sie benötigen zum Wachstum keine organischen Stoffe, sie gewinnen den Kohlenstoff zum Aufbau ihrer Körperbestandteile ausschließlich durch Assimilation von Kohlenstoffdioxid. Aber auch Heterotrophie, die Gewinnung des Kohlenstoffs aus organischen Verbindungen, ist weit verbreitet.
+
+Die Mehrzahl der bisher kultivierten Archaeen zeichnet sich durch einen anaeroben Stoffwechsel aus; für viele anaerobe Archaeen ist Sauerstoff (O2) toxisch.
+
+Eine Besonderheit des Archaeen-Stoffwechsels ist die Methanogenese, die ausschließlich von Methan produzierenden Archaeen, den sogenannten Methanogenen, vollbracht werden kann. Sie besitzen eine Reihe einzigartiger Cofaktoren, beispielsweise Coenzym F420 oder Methanofuran.
+
+Die meisten hyperthermophilen Archaeen sind Anaerobier; der energiegewinnende Stoffwechsel ist entweder chemoorganotroph oder chemolithotroph (die Energie wird aus chemischen Umsetzungen organischer bzw. anorganischer Verbindungen gewonnen). Schwefelverbindungen spielen hierbei oft eine große Rolle: Während des Stoffwechsels wird der Schwefel reduziert und dabei Energie freigesetzt.
+
+Bekannt ist aber der Schwefelstoffwechsel der extrem thermo- und acidophilen Art Acidianus ambivalens (früher: Desulfurolobus ambivalens) aus der Ordnung Sulfolobales, welche aerob Schwefel oxidieren kann.
+
+Halophile Archaeen sind meist aerob-chemoorganotroph, sie gewinnen ihre Energie aus chemischen Umsetzungen von organischen Verbindungen. Unter anoxischen Bedingungen oder bei Nährstoffmangel sind viele extrem Halophile sogar zur Nutzung von Lichtenergie fähig: Sie besitzen das Protein Bacteriorhodopsin, das Licht absorbiert und den Protonentransfer durch die Cytoplasmamembran katalysiert; der dadurch erzeugte elektrochemische Gradient treibt die ATPase und damit die ATP-Synthese an.
+
+## Morphologie
+
+Wie die Bakterien sind auch die Archaeen in ihrer Form äußerst divers. Die Größen bzw. Längen der Archaeenzellen variieren von etwa 0,4 (Nanoarchaeum equitans) bis zu 100 {µ}m (Methanospirillum hungatei), durchschnittlich sind die Zellen etwa 1 {µ}m groß. Die Zellen zeigen verschiedene Formen, z. B.: Kokken (z. B. Methanococcus jannaschii), Stäbchen (Thermoproteus neutrophilus), Spirillen-förmig (Methanospirillum hungatei), gelappte Kokken (Archaeoglobus fulgidus), Scheiben (Thermodiscus maritimus), lange Filamente (Thermofilum pendens) oder sogar quadratisch (Haloquadratum walsbyi).
+
+Sie besitzen oft Geißeln (Flagellen) zur Fortbewegung, oder auch fadenartige Anhängsel (Pili) zur Anheftung an Oberflächen.
+
+# Genetik
+
+Archaeen weisen in der Regel ein einziges zirkuläres Chromosom auf, wobei bei zahlreichen Methanobacteriati (früher "Euryarchaeota" i. w. S. oder "Euryarchaeida") nachgewiesen wurde, dass sie mehrere Kopien dieses Chromosoms besitzen. Das größte bekannte Archaeen-Genom, das im Jahr 2002 ermittelt wurde, umfasste 5.751.492 Basenpaare in Methanosarcina acetivorans. Das Genom von Nanoarchaeum equitans mit 490.885 Basenpaaren ist nur ein Zehntel so groß und ist das kleinste bekannte Archaeen-Genom; es enthält schätzungsweise nur 537 proteinkodierende Gene. Kleinere unabhängige DNA-Stücke, sogenannte Plasmide, sind ebenfalls in Archaeen zu finden. Plasmide können in einem Prozess, der der bakteriellen Konjugation ähneln könnte, durch physischen Kontakt zwischen Zellen übertragen werden.
+
+Archaeen unterscheiden sich genetisch von Bakterien und Eukaryoten. Bis zu 15 % der Proteine, für die ein Archaeen-Genom kodiert, sind einzigartig für die Domäne; allerdings haben die meisten dieser Gene keine bekannte Funktion. Die übrigen Proteine mit identifizierter Funktion gehören überwiegend zu den Methanobacteriati und sind an der Methanogenese beteiligt. Die Proteine, die von Archaeen, Bakterien und Eukaryoten gemeinsam aufgebaut werden, stellen einen gemeinsamen Grundbaustein der Zellfunktionen dar, der sich hauptsächlich auf die Transkription, die Translation und den Nukleotidstoffwechsel bezieht. Andere charakteristische Merkmale der Archaeen sind die Organisation von Genen mit verwandter Funktion - wie Enzyme, die Schritte desselben Stoffwechselwegs in neuartige Operons katalysieren - sowie große Unterschiede in tRNA-Genen und deren Aminoacyl-tRNA-Synthetasen.
+
+Die Transkription in Archaeen ähnelt mehr der eukaryotischen als der bakteriellen Transkription, wobei die RNA-Polymerase der Archaeen ihrem Äquivalent in Eukaryoten sehr nahe kommt, während die Translation der Archaeen Anzeichen sowohl bakterieller als auch eukaryotischer Äquivalente aufweist. Obwohl Archaeen nur einen Typ von RNA-Polymerase haben, scheinen ihre Struktur und Funktion bei der Transkription der eukaryotischen RNA-Polymerase II sehr ähnlich zu sein, wobei ähnliche Proteinanordnungen (die allgemeinen Transkriptionsfaktoren) die Bindung der RNA-Polymerase an den Promotor eines Gens steuern. Andere Transkriptionsfaktoren von Archaeen sind allerdings näher an denen von Bakterien. Die posttranskriptionelle Modifikation ist einfacher als bei Eukaryonten, da den meisten Archaeengenen Introns fehlen, obwohl es viele Introns in ihren Transfer-RNA- und ribosomalen RNA-Genen gibt und Introns in einigen wenigen proteinkodierenden Genen vorkommen können.
+
+## Gentransfer
+
+Haloferax volcanii, ein extrem halophiles Archaeon, bildet zytoplasmatische Brücken zwischen den Zellen, die offenbar für die Übertragung von DNA von einer Zelle zur anderen in beide Richtungen genutzt werden.
+
+Wenn die hyperthermophilen Archaeen Sulfolobus solfataricus und Sulfolobus acidocaldarius einer DNA-schädigenden UV-Bestrahlung oder den Wirkstoffen Bleomycin oder Mitomycin C ausgesetzt werden, wird eine artspezifische zelluläre Aggregation ausgelöst. Die Aggregation in S. solfataricus konnte nicht durch andere physikalische Stressfaktoren wie pH-Wert oder Temperaturveränderung ausgelöst werden, was darauf hindeutet, dass die Aggregation speziell durch DNA-Schäden ausgelöst wird. Ajon et al. zeigten, dass UV-induzierte zelluläre Aggregation den Austausch chromosomaler Marker in S. acidocaldarius mit hoher Frequenz vermittelt. Die Rekombinationsraten übertrafen die von nicht induzierten Kulturen um bis zu drei Größenordnungen. Frols et al. und Ajon et al. stellten die Hypothese auf, dass die zelluläre Aggregation den artspezifischen DNA-Transfer zwischen Sulfolobus-Zellen fördert, um die Reparatur beschädigter DNA durch homologe Rekombination zu verbessern. Bei dieser Reaktion könnte es sich um eine primitive Form der sexuellen Interaktion handeln, ähnlich wie bei besser untersuchten bakteriellen Transformationssystemen, die ebenfalls mit einem artspezifischen DNA-Transfer zwischen Zellen verbunden sind, der zu einer homologen Rekombinationsreparatur von DNA-Schäden führt.
+
+# Fortpflanzung
+
+Archaeen pflanzen sich ungeschlechtlich durch binäre oder multiple Fissiparie, Fragmentierung oder Knospung fort. Mitose und Meiose kommen nicht vor, sodass, wenn eine Archaeenart in mehr als einer Form existiert, alle dasselbe genetische Material haben. Die Zellteilung wird durch einen Zellzyklus gesteuert; nachdem das Chromosom der Zelle repliziert wurde und sich die beiden Tochterchromosomen getrennt haben, teilt sich die Zelle. In der Gattung Sulfolobus weist der Zyklus Merkmale auf, die sowohl bakteriellen als auch eukaryotischen Systemen ähneln. Die Chromosomen werden von mehreren Ausgangspunkten (Replikationsursprüngen) aus mit Hilfe von DNA-Polymerasen repliziert, die den entsprechenden eukaryotischen Enzymen ähneln.
+
+In Methanobacteriati ("Euryarchaeota") ähneln das Zellteilungsprotein FtsZ, das einen sich zusammenziehenden Ring um die Zelle bildet, und die Bestandteile des Septums, das quer durch das Zentrum der Zelle gebaut wird, ihren bakteriellen Äquivalenten. In Cren- und Thaumarchaea erfüllt der Zellteilungsapparat Cdv eine ähnliche Rolle. Dieser Mechanismus ist mit dem eukaryotischen ESCRT-III-Zellteilungsapparat verwandt. Obwohl dieser am besten für seine Rolle bei der Zellsortierung bekannt ist, ist er auch an der Trennung von teilenden Zellen beteiligt, was auf eine ursprüngliche Funktion in der Zellteilung hindeutet.
+
+Sowohl Bakterien als auch Eukaryoten, nicht aber Archaeen, bilden Sporen. Einige Haloarchaea-Arten durchlaufen eine phänotypische Umstellung und wachsen als mehrere verschiedene Zelltypen, einschließlich dickwandiger Strukturen, die gegen osmotischen Schock resistent sind und den Archaeen das Überleben in Wasser mit niedrigen Salzkonzentrationen ermöglichen; diese Strukturen sind jedoch nicht als reproduktive Strukturen zu bezeichnen, sondern könnten ihnen vielmehr dabei helfen, neue Lebensräume zu erreichen.
+
+# Habitate
+
+Die meisten der bisher bekannten Archaeen sind Extremophile, d. h. den extremen Bedingungen ihrer Biotope angepasst. Viele Vertreter besitzen die Fähigkeit, bei sehr hohen Temperaturen (Hyperthermophile über 80 {°}C), sehr niedrigen oder sehr hohen pH-Werten (Acidophile bzw. Alkaliphile), hohen Salzkonzentrationen (Halophile) oder hohen Drücken (Barophilie) zu leben.
+
+Hyperthermophile Archaeen findet man häufig in vulkanischen Gebieten, marinen (Schwarzer Raucher) und terrestrischen (Geysire, Solfatarenfelder), so z. B. vulkanisch geprägten Habitaten des Yellowstone-Nationalparks. Halophile gedeihen gut in Umgebungen mit hohem Salzgehalt, so z. B. im Toten Meer oder auch in natürlich vorkommenden marinen Solen.
+
+Auch methanogene Archaeen sind in gewisser Weise "extrem": Sie wachsen ausschließlich unter anoxischen Bedingungen und benötigen häufig molekularen Wasserstoff für ihren Stoffwechsel. Diese Archaeenarten sind relativ weit verbreitet und kommen in Süßwasser, Meer und Boden vor, aber auch als Symbionten im Darmtrakt von Tieren und Menschen. Archaeen konnten sogar in den Falten des menschlichen Bauchnabels nachgewiesen werden, wobei dies selten ist.
+
+Wegen dieser "Extremophilie" hat man die ökologische Bedeutung der Archaeen zunächst als relativ gering eingeschätzt. Erst in den letzten Jahren wurde durch Einsatz feinerer molekularbiologischer Nachweismethoden deutlich, dass Archaeen zu großen Anteilen in verhältnismäßig kaltem Meerwasser, aber auch in Böden und Süßwasser-Biotopen vorkommen. In bestimmten ozeanischen Bereichen machen z. B. Crenarchaeota bis zu 90 % der vorhandenen Lebewesen aus. Insgesamt schätzt man, dass in den Ozeanen etwa 1,3 x 10^28 Archaeen und 3,1 x 10^28 Bakterien vorkommen.
+
+Die Mehrzahl der isolierten und als Reinkultur im Labor verfügbaren Archaeenarten ist allerdings nach wie vor "extremophil"; in einigen Fällen ist eine Kultivierung auch unter weniger extremen Bedingungen gelungen. Aus den bisherigen Untersuchungen geht hervor, dass die Archaeen eine bedeutende Rolle für den Stickstoff-, Kohlenstoff- und Schwefelkreislauf im Ökosystem der Erde spielen.
+
+# Systematik
+
+Die separate Stellung der Archaeen als eine eigenständige Domäne ist begründet durch eine Reihe genetischer, physiologischer, struktureller und biochemischer Merkmale, insbesondere deutliche Unterschiede in der Sequenz der in den Ribosomen enthaltenen RNA (der kleinen ribosomalen Untereinheit, 16S rRNA).
+
+Ende der 1970er Jahre wurde von den US-amerikanischen Mikrobiologen Carl Woese und George Fox die Eigenständigkeit der Archaeen und ihre Zugehörigkeit zu einer eigenen systematischen Einheit neben den Bakterien (Eubakterien) und Eukaryoten erkannt und beschrieben. In der Sequenz der ribosomalen RNA entdeckten die Forscher auffällige Unterschiede zu Bakterien. Auch die Struktur der Zellen und deren Eigenheiten im Stoffwechsel ließen auf eine separate Gruppe von Prokaryoten schließen. Diese Ergebnisse wurden in den folgenden Jahren bestätigt, und weitreichende Fortschritte in der molekularen Biologie machten eine generelle Änderung der Taxonomie notwendig: Eubakterien wurden in Bacteria umbenannt und Archaebakterien in Archaea. Beide wurden 1990 im Rahmen eines Drei-Domänen-Systems als zwei eigenständige Domänen neben der Domäne der Eukarya beschrieben. Dabei stehen die Archaea den Eukarya phylogenetisch vermutlich näher als die Bacteria. Zwar lassen sich in Archaeen keine Zellorganellen finden, doch können sie zur Stabilisierung ihrer Form besondere, einem Cytoskelett vergleichbare Filamente ausbilden.
+
+Für die Beschreibung von Genus und Art gibt es eine festgelegte Prozedur. Durch Publikation oder Validierung im International Journal of Systematic and Evolutionary Microbiology (IJSEM) sind Gattung und Art festgelegt. Höhere Taxa können hier auch beschrieben werden. Der aktuelle Stand kann in der List of Prokaryotic names with Standing in Nomenclature (LPSN), gepflegt durch Jean Euzeby, eingesehen werden. Dies entspricht dem Internationalen Code der Nomenklatur der Prokaryoten (ICNP). Taxa, die diesem Standard nicht entsprechen, werden in Anführungszeichen dargestellt.
+
+Darüber hinaus wurde die globale Einteilung innerhalb der Archaeen und Bakterien mittels phylogenetischer Analyse des 16S-rRNS-Gens reformiert. Eine aktuelle Zusammenstellung der Taxa aus dieser und zahlreichen weiterführenden Publikationen erscheint in Bergey's Manual, und in Taxonomic Outline of the Bacteria and Archaea, wobei mittlerweile zusätzlich zum 16S-rRNS-Gen teilweise weitere phylogenetische Markergene hinzugezogen werden. Einige dieser Taxa haben ihre Berechtigung, sind aber bis heute nicht valide publiziert oder werden generell nicht vom ICNB erfasst. Solche Taxa werden in Anführungszeichen dargestellt.
+
+## Systematik bis 2024
+
+Die hier wiedergegebene herkömmliche Systematik enthält Taxa im Rang von Phylum bis herunter zur Familie. Bei manchen Taxa gibt es widersprüchliche Einträge. Diese wurden anhand von Originalliteratur und einer phylogenetischen Analyse auf Stichhaltigkeit geprüft.
+
+Vor einigen Jahren wurde die Beschreibung der zusätzlichen Phyla "Korarchaeota" und "Nanoarchaeota" veröffentlicht. Ein Vertreter des vorgeschlagenen Phylums "Nanoarchaeota" konnte erfolgreich co-kultiviert und sein Genom sequenziert werden, das sogenannte Nanoarchaeum equitans. Vom vorgeschlagenen Phylum "Korarchaeota", zunächst anhand seiner 16S rRNA-Gen-Basensequenzen in Proben heißer Quellen nachgewiesen, gibt es Anreicherungskulturen. Daraus konnte nun die komplette Basensequenz des Genoms veröffentlicht werden, mit dem informellen Namen "Candidatus Korarchaeum cryptofilum" versehen. Ohne isolierte Stämme haben die Vertreter dieser Phyla nach den derzeitigen Regeln des ICSB keinen validierten Platz in der Taxonomie, stellen jedoch zwei von vier bekannten Phyla der Archaeen dar.
+
+## Systematik ab 2024
+
+Um der hohen Diversität der Archaeen (wie auch der Bakterien) zu entsprechen, wurden seit dem Jahr 2024 von der List of Prokaryotic names with Standing in Nomenclature (LPSN) obige Supergruppen und -phyla als neue Prokaryoten-Reiche (englisch kingdoms) eingeführt (eine ähnliche Megataxonomie war bereits einige Jahre zuvor vom International Committee on Taxonomy of Viruses (ICTV) für Viren eingeführt worden); das National Center for Biotechnology Information (NCBI) ist diesen Vorgaben gefolgt.
+
+Domäne Archaea Woese et al. 2024. [bzw. "Archaea" Woese et al. 1990, "Archaebiota" Luketa 2012, "Archaebacteria" Woese et al.. "Mendosicutes" Gibbons & Murray 1978] - Typusgattung: Methanobacterium Kluyver & van Niel 1936
+
+Anmerkungen:
+
+# Archaeen und Menschen
+
+Archaeen wurden beim Menschen im Darm (Colon), in der Mundhöhle (Zahnflora), im Bauchnabel und in der Vagina nachgewiesen. Archaeen machen etwa 10 % der anaeroben Gemeinschaft im menschlichen Darm aus. Im Darm treten vor allem Archaeen auf, die der Gattung Methanobrevibacter zugehören, im Speziellen Methanobrevibacter smithii. Diese zählen zu den methanogenen Archaea. Nicht bei allen Menschen kommt M. smithii im Darm vor, und bei Säuglingen unter zwei Jahren wurden bisher noch nie Archaeen identifiziert. In einer Studie wurden Archaeen auch auf der Haut nachgewiesen, die zum Phylum Thaumarchaeota gehören. Möglicherweise korreliert die Anzahl dieser Archaeen mit der Häufigkeit des Schwitzens.
+
+Methanogene der Arten Methanobrevibacter smithii und Methanosphaera stadtmanae leben vergesellschaftet mit syntrophen Bakterien im menschlichen Verdauungstrakt, sodass sie einen Einfluss auf die Verdauung ausüben. Diese nutzen die beiden Produkte bakterieller Gärungen, Wasserstoff und Formiat, für die Methanogenese. Eine hohe Konzentration an Wasserstoff hemmt die ATP-Erzeugung anderer Bakterien. M. smithii baut unter Methanbildung auch Methanol ab, das für den Menschen toxisch ist. Daher haben die Methanogene einen positiven Einfluss auf die menschliche Darmflora. Ob sie auch beeinflussen, wie viel Energie der Mensch aus der Nahrung aufnehmen kann, ist noch Gegenstand der Forschung.
+
+Obwohl Archaeen in engem Kontakt zum Menschen stehen, gibt es keinen Hinweis auf humanpathogene Arten. Es wurde aber eine Korrelation zwischen Erkrankung und Anzahl von methanogenen Archaeen nachgewiesen: Je mehr Archaeen beispielsweise im (entzündeten) Zahnfleisch vorhanden waren, desto stärker war eine entsprechende Parodontitis ausgeprägt. Hierbei treten insbesondere Archaeen der Art Methanobrevibacter oralis auf. Auch bei Patienten mit Darmkrebs bzw. Divertikulose war die Menge methanogener Archaeen in jenen Bereichen erhöht. Dennoch tragen diese Archaeen nur indirekt zur Erkrankung bei, indem sie das Wachstum echt pathogener Bakterien fördern - die Archaeen selbst sind es nicht. Wenn man Archaeen als "Kopathogene" oder "Pathobionten" (Symbionten, die unter bestimmten Bedingungen pathologisch werden) betrachtet, dann könnte die Erkrankung mit Medikationen therapiert werden, die diese Archaeen zum Ziel haben. So inhibieren beispielsweise Statine das Wachstum der bei einer Parodontitis vergesellschafteten Methanobrevibacter oralis.
+
+Warum die bekannten Archaeen nicht humanpathogen sind, ist noch nicht eindeutig geklärt. Auch wenn unter den Archaeen keine menschlichen Parasiten bekannt sind, so gibt es unter den Nanobdellati (DPANN-Archaeen) zumindest einige kleine Vertreter, die als Epibionten (Parasiten?) auf größeren Archaeen leben (etwa Nanoarchaeum equitans). Dagegen scheint Ca. Sukunaarchaeum mirabile ein echter Parasit zu sein. Das Fehlen vieler archaeenspezifischer Kofaktoren und Vitamine im Menschen ist nicht notwendigerweise die Ursache für das Nichtvorkommen humanpathogener Archaeen. Selbst dass die durch pathogene Prozesse erzeugten Mikrohabitate besetzt werden, ist kein Alleinstellungsmerkmal der Archaeen - prinzipiell könnten auch Organismen mit ähnlichem (anaeroben, hydrogenotrophen) Stoffwechsel diese Habitate nutzen.
+
+## Biotechnologisches Potential
+
+Archaeelle Stoffwechselleistungen, Zellbestandteile oder Enzyme werden industriell angewendet. Vor allem die Extremophilen besitzen viele Eigenschaften, die sich biotechnologisch nutzen lassen. Einige Beispiele, die sich bereits in der Entwicklungsphase oder Anwendung befinden:

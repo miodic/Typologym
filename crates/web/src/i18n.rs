@@ -3,7 +3,7 @@
 //! One `messages!` table defines `Msg`, `Msg::ALL`, `de`, and `en`, so a key without a text in both languages does not compile.
 
 use api::ErrorCode;
-use corpus::{Category, Lang, Topic};
+use corpus::{Category, Lang, LocalizedText};
 
 macro_rules! messages {
     ($($name:ident => $de:literal, $en:literal;)+) => {
@@ -41,12 +41,46 @@ messages! {
     SwitchPlayer => "Spieler wechseln", "Switch player";
     Loading => "Lädt …", "Loading …";
     Retry => "Erneut versuchen", "Try again";
-    TopicBiology => "Biologie", "Biology";
-    TopicPhysics => "Physik", "Physics";
-    TopicChemistry => "Chemie", "Chemistry";
-    TopicEarthScience => "Geowissenschaften", "Earth science";
-    TopicMathematics => "Mathematik", "Mathematics";
-    TopicComputerScience => "Informatik", "Computer science";
+    Typing => "Tippen", "Typing";
+    Code => "Code", "Code";
+    CodeJudgeUnavailable => "Der Prüfer ist gerade nicht erreichbar. Du kannst die Aufgaben lesen, aber nicht einreichen.", "The judge is unavailable right now. You can read the problems, but not submit.";
+    CodeSolved => "gelöst", "solved";
+    CodeDifficulty => "Schwierigkeit", "Difficulty";
+    CodeBestTime => "Bestzeit", "Best time";
+    CodeFewestInstructions => "Wenigste Instruktionen", "Fewest instructions";
+    CodeInstructions => "Instruktionen", "instructions";
+    CodeTarget => "Ziel", "target";
+    CodeSignature => "Signatur", "Signature";
+    CodeAllProblems => "Alle Aufgaben", "All problems";
+    CodeSubmit => "Einreichen", "Submit";
+    CodeSubmitKey => "Strg+Enter reicht ein", "Ctrl+Enter submits";
+    CodeClockStarts => "Die Uhr startet beim ersten Tastendruck.", "The clock starts at the first keystroke.";
+    CodeChecking => "Wird geprüft …", "Checking …";
+    CodeAccepted => "Gelöst", "Solved";
+    CodeWithinTarget => "im Ziel", "within the target";
+    CodeAboveTarget => "über dem Ziel", "above the target";
+    CodeAgain => "Neuer Durchgang", "New run";
+    CodeTestFailed => "Falsches Ergebnis in Test", "Wrong answer in test";
+    CodeCall => "Aufruf", "Call";
+    CodeExpected => "Erwartet", "Expected";
+    CodeGot => "Erhalten", "Got";
+    CodeCompileError => "Der Code lässt sich nicht übersetzen", "The code does not compile";
+    CodeLine => "Zeile", "line";
+    CodeRuntimeError => "Fehler beim Ausführen", "Error while running";
+    CodeInTest => "in Test", "in test";
+    CodeCrash => "Das Programm ist abgestürzt, zum Beispiel durch zu tiefe Rekursion.", "The program crashed, for example from too deep a recursion.";
+    CodeTimeLimit => "Zeitlimit überschritten: Die Lösung rechnete länger als 2 Sekunden.", "Time limit exceeded: the solution computed for longer than 2 seconds.";
+    CodeMemoryLimit => "Speicherlimit überschritten: Die Lösung brauchte mehr als 256 MB.", "Memory limit exceeded: the solution needed more than 256 MB.";
+    CodeJudgeError => "Der Prüfer konnte die Lösung nicht prüfen.", "The judge could not check the solution.";
+    CodeClockRuns => "Die Uhr läuft weiter.", "The clock keeps running.";
+    CodeExpired => "Dieser Durchgang ist abgelaufen", "This run has expired";
+    CodeExpiredHint => "Ein Durchgang dauert höchstens 24 Stunden. Starte einen neuen Durchgang.", "A run lasts at most 24 hours. Start a new run.";
+    CodeNewAchievements => "Neue Erfolge", "New achievements";
+    CodeProgress => "Fortschritt", "Progress";
+    CodeEfficient => "effizient", "efficient";
+    CodeAchievements => "Code-Erfolge", "Code achievements";
+    CodeNotSolved => "noch nicht gelöst", "not solved yet";
+    CodePreviousBest => "Bisherige Bestleistung", "Previous best";
     Short => "Kurz", "Short";
     Medium => "Mittel", "Medium";
     Long => "Lang", "Long";
@@ -80,11 +114,36 @@ messages! {
     NoHistory => "Noch keine Durchgänge. Wähle einen Text in der Bibliothek.", "No runs yet. Pick a passage in the library.";
     Collection => "Sammlung", "Collection";
     CollectionEmpty => "Schließe einen Text ab, und sein Artikel kommt in deine Sammlung.", "Finish a passage, and its article joins your collection.";
+    Domain => "Bereich", "Domain";
+    Topics => "Themen", "Topics";
+    SearchTitles => "Titel suchen", "Search titles";
+    SortBy => "Sortierung", "Sort";
+    SortAlpha => "A–Z", "A–Z";
+    SortRecent => "Zuletzt gespielt", "Recently played";
+    SortUntried => "Ungespielte zuerst", "Untried first";
+    AllTopicsMatches => "Treffer in allen Themen", "Matches in all topics";
+    NoMatches => "Kein Titel passt zu dieser Suche.", "No title matches this search.";
+    NoTextsInLang => "Dieser Bereich hat keine Texte in dieser Sprache.", "This domain has no texts in this language.";
+    YourBest => "Dein Bestwert", "Your best";
+    Met => "erreicht", "met";
+    NotYetMet => "noch offen", "not yet met";
+    Challenge => "Herausforderung", "Challenge";
+    ChallengeHint => "Die Bestwerte der gewählten Person erscheinen in der Bibliothek als Ziele neben deinen.", "The chosen player's bests appear in the library as targets beside yours.";
+    NoChallenge => "Keine", "None";
+    NobodyElse => "Lege eine zweite Person an, um sie als Herausforderung zu wählen.", "Add a second player to choose them as a challenge.";
+    Achievements => "Erfolge", "Achievements";
+    NewAchievements => "Neu erreicht", "Newly earned";
+    Earned => "erreicht am", "earned";
+    Overall => "Insgesamt", "Overall";
+    CharsTyped => "Zeichen getippt", "characters typed";
+    TimeTyped => "Zeit getippt", "time typed";
     Language => "Sprache", "Language";
     ErrInvalidName => "Ein Name hat 1 bis 32 Zeichen und keine Steuerzeichen.", "A name has 1 to 32 characters and no control characters.";
     ErrNameTaken => "Diesen Namen gibt es hier schon.", "That name already exists here.";
     ErrNotFound => "Das gibt es nicht mehr.", "That no longer exists.";
     ErrInvalidAttempt => "Der Server hat diesen Durchgang nicht angenommen.", "The server did not accept this run.";
+    ErrInvalidSubmission => "Der Server hat diese Lösung nicht angenommen.", "The server did not accept this submission.";
+    ErrInvalidChallenge => "Diese Herausforderung geht nicht. Wähle eine andere Person.", "That challenge is not possible. Choose another player.";
     ErrInternal => "Auf dem Server ist ein Fehler aufgetreten.", "The server ran into an error.";
     ErrNetwork => "Der Server ist nicht erreichbar.", "The server cannot be reached.";
     ErrUnexpected => "Unerwartete Antwort vom Server.", "Unexpected answer from the server.";
@@ -107,19 +166,33 @@ pub(crate) const fn error_text(lang: Lang, code: ErrorCode) -> &'static str {
             ErrorCode::NameTaken => Msg::ErrNameTaken,
             ErrorCode::NotFound => Msg::ErrNotFound,
             ErrorCode::InvalidAttempt => Msg::ErrInvalidAttempt,
+            ErrorCode::InvalidChallenge => Msg::ErrInvalidChallenge,
+            ErrorCode::InvalidSubmission => Msg::ErrInvalidSubmission,
             ErrorCode::Internal => Msg::ErrInternal,
         },
     )
 }
 
-pub(crate) const fn topic(topic: Topic) -> Msg {
-    match topic {
-        Topic::Biology => Msg::TopicBiology,
-        Topic::Physics => Msg::TopicPhysics,
-        Topic::Chemistry => Msg::TopicChemistry,
-        Topic::EarthScience => Msg::TopicEarthScience,
-        Topic::Mathematics => Msg::TopicMathematics,
-        Topic::ComputerScience => Msg::TopicComputerScience,
+/// `Ziel von Ada` or `Ada's target`.
+pub(crate) fn target_of(lang: Lang, name: &str) -> alloc::string::String {
+    match lang {
+        Lang::De => alloc::format!("Ziel von {name}"),
+        Lang::En => alloc::format!("{name}'s target"),
+    }
+}
+
+pub(crate) fn show_all(lang: Lang, n: usize) -> alloc::string::String {
+    let n = crate::figures::thousands(u64::try_from(n).unwrap_or(u64::MAX), lang);
+    match lang {
+        Lang::De => alloc::format!("Alle {n} anzeigen"),
+        Lang::En => alloc::format!("Show all {n}"),
+    }
+}
+
+pub(crate) fn localized(lang: Lang, text: &LocalizedText) -> &str {
+    match lang {
+        Lang::De => &text.de,
+        Lang::En => &text.en,
     }
 }
 

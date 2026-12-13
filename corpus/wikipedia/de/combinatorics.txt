@@ -1,0 +1,17 @@
+title: Kombinatorik
+qid: Q76592
+lang: de
+topic: mathematics
+revision: 268584245
+url: https://de.wikipedia.org/wiki/Kombinatorik
+license: CC BY-SA 4.0
+
+Die Kombinatorik ist eine Teildisziplin der Mathematik, die sich mit endlichen oder abzählbar unendlichen diskreten Strukturen beschäftigt und deshalb auch dem Oberbegriff Diskrete Mathematik zugerechnet wird. Beispiele sind Graphen (Graphentheorie), teilgeordnete Mengen wie Verbände, Matroide, kombinatorische Designs, lateinische Quadrate, Parkettierungen, Partitionen sowie die klassischen Permutationen, Variationen und Kombinationen von Objekten. Die Abgrenzung zu anderen Teilgebieten der Diskreten Mathematik ist fließend. Eine Definition von George Polya bezeichnet die Kombinatorik als Untersuchung des Abzählens, der Existenz und Konstruktion von Konfigurationen.
+
+Je nach den verwendeten Methoden und Gegenständen unterscheidet man auch Teildisziplinen wie algebraische Kombinatorik, analytische Kombinatorik, geometrische und topologische Kombinatorik, probabilistische Kombinatorik, Kombinatorische Spieltheorie, Ramseytheorie. Speziell mit der Optimierung diskreter Strukturen beschäftigt sich die kombinatorische Optimierung.
+
+# Geschichte und Anwendung
+
+Die Bezeichnung Kombinatorik geht auf Leibniz zurück. In seiner Dissertatio de arte combinatoria aus dem Jahr 1666 beschäftigte er sich mit Permutationen. Historisch entstand die Kombinatorik aus Abzählproblemen von diskreten Strukturen, wie sie im 17. Jahrhundert bei der Wahrscheinlichkeitsanalyse von Glücksspielen, etwa durch Blaise Pascal, auftraten. Dieser klassische Bereich der Kombinatorik wird zusammenfassend als abzählende Kombinatorik (Stichwörter: Variationen und Kombinationen) bezeichnet. Kennzeichnend für die in der abzählenden Kombinatorik auftretenden Probleme war, dass meist für jedes Einzelproblem ad hoc neue Methoden ersonnen werden mussten. Lange Zeit spielte die Kombinatorik deshalb eine Außenseiterrolle in der Mathematik, zusammenfassende Theorien ihrer Teilgebiete entstanden erst im 20. Jahrhundert, beispielsweise in den Schulen von Gian-Carlo Rota und Richard P. Stanley.
+
+Die Kombinatorik hat zahlreiche Anwendungen in anderen Gebieten der Mathematik wie Geometrie, Wahrscheinlichkeitstheorie, Algebra, Mengenlehre und Topologie, in der Informatik (zum Beispiel Kodierungstheorie) und der theoretischen Physik, insbesondere in der statistischen Mechanik sowie in der Unternehmensforschung (zum Beispiel Optimierung, Lagerhaltung).

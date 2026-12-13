@@ -1,0 +1,773 @@
+title: Kreiszahl
+qid: Q167
+lang: de
+topic: mathematics
+revision: 272883814
+url: https://de.wikipedia.org/wiki/Kreiszahl
+license: CC BY-SA 4.0
+
+Die Kreiszahl $\pi$, auch bezeichnet als Ludolphsche (andere Schreibweise Ludolfsche) Zahl oder Archimedes-Konstante, ist eine mathematische Konstante.
+
+Die Bezeichnung $\pi$ (gelesen 'pi') verweist auf den Anfangsbuchstaben des griechischen Worts {περίμετρος} (perimetros - "Umfang") beziehungsweise des griechischen Worts {περιφέρεια} (lateinisch peripheria - "Randbereich"), was andeutet, dass die Kreiszahl das Verhältnis der Länge einer Kreislinie, also des Umfangs des zugehörigen Kreises, zu dessen Durchmesser angibt. Die Zahl $\pi$ hat in allen Stellenwertsystemen unendlich viele, nicht-periodisch auftretende Nachkommastellen - ihre Dezimaldarstellung bis zur 50. Nachkommastelle lautet:
+
+~~~
+\pi
+~~~
+
+Wo keine besonders große Genauigkeit erforderlich ist, wird gerne mit dem Näherungswert 3,14 für $\pi$ gerechnet.
+
+Die Zahl $\pi$ hat eine Reihe besonderer Eigenschaften, insbesondere ist sie transzendent und somit auch irrational, das heißt, sie kann nicht als Verhältnis zweier ganzer Zahlen ausgedrückt werden. Die enorme Bedeutung der Zahl $\pi$ liegt darin begründet, dass sie in vielen ganz unterschiedlichen mathematischen Teilgebieten und Theorien auftritt: neben der Geometrie etwa in der Analysis (insbesondere in der Funktionentheorie), der Kombinatorik, der Topologie, der Zahlentheorie und der Wahrscheinlichkeitstheorie sowie in der Physik.
+
+# Geschichte
+
+Die Erforschung der Kreiszahl und Kreisberechnungen haben eine sehr lange mathematische Tradition. So konnte der griechische Mathematiker Archimedes um das Jahr 250 v. Chr. Pi mit Hilfe von 96-seitigen Polygonen durch $223/71 < \pi< 22/7$ abschätzen und damit auf zwei Nachkommastellen genau berechnen. Später haben die beiden chinesischen Mathematiker Liu Hui und Zu Chongzhi im Zeitraum 300 bis 500 auf Basis von Polygonen mit bis zu 12.288 Seiten Pi mit dem Näherungsbruch 355/113 auf sechs Nachkommastellen genau bestimmt.
+
+Nachdem in den westlichen Kulturen - über die Berechnungen des Archimedes hinaus - lange Zeit keine weiteren Fortschritte erzielt worden waren, wurden etwa ab dem 16. Jahrhundert in Europa die Forschungen zur Kreiszahl erneut aufgenommen, wobei sich seit dieser Zeit ein gewisser Wettlauf hinsichtlich der Berechnungsgenauigkeit einstellte. Geometrische Verfahren, die auf der Annäherung des Kreises durch Vielecke basierten, wurden zunehmend durch Methoden der Analysis ersetzt, vornehmlich Berechnungen über unendliche Reihen, die seit der mathematisch strengen Begründung der Trigonometrie zur Verfügung standen.
+
+Im Zeitraum 1761 bis 1768 konnte Johann Heinrich Lambert den mathematischen Beweis erbringen, dass $\pi$ eine irrationale Zahl ist. Dieses Ergebnis wurde 1882 von Ferdinand von Lindemann durch den Beweis, dass $\pi$ eine transzendente Zahl ist, verschärft. Damit grenzt sich die Kreiszahl auch von jenen irrationalen Zahlen ab, die als Lösungen einfacher Gleichungen "sichtbar" werden. Damit sind Gleichungen gemeint, die nur aus ganzen Zahlen und einer endlichen Abfolge der vier Grundrechenarten aufgebaut sind (triviale Beispiele wie $1=1$ ausgenommen): Beispielsweise ist $\sqrt{2}$ zwar irrational, aber nicht transzendent, da sie Lösung der Gleichung $x^2- 2 = 0$ ist. Allerdings bleiben viele Fragen weiterhin offen. Es wird zum Beispiel vermutet, dass $\pi$ eine normale Zahl ist, ihre Dezimalentwicklung also einem pseudozufälligen Verhalten unterworfen ist.
+
+## Herkunft der Bezeichnung
+
+Die Bezeichnung Pi ($\pi$) wurde erstmals von William Oughtred in seiner 1647 veröffentlichten Schrift Theorematum in libris Archimedis de Sphaera & Cylyndro Declaratio verwendet. Darin drückte er mit $\tfrac{\pi}{\delta}$ das Verhältnis von halbem Kreisumfang (semiperipheria) zu Halbmesser (semidiameter) aus, d. h. $\tfrac{\pi}{\delta} = 3{,}1415\ldots$ Dieselben Bezeichnungen benutzte um 1664 auch der englische Mathematiker Isaac Barrow. Im Jahr 1697 nahm David Gregory $\tfrac{\pi}{\rho}$ für das Verhältnis von Umfang zu Radius.
+
+59 Jahre später als Oughtred, nämlich im Jahr 1706, setzte der walisische Mathematiker William Jones in seiner Synopsis Palmariorum Matheseos als Erster den griechischen Kleinbuchstaben $\pi$ ein, um das Verhältnis von Umfang zu Durchmesser auszudrücken. Erst im 18. Jahrhundert wurde $\pi$ durch Leonhard Euler populär. Er verwendete 1737 erstmals $\pi$ für die Kreiszahl, nachdem er zuvor $p$ verwendet hatte. Seitdem ist aufgrund der Bedeutung Eulers diese Bezeichnung allgemein üblich.
+
+# Definition
+
+Es existieren mehrere gleichwertige Ansätze, die Kreiszahl $\pi$ zu definieren. Dass die erste und die zweite Definition dieselbe Zahl definieren, bewies bereits Archimedes von Syrakus:
+
+Dass die erste und die zweite Definition dieselbe Zahl definieren, bewies bereits Archimedes von Syrakus, vergleiche Kreisfläche. Der Umfang eines Kreises verhält sich also zu seinem Durchmesser genauso wie die Fläche des Kreises zum Quadrat des Radius, sprich $U : d = A : r^2$. Das jeweilige Verhältnis - der Proportionalitätsfaktor - ist in beiden Fällen die Kreiszahl $\pi$.
+
+# Eigenschaften
+
+## Irrationalität und Transzendenz
+
+Die Zahl $\pi$ ist eine irrationale Zahl, also eine reelle, aber keine rationale Zahl. Das bedeutet, dass sie nicht als Verhältnis zweier ganzer Zahlen $p, q \in \mathbb{Z}$, also nicht als Bruch $\tfrac{p}{q}$, dargestellt werden kann. Das wurde 1761 bis 1768 von Johann Heinrich Lambert bewiesen.
+
+Tatsächlich ist die Zahl $\pi$ sogar transzendent, was bedeutet, dass es kein vom Nullpolynom verschiedenes Polynom mit rationalen Koeffizienten gibt, das $\pi$ als Nullstelle hat. So ist auch jede Zahl, die durch algebraische Operationen wie Addition und Multiplikation mit sich selbst und mit ganzen Zahlen aus $\pi$ erzeugt wird, wiederum transzendent. Das wurde erstmals von Ferdinand von Lindemann 1882 bewiesen.
+
+Als Konsequenz ergibt sich daraus, dass es unmöglich ist, $\pi$ nur mit ganzen Zahlen oder Brüchen und Wurzeln auszudrücken, und dass die exakte Quadratur des Kreises mit Zirkel und Lineal nicht möglich ist.
+
+Bei der Kreiszahl $\pi$ handelt es sich jedoch um eine algebraische Periode, was unmittelbar aus deren geometrischer Natur als Fläche des Einheitskreises hervorgeht.
+
+## Die ersten 100 Nachkommastellen
+
+Da $\pi$ eine irrationale Zahl ist, lässt sich ihre Darstellung in keinem Stellenwertsystem vollständig angeben: Die Darstellung ist stets unendlich lang und nicht periodisch. Bei den ersten 100 Nachkommastellen in der Dezimalbruchentwicklung
+
+~~~
+\pi = 3{,}14159\; 26535\; 89793\; 23846\; 26433\; 83279\; 50288\; 41971\; 69399\; 37510\; 58209\; 74944\; 59230\; 78164\; 06286\; 20899\; 86280\; 34825\; 34211\; 70679\ldots
+~~~
+
+ist keine Regelmäßigkeit ersichtlich. Auch weitere Nachkommastellen genügen statistischen Tests auf Zufälligkeit (siehe auch Frage der Normalität).
+
+## Darstellung zu anderen Zahlenbasen
+
+Im Binärsystem ausgedrückt ist (siehe OEIS-Folge OEIS:A004601)
+
+~~~
+\pi = 11{,}0010\; 0100\; 0011\; 1111\; 0110\; 1010\; 1000\; 1000\; 1000\; 0101\; 1010\; 0011\; 0000\; 1000\; 1101\; 0011\; 0001\; 0011\; 0001\; 1001\; 1000\; 1010\; 0010\; 1110\dots
+~~~
+
+## Kettenbruchentwicklungen
+
+Eine alternative Möglichkeit, reelle Zahlen darzustellen, ist die Kettenbruchentwicklung. Da $\pi$ irrational ist, ist diese Darstellung unendlich lang, und, da es keine quadratisch irrationale Zahl ist, ist sie nicht periodisch. Der reguläre Kettenbruch der Kreiszahl beginnt so:
+
+~~~
+\pi = 3+\frac{1}{7+\frac{1}{15+\frac{1}{1+\frac{1}{292+\frac{1}{1+\frac{1}{1+\ddots}}}}}}
+~~~
+
+Eine mit der regulären Kettenbruchentwicklung verwandte Entwicklung von $\pi$ ist diejenige als negativ-regelmäßiger Kettenbruch (Folge A280135 in OEIS):
+
+~~~
+\pi = 4 - {\frac{1}{2-\frac{1}{2-\frac{1}{2-\frac{1}{2-\frac{1}{2-\frac{1}{2-\frac{1}{17-\frac{1}{294-\ddots}}}}}}}}}
+~~~
+
+Anders als bei der Eulerschen Zahl $e$ konnten bislang (2000) bei der regulären Kettenbruchdarstellung von $\pi$ keine Muster oder Gesetzmäßigkeiten festgestellt werden. Jedoch gibt es nicht-reguläre Kettenbruchdarstellungen von $\pi$, bei denen einfache Gesetzmäßigkeiten erkennbar sind:
+
+~~~
+\pi = 3+\frac{1^2}{\scriptstyle 6+\frac{3^2}{6+\frac{5^2}{6+\frac{7^2}{6+\frac{9^2}{6+\frac{11^2}{6+\ddots}}}}}} =\frac{4}{1+\frac{1^2}{2+\frac{3^2}{2+\frac{5^2}{2+\frac{7^2}{2+\frac{9^2} {2+\ddots}}}}}} =\frac{4}{\scriptstyle1+\frac{1^2}{3+\frac{2^2}{5+\frac{3^2}{7+\frac{4^2}{9+\frac{5^2}{11+\ddots}}}}}}
+~~~
+
+## Näherungsbrüche der Kreiszahl
+
+Aus ihrer regulären Kettenbruchdarstellung ergeben sich als beste Näherungsbrüche der Kreiszahl (Zähler-Folge A002485 in OEIS bzw. Nenner-Folge A002486 in OEIS) die folgenden:
+
+Der absolute Fehler in der Praxis wird dabei schnell vernachlässigbar: Mit der 20. Näherung $\tfrac{m_{20}}{n_{20}}$ stimmen 21 Nachkommastellen mit denen der Kreiszahl $\pi$ überein. Mit diesem Näherungsbruch wäre erst der Umfang eines Kreises von etwa 3,8 Billiarden Kilometer Durchmesser (das entspricht der Entfernung zum Polarstern) um einen Millimeter falsch (nämlich zu kurz) berechnet.
+
+Der exakte Wert des Irrationalitätsmaßes von $\pi$, also wie gut sich die Kreiszahl von rationalen Zahlen approximieren lässt, ist jedoch bis jetzt nicht bekannt.
+
+## Sphärische Geometrie
+
+In der Kugelgeometrie ist der Begriff Kreiszahl ungebräuchlich, da für Kreise auf einer Kugeloberfläche das Verhältnis von Umfang zu Durchmesser (stets ein Kreisbogen, siehe Rolle der Geraden) von deren Größe abhängig und kleiner als $\pi$ ist (Für einen Großkreis ist das Verhältnis genau $2$, nur für infinitesimale kleine Kreise beträgt der Wert $\pi$). Für einen Kreis mit einem sehr viel kleineren Durchmesser als dem der Kugel, auf deren Oberfläche er "gezeichnet" wird, ist die Krümmung der Kugelfläche gegenüber der euklidischen Kreisebene meist vernachlässigbar klein (So beträgt für einen Kreis mit 1 m Durchmesser auf der kugeligen Erdoberfläche der Fehler etwa $10^{-15}$), bei größeren Kreisen und/oder hoher Präzisionsanforderung muss sie berücksichtigt werden.
+
+## Normalität
+
+Es ist ungeklärt, ob $\pi$ eine normale Zahl ist, das heißt, ob ihre binäre (oder jede andere n-äre) Zahlendarstellung jede mögliche endliche Binär- bzw. sonstige Zifferngruppe gleichermaßen enthält - so wie es die Statistik erwarten ließe, wenn man eine Zahl vollkommen nach dem Zufall erzeugte. Umgekehrt wäre es beispielsweise auch denkbar, dass irgendwann nur noch zwei Ziffern in unregelmäßiger Folge auftreten.
+
+Wenn $\pi$ eine normale Zahl ist, dann enthält ihre (nur theoretisch mögliche) vollständige Stellenwertdarstellung alle nur denkbaren Muster, zum Beispiel sämtliche bisher und zukünftig geschriebenen Bücher in codierter Binärform (analog zum Infinite-Monkey-Theorem).
+
+Bailey und Crandal zeigten im Jahr 2000 mit der Bailey-Borwein-Plouffe-Formel, dass die Normalität von $\pi$ zur Basis 2 auf eine Vermutung der Chaostheorie reduziert werden kann.
+
+Physiker der Purdue-Universität haben im Jahre 2005 die ersten 100 Millionen Dezimalstellen von $\pi$ auf ihre Zufälligkeit hin untersucht und mit kommerziellen Zufallszahlengeneratoren verglichen. Der Forscher Ephraim Fischbach und sein Mitarbeiter Shu-Ju Tu konnten dabei keinerlei verborgene Muster in der Zahl $\pi$ entdecken. Demnach sei nach Ansicht Fischbachs die Zahl $\pi$ tatsächlich eine gute Quelle für Zufälligkeit. Allerdings schnitten einige Zufallszahlengeneratoren noch besser als $\pi$ ab.
+
+Die auffälligste und bekannteste "Unzufälligkeit" in den ersten 1000 Dezimalstellen ist der Feynman-Punkt, eine Folge von sechs Neunen ab der 762. Stelle. Das wirkt deshalb erstaunlich, weil es unter den ersten 1000 Dezimalstellen nur fünf genaue Dreifachfolgen und überhaupt keine genauen Vier- oder Fünffachfolgen gibt. Die zweite Sechsfachfolge beginnt an der 193034. Dezimalstelle und besteht wieder aus Neunen.
+
+# Entwicklung von Berechnungsverfahren
+
+Die Notwendigkeit, den Umfang eines Kreises aus seinem Durchmesser zu ermitteln oder umgekehrt, stellt sich im ganz praktischen Alltag: Man braucht solche Berechnungen zum Beschlagen eines Rades, zum Einzäunen runder Gehege, zum Berechnen der Fläche eines runden Feldes oder des Rauminhalts eines zylindrischen Getreidespeichers. Daher suchten Buchhalter und Wissenschaftler, vor allem Mathematiker und Astronomen, seit der Antike nach immer genaueren Näherungswerten für die Kreiszahl. Wesentliche Beiträge lieferten etwa ägyptische, babylonische und griechische Wissenschaftler, im Mittelalter vor allem chinesische und persische Wissenschaftler, in der Neuzeit französische, englische, schottische, deutsche und schweizerische Wissenschaftler. In der jüngeren Geschichte gerieten die Bestrebungen zur größtmöglichen Annäherung an $\pi$ phasenweise zu einer regelrechten Rekordjagd, die zuweilen skurrile und auch aufopfernde Züge annahm.
+
+## Erste Näherungen
+
+Die Babylonier benutzten ca. 1900-1600 v. Chr. die wahrscheinlich älteste $\pi$-Näherung. Hervor geht dies aus einer 1936 ausgegrabenen Tontafel. Der darin ersichtliche Ansatz - umgerechnet aus dem verwendeten Zahlensystem zur Basis 60 - war:
+
+Der Umfang eines einbeschriebenen Sechsecks $(3d)$ ist $\tfrac{24}{25}=0{,}96$-mal so groß wie der Umfang des umschreibenden Kreises.
+
+Mit Berücksichtigung des Zahlensystems zur Basis 60 gilt im Einheitskreis $r=1$:
+
+~~~
+\pi \approx \frac{3}{\frac{57}{60}+\frac{36}{3600}} = 3+\frac{1}{8} = 3{,}125 = \pi - 0{,}0165\ldots
+~~~
+
+Oder einfach nur $3$, solange dessen Abweichung von gut $4{,}5 \ %$ nicht ins Gewicht fiel.
+
+Das älteste bekannte Rechenbuch der Welt, der altägyptische Papyrus Rhind aus der Mitte des 16. Jahrhunderts v. Chr., gibt die Kreisfläche mit $\tfrac{64}{81} d^2$ an, was für $\pi$ einem Wert
+
+~~~
+\left(\frac{16}{9}\right)^2 = 3{,}16049\ldots = \pi + 0{,}0189\ldots
+~~~
+
+entspricht, der vom tatsächlichen Wert nur um rund $0{,}60 \ %$ abweicht. Dieser Wert wurde gefunden (siehe Bild), als die Annäherung des Flächeninhalts eines Kreises über ein unregelmäßiges Achteck zu einem Quadrat (rot) mit nahezu gleichem Flächeninhalt führte.
+
+Die Inder nahmen um 800 v. Chr. für die Kreiszahl den Wert aus der Baudhayana-Sulbasutra. Die Sulbasutras (Schnurregeln) enthalten alle eine Methode zur Quadratur des Kreises. Bei einem Kreis (siehe Bild) mit Durchmesser $d = 2$ ist der Flächeninhalt des Quadrats (rot)
+
+~~~
+\left(\frac{13}{15}\cdot 2\right)^2 = \frac{676}{225} = 3{,}00\overline{4} = \pi - 0{,}1371\ldots
+~~~
+
+Der Wert $3$ findet sich auch in der biblischen Beschreibung des Wasserbeckens, das für den Jerusalemer Tempel geschaffen wurde:
+
+## Archimedes von Syrakus
+
+In der Zeit des griechischen Mathematikers Archimedes (3. Jahrhundert v. Chr.) war es noch nicht möglich festzustellen, ob $\pi$ eine rationale oder irrationale Zahl ist. Zwar war den griechischen Philosophen mit der Irrationalität von $\sqrt2$ die Existenz derartiger Zahlen bekannt, dennoch gab es keinen Grund, bei einem Kreis von vornherein eine rationale Darstellbarkeit der Flächenberechnung auszuschließen. Denn es gibt durchaus allseitig krummlinig begrenzte Flächen, die sich als rationale Zahl darstellen lassen, sogar von Kreisteilen eingeschlossene wie die Möndchen des Hippokrates. Dies galt als Beispiel für eine rationale Darstellbarkeit von Kreisausschnitten, weshalb es lange für möglich gehalten wurde, dass auch die Kreiszahl selbst rational ist.
+
+Archimedes gelang es um 250 v. Chr. in seinem Werk Die Kreismessung, die Kreiszahl mathematisch einzugrenzen, d. h., eine Ober- und Unterschranke anzugeben. Hierzu näherte er sich wie auch andere Mathematiker mit regelmäßigen Vielecken dem Kreis an, um Näherungswerte für $\pi$ zu gewinnen. Mit umbeschriebenen und einbeschriebenen Vielecken, beginnend bei Sechsecken, durch wiederholtes Verdoppeln der Eckenzahl bis zu 96-Ecken, berechnete er obere und untere Schranken für den Kreisumfang.
+
+Archimedes kam zu der Abschätzung, dass das gesuchte Verhältnis auf Basis der Euklidischen Division etwas kleiner als $3 + \tfrac{10}{70}$ sein müsse, jedoch größer als $3 + \tfrac{10}{71}$.
+
+Lt. der Überlieferung durch Heron von Alexandria im Codex Constantinopolitanus beruhte diese Abschätzung auf folgenden Zwischenschritten:
+
+~~~
+3 + \frac{10}{71} < \frac{6336}{2017 \frac{1}{4}} < \pi < \frac{14688}{4673 \frac{1}{2}} < 3 + \frac{10}{70}
+~~~
+
+Dies ergibt näherungsweise in heutiger Schreibweise:
+
+~~~
+3{,}14085 < 3{,}1409097 < \pi < 3{,}1428266 < 3{,}14286
+~~~
+
+Heron berichtet darüber hinaus im Codex Constantinopolitanus über eine noch genauere Berechnung von Archimedes. Der Mathematikhistoriker Wilbur Knorr vermutet, dass das Ergebnis aufgrund von Kopierfehlern verfälscht wurde und dass Archimedes auf Basis eines 640-seitigen Vielecks (ausgehend vom regelmäßigen Fünfeck) folgende genauere Näherungswerte ermittelte:
+
+~~~
+3 + \frac{15}{106} < 3 + \frac{8915}{62991} < \pi < 3 + \frac{9552}{67441} < 3 + \frac{17}{120}
+~~~
+
+Dies ergibt näherungsweise in heutiger Schreibweise:
+
+~~~
+3{,}14151 < 3{,}1415281 < \pi < 3{,}1416349 < 3{,}14167
+~~~
+
+In den westlichen Kulturen stellten diese Berechnungen von Archimedes über eine sehr lange Zeit - wie in manchen anderen gesellschaftlichen und kulturellen Bereichen auch - den Status quo in Bezug auf die Genauigkeit der Kenntnis von $\pi$ dar. Erst im 16. Jahrhundert erwachte das Interesse wieder.
+
+Handwerker benutzten in dieser Zeit - und bis vor Rechenschieber und Taschenrechner - die Näherung von Archimedes
+
+~~~
+3 + \frac{{1}}{{7}} = \frac{22}{7} \approx 3{,}142857\ldots = \pi + 0{,}0012\ldots
+~~~
+
+und errechneten damit vieles im Kopf. Der Fehler gegenüber $\pi$ beträgt etwa $0{,}04 \ %$. Obwohl heute sogar einfache Taschenrechner den Wert von $\pi$ mit z. B. 10-stelliger Genauigkeit liefern, werden die einfachen Näherungen $\pi \approx 3{,}14$ bzw. $\pi \approx \tfrac{22}{7}$ in Schule und Praxis weiterhin verwendet.
+
+## 2. bis 15. Jahrhundert
+
+Der griechische Mathematiker Claudius Ptolemäus gab im 2. Jahrhundert in der Sehnentabelle des Almagest die Kantenlänge eines regelmäßigen 360-Ecks an. Aus dem Umfang des Polygons ermittelte er einen Näherungswert für die Kreiszahl {π}, der mit der oberen Grenze von Archimedes' Abschätzungen übereinstimmt:
+
+~~~
+\pi \approx \frac{360 \cdot \operatorname{chord}(1^\circ)}{120} = 3^{p} 8' 30'' = \frac{377}{120} \approx 3{,}1416{\color{red}7}
+~~~
+
+Der Wert ist nur um $0{,}0024 \ %$ größer als die tatsächliche Kreiszahl.
+
+Weitere Fortschritte in der Annäherung an $\pi$ erzielten bis zum 15. Jahrhundert vor allem chinesische und persische Wissenschaftler.
+
+Im 3. Jahrhundert n. Chr. bestimmte Liu Hui auf Basis einer Flächenabschätzung des einbeschriebenen 96-Ecks und des umschreibenden 192-Ecks die Schranken $3{,}141024$ und $3{,}142704$. Später ermittelte er mit Hilfe einer Exhaustionsmethode ausgehend vom regelmäßigen 192-Eck den Näherungswert $\tfrac{3927}{1250} = 3{,}1416$. Dabei machte er sich zunutze, dass die Summe aller Beiträge auf $\tfrac {1}{3}$ des Flächenunterschieds beim Basispolygon konvergiert. Das Ergebnis liegt nur um rund $0{,}00023 \ %$ zu hoch.
+
+Dieser Wert von 3,1416 bzw. dessen Quotient wurde 499 auch vom indischen Mathematiker Aryabhata in seinem Werk Aryabhatiya als Verhältnis des Kreisumfangs zum Durchmesser genannt:
+
+~~~
+\frac{(4+100) \times 8 + 62000}{20000} = \frac{62832}{20000} = 3{,}1416 = \pi + 0{,}00000734\ldots
+~~~
+
+Um 480 berechnete der chinesische Mathematiker und Astronom Zu Chongzhi (429-500) für die Kreiszahl $3{,}1415926<\pi<3{,}1415927$ auf Basis von Huis Verfahren mit einem 12.288-Eck. Dieses Intervall war mit seinen 7 genauen Nachkommastellen 800 Jahre lang Weltrekord. Von ihm stammt auch der fast genauso gute Näherungsbruch
+
+~~~
+\begin{align} \frac{355}{113} &= 3{,}1415929\ldots = \pi + 0{,}000000266\ldots\\ &= 3 + \frac{1}{7 + \frac{1}{15 + \frac{1}{1}}} = [3;7,15,1].\\ \end{align}
+~~~
+
+Dabei sind sechs Nachkommastellen gleich mit denen in $\pi$. Es ist der dritte Näherungsbruch der Kettenbruchentwicklung von $\pi$ (siehe hierzu auch Abschnitt Kettenbruchentwicklungen), der in Europa erst im 16. Jahrhundert gefunden wurde (Adriaan Metius, deshalb auch Metius-Wert genannt).
+
+Um 650 entdeckte der Hindu Brahmagupta, dass von den regelmäßigen Vielecken mit 12, 24, 48 und 96 Ecken mit einem Durchmesser $d = 10$ die Umfänge folgende (gerundete) Werte aufweisen: $\sqrt{965},\;\sqrt{981},\;\sqrt{986}$ und $\sqrt{987}.$ Er folgerte daraus, dass durch fortgesetzter Verdoppelung der Seitenzahlen, der Wert des Umfangs nach $\sqrt{1000}$ (richtig ist allerdings $\sqrt{986{,}96\ldots}$) streben könnte. Deshalb "erfand" er den Wert:
+
+~~~
+\frac{\sqrt{1000}}{10} = \sqrt{10} = 3{,}16227\ldots = \pi + 0{,}0206\ldots
+~~~
+
+Im 14. Jahrhundert berechnete Zhao Youqin die Kreiszahl über ein 16384-Eck und erhielt für den Kreisumfang den Wert $3{,}141592\ldots$, das heißt, sechs Nachkommastellen gleichen denen von $\pi$. Das nebenstehende Bild zeigt prinzipiell Zhao Youqins Algorithmus zur Berechnung von $\pi.$ Die Ausgangsfigur ist ein von einem Kreis einbeschriebenes Quadrat. Um die Seitenlänge $a$ eines 16384-Ecks zu bestimmen, musste Zhao Youqin, beginnend beim Quadrat, zwölf $(4\cdot 2^{12} = 16384)$ Mittelpunktswinkel $\mu$ halbieren (Iterationen). Die Vermutung liegt nahe, dass Zhao Youqin bei der Berechnung den Kreisabschnitt und den Satz des Pythagoras nutzte. Die trigonometrischen Tabellen für Sinus und Kosinus wurden erst etwa 100 Jahre später von Georg von Peuerbach und Regiomontanus erstellt. Aufgrund dessen lässt sich heute die von Zhao Youqin gefundene $\pi$-Näherung $3{,}141592$ einfach überprüfen. Zuerst ist die Seitenlänge $a$ des 16384-Ecks zu bestimmen, anschließend wird der Flächeninhalt des 16384-Eck ermittelt und mit dem Flächeninhalt $A$ des Kreises mit Radius $r\; = 1\; (\widehat{=}\;\pi)$ verglichen.
+
+~~~
+\begin{align} a_{16384} & = 2\cdot\sin{\frac{\mu}{2}} = 2\cdot\sin\left({\frac{\frac{360^\circ}{16384}}{2}}\right) = 0{,}000383495194\ldots \\ A_{16384} & = \frac{n\ \!a^2}{4}\cdot\cot\frac{\pi}{n} = \frac{16384\cdot 0{,}000383495194^2}{4}\cdot\cot\frac{180^\circ}{16384} \\[0.7ex] & = 3{,}141592{\color{red}566}\ldots \end{align}
+~~~
+
+Die Nachrechnung zeigt ebenfalls: 6 Nachkommastellen sind gleich denen von $\pi.$
+
+Im Jahr 1424 erbrachte Dschamschid Mas{ʿ}ud al-Kaschi (al-Kaschi) mit seinem abgeschlossenen Werk "Abhandlung über den Kreis" eine beachtenswerte Leistung. Darin zeigt er u. a. eine Berechnung des Kreisumfangs $2\pi$. Sein Ansatz war ein regelmäßiges Vieleck mit einem Umkreisradius $r = 60$ und die Seitenlänge kleiner als $\frac{8}{60^4}$. So kam er auf das regelmäßige Vieleck mit $3\cdot2^{28}$ gleich $805306368$ Seiten. Im Sexagesimalsystem ausgedrückt ist dies ein 1,2,8,16,12,48-Eck. Al-Kaschi führte die Berechnungen mit dem Sexagesimalsystem (zur Basis 60) durch sowie erstmalig in der islamischen Mathematik mit Dezimalbrüchen. Der Zeitaufwand dafür muss - aus heutiger Sicht - extrem hoch gewesen sein, die dafür erforderlichen trigonometrischen Tabellen für Sinus und Kosinus von Georg von Peuerbach (1423-1461) und Regiomontanus erstellt, standen - wie bereits weiter oben erwähnt - noch nicht zur Verfügung.
+
+Mit den heute vorhandenen Mitteln ist es einfach, zuerst die Seitenlänge $a_{\mathrm{Vieleck}}$ und dann den doppelten Flächeninhalt $2\cdot A_{\mathrm{Vieleck}}$ des Vielecks zu bestimmen. Abschließend wird der doppelte Flächeninhalt des Vielecks mit dem Kreisumfang des Einheitskreises $r\; = 1\; (\widehat{=}\;2\pi)$ verglichen.
+
+~~~
+\begin{align}a_{\mathrm{Vieleck}}\; &= 2\cdot\sin{\frac{\mu}{2}} = 2\cdot\sin\left({\frac{\frac{360^\circ}{3\cdot2^{28}}}{2}}\right) = 7{,}80222\,97560\,91518\,279\cdot 10^{-9}\ldots\\ 2\cdot A_{\mathrm{Vieleck}} &= \frac{n\ \!a^2}{2}\cdot\cot\frac{\pi}{n} = \frac{3\cdot2^{28}\cdot\left(7{,}80222\,97560\,91518\,279\cdot 10^{-9}\right)^2}{2}\cdot\cot\frac{180^\circ}{3\cdot2^{28}}\\[0.7ex] &= 6{,}28318\,53071\,79586\,4{\color{red}13}\ldots. \end{align}
+~~~
+
+Das Nachrechnen mit 18 Dezimalstellen der berechneten Seitenlänge $a_{\mathrm{Vieleck}}$ liefert sogar 16 Nachkommastellen gleich denen von $2\pi.$ Der überlieferte Näherungswert $6{,}28318\,53071\,79586\,{\color{red}5}$ (15 gleiche Nachkommastellen) konnte erst 1596 von Ludolph van Ceulen (im Folgenden beschrieben) deutlich verbessert werden.
+
+## 16. bis 19. Jahrhundert
+
+In Europa gelang es Ludolph van Ceulen 1596, die ersten 35 Dezimalstellen von $\pi$ zu berechnen. Angeblich opferte er 30 Jahre seines Lebens für diese Berechnung. Van Ceulen steuerte allerdings noch keine neuen Gedanken zur Berechnung bei. Er rechnete einfach nach der Methode des Archimedes weiter, aber während Archimedes beim 96-Eck aufhörte, setzte Ludolph die Rechnungen bis zum einbeschriebenen $2^{62}$-Eck fort.
+
+Der französische Mathematiker Francois Viete variierte 1593 die Archimedische Exhaustionsmethode, indem er den Flächeninhalt eines Kreises durch eine Folge einbeschriebener $2^n$-Ecke annäherte. Daraus leitete er als Erster eine geschlossene Formel für $\pi$ in Form eines unendlichen Produktes ab:
+
+~~~
+\frac2{\pi} = \frac{\sqrt2}2 \cdot \frac{\sqrt{2+\sqrt2}}2 \cdot \frac{\sqrt{2+\sqrt{2+\sqrt2}}}2 \cdot \dots
+~~~
+
+~~~
+\frac{\pi}2 = \frac21 \cdot \frac23 \cdot \frac43 \cdot \frac45 \cdot \frac65 \cdot \frac67 \cdot \frac87 \cdot \frac89 \cdot \dots
+~~~
+
+Der englische Mathematiker John Wallis, der 1655 das nach ihm benannte wallissche Produkt entwickelte, zeigte im gleichen Jahr die Viete-Reihe Lord Brouncker, dem ersten Präsidenten der "Royal Society", der die Gleichung als Kettenbruch wie folgt darstellte:
+
+~~~
+\frac4{\pi}=1+\frac{1^2}{2+\textstyle \frac{ 3^2}{2+\textstyle \frac{5^2}{2+\textstyle \frac{7^2}{2+\textstyle \frac{9^2}{\;\,\ddots}}}}}
+~~~
+
+Gottfried Wilhelm Leibniz steuerte 1682 folgende Reihendarstellung bei:
+
+~~~
+\frac{\pi}{4} = \sum_{n=0}^{\infty} \frac{(-1)^n}{2n+1} = \frac{1}{1} - \frac{1}{3} + \frac{1}{5} - \frac{1}{7} + \frac{1}{9} \mp \dotsb
+~~~
+
+Siehe auch Kreiszahlberechnung nach Leibniz.
+
+Diese war indischen Mathematikern bereits im 15. Jahrhundert bekannt. Leibniz entdeckte sie für die europäische Mathematik neu und bewies die Konvergenz dieser unendlichen Summe. Die obige Reihe ist wegen $\arctan 1 = \tfrac{\pi}4$ auch ein Spezialfall ($\theta = 1$) der Reihenentwicklung des Arkustangens, die der indische Mathematiker Madhava um ca. 1400 fand und auf die der schottische Mathematiker James Gregory in den 1670er Jahren zurückkam:
+
+~~~
+\arctan \theta = \frac{\theta^1}{1} - \frac{\theta^3}{3} + \frac{\theta^5}{5} - \frac{\theta^7}{7} \pm \dotsb
+~~~
+
+Sie war in der Folgezeit Grundlage vieler Approximationen von $\pi$, die alle lineare Konvergenzgeschwindigkeit haben.
+
+Im Jahr 1706 beschrieb William Jones in seinem Werk Synopsis palmariorum matheseos die von ihm entwickelte Reihe, mit der er 100 Nachkommastellen von $\pi$ bestimmte.
+
+~~~
+\,\alpha = 2\sqrt{3}
+\pi = \alpha - \frac{1}{3}\frac{3\alpha}{9} + \frac{1}{5}\frac{\alpha}{9} - \frac{1}{7}\frac{3\alpha}{9^2} + \frac{1}{9}\frac{\alpha}{9^2} - \frac{1}{11}\frac{3\alpha}{9^3} + \frac{1}{13}\frac{\alpha}{9^3}
+~~~
+
+was auf der Reihenentwicklung von $\arctan \tfrac{1}{\sqrt{3}} = 30^\circ$ beruht und aus der sich $\ \pi = 6 \arctan \tfrac{1}{\sqrt{3}} = \tfrac{6}{\sqrt{3}} \sum_{k=0}^{\infty} \tfrac{(-1)^k}{(2k+1)3^k} = 2\sqrt{3} \ \sum_{k=0}^{\infty} \tfrac{1}{(4k+1)9^k} - \tfrac{3}{(4k+3)9^{k+1}}\ $ ergibt.
+
+Im selben Jahr 1706 berechnete John Machin mit seiner Formel
+
+~~~
+\frac{\pi}{4} = 4\arctan\frac{1}{5} - \arctan\frac{1}{239}
+~~~
+
+gleichfalls die ersten 100 Dezimalstellen von $\pi$. Die Formel ist über das Additionstheorem des Arkustangens zu gewinnen - oder gleichwertig durch Betrachtung der komplexen Zahl, bestehend aus Potenzen ganzzahliger, so genannter Gaußscher Zahlen, mit ganzzahligen Exponenten
+
+~~~
+(5 + \mathrm{i})^{4} \cdot (239 - \mathrm{i}) = 114244 + 114244 \; \mathrm{i} = (1 + \mathrm{i}) \cdot 114244
+~~~
+
+und dem Argumentwert; $\arg(1 + \mathrm{i}) = \tfrac{\pi}{4}$.
+
+Im Laufe der Zeit wurden viele Formeln dieser Art gefunden. Eine Formel mit sehr guter Konvergenz der taylorschen Reihen stammt von Carl Stormer (1896):
+
+~~~
+\frac{\pi}{4} = 44\,\arctan\frac1{57} + 7\,\arctan\frac1{239} - 12\,\arctan\frac1{682} + 24\,\arctan\frac1{12943}
+~~~
+
+welche gleichbedeutend damit ist, dass Real- und Imaginärteil der Gaußschen Zahl
+
+~~~
+(57+\mathrm i)^{44} \cdot (239+\mathrm i)^7 \cdot (682-\mathrm i)^{12} \cdot (12943+\mathrm i)^{24} = (1+\mathrm i) \cdot n
+n\in\Z
+~~~
+
+gleich sind.
+
+Leonhard Euler führte in seiner im Jahre 1748 erschienenen Introductio in analysin infinitorum im ersten Bande $\pi$ bereits auf 148 Stellen genau an. Von Euler entdeckte Formeln (siehe auch Riemannsche {ζ}-Funktion):
+
+~~~
+\zeta(2) = \frac1{1^2}+\frac1{2^2}+\frac1{3^2}+\frac1{4^2}+\dotsb = \frac{\pi^2}6 \quad \leftrightarrow \quad \sum_{n=1}^\infin \frac{1}{n^2} = \sum_{n=1}^\infin n^{(-2)} = \frac{\pi^2}{6}
+\zeta(4) = \frac{\pi^4}{90}, \quad \zeta(6) = \frac{\pi^6}{945}, \quad \dotsc
+\frac{\pi^2}8 = \frac1{1^2}+\frac1{3^2}+\frac1{5^2}+\frac1{7^2}+\frac1{9^2}+\dotsb
+\frac{\pi - 3}{4} = \frac{1}{2\cdot3\cdot4} - \frac{1}{4\cdot5\cdot6} + \frac{1}{6\cdot7\cdot8} \mp \dotsb
+~~~
+
+Johann Heinrich Lambert bewies 1761/1768 die Irrationalität der Kreiszahl. Damit stand erstmalig fest, dass eine exakte oder abschließende Berechnung nicht möglich ist.
+
+1770 publizierte Lambert einen Kettenbruch, der heute meist in der Form
+
+~~~
+\frac{4}{\pi}=1+\frac{1^2}{3+\textstyle \frac{2^2}{5+\textstyle \frac{3^2}{7+\textstyle \frac{4^2}{9+\textstyle \frac{5^2} {11+\textstyle \frac{6^2}{\;\,\ddots}}}}}}
+~~~
+
+geschrieben wird. Bei der Berechnung der Kreiszahl liefert er pro Schritt im Mittel etwa 0,765551 Dezimalstellen, im Vergleich zu anderen Kettenbrüchen relativ viel.
+
+## Numerische Verfahren ab dem 20. Jahrhundert
+
+Im 20. Jahrhundert wurden Iterationsverfahren entwickelt, die eine deutlich effizientere Berechnung "neuer" Nachkommastellen von $\pi$ gestatten.
+
+1914 fand der indische Mathematiker Srinivasa Ramanujan bei Untersuchungen von elliptischen Funktionen und Modulfunktionen die folgende Formel:
+
+~~~
+\frac{1}{\pi} = \frac{\sqrt{8}}{9801} \cdot\sum_{k=0}^{\infty} \frac{(4 k)! \cdot (1103+26390 k)}{(k!)^{4} \cdot 396^{4 k}}
+~~~
+
+Die ersten Iterationen dieses Verfahrens liefern folgende Ergebnisse:
+
+Es wird also die Quadratwurzel aus 2 mit immer "längeren" Näherungsbrüchen multipliziert. Pro Iteration liefert dieses Verfahren etwa 8 weitere korrekte Nachkommastellen.
+
+Diese hocheffizienten Verfahren kamen erst ab 2010 zum Einsatz.
+
+~~~
+\frac{4}{\pi} =\sum_{k=0}^\infty \frac{(-1)^n (21460k+1123) \cdot (4k)!}{882^{2k+1} (4^k k!)^4}
+~~~
+
+Der 1988 veröffentlichte Chudnovsky-Algorithmus wurde zuletzt in allen aktuellen Rekordberechnungen eingesetzt. Er wurde aus der Ramanujan-Reihe für {π} entwickelt, arbeitet jedoch etwa 50 Prozent schneller und basiert auf der Konvergenz einer verallgemeinerten hypergeometrischen Reihe:
+
+~~~
+\frac{1}{\pi} = \frac{12}{\sqrt{640320^{3}}} \sum^\infty_{k=0} \frac{(6k)! \cdot (545140134\,k + 13591409)}{(3k)!\cdot(k!)^3 \cdot (-640320)^{3k}}
+~~~
+
+## BBP-Reihen
+
+1995 entdeckte Simon Plouffe zusammen mit Peter Borwein und David Harold Bailey eine neuartige Reihendarstellung für $\pi$:
+
+~~~
+\pi = \sum_{k=0}^{\infty}\dfrac1{16^k}\left(\dfrac4{8k\!+\!1} - \dfrac2{8k\!+\!4} - \dfrac1{8k\!+\!5} - \dfrac1{8k\!+\!6}\right)
+~~~
+
+Diese Reihe (auch Bailey-Borwein-Plouffe-Formel genannt) ermöglicht es, die $n$-te Stelle einer binären, hexadezimalen oder beliebigen Darstellung zu einer Zweierpotenz-Basis von $\pi$ zu berechnen, ohne dass zuvor die $n-1$ vorherigen Ziffernstellen berechnet werden müssen.
+
+Später wurden für $\pi$ weitere BBP-Reihen gefunden:
+
+~~~
+\begin{align} \pi &= \frac12\sum_{k=0}^{\infty}\frac1{16^k}\left(\frac8{8k\!+\!2} + \frac4{8k\!+\!3} + \frac4{8k\!+\!4} - \frac1{8k\!+\!7}\right) \\ &= \frac14\sum_{k=0}^{\infty}\frac1{16^k}\left(\frac8{8k\!+\!1} + \frac8{8k\!+\!2} + \frac4{8k\!+\!3} - \frac2{8k\!+\!5} - \frac2{8k\!+\!6} - \frac1{8k\!+\!7}\right) \\ &= \;\;\sum_{k=0}^{\infty}\frac{(-1)^k}{4^k}\left(\frac2{4k\!+\!1} + \frac2{4k\!+\!2} + \frac1{4k\!+\!3}\right) \end{align}
+~~~
+
+## Tröpfelalgorithmus
+
+Eng verwandt mit den Verfahren zur Ziffernextraktion sind Tröpfelalgorithmen, bei denen die Ziffern eine nach der anderen berechnet werden. Den ersten solchen Algorithmus zur Berechnung von $\pi$ fand Stanley Rabinowitz. Seitdem sind weitere Tröpfelalgorithmen zur Berechnung von $\pi$ gefunden worden.
+
+## Methode von Gauß, Brent und Salamin
+
+Die Berechnung der Bogenlänge einer Lemniskate über elliptische Integrale und deren Approximation über das arithmetisch-geometrische Mittel $M(a,b)$ nach Gauß liefert das schnell konvergierende Verfahren von Salamin und Brent zur numerischen Berechnung. Grundlage hierfür ist die folgende zuerst von Gauß vermutete Darstellung von $\pi$:
+
+~~~
+\frac{1}{\pi} = \mathrm{M}(1, \sqrt{2}) \int_0^1 \frac{2\ \!\mathrm{d}x}{\sqrt{1-x^4}}
+~~~
+
+Letzteres Integral ist auch als lemniskatische Konstante bekannt. Es gilt dann
+
+~~~
+\pi = \frac{4 \ \! \mathrm{M}\Big(1, \frac{1}{\sqrt{2}}\Big)^2}{1 - \sum_{j=1}^\infty 2^{j+1} c_j^2}
+~~~
+
+wobei sich das arithmetisch-geometrische Mittel über die Iteration
+
+~~~
+a_n = \frac{a_{n-1} + b_{n-1}}{2}, \qquad b_n = \sqrt{a_{n-1} b_{n-1}}
+~~~
+
+mit zwei initialen Argumenten $a_0, b_0 > 0$ berechnet und $c_n^2 = a_n^2 - b_n^2$ gesetzt wird.
+
+# Nichtnumerische Berechnungsverfahren
+
+## Berechnung mittels Flächenformel
+
+Diese Berechnung nutzt den Zusammenhang aus, dass $\pi$ in der Flächenformel des Kreises enthalten ist, dagegen nicht in der Flächenformel des umschreibenden Quadrats.
+
+Die Formel für den Flächeninhalt des Kreises mit Radius $r$ lautet
+
+~~~
+A_K = \pi r^2
+~~~
+
+der Flächeninhalt des Quadrates mit Seitenlänge $2r$ errechnet sich als
+
+~~~
+A_Q = (2r)^2
+~~~
+
+Für das Verhältnis der Flächeninhalte eines Kreises und seines umschreibenden Quadrats ergibt sich also
+
+~~~
+\frac{A_K}{A_Q} = \frac{\pi r^2}{(2r)^2} = \frac{\pi}{4}
+~~~
+
+Damit lässt sich $\pi$ als das Vierfache dieses Verhältnisses schreiben:
+
+~~~
+\pi=4\,\frac{A_K}{A_Q}
+~~~
+
+Als Beispiel ist ein Algorithmus angegeben, in dem die Flächenformel demonstriert wird, mit der $\pi$ näherungsweise berechnet werden kann.
+
+Man legt dazu über das Quadrat ein Gitter und berechnet für jeden einzelnen Gitterpunkt, ob er auch im Kreis liegt. Das Verhältnis der Gitterpunkte innerhalb des Kreises zu den Gitterpunkten innerhalb des Quadrats wird mit 4 multipliziert. Die Genauigkeit der damit gewonnenen Näherung von $\pi$ hängt von der Gitterweite ab und wird mittels $r$ kontrolliert. Mit $r = 10$ erhält man z. B. 3,16 und mit $r = 100$ bereits 3,1428. Für das Ergebnis 3,14159 ist allerdings schon $r = 10000$ zu setzen, was sich durch den zweidimensionalen Lösungsansatz auf die Zahl der notwendigen Rechenvorgänge in quadratischer Form niederschlägt.
+
+~~~
+// Ergibt für r = 10: 3.1_6 (genauer Wert 3.1_415926535...)
+// Ergibt für x = 1000: 3.141_676 (genauer Wert 3.141_5926535...)
+// Ergibt für x = 100000: 3.1415926_932 (genauer Wert 3.1415926_535...)
+
+function approximiere_pi(r)
+    quadrat   := r^2
+    innerhalb := 0
+    for x := 0 to r-1 do
+        for y := 0 to r-1 do
+            if (x+0.5)^2 + (y+0.5)^2 <= quadrat then
+                innerhalb++
+    return 4.0 * innerhalb / quadrat
+~~~
+
+Dieses Programm summiert die Fläche des Kreises aus im Verhältnis zum Radius sehr schmalen Streifen. Es verwendet die Gleichungen$y = \pm \sqrt{r^2 - x^2}$ und $\pi = \frac{A_K}{r^2}$ sowie $\pi = \int_{-1}^1 2\sqrt{1-x^2}\,\mathrm dx$.
+
+~~~
+// Ergibt für n = 100: 3.14_0417031779046 (genauer Wert 3.14_15926535...)
+// Ergibt für n = 1000000: 3.14159265_2413558 (genauer Wert 3.14159265_35...)
+
+n := 1000000 // halbe Anzahl der Streifen
+s := 0       // Summe der Flächeninhalte
+
+for x := -1 to +1 step 1/n:
+    // Flächeninhalt des Streifens an der Stelle x hinzuaddieren.
+    // Die Höhe des Streifens wird exakt in der Mitte des Streifens gemessen.
+    s += sqrt(1 - x*x)
+
+// Die 2 steht für die obere plus die untere Hälfte, die 1/n ist die Breite des Streifens.
+pi := s * 2 / n
+~~~
+
+Die x-Koordinaten der untersuchten Fläche gehen von $-1$ bis $+1$. Da Kreise rund sind und dieser Kreis sein Zentrum auf den Koordinaten $0, 0$ hat, liegen die y-Koordinaten ebenfalls im Bereich von $-1$ bis $+1$. Das Programm teilt die zu untersuchende Fläche in 2 Millionen schmale Streifen auf. Jeder dieser Streifen hat dieselbe Breite, nämlich $1/n$. Die Oberkante eines jeden Streifens ist jedoch unterschiedlich und ergibt sich aus der obigen Formel zu $\sqrt{1-x^2}$, im Code wird das als sqrt(1 - x*x) geschrieben. Die Höhe eines jeden Streifens geht von der Oberkante bis zur Unterkante. Da die beiden Kanten bei Kreisen gleich weit von der Mittellinie entfernt sind, ist die Höhe genau das Doppelte der Kantenlänge, daher die 2 im Code.
+
+Nach dem Durchlaufen der for-Schleife befindet sich in der Variablen s der Flächeninhalt des Kreises mit Radius 1. Um aus dieser Zahl den Wert von Pi zu ermitteln, muss diese Zahl gemäß der Formel $A = \pi \cdot r^2$ noch durch $r^2$ geteilt werden. In diesem Beispiel ist $r = 1$, daher ist das im Programmcode weggelassen.
+
+Viermal genauer (da die Steifen besser zentriert sind) und doppelt so schnell (nun sind linke und rechte Hälfte auch noch identisch und brauchen nur einmal berechnet zu werden), aber nicht mehr der Grafik "Kreisflächen-Integration" entsprechend, rechnet:
+
+~~~
+// Ergibt für n = 100: 3.141_9368579   (genauer Wert 3.141_5926535...)
+// Ergibt für n = 1000000: 3.141592653_934 (genauer Wert 3.141592653_589...)
+
+n := 1000000 // halbe Anzahl der Streifen
+s := 0       // Summe der Flächeninhalte
+
+for x := 0.5/n to +1 step 1/n:
+    // Flächeninhalt des Streifens an der Stelle x hinzuaddieren.
+    // Die Höhe des Streifens wird exakt in der Mitte des Streifens gemessen.
+    s += sqrt(1 - x*x)
+
+// Die 4 steht für die anderen drei Quadranten, die 1/n ist die Breite des Streifens.
+pi := s * 4 / n
+~~~
+
+## Statistische Bestimmung
+
+Eine Methode zur Bestimmung von $\pi$ ist die statistische Methode. Für die Berechnung lässt man zufällige Punkte auf ein Quadrat "regnen" und berechnet, ob sie innerhalb oder außerhalb eines einbeschriebenen Kreises liegen. Der Anteil der innen liegenden Punkte ist approximiert $\tfrac{\pi}{4}$.
+
+Diese Methode ist ein Monte-Carlo-Algorithmus; die Genauigkeit der nach einer festen Schrittzahl erreichten Näherung von $\pi$ lässt sich daher nur mit einer Irrtumswahrscheinlichkeit angeben. Durch das Gesetz der großen Zahlen steigt jedoch im Mittel die Genauigkeit mit der Schrittzahl.
+
+Der Algorithmus für diese Bestimmung ist:
+
+~~~
+// Ergibt für tropfenzahl =         100: 3._32         (genauer Wert 3._1415926535...)
+// Ergibt für tropfenzahl =     1000000: 3.141_104     (genauer Wert 3.141_5926535...)
+// Ergibt für tropfenzahl = 10000000000: 3.1415_884288 (genauer Wert 3.1415_926535...)
+
+function approximiere_pi(tropfenzahl)
+    innerhalb := 0                    // zählt die Tropfen innerhalb des Kreises
+    for i := 1 to tropfenzahl do      // so oft wiederholen, wie es Tropfen gibt
+        x := random(0.0 ..< 1.0)      // zufälligen Tropfen im Quadrat [0,0] bis (1,1) erzeugen
+        y := random(0.0 ..< 1.0)
+        if x^2 + y^2 <= 1.0 then      // wenn der Tropfen innerhalb des Kreises liegt …
+            innerhalb++               // Zähler erhöhen
+    return 4.0 * innerhalb / tropfenzahl
+~~~
+
+Die 4.0 im Code ergibt sich daraus, dass in der Tröpfchensimulation nur die Anzahl für einen Viertelkreis berechnet wurde. Um daraus die (hochgerechnete) Anzahl für einen ganzen Kreis zu bekommen, muss die berechnete Anzahl noch mit 4 multipliziert werden. Da die Zahl Pi das Verhältnis zwischen der Kreisfläche und dem Quadrat des Radius ist, muss die so erhaltene Zahl noch durch das Quadrat des Radius geteilt werden. Der Radius ist in diesem Fall 1, daher kann das Teilen weggelassen werden.
+
+Eine weitere auf Wahrscheinlichkeiten beruhende und ungewöhnliche Methode ist das Buffonsche Nadelproblem, von Georges-Louis Leclerc de Buffon (1733 vorgetragen, 1777 veröffentlicht). Buffon warf Stöcke über die Schulter auf einen gekachelten Fußboden. Anschließend zählte er, wie oft sie die Fugen trafen. Eine praktikablere Variante beschrieb Jakow Perelman im Buch Unterhaltsame Geometrie. Man nehme eine ca. 2 cm lange Nadel - oder einen anderen Metallstift mit ähnlicher Länge und Durchmesser, am besten ohne Spitze - und zeichne auf ein Blatt Papier eine Reihe dünner paralleler Striche, die um die doppelte Länge der Nadel voneinander entfernt sind. Dann lässt man die Nadel sehr häufig (mehrere hundert- oder tausendmal) aus einer beliebigen, aber konstanten Höhe auf das Blatt fallen und notiert, ob die Nadel eine Linie schneidet oder nicht. Es kommt nicht darauf an, wie man das Berühren eines Striches durch ein Nadelende zählt. Die Division der Gesamtzahl $N$ der Nadelwürfe durch die Zahl $P$ der Fälle, in denen die Nadel eine Linie geschnitten hat, nähert sich (stochastisch) mit zunehmender Zahl der Würfe an die Formel
+
+~~~
+\frac{N}{P} = \frac{\pi }{2} \frac{d}{\ell}
+~~~
+
+an, wobei $\ell$ die Länge der Nadeln und $d$ den Abstand der Linien auf dem Papier bezeichnet. Daraus ergibt sich leicht eine Näherung für $\pi$. Die Nadel kann dabei auch gebogen oder mehrfach geknickt sein, wobei in diesem Fall auch mehr als ein Schnittpunkt pro Wurf möglich ist und entsprechend mehrfach gezählt werden muss. In der Mitte des 19. Jahrhunderts kam der Schweizer Astronom Rudolf Wolf durch 5000 Nadelwürfe auf einen Wert von $\pi = 3{,}1596 \pm 0{,}0518$. Das Verfahren hat als analoges Verfahren (schneidet die Nadel die Linie?) ein Genauigkeitsproblem durch Ablesefehler.
+
+# Geometrische Konstruktionen
+
+Aufgrund der Transzendenz von $\pi$ ist es nicht möglich, durch eine Konstruktion mit Zirkel und Lineal eine Strecke mit der exakten Länge von $\pi$ Längeneinheiten zu erstellen. Es existieren jedoch sowohl eine Reihe von Zirkel-und-Lineal-Konstruktionen, die sehr gute Näherungen liefern, als auch Konstruktionen, die dank eines weiteren Hilfsmittels - zusätzlich zu Zirkel und Lineal - eine exakte Konstruktion ermöglichen. Als ein solches weiteres Hilfsmittel kommen dabei insbesondere als Quadratrizes bezeichnete Kurven zum Einsatz, die z. B. mit Hilfe einer sogenannten Dynamische-Geometrie-Software (DGS) erzeugt und als Ausdruck u. a. auf Papier Verwendung finden. Zudem gibt es einige spezielle mechanische Zeichengeräte und eventuell eigens angefertigte Kurvenlineale, mit denen sich solche Kurven zeichnen lassen.
+
+Ohne direkten praktischen Nutzen, doch geometrisch anschaulich, lässt sich $\pi$ als Flächeninhalt eines angepassten Sierpinski-Teppiches konstruieren.
+
+## Näherungskonstruktionen
+
+Zur geometrischen Konstruktion der Zahl $\pi$ gibt es die Näherungskonstruktion von Kochanski aus dem Jahr 1685, mit der man einen Näherungswert der Kreiszahl mit einem Fehler von weniger als 0,002 Prozent bestimmen kann. Dabei handelt es sich um eine Näherung des halben Kreisumfangs, mit dessen Hilfe die - exakt nicht mögliche - Quadratur des Kreises dargestellt werden kann.
+
+143 Jahre später, nämlich 1828, veröffentlichte C. G. Specht seine Zweite Annäherungs-Construction des Kreis-Umfanges im Journal für die reine und angewandte Mathematik. Für die Annäherung fand er den Wert
+
+~~~
+5 \cdot \sqrt{\frac{439}{278}} = 6{,}28318528 \ldots
+~~~
+
+Halbiert man diesen Wert, ergibt sich eine Dezimalzahl, bei der sieben Nachkommastellen mit denen der Kreiszahl $\pi$ übereinstimmen:
+
+~~~
+3{,}14159\,26{\color{red}401\ldots}\;\approx\pi
+~~~
+
+Bei einem Kreis mit Radius $r=1$ ist dieser Wert auch gleich dem Flächeninhalt des Dreiecks $AEM$, mit anderen Worten, der Flächeninhalt des Dreiecks ist nahezu gleich dem des Kreises.
+
+Beachtenswert ist, erst im Jahr 1914, d. h. 86 Jahre später, verbesserte Srinivasa Ramanujan - in seiner zweiten Quadratur des Kreises - die Genauigkeit des nahezu flächengleichen Quadrats um eine auf acht gemeinsame Nachkommastellen mit der Kreiszahl $\pi$.
+
+Eine zeichnerische Darstellung wird in dem oben angeführten Journal nicht erfasst; hierzu die Anmerkung des Herausgebers:
+
+Die nachfolgende Beschreibung der nebenstehenden Konstruktion ist eine Anlehnung an das Original der Konstruktionsbeschreibung.
+
+Zeichne zuerst den Einheitskreis um den Punkt $A$ und dann ab $A$ eine gerade Linie; dabei ergibt sich $a$. Anschließend wird in $A$ eine Senkrechte zur Geraden errichtet; sie erzeugt $M$. Es folgen auf der Geraden ab $a$ hintereinander vier Halbkreise mit dem Radius $\overline{Aa}$ jeweils um den sich neu ergebenden Schnittpunkt, dabei entstehen die Punkte $m, p, q$ und $B$. Nach der Dreiteilung der Strecken $\overline{mp}$ in $n$ und $o$ sowie $\overline{qB}$ in $r$ und $s$, wird nun der Punkt $M$ mit $m$ verbunden. Die dabei entstandene Strecke $\overline{Mm}$ auf die Senkrechte ab $A$ abgetragen ergibt $R$. Verbinde auch den Punkt $R$ mit $r$ und übertrage die neue Strecke $\overline{Rr}$ ab $A$ auf die Senkrechte; es ergibt sich $C$. Es geht weiter mit den Verbindungen der Punkte $C$ mit $o$ sowie $C$ mit $B$. Beim Übertragen der Strecke $\overline{AB}$ auf die Strecke $\overline{Co}$ ab $C$ ergibt sich $c$. Abschließend zeichne ab $c$ eine Parallele zur Strecke $\overline{AB}$, die $\overline{CB}$ in $d$ schneidet. Die somit entstandene Strecke $\overline{Cd}$ entspricht annähernd dem Wert $2\pi$.
+
+Die Annäherung an die Kreiszahl $\pi = \tfrac{U}{d}$ kann z. B. auf folgende Art und Weise verdeutlicht werden:
+
+Wäre der Durchmesser $d$ eines Kreises $200\;\mathrm{km}$, würde sein angenäherter Umfang $U = d \pi$ nur um ca. $2{,}7\;\mathrm{mm}$ kürzer als sein theoretischer Wert sein.
+
+## Mithilfe der Quadratrix des Hippias
+
+Die nebenstehende Darstellung zeigt die Kreiszahl $\pi$ als Strecke, erstellt mit Hilfe der Quadratrix des Hippias.
+
+Es beginnt mit einer Geraden ab dem Punkt $A$ und einer Senkrechten auf diese Gerade durch $A$. Anschließend wird der Halbkreis mit dem Radius $\overline{AB} = 1$ um $A$ gezogen; dabei ergeben sich die Schnittpunkte $B, D$ und $E$. Nun konstruiert man das Quadrat $ABCD$ mit der Seitenlänge $a = 1$. Es folgt die Festlegung der Quadratrix, ohne "Lücke" auf der $x$-Achse. Hierfür wird der Bezug der Kurve nicht auf die $x$-Achse, sondern auf die $y$-Achse gewählt. Die Quadratrix (rot) verläuft somit durch $D$ und $E$. Für diese Lage der Quadratrix ($a=1$) gilt die kartesische Gleichung:
+
+~~~
+x=y \cdot \cot \left(\frac{\pi}{2a} \cdot y \right)
+~~~
+
+Die Quadratrix schneidet nach dem Satz des Dinostratos die Seite $\overline{AB}$ ihres zugehörigen Quadrates im Punkt $F$ und generiert damit auf der Geraden, nun als Zahlengerade genutzt, den Wert $\tfrac{2}{\pi}$. Das Errichten der Senkrechten auf die Strecke $\overline{AB}$ ab $\tfrac{2}{\pi}$ bis zum Halbkreis ergibt den Schnittpunkt $G$. Nach der Verlängerung der Strecke $\overline{BC}$ über $C$ hinaus und dem Zeichnen einer geraden Linie ab $A$ durch $G$ bis zur Verlängerung ergibt sich der Schnittpunkt $H$. Eine Möglichkeit u. a. ist nun, die Länge der Strecke $\overline{AH}$ mit Hilfe des Strahlensatzes zu bestimmen. In der Zeichnung ist ersichtlich, dass $\tfrac{2}{\pi}$ der Strecke $\overline{AF}$ entspricht. Infolgedessen sind nach dem ersten Strahlensatz die Verhältnisse der Abschnitte
+
+~~~
+|AF| : |AB| = |AG| : |AH|
+~~~
+
+umgeformt und die entsprechenden Werte eingesetzt ergibt sich
+
+~~~
+|AH| = \frac{\frac{1}{1}}{\frac{2}{\pi}}\cdot 1 = \frac{\pi}{2}
+~~~
+
+Nun wird der Kreisbogen mit dem Radius $\overline{AH}$ um $A$ bis auf die Zahlengerade gezogen; es entsteht der Schnittpunkt $\tfrac{\pi}{2}$. Der abschließende Thaleskreis über $\tfrac{\pi}{2}$ ab dem Punkt $A$ ergibt somit exakt die Kreiszahl $\pi$.
+
+## Mithilfe der archimedischen Spirale
+
+Eine sehr einfache Konstruktion der Kreiszahl $\pi$ zeigt das folgende Bild, erzeugt mithilfe der archimedischen Spirale. Wird als Windungsabstand (mit $a=2$) $a\cdot \tfrac{\pi}{2}$ gewählt, so schneidet der Graph der Spirale die $y$-Achse in $B$ und liefert somit bereits nach einer Vierteldrehung $\overline{OB}=\pi.$ Der auf die $y$-Achse projizierte Halbkreis mit Radius $r = 1$ sowie die Strecke $\overline{OC}=\pi$ (grüne Linien) dienen lediglich der Verdeutlichung des Ergebnisses.
+
+## Mithilfe der Sinuslinie
+
+Die Konstruktion der Kreiszahl $\pi$ mithilfe des Graphen der Sinusfunktion $f(x)=\mathrm{sin}(x)$, auch als Sinuslinie bezeichnet, ist eine der einfachsten ihrer Art. Sie durchläuft zuerst den Punkt $O$ und liefert schließlich beim zweiten Überqueren der Zahlengerade (Winkel $\alpha = 180^\circ$) die Kreiszahl $\pi$ als Länge, d. h. den halben Umfang des Einheitskreises.
+
+# Experimentelle Konstruktion
+
+Die folgende Methode nutzt die in der Kreisfläche "versteckte" Kreiszahl $\pi$, um mit Hilfe experimenteller Physik den Wert von $\pi$ als messbare Größe darzustellen.
+
+Ein Zylinder mit dem Radius $r = 1$ und der Gefäßhöhe $h_{GZ} \approx 1{,}5$ wird bis auf die Höhe $h_Z = 1$ mit Wasser gefüllt. Die so bestimmte Wassermenge wird nun vom Zylinder in einen Quader umgefüllt, der eine quadratische Grundfläche mit Seitenlänge $a = 1$ und eine Gefäßhöhe von $h_{GQ}\approx 4$ aufweist.
+
+Wassermenge im Zylinder $V_Z$ in Volumeneinheiten [VE]:
+
+~~~
+V_Z = r^2 \pi h_Z = 1^3 \cdot \pi = 3{,}141\dotso \,\mathrm{[VE]}
+~~~
+
+Wasserstand im Quader $h_\text{Q}$ in Längeneinheiten [LE]:
+
+~~~
+V_Q = a^2 h_Q = 1^2 h_Q = V_Z
+h_Q
+~~~
+
+~~~
+h_Q = \frac{1^3 \pi}{1^2} = \pi = 3{,}141\dotso \,\mathrm{[LE]}
+~~~
+
+Das Ergebnis zeigt: Eine Wassermenge, die in einem Zylinder mit dem Radius $r = 1$ den Wasserstand $1\;\mathrm{[LE]}$ hat, liefert - umgefüllt in den Quader $(a = 1)$ - den Wasserstand $\pi \,\mathrm{[LE]}$.
+
+# Formeln und Anwendungen
+
+## Formeln, die π enthalten
+
+In der Geometrie treten die Eigenschaften von $\pi$ als Kreiszahl unmittelbar hervor.
+
+Im Bereich der Analysis spielt $\pi$ ebenfalls in vielen Zusammenhängen eine Rolle, zum Beispiel bei
+
+Darüber hinaus wird die Bedeutung der Kreiszahl ebenfalls augenfällig in den Formeln zur Partialbruchzerlegung der komplexwertigen trigonometrischen Funktionen, die im Zusammenhang mit dem Satz von Mittag-Leffler stehen. Hier sind vor allem
+
+~~~
+\begin{align} \pi \,\cot \pi z &= \sum_{n={-\infty}}^{+ \infty} \frac{1}{z+n} \\ &= \frac{1}{z} + \sum_{n=1}^\infty \left( \frac{1}{z-n} + \frac{1}{z+n} \right) \\ &= \frac{1}{z} + 2z \cdot \sum_{n=1}^\infty \frac{1}{z^2-n^2} \\ &= z \cdot \sum_{n={-\infty}}^{+ \infty} \frac{1}{z^2-n^2} \quad (z \in {\Complex \setminus \Z}) \\ \end{align}
+~~~
+
+zu erwähnen sowie die daraus - neben weiteren! - zu gewinnenden
+
+~~~
+\begin{align} \Big( \frac{\pi}{\sin\pi z} \Big)^2 &= \sum_{n={-\infty}}^{+ \infty} \frac{1}{(z-n)^2} \quad (z \in {\Complex \setminus \Z}) \\ \Big( \frac{\pi}{\cos\pi z} \Big)^2 &= \sum_{n={-\infty}}^{+ \infty} \frac{1}{\Big(z- \tfrac{2n-1}{2} \Big)^{\!2}} \quad \left(z \in \Complex \setminus \left\{ \frac{2n-1}{2} \colon n \in \Z \right\} \right) \\ \end{align}
+~~~
+
+Die obige Partialbruchreihe zum Sinus liefert dann durch Einsetzen von $z=\frac{1}{2}$ die bekannte Reihendarstellung
+
+~~~
+\frac{{\pi}^2}{8} = 1 + \frac {1}{9} + \frac {1}{25} + \frac {1}{49}+ \cdots = \sum_{n=1}^{\infty} \frac{1}{(2n-1)^{2}}
+~~~
+
+die ihrerseits direkt zu der eulerschen Reihendarstellung
+
+~~~
+\frac{{\pi}^2}{6} = 1 + \frac {1}{4} + \frac {1}{9} + \frac {1}{16}+ \cdots = \sum_{n=1}^{\infty} \frac{1}{n^2}
+~~~
+
+führt, siehe Basler Problem.
+
+Neben diesen von den Partialbruchreihen herrührenden {π}-Formeln kennt die Funktionentheorie noch eine große Anzahl weiterer davon, die statt der Darstellung mit unendlichen Reihen eine Darstellung mittels unendlicher Produkte aufweisen. Viele von ihnen gehen auf das Werk von Leonhard Euler zurück (s. u.).
+
+~~~
+\lim_{n\to\infty}\,10^{n+2} \sin\!\Big(\frac{\;1^\circ}{\underbrace{55\dots5}_{n-\text{mal}}}\Big) =\lim_{n\to\infty}\,10^{n+2} \sin\!\Bigg(\frac{\tfrac{\pi}{180}\,\mathrm{rad}}{\big\lfloor \tfrac{5}{9}\cdot 10^n \big\rfloor}\Bigg) =\pi.
+~~~
+
+Dabei ist $\lfloor \cdot \rfloor$ die Gaußklammer. Dies entspricht letztlich der Konvergenz $\lim_{x\to\infty}x\cdot\sin\tfrac{\pi}{x}=\lim_{x\to\infty}x\cdot\tfrac{\pi}{x}=\pi$.
+
+In der Physik spielt $\pi$ neben
+
+vor allem bei Wellen eine Rolle, da dort $\pi$ über die Sinus- und Kosinusfunktion eingeht; somit also zum Beispiel
+
+außerdem
+
+~~~
+\tfrac{{\pi}^2}{6}
+\tfrac{{\pi}^4}{90}
+\tfrac{{\pi}^6}{945}
+\tfrac{{\pi}^8}{9450}
+\frac{{\pi}^2}{6}
+= \zeta(2)
+= \frac{{\pi}^{2}}{2 \cdot 3}
+= \prod_{k=1}^{\infty} { \frac{{p_k}^2}{{p_k}^2 - 1} }
+\textstyle {}^>_{\approx}\frac{2^2}{2^2 - 1} \cdot \frac{3^2}{3^2 - 1} \cdot \frac{5^2}{5^2 - 1} =\frac{4}{3} \cdot \frac{9}{8} \cdot \frac{25}{24}
+\textstyle =: a_2
+1 - \tfrac{\sqrt[2]{6 \cdot a_2}}\pi
+\approx 2{,}54 \cdot 10^{-2}
+\frac{{\pi}^4}{90}
+= \zeta(4)
+= \frac{{\pi}^{4}}{2 \cdot 3^2 \cdot 5}
+= \prod_{k=1}^{\infty} { \frac{{p_k}^4}{{p_k}^4 - 1} }
+\textstyle {}^>_{\approx}\frac{2^4}{2^4 - 1} \cdot \frac{3^4}{3^4 - 1} \cdot \frac{5^4}{5^4 - 1} =\frac{16}{15} \cdot \frac{81}{80} \cdot \frac{625}{624}
+\textstyle =: a_4
+1 - \tfrac{\sqrt[4]{90 \cdot a_4}}\pi
+\approx 1{,}37 \cdot 10^{-4}
+\frac{{\pi}^6}{945}
+= \zeta(6)
+= \frac{{\pi}^{6}}{3^3 \cdot 5 \cdot 7}
+= \prod_{k=1}^{\infty} { \frac{{p_k}^6}{{p_k}^6 - 1} }
+\textstyle {}^>_{\approx}\frac{2^6}{2^6 - 1} \cdot \frac{3^6}{3^6 - 1} \cdot \frac{5^6}{5^6 - 1} =\frac{64}{63} \cdot \frac{729}{728} \cdot \frac{15625}{15624}
+\textstyle =: a_6
+1 - \tfrac{\sqrt[6]{945 \cdot a_6}}\pi
+\approx 1{,}56 \cdot 10^{-6}
+\frac{{\pi}^8}{9450}
+= \zeta(8)
+= \frac{{\pi}^{8}}{2 \cdot 3^3 \cdot 5^2 \cdot 7}
+= \prod_{k=1}^{\infty} { \frac{{p_k}^8}{{p_k}^8 - 1} }
+\textstyle {}^>_{\approx}\frac{2^8}{2^8 - 1} \cdot \frac{3^8}{3^8 - 1} \cdot \frac{5^8}{5^8 - 1} =\frac{256}{255} \cdot \frac{6561}{6560} \cdot \frac{390625}{390624}
+\textstyle =: a_8
+1 - \tfrac{\sqrt[8]{9450 \cdot a_8}}\pi
+\approx 2{,}25\cdot 10^{-8}
+\vdots
+\vdots
+\ddots
+~~~
+
+Siehe dazu auch die Artikel über die Zeta-Funktion $\zeta$ und insbesondere den Abschnitt Funktionswerte für gerade natürliche Zahlen.
+
+Die erste der drei folgenden Formeln bezeichnet man auch als eulerschen Ergänzungssatz. Bei den beiden anschließenden Produktformeln für Sinus und Kosinus handelt es sich um absolut konvergente Produkte. Beide Produktformeln ergeben sich aus dem Ergänzungssatz, wobei die Produktformel des Kosinus ihrerseits wegen $\cos(z) = \tfrac{\sin (2z)}{2 \sin (z)}$ eine direkte Anwendung der Produktformel des Sinus ist.
+
+~~~
+\begin{align} \Gamma(z) \cdot \Gamma(1-z) &= \frac{\pi}{\sin \pi z} \quad (z \in \Complex \setminus \Z) \\ \sin \pi z &= \pi z \prod_{k=1}^\infty \left( 1 - \frac{z^2}{k^2} \right) \quad (z \in \Complex ) \\ \cos \pi z &= \prod_{k=1}^\infty \left( 1 - \frac{4z^2}{(2k-1)^2} \right) \quad (z \in \Complex) \\ \end{align}
+~~~
+
+Die Produktformel des Sinus führt dann mit $z = \mathrm i$ zu dieser interessanten Beziehung (Folge A156648 in OEIS):
+
+~~~
+\begin{align} \prod_{k=1}^\infty \left( 1 + \frac{1}{k^2} \right) &=\frac{e^{\pi} - e^{-\pi}}{2 \pi} &= \frac{\sinh \pi }{\pi} &\approx 3{,}6760779103749 \\ \end{align}
+~~~
+
+# Rezeption
+
+## Kuriositäten
+
+Der französische Mathematiker Edouard Lucas hatte im 19. Jahrhundert ein Gedicht gefunden, mit dessen Hilfe man sich die ersten 30 Dezimalstellen der Zahl $\pi$ merken kann. Interpretiert man in seinem "Hymnus auf Archimedes" die Anzahl der Buchstaben in jedem Wort als Ziffer, so erhält man $\pi \approx 3{,}14159\; 26535\; 89793\; 23846\; 26433\; 83279$:
+
+Im Jahr 1897 sollte im US-Bundesstaat Indiana mit dem Indiana Pi Bill die Kreiszahl gesetzlich auf einen der von Hobbymathematiker Edwin J. Goodwin gefundenen Werte festgelegt werden, der sich auf übernatürliche Eingebungen berief. Aus seinen Arbeiten lassen sich unterschiedliche Werte für die Kreiszahl ableiten, unter anderem 4 oder ^16{⁄}5. Nachdem er eine gebührenfreie Nutzung seiner Entdeckungen anbot, verabschiedete das Repräsentantenhaus diesen Gesetzentwurf einstimmig. Als Clarence A. Waldo, Mathematikprofessor der Purdue University, davon zufällig bei einem Besuch des Parlaments erfuhr und Einspruch erhob, vertagte die zweite Kammer des Parlaments den Entwurf auf unbestimmte Zeit.
+
+## Film
+
+In der Science-Fiction-Serie Raumschiff Enterprise bemächtigt sich in Folge 43, Der Wolf im Schafspelz (orig. Titel Wolf in the Fold), ein fremdes Wesen des Bordcomputers. Der 1. Offizier Spock befiehlt darauf dem Computer, die Zahl Pi bis auf die letzte Nachkommastelle zu berechnen. Durch diese Aufgabe wird der Computer so überfordert, dass das Wesen den Computer wieder verlässt.
+
+Darren Aronofsky führte 1998 die Regie in dem Science-Fiction Thriller Pi. Er handelt von dem mathematischen Genie Maximilian Cohen, gespielt von Sean Gullette. Cohen ist überzeugt, dass mithilfe einer allgemein gültigen Weltformel die Zukunft berechenbar ist. Er ist sich sicher, im Steigen und Fallen der Aktienkurse ein immer wiederkehrendes Muster zu erkennen, das sich auch in der unendlich langen Zahl Pi wiederfindet. Aktienkurse wären somit vorhersehbar.
+
+In der Filmkomödie Nachts im Museum 2 (2009) geht es in der fiktiven Handlung u. a. darum, dass aus dem Naturhistorischen Museum in New York die ägyptischen Exponate - menschliche Gestalten - in die Archive des Smithsonian Museums in Washington, D.C. ausgelagert wurden. Aufgrund der Übersiedlung können die Gestalten nur noch durch Eingabe eines Codes in die goldene Tafel des Pharaos Ahkmenrah zum Leben erweckt werden. Der nach Ahkmenrahs Tod geänderte Code wird von kleinen Wackelkopf-Einsteins als Pi erkannt. Einer von ihnen verrät den Code dem irrtümlich zum Leben erweckten Pharao Kahmunrah, dem älteren bösen Bruder Ahkmenrahs. Kahmunrah gibt Pi in die goldene Tafel ein und öffnet so das Tor zur Unterwelt...
+
+## Musik
+
+Wie die beiden folgenden Beispiele zeigen, findet Pi auch in der Musik Beachtung.
+
+Die britische Sängerin Kate Bush hat ein Lied der Zahl Pi gewidmet. Es ist das zweite Lied im 2005 erschienenen Doppelalbum Aerial.
+
+Die progressive Deathcore-Band After the Burial hat auf ihrem Debütalbum Forging a Future Self das Lied Pi (The Mercury God of Infinity) veröffentlicht. Es besteht aus einem Akustikgitarrensolo, auf das ein Breakdown folgt, dessen Rhythmus an die ersten 110 Dezimalstellen der Kreiszahl angelehnt ist.
+
+## Kultur
+
+Eine bemerkenswerte künstlerische Darstellung der Zahl Pi ist in Wien zu sehen. Die im November 2006 eröffnete Medieninstallation Pi von Ken Lum erreicht man beispielsweise bei einem Spaziergang ab dem Naschmarkt, weiter in Richtung Karlsplatz und schließlich abwärts in die denkmalgeschützte Fußgängerunterführung unter der Ringstraße, sprich Opernpassage. Zu sehen ist Pi mit 478 Nachkommastellen in der Nähe der U-Bahn-Station-Karlsplatz.
+
+Freunde der Zahl Pi feiern am 14. März (in US-amerikanischer Notation 3/14) den Pi-Tag und am 22. Juli (in US-amerikanischer Notation 7/22) den Pi Approximation Day. Hierzu gibt es eine Resolution (H. Res.224) vom Repräsentantenhaus der USA aus dem Jahr 2009.
+
+## Literatur
+
+Im Roman Der Zauberberg von Thomas Mann schildert der Erzähler im Kapitel Der große Stumpfsinn auf mitleidig-belächelnde Weise, wie die Nebenfigur des Staatsanwalts Paravant den "verzweifelten Bruch" Pi zu enträtseln versucht. Paravant glaubt, dass die "planende Vorsehung" ihn dazu bestimmt habe, "das transzendente Ziel in den Bereich irdisch genauer Erfüllung zu reißen". Er bemüht sich, in seiner Umgebung eine "humane Empfindlichkeit zu wecken für die Schande der Verunreinigung des Menschengeistes durch die heillose Irrationalität dieses mystischen Verhältnisses", und fragt sich, "ob nicht die Menschheit sich die Lösung des Problems seit Archimedes' Tagen viel zu schwer gemacht habe, und ob diese Lösung nicht in Wahrheit die kindlich einfachste sei." In diesem Zusammenhang erwähnt der Erzähler den historischen Zacharias Dase, der Pi bis auf zweihundert Stellen nach dem Komma berechnet hat.
+
+Das Buch Contact von Carl Sagan, veröffentlicht 1981, beschreibt das SETI-Programm zur Suche nach außerirdischer Intelligenz und damit verbundene philosophische Betrachtungen. Es endet mit der fiktiven Beantwortung der Frage, ob das Universum zufällig entstanden ist oder planvoll geschaffen wurde. Die Zahl Pi spielt für die im Rahmen der Handlung folgerichtige Antwort die zentrale Rolle.
+
+## Pi-Sport
+
+Das Auswendiglernen der Zahl Pi ist die beliebteste Möglichkeit, das Merken langer Zahlen unter Beweis zu stellen. Für das Memorieren werden spezielle Mnemotechniken angewandt. Die Technik unterscheidet sich dabei nach den Vorlieben und Begabungen des Gedächtniskünstlers sowie der Menge der zu memorierenden Nachkommastellen. Für das Merken der ersten Ziffern von Pi gibt es Merkregeln. Daraus ist ein regelrechter Sport geworden, wie z. B. Pi mit tausenden von Ziffern in einem Team vorzulesen oder sie als Einzelperson aufzuzählen.
+
+Der aktuelle Rekord im Pi-Vorlesen liegt bei 108.000 Nachkommastellen in 30 Stunden. Der Weltrekordversuch begann am 3. Juni 2005 um 18:00 Uhr und wurde am 5. Juni 2005 um 0:00 Uhr erfolgreich beendet. Über 360 Leser lasen jeweils 300 Nachkommastellen. Organisiert wurde der Weltrekord vom Mathematikum in Gießen.
+
+Im Pi-Aufzählen lag der inoffizielle Weltrekord im Oktober 2006 bei 100.000 Stellen, aufgestellt von Akira Haraguchi. Der Japaner brach damit seinen ebenfalls noch inoffiziellen alten Rekord von 83.431 Nachkommastellen. Der Inder Suresh Kumar Sharma ist offizieller Weltrekordhalter mit bestätigten 70.030 Nachkommastellen, die er am 21. Oktober 2015 fehlerfrei in einer Zeit von 17 Stunden 14 min aufsagte. Den deutschen Rekord hält seit dem 15. März 2024 die Frankfurter Gedächtniskünstlerin Susanne Hippauf mit 18.026 fehlerfrei aufgezählten Nachkommastellen. Sie brauchte dafür 3 Stunden und 5 Minuten.
+
+## Alternative Kreiszahl τ
+
+Der amerikanische Mathematiker Robert Palais schlug 2001 in einer Ausgabe des Mathematik-Magazins The Mathematical Intelligencer vor, für $\pi$, statt wie bisher den Quotienten aus Umfang und Durchmesser eines Kreises, in Zukunft den Quotienten aus Umfang und Radius (entsprechend $2\pi$) als grundlegende Konstante zu verwenden. Seine Argumentation beruht darauf, dass in vielen mathematischen Formeln der Faktor $2$ vor der Kreiszahl auftauche. Als weiteres Argument führt er an, dass die neue Konstante im Bogenmaß einen Vollwinkel darstelle, statt wie $\pi$ einen halben Winkel, und so weniger willkürlich wirke. Die neu normierte Kreiszahl, für deren Notation Michael Hartl und Peter Harremoes den griechischen Buchstaben $\tau$ (Tau) vorschlugen, würde diese Formeln verkürzen. Nach dieser Konvention gilt dann:
+
+~~~
+\begin{align} \tau = 2\pi & = 6{,}2831853 \ldots \\ \pi = \, \tfrac{\tau}{2} \, & = 3{,}1415926 \ldots \end{align}
+~~~

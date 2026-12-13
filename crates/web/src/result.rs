@@ -1,9 +1,9 @@
-//! The result of one session: its numbers, a calm personal-best mark, the leaderboard of the passage, and the ways on.
+//! The result of one session: its numbers, a calm personal-best mark, the challenge's target, newly earned achievements, the leaderboard of the passage, and the ways on.
 
 use alloc::string::String;
 use alloc::vec::Vec;
 
-use api::AttemptResult;
+use api::{Achievement, AttemptResult, PlayerId};
 use corpus::Category;
 use leptos::either::{Either, EitherOf3};
 use leptos::prelude::*;
@@ -11,7 +11,7 @@ use leptos::prelude::*;
 use crate::app::{Ctx, Screen, category_name};
 use crate::client;
 use crate::figures;
-use crate::i18n::Msg;
+use crate::i18n::{self, Msg};
 use crate::players::muted;
 
 pub(crate) fn screen(ctx: Ctx, result: AttemptResult) -> impl IntoView {
@@ -19,6 +19,9 @@ pub(crate) fn screen(ctx: Ctx, result: AttemptResult) -> impl IntoView {
         attempt,
         personal_best,
         previous_best_wpm,
+        earned,
+        challenge_met,
+        challenge_mark,
     } = result;
     let id = attempt.passage;
     let marathon = id.category == Category::Marathon;
@@ -102,6 +105,32 @@ pub(crate) fn screen(ctx: Ctx, result: AttemptResult) -> impl IntoView {
         }),
     };
 
+    let challenge = ctx
+        .player
+        .with_untracked(|p| p.as_ref().and_then(|p| p.challenge));
+    let target = LocalResource::new(move || async move {
+        challenge_mark?;
+        challenger_name(challenge?).await
+    });
+    let challenge_line = move || {
+        let met = challenge_met?;
+        let mark = challenge_mark?;
+        let name = target.get().flatten()?;
+        Some(view! {
+            <p class="challenge-line">
+                {move || {
+                    let lang = ctx.lang.get();
+                    alloc::format!(
+                        "{}: {}, {}",
+                        i18n::target_of(lang, &name),
+                        figures::mark(mark, lang),
+                        ctx.text(if met { Msg::Met } else { Msg::NotYetMet })
+                    )
+                }}
+            </p>
+        })
+    };
+
     let title = attempt.title.clone();
     view! {
         <main class="page result">
@@ -120,7 +149,8 @@ pub(crate) fn screen(ctx: Ctx, result: AttemptResult) -> impl IntoView {
                     <span>{move || ctx.text(Msg::Time)}</span>
                 </div>
             </div>
-            <div class="best-line">{best_line}</div>
+            <div class="best-line">{best_line}{challenge_line}</div>
+            {earned_list(ctx, earned)}
             {(!marathon).then(|| view! {
                 <section class="board-section">
                     <h2>{move || ctx.text(Msg::Leaderboard)}</h2>
@@ -139,4 +169,35 @@ pub(crate) fn screen(ctx: Ctx, result: AttemptResult) -> impl IntoView {
             </div>
         </main>
     }
+}
+
+async fn challenger_name(challenge: PlayerId) -> Option<String> {
+    let players = client::players().await.ok()?;
+    let player = players.into_iter().find(|p| p.id == challenge)?;
+    Some(String::from(player.name.as_str()))
+}
+
+/// The achievements this session earned, as a quiet list.
+fn earned_list(ctx: Ctx, earned: Vec<Achievement>) -> Option<impl IntoView> {
+    if earned.is_empty() {
+        return None;
+    }
+    let items = earned
+        .into_iter()
+        .map(|achievement| {
+            let Achievement { title, condition, .. } = achievement;
+            view! {
+                <li class="ach got">
+                    <span class="ach-title">{move || String::from(i18n::localized(ctx.lang.get(), &title))}</span>
+                    <span class="ach-condition">{move || String::from(i18n::localized(ctx.lang.get(), &condition))}</span>
+                </li>
+            }
+        })
+        .collect_view();
+    Some(view! {
+        <section class="earned-section">
+            <h2>{move || ctx.text(Msg::NewAchievements)}</h2>
+            <ul class="ach-list compact">{items}</ul>
+        </section>
+    })
 }

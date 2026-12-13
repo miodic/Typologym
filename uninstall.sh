@@ -5,8 +5,9 @@ usage() {
 	cat <<'EOF'
 Usage: ./uninstall.sh [--purge] [--init systemd|openrc] [--dry-run]
 
-Stops and removes the Typologym service and the files install.sh installed,
-with sudo. The player data in /var/lib/typologym stays unless --purge is given.
+Stops and removes the Typologym server and judge services with sudo, and
+every file install.sh installed, the Python copy and the problems included.
+The player data in /var/lib/typologym stays unless --purge is given.
 
   --purge         also delete /var/lib/typologym and every player's history
   --init SYSTEM   use systemd or openrc instead of detecting the init system
@@ -87,21 +88,23 @@ data=/var/lib/typologym
 
 case "$init" in
 systemd)
-	service_file=/etc/systemd/system/typologym.service
-	root_if_exists "$service_file" systemctl disable --now typologym
-	root rm -f "$service_file"
+	for service in typologym typologym-judge; do
+		root_if_exists "/etc/systemd/system/$service.service" systemctl disable --now "$service"
+	done
+	root rm -f /etc/systemd/system/typologym.service /etc/systemd/system/typologym-judge.service
 	root systemctl daemon-reload
 	;;
 openrc)
-	service_file=/etc/init.d/typologym
-	root_if_exists "$service_file" rc-service --ifstarted typologym stop
-	root_if_exists /etc/runlevels/default/typologym rc-update del typologym default
-	root rm -f "$service_file"
+	for service in typologym typologym-judge; do
+		root_if_exists "/etc/init.d/$service" rc-service --ifstarted "$service" stop
+		root_if_exists "/etc/runlevels/default/$service" rc-update del "$service" default
+	done
+	root rm -f /etc/init.d/typologym /etc/init.d/typologym-judge
 	;;
 esac
 
-root rm -f /usr/local/bin/typologym
-root rm -rf /usr/local/share/typologym
+root rm -f /usr/local/bin/typologym /usr/local/bin/typologym-judge
+root rm -rf /usr/local/share/typologym /run/typologym
 
 if [ "$purge" -eq 1 ]; then
 	root rm -rf "$data"

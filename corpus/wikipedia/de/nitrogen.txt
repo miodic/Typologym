@@ -1,0 +1,314 @@
+title: Stickstoff
+qid: Q627
+lang: de
+topic: chemistry
+revision: 272918385
+url: https://de.wikipedia.org/wiki/Stickstoff
+license: CC BY-SA 4.0
+
+Stickstoff (lateinisch Nitrogenium) ist ein chemisches Element mit der Ordnungszahl 7 und dem Symbol N. Im Periodensystem steht es in der fünften Hauptgruppe bzw. der 15. IUPAC-Gruppe oder Stickstoffgruppe sowie der zweiten Periode. Das Symbol N leitet sich von der lateinischen Bezeichnung nitrogenium ab (von altgriechisch {νίτρον} nitron "Laugensalz" und -gen, meist als "Salpeterbildner" übersetzt). Die deutsche Bezeichnung Stickstoff erinnert daran, dass molekularer Stickstoff Flammen durch Verdrängen von Sauerstoff löscht ("erstickt") und dass in reinem Stickstoff Lebewesen ersticken, weil Sauerstoff fehlt. Ältere Bezeichnungen sind Azot oder Azotum, von denen sich weiterhin der Name einiger Stickstoffverbindungen ableitet, Stickgas und Zoogenium.
+
+Elementar tritt Stickstoff in der Regel nur in Form zweiatomiger Moleküle auf (molekularer Stickstoff, auch Distickstoff, Summenformel N2) und ist mit 78 % der Hauptbestandteil der Luft. In der Erdkruste kommt anorganisch gebundener Stickstoff selten vor; von Bedeutung ist er nur in Salpetervorkommen.
+
+Im Laufe der Evolution hat sich ein Stickstoffkreislauf der Ökosysteme ausgebildet: Als Bestandteil von Proteinen und vielen anderen Naturstoffen ist Stickstoff essenziell für Lebewesen. Bestimmte Mikroorganismen können elementaren Stickstoff in einem energieaufwendigen Prozess, der Stickstofffixierung, in biologisch verfügbare Stickstoffverbindungen überführen. Dies geschieht zum Beispiel enzymatisch an einem Eisen-Schwefel-Cluster, welcher ein Kofaktor des Enzyms Nitrogenase ist.
+
+# Geschichte
+
+## Entdeckung und Benennung
+
+Natürlich vorkommende chemische Verbindungen des Stickstoffs, wie Nitrate und Ammoniumsalze, wurden schon in der Antike und von den Alchimisten verwendet. Beide Verbindungstypen kann man neben ihrem Vorkommen als Mineralien auch aus Exkrementen herstellen. So stellten die Ägypter beispielsweise Ammoniumchlorid (Salmiak) aus Kamelmist her und Salpeter wurde lange Zeit aus dem Boden von Ställen gewonnen. Carl Wilhelm Scheele wies 1771 Stickstoff als Bestandteil der Luft nach - er bezeichnete ihn als "verdorbene Luft" - und wurde im Jahr 1772 von Daniel Rutherford bestätigt. Antoine de Lavoisier gab dem Gas den Namen azote (von altgriechisch {ἄζωτος} azotos "das Leben nicht unterstützend, lebensfeindlich", also "erstickender, das Leben nicht unterhaltender Stoff"). Jean-Antoine Chaptal führte den Namen nitrogene 1790 ein (von lateinisch nitrogenium), nachdem man erkannt hatte, dass der Salpeter und die Salpetersäure Stickstoff-Verbindungen sind. Daher stammt die übliche Übersetzung "Salpeterbildner" (nitrogenium ist abgeleitet von altgriechisch {νίτρον} nitron "Laugensalz", das in der Antike verschiedene Salze im modernen Sinn bezeichnete - vergleiche die anfänglichen Ausführungen zur Geschichte des Natriums - , und -gen, gemeinsam "[Laugen-]Salzbildner"). Reiner Ammoniak wurde erstmals im Jahr 1774 von Joseph Priestley dargestellt. Dass Luft Sauerstoff und Stickstoff in einem konstanten Verhältnis von etwa 1:4 enthält hatte Henry Cavendish 1783 erkannt.
+
+## Stickstoff in Biologie und Landwirtschaft
+
+Die Bedeutung von Stickstoff in der Biologie wurde zu diesem Zeitpunkt nur unzureichend erkannt. 1786 wies Claude Louis Berthollet Stickstoff als wesentlichen Bestandteil tierischer Substanzen nach. In seinem grundlegenden Werk Traite elementaire de chimie gab Antoine de Lavoisier 1789 eine Übersicht über die damals bekannten Pflanzenstoffe. Auffällig ist dabei die geringe Beachtung stickstoffhaltiger Substanzen, was die damalige Auffassung widerspiegelt, dass solche Verbindungen vor allem in Tieren vorkommen. Teilweise wurde ihr Vorkommen sogar als Unterscheidungsmerkmal zwischen tierischen und pflanzlichen Stoffen angesehen. Im gleichen Jahr versuchte Antoine Francois de Fourcroy, tierische Stoffe nach ihrem Stickstoffgehalt zu klassifizieren. Dabei hob er insbesondere die Eiweißstoffe (matieres albumineuses) hervor. Obwohl es ihm zugleich gelang, eiweißähnliche Substanzen auch in Pflanzen nachzuweisen, blieb die Vorstellung eines grundsätzlichen Unterschieds zwischen tierischer und pflanzlicher Materie zunächst bestehen. In diesem Zusammenhang sprach man sogar von "animalischer Materie" in Pflanzen. Erst allmählich setzte sich im Verlauf des späten 18. und frühen 19. Jahrhunderts die Erkenntnis durch, dass Pflanzen allgemein ebenfalls Stickstoff enthalten. Gleichzeitig wurden spezifische pflanzliche Stickstoffverbindungen entdeckt, darunter das Chlorophyll, dessen Untersuchung ebenfalls auf Berthollet zurückgeht, sowie das Morphin, das 1804 von Friedrich Sertürner isoliert wurde. Trotz dieser Fortschritte dauerte es noch mehr als ein halbes Jahrhundert, bis die grundlegende Bedeutung stickstoffhaltiger Verbindungen vollständig erkannt wurde. Erst in der Mitte des 19. Jahrhunderts wurde klar, dass eiweißartige Stoffe und damit Stickstoff selbst unverzichtbare Bestandteile der Zellen sind.
+
+So gelang Friedrich Wöhler 1828 mit der Synthese der schon 1729 von Herman Boerhaave aus tierischem Urin isolierten Stickstoffverbindung Harnstoff aus Ammoniumcyanat der Beweis, dass eine organische Verbindung aus anorganischen Stoffen hergestellt werden kann. Dies widerlegte die bis dahin verbreitete Vorstellung einer besonderen "Lebenskraft" in der organischen Chemie.
+
+Jean-Baptiste Boussingault bewies ab 1836 durch die weltweit ersten Feldversuche mit exakter Messung der Pflanzen- und Bodenzusammensetzung die essenzielle Rolle der Stickstoffaufnahme über den Boden sowie die Sonderstellung der Leguminosen bei der Stickstofffixierung aus der Luft und schuf damit die experimentelle Basis für die moderne Düngung.
+
+Nachdem Justus von Liebig 1840 in seiner Schrift Die organische Chemie in ihrer Anwendung auf Agricultur und Physiologie die Auffassung vertreten hatte, Pflanzen könnten ihren Stickstoffbedarf im Wesentlichen durch die Aufnahme von Ammoniak aus der Atmosphäre decken und eine zusätzliche Stickstoffdüngung sei daher nicht erforderlich, geriet diese Ansicht durch die 1843 von John Bennet Lawes und Joseph Henry Gilbert begonnenen Feldversuche in Rothamsted sowie die Untersuchungen von Jean-Baptiste Boussingault zunehmend unter Druck. Lawes und Gilbert führten zahlreiche Feldversuche durch, die zeigten, dass eine Stickstoffdüngung bei vielen Kulturpflanzen die Erträge deutlich steigern konnte. In der 7. deutschen Auflage seines Werkes von 1862 erkannte Liebig schließlich weitgehend die Notwendigkeit einer Stickstoffdüngung zur Erzielung hoher Erträge an. In der Folge gewann die Stickstoffdüngung in der landwirtschaftlichen Praxis zunehmend an Bedeutung. Einen weiteren wichtigen Impuls lieferten die Fruchtfolgeversuche des Landwirts Albert Schultz-Lupitz, der zeigte, dass Leguminosen als Vorfrucht die Erträge nachfolgender Getreidepflanzen steigern konnten, obwohl diese keine zusätzliche Stickstoffdüngung erhielten. Schultz-Lupitz nahm zunächst an, dass Leguminosen im Gegensatz zu Getreidepflanzen Stickstoff aus tieferen Bodenschichten aufnehmen könnten. Die Beobachtungen führten jedoch zu der Frage, ob Leguminosen ihren Stickstoffbedarf aus dem atmosphärischen Stickstoff decken können. Hermann Hellriegel untersuchte diese Frage in vergleichenden Gefäßversuchen mit Leguminosen und Getreidepflanzen unter sterilen und nicht sterilen Bedingungen. Er erkannte, dass Leguminosen mithilfe von Knöllchenbakterien Luftstickstoff binden können. Hellriegel stellte seine Ergebnisse erstmals 1886 auf der Versammlung der Gesellschaft Deutscher Naturforscher und Ärzte in Berlin vor und veröffentlichte sie 1888 gemeinsam mit Hermann Wilfarth ausführlich. Damit wurde erstmals experimentell erklärt, weshalb Leguminosen in Fruchtfolgen die Stickstoffversorgung nachfolgender Kulturpflanzen verbessern können. Martinus Willem Beijerinck isolierte 1888 in Delft aus Wurzelknöllchen von Leguminosen das von ihm als Bacillus radicicola bezeichnete Bakterium und erkannte dessen Zusammenhang mit der Knöllchenbildung. Zwischen 1889 und 1895 klärte Sergei Nikolajewitsch Winogradski weitere zentrale Prozesse des Stickstoffkreislaufs auf. Er isolierte nitrifizierende Bakterien und zeigte, dass die Oxidation von Ammoniak zu Nitrit und die anschließende Oxidation von Nitrit zu Nitrat durch verschiedene Mikroorganismen erfolgt. 1895 wies er außerdem die Stickstofffixierung durch frei lebende Bakterien nach.
+
+## Stickstoff in der Sprengstoffchemie
+
+Ab der Mitte des 19. Jahrhunderts spielte Stickstoff auch eine zentrale Rolle in der Entwicklung moderner Explosivstoffe. So gelang 1846 Christian Friedrich Schönbein und auch Rudolf Christian Böttger die Herstellung von Schießbaumwolle durch Nitrierung von Cellulose, womit erstmals ein hochenergetischer, stickstoffreicher Sprengstoff verfügbar wurde. Bereits 1847 synthetisierte Ascanio Sobrero Nitroglycerin, dessen technische Nutzbarkeit Alfred Nobel ab 1867 mit der Erfindung des Dynamits erschloss. Ab etwa 1902 folgte mit der industriellen Einführung von Trinitrotoluol (TNT) ein weiterer Meilenstein der Stickstoffchemie, der die militärische und zivile Sprengstofftechnik nachhaltig prägte.
+
+## Industrielle Stickstofffixierung
+
+Bis zum Beginn des 20. Jahrhunderts war natürlicher Salpeter die einzige großtechnisch verfügbare Quelle von Stickstoffverbindungen. Bereits 1860 führten Louis Joseph Frederic Margueritte und Alfred Lalouel Sourdeval erste technische Versuche zur Bindung von Luftstickstoff durch, indem sie Baryt in Gegenwart von Kohle zu Bariumcyanid umsetzten, das sich mit Wasserdampf zu Ammoniak zersetzen ließ. Einen wichtigen Zwischenschritt bildete die Entdeckung der elektrischen Carbidherstellung die 1892 Thomas Willson in den USA mit der ersten großtechnischen Darstellung von Calciumcarbid im elektrischen Ofen gelang, während Henri Moissan im selben Jahr die wissenschaftliche Untersuchung dieses Prozesses veröffentlichte. Bereits 1895 entwickelte Hamilton Castner in den USA ein frühes Cyanamid-Verfahren, das Calciumcarbid zur Bildung von Calciumcyanamid nutzte und damit ein unmittelbarer Vorläufer des späteren Frank-Caro-Verfahrens war. Eine indirekte Rolle spielte ab 1889 das von Ludwig Mond entwickelte Mond-Verfahren, das durch die Erzeugung nahezu schwefelfreier Kohlenmonoxid-Ströme zur Weiterentwicklung der industriellen Gaschemie beitrug und damit wichtige Voraussetzungen für spätere Synthesegas-basierte Verfahren der Stickstoffchemie schuf. Auf dieser Grundlage entwickelten Adolph Frank und Nikodem Caro ab 1898 das Frank-Caro-Verfahren zur Herstellung von Kalkstickstoff, mit dem Luftstickstoff erstmals im industriellen Maßstab in Form von Calciumcyanamid chemisch fixiert werden konnte. Ab 1903 wurde mit dem Birkeland-Eyde-Verfahren (nach Kristian Birkeland und Sam Eyde) ein weiteres Verfahren zur industriellen Stickstofffixierung eingeführt, bei dem Luftstickstoff in einem elektrischen Lichtbogen zu Stickoxiden oxidiert wurde, die anschließend durch Lösung in Wasser zu Salpetersäure umgesetzt wurden. Die großtechnische Kalkstickstoff-Synthese begann um 1901, die der Salpetersäure nach dem Birkeland-Eyde-Verfahren um 1905. Diese frühen Verfahren wurden jedoch bald durch das ab 1909 technisch realisierte Haber-Bosch-Verfahren (nach Fritz Haber und Carl Bosch) zur Synthese von Ammoniak aus Stickstoff und Wasserstoff verdrängt. Die großtechnische Umsetzung von Ammoniak zu Salpetersäure erfolgte anschließend über das von Wilhelm Ostwald entwickelte katalytische Ostwaldverfahren, das ab 1902 patentiert und ab 1905-1908 industriell etabliert wurde.
+
+## Technische und ökologische Entwicklungen seit dem 20. Jahrhundert
+
+Seit dem 20. Jahrhundert hat die technische und ökologische Bedeutung des Stickstoffs stark zugenommen. Mit der weltweiten Einführung des Haber-Bosch-Verfahrens ab 1913 stieg die Produktion synthetischer Stickstoffdünger kontinuierlich an und wurde zu einem zentralen Faktor der globalen Landwirtschaft und der sogenannten "Grünen Revolution". Gleichzeitig rückten ab den 1970er Jahren die ökologischen Folgen des zunehmenden Eintrags reaktiver Stickstoffverbindungen in den Vordergrund, darunter Eutrophierung, Nitratbelastung des Grundwassers, Versauerung von Böden sowie die Emission des klimawirksamen Gases Distickstoffmonoxid. Auch Stickoxide (NOx) aus Verbrennungsprozessen wurden zu einem bedeutenden Luftschadstoff, was zur Entwicklung von Abgasreinigungssystemen wie Dreiwegekatalysatoren und SCR-Verfahren führte.
+
+## Aktuelle Entwicklungen
+
+In der Erdsystemforschung gilt Stickstoff seit Beginn des 21. Jahrhunderts als eine der am stärksten überschrittenen planetaren Belastungsgrenzen, da der anthropogene Eintrag reaktiver Stickstoffverbindungen inzwischen die natürlichen Fixierungsprozesse übertrifft. Parallel dazu wurden neue mikrobiologische Prozesse des Stickstoffkreislaufs entdeckt, darunter die anaerobe Ammoniumoxidation (Anammox, 1995) und die vollständige Ammoniakoxidation durch einzelne Mikroorganismen (Comammox, 2015), die das Verständnis des globalen Stickstoffkreislaufs wesentlich erweitert haben.
+
+Im Zuge der Energiewende gewinnt Ammoniak als potenzieller Wasserstoffträger und CO2-freier Energieträger seit den 2020er Jahren erneut an Bedeutung. Moderne industrielle Entwicklungen umfassen zudem optimierte Verfahren der Ammoniak- und Salpetersäureproduktion sowie neue katalytische Technologien zur Reduktion von Stickoxiden.
+
+# Vorkommen
+
+Stickstoff ist nach der Anzahl der Atome das sechsthäufigste Element im Sonnensystem. Im Gegensatz zur Erdatmosphäre und der Atmosphäre des Saturnmondes Titan, dessen Stratosphäre 98,4 % Stickstoff enthält, macht es in der Photosphäre der Sonne nur einen geringen Anteil von etwa 0,09 bis 0,11 % der Gesamtmasse aus. Auch auf anderen Himmelskörpern des Sonnensystems kommt Stickstoff in unterschiedlichen Formen vor. Auf Pluto dominiert molekularer Stickstoff die dünne Atmosphäre. Auf der Oberfläche liegt Stickstoff außerdem in großen Mengen als festes N2 vor. Insbesondere die Sputnik Planitia ist von einer mehrere Kilometer mächtigen, überwiegend aus Stickstoff-Eis bestehenden Schicht bedeckt, in der Konvektion stattfindet. In den Atmosphären der Jupiter und Saturn kommt Stickstoff nur in geringer Menge und überwiegend in gebundener Form als Ammoniak vor, wobei das Verhältnis von Ammoniak zu Wasserstoff in der Atmosphäre des Jupiter nur etwa 2,8{·}10^-4 beträgt. Die Atmosphären von Venus und Mars wiederum enthalten molekularen Stickstoff, auch dort jedoch nur als Nebenbestandteil. So enthält die Venusatmosphäre etwa 3,5 Vol.-% und die Marsatmosphäre etwa 2,6 Vol.-% N2.
+
+Stickstoff entsteht im Weltall vor allem durch den CNO-Zyklus in Sternen. Vor allem Sterne großer Massen und Wolf-Rayet-Sterne erzeugen große Mengen davon, die dann bei Supernova-Explosionen den Stickstoff im Weltraum verteilen.
+
+Die Lufthülle der Erde besteht zu 78,08 Vol-% (75,53 % Gewichtsanteil) aus molekularem Stickstoff (Distickstoff N2). Sie enthält damit heute etwa 3,8{·}10^18 kg Stickstoff. Nach der Entstehung der Erde war die Konzentration von Stickstoff in der Erdatmosphäre anfangs sehr gering. Die inerte Verbindung sammelte sich jedoch im Verlauf der Entwicklung der Erdatmosphäre aus vulkanischen Aktivitäten an, da andere Verbindungen wie Methan und Wasser sich zersetzen, gebunden wurden beziehungsweise kondensierten oder wie Wasserstoff in den Weltraum entwichen.
+
+Der Anteil von Stickstoff in der Erdkruste (Atmo-, Hydro- und Lithosphäre bis zu 16 km Tiefe) beträgt etwa 0,03 %. Es steht damit in der Häufigkeitsliste an 18. Stelle. Die im Vergleich zur Atmosphäre enorme Gesamtmasse der Erde bedeutet, dass sie große Mengen an Stickstoff binden kann und ein Großteil des Stickstoffs im Inneren der Erde gespeichert sind. Aktuelle Schätzungen des Anteils geben zwischen 57 und 61 % für den Erdmantel, 9-14 % für die kontinentale Kruste und 27-30 % für die Atmosphäre an, wobei einige Studien stark abweichende Daten nahelegen.
+
+Gleichwohl des geringen Anteils von Stickstoff in der Erdkruste sind stickstoffhaltige Gesteine und Minerale zwar selten, aber weltweit verbreitet. Der Stickstoff in diesen stammt ursprünglich aus organisch gebundenem Stickstoff, der mit Sedimenten assoziiert ist, oder aus Thermalwasser, das eine Mischung aus sedimentären, mantelbezogenen und meteorischen Stickstoffquellen darstellt. Die Stickstoffkonzentrationen in Gesteinen reicht dabei von Konzentrationen <200 mg/kg in Graniten bis hin zu ökologisch bedeutsamen Konzentrationen von über 1000 mg/kg in einigen Sediment- und Metasedimentgesteinen. Auch in ariden und semiariden Regionen angesammelte Nitratablagerungen stellen ein Reservoir für Stickstoff im Boden dar. In Mineralen liegt es meist in Form des Ammonium-Ions vor (wie zum Beispiel in Salmiak oder Buddingtonit), das anstelle des ähnlich großen Kaliums in Glimmer oder Tonminerale eingebaut wird. Auch als Nitrid (wie in Roaldit) oder Nitrat (wie in Nitronatrit) ist Stickstoff in Mineralen vorhanden.
+
+In der Ackerkrume (A-Horizont) liegen meist mehr als 95 % des Gesamtstickstoffs als organisch gebundener Stickstoff in lebender Wurzelmasse, abgestorbener Pflanzenmasse, Humusstoffen und Bodenlebewesen vor. Der Rest von weniger als 5 % ist anorganischer Stickstoff in Form von Ammonium oder Nitrat und in sehr geringer Menge in Form von Nitrit. Dieser mineralische Stickstoffgehalt wird im Frühjahr vor der Düngung mit der Nmin-Methode bestimmt. Der Gesamtstickstoffgehalt der Böden ist stark von deren Kohlenstoffgehalt abhängig. Er wird durch Klima, Vegetation, Bodenart, Geländegestalt und Maßnahmen des Landwirts, wie Bodenbearbeitung, beeinflusst.
+
+# Stickstoff als Mineral
+
+In der Natur wurde erstmals kristalliner Stickstoff als Einschluss in Diamant in den Flusssedimenten des Rio Sao Luis nahe Juina in Brasilien entdeckt. Das in orthorhombischer Struktur kristallisierende Allotrop von Stickstoff (auch {δ}N) wurde von seinen Erstbeschreibern Oliver Tschauner, Oded Navon und Christian Schmidt als Deltanitrogen bezeichnet und von der International Mineralogical Association (IMA) unter der Eingangs-Nr. 2019-067b als eigenständige Mineralart anerkannt.
+
+Da Deltanitrogen erst 2019 als Mineral anerkannt wurde, ist es weder in der zuletzt 2009 aktualisierten 9. Auflage der Mineralsystematik nach Hugo Strunz noch in der zuletzt 2018 überarbeiteten Lapis-Systematik nach Stefan Weiß verzeichnet. Auch die vorwiegend im englischen Sprachraum gebräuchliche Systematik der Minerale nach Dana kennt den Deltanitrogen noch nicht.
+
+Die von der Mineraldatenbank "Mindat.org" weitergeführte Strunz-Klassifikation in der 9. Auflage (auch Strunz-mindat) ordnet Deltanitrogen in die Klasse der "Elemente" und dort in die Abteilung der "Halbmetalle (Metalloide) und Nichtmetalle" (englisch Metalloids and Nonmetals; vergleiche auch gleichnamige Abteilung der Strunz-Klassifikation). Eine weitere Eingruppierung in eine bestimmte Unterabteilung bzw. Stroffgruppe fand bisher nicht statt (Stand 2024).
+
+# Gewinnung und Darstellung
+
+Primär wird Stickstoff heute durch die fraktionierte Destillation verflüssigter Luft in Luftzerlegungsanlagen nach dem Linde-Verfahren mit einer Reinheit von bis zu 99,99999 % gewonnen. Für Anwendungen mit besonders hohen Reinheitsanforderungen kann der nach der Luftzerlegung gewonnene Stickstoff durch zusätzliche Reinigungsverfahren weiter aufgereinigt werden. Durch Adsorptions- oder Getterverfahren lassen sich insbesondere Sauerstoff und weitere Spurenverunreinigungen bis in den Bereich von 1 ppb reduzieren.
+
+Stickstoff mit einem Reinheitsgrad von ca. 99 % wird wesentlich kostengünstiger durch mehrstufige Adsorption/Desorption an Zeolithen erhalten. Eine weitere Methode zur dezentralen Gewinnung von Stickstoff ist das Membranverfahren. Hierbei wird Druckluft mit einem Druck von 5 bis 13 bar durch eine Kunststoffmembran gepresst. Die Diffusionsgeschwindigkeit von Stickstoff und Argon durch diese Membran ist deutlich langsamer als jene von Sauerstoff, Wasser und Kohlendioxid, dadurch wird der Gasstrom auf der Innenseite der Membran mit Stickstoff angereichert. Durch Anpassung der Durchströmgeschwindigkeit kann die Reinheit des Stickstoffs gesteuert werden (bis 99,995 % bei Kleinstmengen, 99 % bei industriellen Maßstäben.)
+
+Eine etwas altertümliche Methode ist das Binden des Luftsauerstoffs unter Erhitzen an Kohle und das anschließende Auswaschen des entstandenen Kohlenstoffdioxids mit einer Kaliumcarbonatlösung oder mit Wasser unter Druck. Bei begrenztem Luftzutritt verbrennt die Kohle nur zu Kohlenmonoxid, wobei das so gebildete Gemisch von Stickstoff und Kohlenmonoxid als Generatorgas bezeichnet wird. Der Luftsauerstoff kann auch durch das Überleiten der Luft über glühendes Kupfer oder durch eine alkalische Pyrogallol- bzw. Natriumdithionitlösung entfernt werden. Da die Luft außer Stickstoff und Sauerstoff noch eine geringe Menge an Edelgasen enthält, erhält man aus ihr keinen reinen Stickstoff, sondern ein edelgashaltiges Gemisch.
+
+Im Labor gewinnt man reinen Stickstoff zweckmäßigerweise aus Stickstoffverbindungen. So zum Beispiel durch Erhitzen einer wässrigen Ammoniumnitritlösung oder einer Lösung des Gemisches Ammoniumchlorid/Natriumnitrit auf etwa 70 {°}C dargestellt werden:
+
+~~~
+\mathrm{NH_4NO_2\ }\mathrm{\stackrel{\Delta T}{\longrightarrow} \ 2 \ H_2O + N_2}
+~~~
+
+Alternativ ist eine Thermolyse von Natriumazid möglich, die zur Herstellung von spektroskopisch reinem Stickstoff verwendet wird.
+
+~~~
+\mathrm{2 \ NaN_3\ }\mathrm{\stackrel{\Delta T}{\longrightarrow} \ 2 \ Na + 3 \ N_2}
+~~~
+
+Eine weiterhin geeignete Verbindung ist Ammoniak, das durch Einwirkung eines Oxidationsmittels Stickstoff entwickelt. So bildet dieses sich beim Eintropfen einer konzentrierter Ammoniaklösung in einen wässerigen Chlorkalkbrei (CaCl2O {→} CaCl2 + O) oder durch Reaktion mit Salpetriger Säure.
+
+Gefährlich ist die Darstellung von Stickstoff durch Einleiten von Chlor in wässeriges Ammoniak, da sich bei einem Überschuss von Chlor explosives Stickstofftrichlorid bildet.
+
+# Eigenschaften
+
+## Physikalische Eigenschaften
+
+Molekularer Stickstoff ist ein farb-, geruch- und geschmackloses Gas, welches bei tiefen Temperaturen (-196 {°}C) zu einer farblosen Flüssigkeit mit einer Dichte von 0,8076 g{·}cm^-3 kondensiert. Stickstoff ist in Wasser wenig löslich (23,2 mL Stickstoff in 1 L Wasser bei 0 {°}C) und nicht brennbar. Es ist in Metallschmelzen löslich; so lassen sich beispielsweise 4 % Stickstoff in Eisenschmelzen lösen, was zum Beispiel bei Nitrierstahl genutzt wird. Der kritische Punkt liegt bei einer Temperatur von 126,19 K (-146,95 {°}C), einem Druck von 33,9 bar und einer Dichte von 0,314 g{·}cm^-3. Der Tripelpunkt liegt bei einer Temperatur von 63,15 K (-210 {°}C) und einem von Druck 0,125 bar.
+
+Bei sehr tiefen Temperaturen liegt Stickstoff als farbloser Feststoff (auch Feststickstoff) vor, der bei Normaldruck bei -209,99 {°}C (63,15 K) schmilzt. Im festen Zustand existiert er in zwei polymorphen Modifikationen. Direkt unterhalb des Schmelzpunkts liegt die {β}-Phase (Phase I) vor. Sie kristallisiert in einer hexagonal-dichtesten Kugelpackung aus orientierungslos angeordneten N2-Molekülen mit der Raumgruppe P63/mmc (Raumgruppen-Nr. 194). Bei einer Temperatur von 46 K betragen ihre Gitterparameter a = 0,450 nm, c = 0,6604 nm und Z = 2. Diese Phase existiert unter extremen Bedingungen auch bei Raumtemperatur. So bei einem Druck von 2,5 GPa und 23 {°}C, wobei sich ihre Gitterparameter zu a = 0,3629 nm und c = 0,5890 nm ändern.
+
+Bei einer Abkühlung bei Normaldruck unter -237,54 {°}C (35,6 K) findet der Phasenübergang von der {β}- zur {α}-Phase (Phase II) statt. Diese Tieftemperaturmodifikation besitzt eine kubisch-dichteste Packung und gehört zur Raumgruppe Pa3 (Nr. 205). Bei 21 K weist sie den Gitterparameter a = 0,5667 nm und eine Dichte von 1,002 g{·}cm{⁻³} auf. Bei einer weiteren Abkühlung auf -253 {°}C steigt die Dichte auf 1,0265 g{·}cm{³} an.
+
+Unter erhöhtem Druck treten weitere Modifikationen auf. Die tetragonale Phase III mit der Raumgruppe P42/mnm (Nr. 136) liegt bei tiefen Temperaturen (4,2 K) und Drücken von über 0,3 GPa vor. Ihre Gitterparameter betragen a = 0,3957 nm und c = 0,5109 nm (gemessen bei 0,4 GPa und 20 K). Der zugehörige Tripelpunkt liegt bei 44,5 K und 0,47 GPa. Bei noch höheren Drücken und Raumtemperatur wurde ab 4,9 GPa zudem die kubische Phase IV beobachtet, welche der Raumgruppe Pm3m (Nr. 221) angehört. Darüber wurden noch weitere Kristallstrukturen nachgewiesen.
+
+In einer Gasentladungs-Spektralröhre werden bei einem Restdruck von ca. 5-10 mbar die Stickstoffmoleküle beim Betrieb mit 1,8 kV Hochspannung, 18 mA Stromstärke und einer Frequenz von 35 kHz elektronisch angeregt, indem Elektronen in höhere Molekülorbitale angehoben und die Moleküle teilweise ionisiert werden. Beim Rückfall der Elektronen in energieärmere Orbitale (teilweise nach vorheriger Rekombination der ionisierten Gasmoleküle) wird die Energiedifferenz als charakteristisches Farbspektrum abgestrahlt. Dieser Prozess ist mit einem charakteristischen gelben Nachleuchten verbunden, das bei geeigneten Versuchsbedingungen noch bis zu 6 Stunden nach Ausschalten der elektrischen Entladung anhält.
+
+## Chemische Eigenschaften
+
+Mit einer Elektronegativität von etwa 3,0 besitzt Stickstoff eine relativ hohe Fähigkeit, Elektronen anzuziehen. Deshalb bildet es bevorzugt kovalente Bindungen, besonders mit Nichtmetallen wie Wasserstoff, Sauerstoff oder Kohlenstoff. In der 2s^2p^3 Elektronenkonfiguration führt die Bildung von drei Kovalenzen zur Oktett-Komplettierung.
+
+Stickstoff kann Oxidationszahlen von -3 bis +5 annehmen und zeigt dadurch ein sehr vielseitiges chemisches Verhalten. Der große Unterschied zwischen den Bindungsenergien der N/N-Einfachbindung und der N/N-Dreifachbindung trägt dazu bei, dass in der Stickstoffchemie sehr häufig N2-Moleküle gebildet werden. Die Bildung von Ketten mit N/N-Einfachbindungen findet dagegen so gut wie gar nicht statt. Damit verhält sich Stickstoff vollkommen anders als das Nachbarelement Kohlenstoff, dessen Neigung zur Bildung von C/C-Einfachbindungen ein wesentliches Merkmal der darauf aufbauenden organischen Chemie ist.
+
+Stickstoff ist das einzige Element der Stickstoffgruppe, das mit sich selbst (p-p){π}-Bindungen bildet. Der molekulare Distickstoff N2 ist durch die im Stickstoffmolekül vorhandene stabile Dreifachbindung mit einem Atomabstand von 109,76 pm und der damit verbundenen hohen Bindungsdissoziationsenergie von 945,33 kJ/mol sehr reaktionsträge. Die Erklärung hierfür ist, dass bei der aus einer {σ}-Bindung und zwei senkrecht zueinander stehenden {π}-Bindungen bestehenden Dreifachbindung die p-Orbitale, die an der Bildung der beiden {π}-Bindungen beteiligt sind, bei den kleinen Stickstoff-Atomen stark überlappen. Deswegen braucht es einen hohen Energieaufwand, um diese Verbindung zu trennen und Stickstoff an andere Elemente zu binden. Hoch ist auch die erforderliche Aktivierungsenergie, die gegebenenfalls durch geeignete Katalysatoren verringert werden kann. Im Gegensatz dazu bildet Stickstoff nur sehr schwache Einfachbindungen. Als mittlere Bindungsenthalpie einer Stickstoff/Stickstoff-Einfachbindung lässt sich ein Wert von 158 kJ/mol angeben.
+
+Beispiele für kovalente Stickstoffverbindungen sind Ammoniak, Amine, Hydrazin und Hydroxylamin. Alle diese Verbindungen haben eine trigonale pyramidale Struktur und ein freies Elektronenpaar. Über dieses freie Elektronenpaar können sie als Nukleophile und als Basen reagieren.
+
+Reaktionen des Stickstoffs umfassen insbesondere Prozesse, bei denen Stickstoff in chemische Verbindungen eingebaut wird. Dazu zählen die Nitrierung, bei der eine Nitrogruppe in organische Verbindungen eingeführt wird, sowie die Aminierung, bei der Aminogruppen in Moleküle eingebracht werden. Weitere wichtige Reaktionen sind die Bildung von Ammoniak aus Stickstoff und Wasserstoff, die Umsetzung mit Metallen zu Nitriden sowie die Stickstofffixierung, bei der molekularer Stickstoff in reaktive Verbindungen überführt wird.
+
+Mit Erdalkalimetallen reagiert Stickstoff relativ leicht und vollständig, dabei mit Lithium sogar bei Raumtemperatur. Auch mit vielen anderen Metallen wie Aluminium, Titan, Vanadium und Chrom reagiert es bei starker Hitze zu Nitriden. Mit Wasserstoff reagiert es unter diesen Bedingungen zu Ammoniak und mit Sauerstoff zu Stickoxiden.
+
+Der Begriff Azotierung wird uneinheitlich verwendet und bezeichnet allgemein die Einführung von Stickstoff in eine Verbindung. In der technischen Chemie wird darunter häufig die Umsetzung von Calciumcarbid mit Stickstoff zu Calciumcyanamid (Kalkstickstoff) verstanden, welche ein typisches Beispiel für eine Azotierung darstellt:
+
+~~~
+\mathrm{CaC_2 + N_2 \longrightarrow \ Ca(CN)_2}
+\mathrm{\longrightarrow \ Ca^{2+}\ ^-N=C=N^- \ + C}
+~~~
+
+Davon zu unterscheiden ist die Diazotierung, bei der primäre aromatische Amine mit salpetriger Säure zu Diazoniumsalzen umgesetzt werden.
+
+# Allotrope
+
+Unter Normalbedingungen liegt Stickstoff nahezu ausschließlich als zweiatomiges Molekül N2 vor. Die beiden Atome sind durch eine Dreifachbindung miteinander verbunden, die zu den stärksten bekannten chemischen Bindungen zählt. Diese hohe Bindungsenergie verleiht molekularem Stickstoff seine große thermodynamische Stabilität und die vergleichsweise geringe Reaktionsfähigkeit. Erst unter hohen Drücken und Temperaturen entstehen weitere Modifikationen (Allotrope), bei denen sich sowohl die Anordnung der Moleküle als auch die chemische Bindung grundlegend verändern.
+
+Das diese Modifikationen beschreibende Phasendiagramm des Stickstoffs zählt zu den komplexesten aller Elemente. Im Bereich der molekularen Hochdruckphasen wurden bislang zahlreiche Modifikationen experimentell nachgewiesen, darunter {α}-, {β}-, {γ}-, {δ}-, {δ}*, {ε}-, {ζ}-, {κ}-, {λ}-, {ι}- und {θ}-Stickstoff. Diese unterscheiden sich vor allem durch ihre Kristallstruktur sowie die Orientierung der N2-Moleküle im Kristallgitter. Die Phasenübergänge werden durch Druck und Temperatur bestimmt und sind teilweise kinetisch gehemmt, wodurch mehrere Modifikationen metastabil über weite Druck- und Temperaturbereiche erhalten bleiben können.
+
+Bei weiter steigenden Drücken wird die Dreifachbindung der Stickstoffmoleküle zunehmend instabil. Vor der Ausbildung kristalliner polymerer Modifikationen entsteht häufig zunächst eine amorphe, nichtmolekulare Phase ({η}-Stickstoff). Obwohl theoretische Berechnungen den Übergang zu polymerem Stickstoff bereits bei Drücken um 50 GPa erwarten lassen, wird er experimentell aufgrund der hohen Aktivierungsbarriere meist erst oberhalb von etwa 100 GPa beobachtet. Durch Erwärmung kann diese kinetische Hemmung überwunden und die Bildung polymerer Phasen erleichtert werden.
+
+Die erste experimentell hergestellte polymere Modifikation war der kubisch-gauche-Stickstoff (cg-N), dessen Kristallstruktur ausschließlich aus über Einfachbindungen verknüpften Stickstoffatomen besteht. Da bei seiner Rückumwandlung in molekularen Stickstoff die in den Einfachbindungen gespeicherte Energie frei wird, gilt polymerer Stickstoff als potenzieller Hochenergiespeicher. Inzwischen wurden weitere polymere Modifikationen experimentell nachgewiesen, darunter eine dem schwarzen Phosphor strukturell ähnliche Schichtstruktur (bp-N) sowie weitere Hochdruckphasen, deren Stabilitätsbereiche Gegenstand aktueller Forschung sind. Für noch höhere Drücke sagen theoretische Berechnungen zusätzliche polymere Kristallstrukturen voraus, von denen bisher nur ein Teil experimentell bestätigt werden konnte.
+
+Daneben sind mit Tristickstoff N3, Tetrastickstoff N4 (nur im Mikrosekundenbereich existierende Spezies) und Oktastickstoff N8 (nur bei hohem Druck nachgewiesen) weitere allotrope Formen bekannt. Weitere Formen wie Bipentazol N10 wurden bisher nur theoretisch vorausgesagt.
+
+## Polymerer Stickstoff
+
+In einer Veröffentlichung im August 2004 gaben Forscher vom Max-Planck-Institut für Chemie in Mainz bekannt, dass sie unter Drücken von über 110 GPa bei einer Temperatur von über 2000 K eine neue farblose kristalline Form, sogenannter "polymerer Stickstoff" mit Einfachbindungen erzeugt haben. Diese Modifikation besitzt eine einzigartige kubische Struktur, die sogenannte "cubic gauche"-Struktur.
+
+Durch die hohe Instabilität sind die Einsatzmöglichkeiten begrenzt, man könnte sich polymeren Stickstoff aber zum Beispiel als Sprengstoff oder Energiespeicher vorstellen. Polystickstoff wäre dann (mit einer abgeschätzten Zersetzungsenthalpie von -9700 kJ{·}kg^-1) der stärkste synthetisierte nicht-nukleare Sprengstoff, wobei der hypothetische tetragonale Stickstoff (t-N) eine noch höhere Energiedichte aufweisen würde.
+
+Eine weitere, dem schwarzen Phosphor analoge polymere und als Schwarzer Stickstoff bezeichnete Form des Stickstoffs wurde 2020 beschrieben. Die Struktur enthält zweidimensionale Schichten, in denen die Stickstoffatome über ein einheitliches Zickzack-Muster vernetzt sind. Diese 2D-Schichten ähneln in ihren elektronischen Eigenschaften dem Graphen, so dass das Material für viele technische Anwendungen interessant sein könnte. Die Herstellung erfolgte durch Lasererhitzung von Stickstoff bei einem Druck von 140 GPa in einer Diamantzelle.
+
+## Hexastickstoff N6
+
+Ein internationales Forschungsteam berichtete 2025 in Nature erstmals über die Synthese von molekularem Hexanitrogen (N6), einem neuen metastabilen Stickstoff-Allotrop. Durch die Reaktion von Chlor oder Brom mit Silberazid (oder Natriumazid) bei Raumtemperatur über die Zwischenstufe Chlorazid und anschließender Stabilisierung in Argon-Matrizen bei 10 Kelvin gelang die Isolierung und Charakterisierung der Verbindung. Bei Raumtemperatur beträgt die Halbwertszeit der Verbindung nur 35,7 Millisekunden.
+
+Spektroskopische Analysen und Berechnungen bestätigten die Struktur. N6 setzt bei Zersetzung ausschließlich Stickstoff frei. Es wurde eine sehr hohe Zersetzungsenthalpie von -773,9 kJ{·}mol^-1 bzw. -9210 kJ{·}kg^-1 abgeschätzt, etwa doppelt so hoch wie die bekannter Sprengstoffe wie TNT oder HMX. Damit wäre Hexastickstoff (nach Polystickstoff) theoretisch der zweitstärkste nichtnukleare Sprengstoff.
+
+Die Autoren schlagen die Verbindung als möglichen Kandidaten für zukünftige Energiespeichermaterialien vor. Mit Blick auf die eher teure Herstellung, die geringe Temperaturstabilität bei der Handhabung und der schwer beherrschbaren Energiefreisetzung bei der Zersetzung besteht noch ein erheblicher Forschungsbedarf.
+
+## Atomarer Stickstoff
+
+Bei Einwirkung elektrischer Glimmentladungen unter vermindertem Druck spalten sich Stickstoffmoleküle teilweise unter Bildung von chemisch sehr reaktiven Stickstoffatomen (auch aktiver Stickstoff oder Strutt-Stickstoff genannt), was zuerst 1913 von John William Strutt beobachtet wurde. Diese Form bildet mit zahlreichen Metallen (wie zum Beispiel Quecksilber, Zink, Cadmium, Natrium und Magnesium) schon bei Raumtemperatur Nitride, ebenso mit Nichtmetallen wie Phosphor und Schwefel.
+
+# Isotope
+
+Es sind insgesamt 17 Isotope zwischen ^9N und ^25N sowie zwei weitere Isomere (^11N^m, ^16N^m) des Stickstoffs bekannt. Von diesen sind zwei, die Isotope ^14N und ^15N, stabil und kommen in der Natur vor. Das Isotop mit dem größeren Anteil an der natürlichen Isotopenzusammensetzung ist ^14N mit 99,636 %, ^15N hat einen Anteil von 0,364 %. Die langlebigsten instabilen Isotope sind ^13N, das mit einer Halbwertszeit von 9,965 Minuten durch {β}^+-Zerfall in ^13C übergeht, ^16N, das mit einer Halbwertszeit von 7,13 Sekunden durch {β}^--Zerfall zu ^16O zerfällt und ^17N, das mit einer Halbwertszeit von 4,17 Sekunden durch {β}^--Zerfall mit anschließender Neutronenemission zu ^16O übergeht. Alle anderen Isotope haben nur kurze Halbwertszeiten im Bereich von unter einer Sekunde oder weit darunter.
+
+Das ^15N-Isotop wurde 1929 von Stefan Meiring Naude entdeckt und schon wenige Jahre später von A. G. Norman und Chester Hamlin Werkman (1943) in ersten biologischen Feldversuchen eingesetzt. Auch heute noch wird dieses Isotop in ähnlicher Weise für biochemische Untersuchungen des Stickstoffstoffwechsels im Ackerboden oder in Pflanzen, aber auch bei der Umsetzung von Proteinen als Indikator eingesetzt. Der Anteil von ^15N am Stickstoff der Atmosphäre beträgt 0,3663 %.
+
+Anreichern kann man ^15N wie andere Isotope gasförmiger Stoffe zum Beispiel durch Thermodiffusionstrennung.
+
+# Verwendung
+
+## Stickstoffverbindungen und Haber-Bosch-Verfahren
+
+Die wichtigste technische Umsetzung von elementarem Stickstoff ist die Synthese von Ammoniak aus Stickstoff und Wasserstoff nach dem Haber-Bosch-Verfahren. Dabei reagiert Luftstickstoff unter erhöhtem Druck und bei erhöhter Temperatur an einem Katalysator mit Wasserstoff zu Ammoniak. Die weltweite Ammoniakproduktion betrug 2024 etwa 150 Millionen Tonnen. Rund 85 % des produzierten Ammoniaks werden zur Herstellung von Stickstoffdüngemitteln verwendet.
+
+Ammoniak ist außerdem ein wichtiger Ausgangsstoff für weitere Stickstoffverbindungen, insbesondere Harnstoff, Salpetersäure und deren Salze. Diese werden unter anderem zur Herstellung von Düngemitteln und Sprengstoffen eingesetzt.
+
+## Stickstoffgas
+
+Aufgrund seiner geringen chemischen Reaktivität wird gasförmiger Stickstoff häufig als Schutz- und Inertgas eingesetzt. Er dient unter anderem zur Inertisierung von Anlagen und Behältern, zum Schutz oxidationsempfindlicher Stoffe, als Schutzgas bei bestimmten Schweißverfahren sowie in der Lebensmittelverpackung. In der Halbleiterindustrie wird er ebenfalls als Schutz- und Spülgas verwendet.
+
+Darüber hinaus wird Stickstoff als Treib- und Packgas in Lebensmitteln eingesetzt. Als Lebensmittelzusatzstoff trägt er die Bezeichnung E 941.
+
+In Gasentladungsröhren diente früher Stickstoff zur Erzeugung von goldgelbem Licht. Heute sind sie nur noch selten für didaktische Zwecke im Einsatz. Eine Spezialanwendung sind Gasmoleküllaser im UV-Bereich, die als laseraktives Medium reinen Stickstoff verwenden.
+
+In den Handel kommt Stickstoffgas für industrielle und andere Anwendungen (zum Beispiel in der Medizin und dem Tauchen) in Gasflaschen (Bomben) unter einem Druck von 200-300 bar. Diese müssen in Europa seit 2006 mit einer schwarzen Flaschenschulter für Stickstoff gekennzeichnet sein.
+
+## Flüssigstickstoff
+
+Flüssiger Stickstoff wird aufgrund seines niedrigen Siedepunkts von -195,8 {°}C als Kältemittel in der Kryotechnik eingesetzt. Wichtige Anwendungen sind das Schockfrosten von Lebensmitteln, die kryogene Lagerung biologischer Proben sowie die Kryochirurgie. Darüber hinaus wird er zur Kühlung technischer Geräte, beispielsweise von Hochtemperatursupraleitern, und bei der kryogenen Zerkleinerung von Werkstoffen verwendet.
+
+# Sicherheitshinweise
+
+Obwohl Luft zu über 78 % aus Stickstoff besteht und Stickstoff ein Inertgas und somit ungiftig ist, müssen bei der Handhabung von gasförmigem Stickstoff in größeren Mengen Sicherheitsmaßnahmen getroffen werden - beispielsweise wenn aufgrund der Menge an Stickstoff die Gefahr besteht, dass Personen Arbeitsbereiche wie Maschinenräume betreten, welche aus Brandschutzgründen mit Stickstoffgas gefüllt sind, und durch Verdrängung kein oder nur eine ungenügende Menge an Sauerstoff für die Atmung vorhanden ist. Betritt eine Person einen solchen Bereich, kommt es zu einer heimtückischen, da durch die betroffene Person nicht bewusst wahrnehmbaren, normobaren Hypoxie durch Stickstoff, welche nach einigen Sekunden zu leichten Bewusstseinsstörungen gefolgt von Bewusstlosigkeit und nach wenigen Minuten zum Tod durch Erstickung führt. So kam es beispielsweise im Vorfeld der ersten Mission des Space Shuttle im März 1981 zum Tod zweier Techniker, welche einen aus Brandschutzgründen mit Stickstoff gefüllten Bereich in der Mobile Launcher Platform betreten hatten.
+
+Der Grund für diese Gefahr liegt darin, dass der menschliche Körper über keine hinreichend schnelle Sensorik im Glomus caroticum zur Erkennung der Unterversorgung mit Sauerstoff verfügt. Das Gefühl von Erstickung tritt bei einem Anstieg des Kohlendioxidgehalts im Blut auf, gefolgt von heftigem Atemreflex und Panik. Kann hingegen das Kohlendioxid in einer reinen Stickstoffatmosphäre problemlos abgeatmet werden, was in größeren mit Stickstoff gefüllten Räumen der Fall ist, kommt es zu keinem wahrnehmbaren Erstickungsgefühl und die Unterversorgung mit Sauerstoff führt zur vom Betroffenen nicht bewusst wahrnehmbaren Hypoxie.
+
+Daher müssen in Bereichen, in denen mit größeren Mengen Stickstoff hantiert wird und die potentielle Gefahr einer Erstickung beispielsweise bei Fehlfunktionen besteht, neben der nötigen Belüftung auch spezielle Warneinrichtungen vorhanden sein, die einen Sauerstoffmangel optisch oder akustisch anzeigen. Zusätzlich kann das Tragen einer persönlichen Schutzausrüstung nötig sein, welche das Unterschreiten des Sauerstoffgehalts unter einen Grenzwert rechtzeitig anzeigt.
+
+# Biologische Bedeutung und Stickstoffkreislauf
+
+Schon im 19. Jahrhundert erkannte man, dass ein großer Teil der pflanzlichen Materie Stickstoff enthält und er ein wichtiges Bauelement aller Lebewesen ist. Stickstoffhaltige Verbindungen spielen unter anderem bei der Speicherung genetischer Information, der Energieübertragung, dem Sauerstofftransport sowie der Signalübertragung im Nervensystem eine wichtige Rolle. Stickstoff ist Bestandteil zahlreicher biologischer Moleküle. Dazu gehören insbesondere Proteine, Nukleotide und Nukleinsäuren wie DNA und RNA sowie viele Coenzyme, Vitamine und weitere Naturstoffe. Als Bestandteil von Enzymen und anderen Proteinen ist er an zahlreichen Stoffwechselprozessen beteiligt.
+
+## Stickstofffixierung und Stickstoffkreislauf
+
+Obwohl elementarer Stickstoff den größten Anteil in der Luft der Erdatmosphäre ausmacht ist er aufgrund seiner stabilen Dreifachbindung für die meisten Lebewesen nicht unmittelbar verfügbar. Die Überführung des Luftstickstoffs in biologisch nutzbare Stickstoffverbindungen wird als Stickstofffixierung bezeichnet.
+
+Der Stickstoffkreislauf beschreibt die Umwandlung und den Austausch von Stickstoff zwischen Atmosphäre, Boden, Pflanzen, Tieren und Mikroorganismen. Dabei wird Luftstickstoff in Formen überführt, die von Pflanzen genutzt werden können, und gelangt nach dem Abbau organischer Substanzen wieder zurück in die Atmosphäre.
+
+Bestimmte Mikroorganismen sind in der Lage, Stickstoff zu binden und in biologisch verfügbare Stickstoffverbindungen umzuwandeln, indem sie ihn in ihre Körpersubstanz einbauen oder auch an Pflanzen abgeben. Die natürliche Stickstofffixierung erfolgt überwiegend durch bestimmte Bakterien und Archaeen, die mithilfe des Enzyms Nitrogenase molekularen Stickstoff zu Ammoniak reduzieren. Daneben wird Luftstickstoff durch abiotische Prozesse, insbesondere bei Blitzentladungen, in reaktive Stickstoffverbindungen überführt, die mit dem Niederschlag in Böden und Gewässer gelangen.
+
+Knöllchenbakterien dringen in die Wurzeln der sogenannten Leguminosen ein. Sie ernähren sich von den Assimilaten der Pflanze. Im Gegenzug versorgen sie die Wirtspflanze mit gebundenem Stickstoff, der überwiegend als Ammonium vorliegt. Die Reduktion des Luftstickstoffs zu Ammoniak erfolgt durch das Enzym Nitrogenase unter hohem Energieaufwand. Diese Lebensgemeinschaft ist eine Symbiose. Sie ermöglicht den Leguminosen die Besiedelung auch schlechter Standorte, weshalb der Mensch diese Pflanzen insbesondere im ökologischen Landbau zur Anreicherung des Bodens mit Stickstoff nutzt. Hier stellen Leguminosen die Hauptstickstoffquelle dar.
+
+Auch freilebende Mikroorganismen wie beispielsweise Bakterien der Gattung Azotobacter und Cyanobakterien können molekularen Stickstoff fixieren und zum Aufbau körpereigener organischer Stickstoffverbindungen nutzen. Freilebende Bakterien können dabei in der Erde zwischen 0,1 kg und mehr als 70 kg Stickstoff je Hektar und Jahr binden. Unter mitteleuropäischen Bedingungen beträgt die Stickstofffixierung durch freilebende, heterotrophe Bakterien 1-30 kg Stickstoff pro Hektar und Jahr. Sie wird zum Teil durch das Angebot an leicht zersetzbarer organischer Substanz im Boden begrenzt. Dabei tragen Azobacter, Clostridium und Klebsiella nur zu jeweils 0,3-0,5 kg/ha pro Jahr bei. Die Hauptmenge stammt von Cyanobakterien.
+
+Stickstoffverbindungen können auch durch natürliche Prozesse in der Atmosphäre entstehen. Die durchschnittlichen Stickstoffeinträge aus der Luft betragen in Deutschland etwa 28 kg/ha und Jahr, mit einer Variationsbreite von 5-132 kg. Diese stammen aus Stickoxiden die hauptsächlich bei Blitzentladungen, aber auch durch Meteoriten oder kosmische Strahlung in der Atmosphäre sowie durch die Verbrennung fossiler Brennstoffe gebildet werden. Letztendlich reagieren diese Oxide mit Regenwasser zu Salpetersäure und im Boden zu Nitraten. Atmosphärische Stickstoffeinträge können jedoch auch in Form von Ammoniak erfolgen, der sowohl aus natürlichen Quellen (wie zum Beispiel freilebenden Wiederkäuern und der Ammoniak-Entgasung aus kalkhaltigen Böden) als auch aus anthropogenen Quellen (Haustiere, Gülle und Abwasser-Ausbringung auf landwirtschaftliche Nutzflächen) stammen kann. In Waldgebieten beträgt der Eintrag von Stickstoff aus der Luft zwischen etwa 5 und 20 kg/ha und Jahr.
+
+Der Mensch führt heute deutlich mehr nutzbaren Stickstoff in die Biosphäre ein, als dies allein durch natürliche Prozesse geschehen würde und greift damit in den natürlichen Stickstoffkreislauf ein. So enthalten Autoabgase, die bei der Verbrennung fossiler Energieträger (Benzin, Diesel) entstehen, Stickstoffverbindungen die damit in die Atmosphäre freigesetzt werden. Darunter sind Stickoxide (NOx, vor allem Stickstoffdioxid NO2, aber auch Stickstoffmonoxid NO und andere NOx-Verbindungen). In der Vergangenheit wurden diese direkt in die Umgebung entlassen. Heutzutage besitzen Autos Katalysatoren (Drei-Wege-Katalysator), welche diese Verbindungen und damit den Eintrag in den Stickstoffkreislauf reduzieren: NOx wird im Katalysator zu Stickstoff reduziert, wobei jedoch in geringer Menge auch Ammoniak entsteht und ein Rest an Stickoxiden abgegeben wird. Der Ammoniak wird im Beisein von Wasser in Ammonium umgewandelt (Ammoniak/Ammonium-Gleichgewicht in angesäuerter Lösung: NH3 + H3O^+ {⇔} NH4^+ + H2O). Sowohl die oxidierten als auch die reduzierten Stickstoffverbindungen werden über die Luft verfrachtet und tragen zur Eutrophierung benachbarter Ökosysteme bei. Auch durch Düngemittel werden große Mengen zusätzlicher reaktiver Stickstoff in den Stickstoffkreislauf eingebracht. Die durch das Haber-Bosch-Verfahren möglich gewordene Nutzung des Stickstoff der Atmosphäre hat zur wesentlichen Ertragssteigerung landwirtschaftlicher Produktionen beigetragen. Zum heutigen Zeitpunkt wurde im Schnitt bereits jedes dritte Stickstoffatom in der Biosphäre einmal von der Düngemittelindustrie verarbeitet.
+
+## Stickstoff in Pflanzen
+
+Stickstoff wird in Pflanzen in Photosyntheseprodukte eingebaut, um unter anderem Eiweiße herzustellen, und fördert so das Wachstum. Eine wichtige Bedeutung kommt dem Stickstoff als essentieller Bestandteil der Desoxyribonukleinsäure und des Chlorophylls zu. Je nach Art liegt der Anteil der Trockensubstanz bei 2-6 % Stickstoff, oder bei durchschnittlich 1,5 %. Die Aufnahme des Stickstoffs durch Pflanzen erfolgt meist in Form von Ammonium- oder Nitratsalzen.
+
+Ein Stickstoffmangel wirkt sich insbesondere auf die Synthese von Nukleinsäuren und Proteinen aus, da die Bildung ihrer molekularen Bausteine - Nukleotide beziehungsweise Aminosäuren - erheblich beeinträchtigt wird. Stickstoff ist ein wesentlicher Bestandteil dieser Verbindungen. Die verminderte Proteinbiosynthese betrifft vor allem Enzyme, wodurch zahlreiche Stoffwechselprozesse negativ beeinflusst werden. So fallen betroffene Pflanzen (besonders in der Wachstums und Keimbildungsphase) durch kümmerlicher Wuchs und blassgrüne bis weiße Farbe der Blätter auf. Ältere Blätter werden chlorotisch, Vergilben und fallen vorzeitig ab. Auch (je nach Art) ein zu frühes Blühen (Notblüte) oder zu spätes Blühen können folge eines Stickstoffmangels sein.
+
+Ein Überschuss an Stickstoff kann das Pflanzenwachstum ebenfalls beeinträchtigen, häufig bereits bevor deutliche Schadenssymptome sichtbar werden. Hohe Konzentrationen von Nitrat- oder Ammoniumionen führen typischerweise zu dunkelgrünen Blättern, die unterschiedlich stark ausgeprägte Chlorosen und Nekrosen an den Blatträndern aufweisen. So verursacht ein Ammoniumüberschuss meist weißlich-braune Blattrandnekrosen, während bei einem Nitratüberschuss eher braune Verfärbungen auftreten. Häufig bildet sich zunächst ein chlorotischer Streifen zwischen dem weiterhin dunkelgrünen Blattgewebe und den nekrotischen Bereichen. Bei stark ausgeprägtem Überschuss können sich die Nekrosen, beginnend an älteren Blättern, über die gesamte Blattfläche ausbreiten. Weitere Anzeichen eines Stickstoffüberschusses sind ungewöhnlich große Blätter mit großzelligen, weich-schwammigen Geweben ohne ausgeprägte Blattrandchlorosen oder -nekrosen. Solche Pflanzen zeigen zudem eine erhöhte Anfälligkeit gegenüber Insekten, Pilzen, Bakterien und Wettereinflüsse. Ebenso kann es zu übermäßig starkem Triebwachstum kommen, beispielsweise bei Obstbäumen.
+
+# Nachweis
+
+Stickstoff, der in organisch gebundener Form vorliegt, kann bei der Elementaranalyse qualitativ mittels Lassaignescher Probe und quantitativ mittels der Stickstoffbestimmung nach Will-Varrentrapp, der Kjeldahlschen Stickstoffbestimmung und der Stickstoffbestimmung nach Dumas erfasst werden. Für anorganisch gebundenen Stickstoff werden als Nachweisreaktion die Kreuzprobe für Ammoniumionen oder die Ringprobe für Nitrationen durchgeführt. Der in Ammoniumsalzen gebundene Stickstoff lässt sich zudem quantitativ über ein Azotometer bestimmen.
+
+Bei der Kreuzprobe wird die feste Probe mit Natriumhydroxid versetzt. Enthält sie Ammoniumsalze, wird gasförmiger Ammoniak freigesetzt, der ein feuchtes Indikatorpapier blau färbt:
+
+~~~
+\mathrm{NH_4^+ + OH^- \longrightarrow NH_3 \uparrow + H_2O}
+~~~
+
+Zur Durchführung der Ringprobe wird die Probelösung (schwefelsauer, schwermetallfrei) mit frischer Eisen(II)-sulfat-Lösung versetzt und mit konzentrierter Schwefelsäure unterschichtet. An der Grenzfläche zwischen beiden Flüssigkeiten werden die Nitrationen zu Stickstoffmonoxid (NO) reduziert. Dieses lagert sich an überschüssige Eisen(II)-Ionen an und bildet einen rötlich-violetten bis braunen Komplex, der als "Ring" an der Phasengrenze im Reagenzglas sichtbar wird:
+
+Schritt 1:
+
+~~~
+\mathrm{3 \ Fe^{2+} + NO_3^- + 4 \ H^+ \longrightarrow 3 \ Fe^{3+} + NO + 2 \ H_2O}
+~~~
+
+sowie Schritt 2:
+
+~~~
+\mathrm{Fe^{2+} + NO + 5 \ H_2O \longrightarrow [Fe(H_2O)_5NO]^{2+}}
+~~~
+
+Instrumentelle Verfahren haben die klassischen nasschemischen Methoden weitgehend abgelöst. Der Gesamtstickstoffgehalt organischer Proben wird üblicherweise durch automatisierte Elementaranalyse bestimmt, bei der die Probe katalytisch verbrannt und der freigesetzte molekulare Stickstoff nach gaschromatographischer Abtrennung mit einem Wärmeleitfähigkeitsdetektor quantifiziert wird. Das Verfahren stellt eine instrumentelle Weiterentwicklung der Stickstoffbestimmung nach Dumas dar. Zur kontinuierlichen Überwachung gasförmiger Stickoxide sowie zur Bestimmung des Gesamtstickstoffs in Wasser- und Abgasproben dient die auf der Reaktion von Stickstoffmonoxid mit Ozon beruhende Chemilumineszenz-Detektion. Anorganische Stickstoffspezies lassen sich ionenchromatographisch oder photometrisch erfassen. Für Nitrit ist die Griess-Reaktion nach wie vor das am weitesten verbreitete photometrische Nachweisverfahren. Nitrat wird zuvor quantitativ zu Nitrit reduziert und anschließend ebenfalls mittels Griess-Reaktion bestimmt. Das Verfahren wird sowohl in der Umweltanalytik als auch in der Lebensmittel- und Bioanalytik eingesetzt. Für Herkunfts-, Authentizitäts- und Stoffwechseluntersuchungen wird das Verhältnis der stabilen Stickstoffisotope ^15N/^14N mittels Isotopenverhältnis-Massenspektrometrie bestimmt.
+
+# Verbindungen
+
+Stickstoff kommt in seinen Verbindungen in lückenloser Folge in den Oxidationsstufen -3 bis +5 vor, wobei die negativen Wertigkeiten in Verbindungen mit elektropositiven Elementen (zum Beispiel Wasserstoff) und die positiven Wertigkeiten in Verbindungen mit elektronegativen Elementen (zum Beispiel Sauerstoff) auftreten.
+
+## Ammoniak
+
+Ammoniak ist ein stark stechend riechendes, farbloses, wasserlösliches und giftiges Gas, das zu Tränen reizt und erstickend wirkt. Es ist der Grundstoff zur Herstellung anderer Stickstoffverbindungen, zum Beispiel Harnstoff, Ammoniumsalze wie Ammoniumnitrat und Ammoniumchlorid, Metallamide, Säureamide und Imide. Die Herstellung von Ammoniak erfolgt fast ausschließlich mit dem Haber-Bosch-Verfahren.
+
+## Nitride
+
+Stickstoff bildet mit anderen Elementen verschiedene Arten von Nitriden:
+
+Titannitrid hat eine Natriumchlorid-Kristallstruktur. Es dient für Beschichtungen, die die Lebensdauer von Produkten, zum Beispiel Werkzeugen, verlängern. Diese goldfarbenen Schichten sind üblicherweise sehr dünn.
+
+Siliciumnitrid tritt in drei Modifikationen ({α}-Si3N4, {β}-Si3N4 und {γ}-Si3N4) auf, die sich in ihrer Kristallstruktur unterscheiden. Es wird in der Halbleitertechnik und für Messspitzen von Rasterkraftmikroskopen verwendet.
+
+## Stickoxide
+
+Bei Oxidationsprozessen, zum Beispiel bei der Verbrennung von Benzin, Erdöl und Kohle entstehen Stickoxide. Stickstoffquelle kann die Luft oder der Brennstoff sein. Einige Stickoxide, zum Beispiel Stickstoffdioxid, Stickstoffmonoxid und Distickstofftetroxid, sind giftig, ätzend und gesundheitsschädlich. Stickstoffdioxid und Distickstofftetroxid sind teilweise für den sauren Regen verantwortlich. Distickstoffmonoxid (Lachgas) wird als Narkosemittel eingesetzt. Es schädigt die Ozonschicht und ist ein sehr starkes Treibhausgas.
+
+## Halogenide
+
+Stickstofftrifluorid ist bei erhöhten Temperaturen (>200 {°}C) ein starkes Oxidationsmittel. Es wird zur Herstellung von Halbleitern, Flachbildschirmen und Solarzellen verwendet. Iodstickstoff (Stickstofftriiodid) ist eine sehr instabile Verbindung, die hochexplosiv ist und bei Reibung, Schlag oder Erschütterung stark exotherm reagiert.
+
+## Säuren und deren Salze
+
+Salpetersäure ist eine starke Säure, die unter anderem zur Herstellung von Düngemitteln, Farbstoffen und Sprengstoffen verwendet wird. Die Salze der Salpetersäure sind die Nitrate. Ammoniumnitrat, Natriumnitrat, Kaliumnitrat und Calciumnitrat sind wichtige Düngemittel.
+
+Salpetrige Säure ist eine mittelstarke, instabile Säure, die bei Erwärmung in einer Disproportionierungsreaktion zu Salpetersäure, Stickstoffmonoxid und Wasser zerfällt:
+
+$\mathrm{3\ HNO_2 \ \longrightarrow \ HNO_3 + 2\ NO + H_2O}$
+
+Die Salze der Salpetrigen Säure sind die Nitrite. Natriumnitrit und Kaliumnitrit werden als Konservierungsmittel eingesetzt.
+
+Hyposalpetrige Säure ist eine schwache, instabile Säure, die bereits bei Zimmertemperatur zu Distickstoffmonoxid und Wasser zerfällt:
+
+$\mathrm{H_2N_2O_2 \longrightarrow H_2O + N_2O}$
+
+Stickstoffwasserstoffsäure ist eine instabile, hochexplosive, die Schleimhäute reizende, stechend riechende Flüssigkeit. Die Salze der Stickstoffwasserstoffsäure heißen Azide. Bleiazid wird als Initialsprengstoff verwendet.
+
+Weitere stickstoffhaltige Säuren sind Cyansäure, Isocyansäure und Knallsäure.
+
+## Weitere anorganische Verbindungen
+
+Cyanwasserstoff (Blausäure) ist eine farblose bis leicht gelbliche, brennbare, sehr flüchtige und wasserlösliche Flüssigkeit. Cyanwasserstoff und seine Salze, die Cyanide, zum Beispiel Kaliumcyanid und Natriumcyanid, sind hochgiftig. Ähnliches gilt für Hydrazin, das als Raketen- und Satellitentreibstoff und in Brennstoffzellen eingesetzt wird.
+
+## Organische Verbindungen
+
+Stickstoff ist Bestandteil zahlreicher organischer Verbindungen. Die daraus hervorgehende Organostickstoffchemie bildet ein wichtiges Teilgebiet der organischen Chemie. Aufgrund seiner Fähigkeit, drei kovalente Bindungen einzugehen und ein freies Elektronenpaar bereitzustellen, beeinflusst Stickstoff die Struktur, Reaktivität und die chemischen Eigenschaften vieler organischer Moleküle. Die Fähigkeit des Stickstoffs, stabile Bindungen sowohl zu Kohlenstoff als auch zu Wasserstoff und anderen Heteroatomen auszubilden, trägt wesentlich zur großen strukturellen Vielfalt organischer Stickstoffverbindungen bei. Hierzu gehören unter anderem Amine, Amide, Imine, Nitrile, Nitroverbindungen, Azoverbindungen sowie zahlreiche stickstoffhaltige Heterocyclen.
+
+Von besonderer biologischer Bedeutung sind Aminosäuren, Peptide und Proteine, deren Aminogruppen den Aufbau und die Funktion nahezu aller lebenden Organismen bestimmen. Ebenso enthalten die Nukleinbasen Adenin, Guanin, Cytosin, Thymin und Uracil Stickstoff; sie bilden als Bestandteile von Nukleosiden und Nukleotiden die Grundlage der DNA und RNA. Auch zahlreiche Coenzyme, Vitamine und andere Naturstoffe besitzen stickstoffhaltige Heterocyclen als strukturelles Grundgerüst.
+
+Stickstoffhaltige funktionelle Gruppen bestimmen darüber hinaus die Eigenschaften zahlreicher technisch wichtiger Verbindungen. Das freie Elektronenpaar des Stickstoffatoms verleiht insbesondere Aminen häufig basische Eigenschaften und ermöglicht die Bildung von Salzen, was unter anderem für die Löslichkeit und die pharmakologischen Eigenschaften vieler Arzneistoffe von Bedeutung ist. Amine und Amide dienen zudem als Ausgangsstoffe für Farbstoffe, Kunststoffe, Tenside und Arzneistoffe. Nitrile sind wichtige Zwischenprodukte der organischen Synthese und werden unter anderem zur Herstellung von Polymeren verwendet. Nitroverbindungen finden als Lösungsmittel, Synthesezwischenprodukte sowie in Treib- und Explosivstoffen Verwendung; bekannte Beispiele sind Nitromethan, Nitroglycerin und Trinitrotoluol. Azoverbindungen bilden die größte Klasse synthetischer Farbstoffe, während Diazoniumverbindungen zu den wichtigsten Zwischenprodukten der Farbstoffchemie zählen.
+
+Stickstoffhaltige Heterocyclen wie Pyridin, Pyrrol, Imidazol, Indol und Purin gehören zu den wichtigsten Grundstrukturen der organischen Chemie. Sie kommen in zahlreichen Naturstoffen, Arzneistoffen und biologisch aktiven Molekülen vor. Zu den stickstoffhaltigen Naturstoffen zählen außerdem die Alkaloide, beispielsweise Morphin und Coffein, die häufig eine ausgeprägte physiologische Wirkung besitzen.
+
+# Sonstiges
+
+In den Niederlanden gibt es in dem seit dem 10. Januar 2022 amtierenden Kabinett Rutte IV erstmals einen Minister für Natur und Stickstoff (er ist Minister ohne Geschäftsbereich).

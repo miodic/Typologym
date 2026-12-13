@@ -1,0 +1,204 @@
+title: Impuls
+qid: Q41273
+lang: de
+topic: physics
+revision: 268800012
+url: https://de.wikipedia.org/wiki/Impuls
+license: CC BY-SA 4.0
+
+Der Impuls ist eine grundlegende physikalische Größe, die den geradlinigen Bewegungszustand eines Objekts charakterisiert. Der Impuls ist umso größer, je größer die Masse und die Geschwindigkeit des Objektes ist. Damit steht der Impuls für das, was in der Umgangssprache unscharf mit "Schwung" und "Wucht" bezeichnet wird.
+
+Das Formelzeichen des Impulses ist meist $p$ (von lateinisch pellere 'stoßen oder treiben'). Die Einheit ist im Internationalen Einheitensystem [p] = kg{·}m{·}s^-1 = N{·}s.
+
+Im Unterschied zur kinetischen Energie ist der Impuls eine vektorielle Größe und hat damit einen Betrag und eine Richtung. Seine Richtung ist die Bewegungsrichtung des Objekts. Sein Betrag ist in der klassischen Mechanik durch das Produkt aus der Masse des Körpers und der Geschwindigkeit seines Massenmittelpunkts gegeben. In der relativistischen Mechanik gilt eine andere Formel, die für Geschwindigkeiten weit unterhalb der Lichtgeschwindigkeit näherungsweise mit der klassischen Formel übereinstimmt. Sie schreibt aber auch masselosen Objekten, die sich mit Lichtgeschwindigkeit bewegen, einen Impuls zu. Ein Beispiel dafür sind Photonen.
+
+Der Impuls eines ausgedehnten Körpers charakterisiert ausschließlich die Translationsbewegung seines Massenmittelpunkts. Eine Rotation um den Massenmittelpunkt wird durch den Eigendrehimpuls beschrieben. Der Impuls ist eine additive Größe. Der Gesamtimpuls eines Objekts mit mehreren Bestandteilen ist die Vektorsumme der Impulse seiner Teile.
+
+Der Impuls hängt, wie die Geschwindigkeit und die kinetische Energie, von der Wahl des Bezugssystems ab. In einem fest gewählten Inertialsystem ist der Impuls eine Erhaltungsgröße, das heißt: Ein Objekt, auf das von außen keine Kräfte wirken, behält seinen Gesamtimpuls nach Betrag und Richtung bei. Üben zwei Objekte wechselseitige Kräfte aufeinander aus, z. B. bei einem Stoßvorgang, ändern sich ihre beiden Impulse in entgegengesetzter Weise so, dass ihre vektorielle Summe erhalten bleibt. Die Größe, um die sich der Impuls für eines der Objekte ändert, wird als Impulsübertrag bezeichnet. Im Rahmen der klassischen Mechanik ist der Impulsübertrag unabhängig von der Wahl des Inertialsystems.
+
+Der Impulsbegriff entwickelte sich aus der Suche nach dem Maß für die in einem Objekt vorhandene "Menge an Bewegung", die aller Erfahrung nach bei allen inneren Prozessen erhalten bleibt. Daraus erklären sich die heute veralteten Bezeichnungen Bewegungsgröße oder Bewegungsmenge für den Impuls. Mit diesen Bezeichnungen konnte ursprünglich auch die kinetische Energie gemeint sein; erst Anfang des 19. Jahrhunderts wurden die Begriffe sauber unterschieden. Im Englischen wird der Impuls momentum genannt, während impulse den Impulsübertrag (Kraftstoß) bezeichnet.
+
+# Definition, Zusammenhänge mit Masse und Energie
+
+## Klassische Mechanik
+
+In der klassischen (nicht-relativistischen) Mechanik ist der Impuls $\vec p$ eines Punktteilchens gegeben durch das Produkt seiner Masse $m$ mit seiner Geschwindigkeit $\vec v$:
+
+~~~
+\vec p = m\vec v
+~~~
+
+Da die Masse eine skalare Größe ist, sind Impuls und Geschwindigkeit Vektoren mit gleicher Richtung. Um die Geschwindigkeit eines Körpers (nach Richtung oder Betrag) zu ändern, muss sein Impuls geändert werden, da die Masse in der klassischen Mechanik eine Erhaltungsgröße ist. Für die Änderung des Impulses ist eine Kraft $\vec F$ notwendig. Der Zusammenhang zwischen Kraft und Impuls lautet:
+
+~~~
+\frac{\mathrm d \vec{p}}{\mathrm d t} = m \cdot \frac{\mathrm d \vec{v}}{\mathrm d t} = \vec{F}
+~~~
+
+Die Kraft ist also die Ableitung des Impulses nach der Zeit $t$. Anschaulicher lässt sich dies umgeformt darstellen:
+
+~~~
+\vec{p}(t) = \vec{p}(t_0) + \int_{t_0}^{t} \vec{F} \mathrm{d} \tau
+~~~
+
+der Impuls zu einer Zeit $t$ ist der Impuls zur Zeit $t_0$ zuzüglich des zeitlichen Integrals über die in der Zwischenzeit wirkenden Kräfte.
+
+In einem System aus mehreren Punktteilchen ist der Gesamtimpuls die Summe aller einzelnen Impulse, das heißt:
+
+~~~
+\vec p_{\text{ges}} = \sum \vec p_i
+~~~
+
+Für solche Systeme gilt stets, dass der Gesamtimpuls gleich dem Impuls eines Massenpunkts im Massenmittelpunkt des Systems ist, der die Gesamtmasse des Systems auf sich vereint. Die Summe der Impulse der einzelnen Komponenten des Systems relativ zum Schwerpunkt verschwindet.
+
+Aus dem Zusammenhang zwischen dem Impuls eines Körpers und der auf ihn gewirkten Kraft resultiert für die verrichtete Beschleunigungsarbeit auch ein Zusammenhang zum Impuls:
+
+~~~
+W = \int\limits_{C} \vec F(\vec s)\cdot\mathrm d \vec s = \int\limits_{C} \vec F(\vec s)\,\mathrm dt \cdot \frac{\mathrm d\vec s}{\mathrm dt} = \int\limits_{C} \mathrm d\vec p\cdot \vec v = \frac{1}{m}\int\limits_{C} \mathrm d\vec p\cdot \vec p
+~~~
+
+Darin ist die Integrationsvariable $\vec s$ der Ortsvektor des Körpers, der den Weg $C$ entlanggeführt wird. Diese Beschleunigungsarbeit ist die kinetische Energie. Es folgt
+
+~~~
+E_{\text{kin}} = \frac{\vec p^{\,2}}{2\, m}= \frac{1}{2} m \cdot \vec v^{\,2}
+~~~
+
+## Spezielle Relativitätstheorie
+
+Nach der Relativitätstheorie ist der Impuls eines mit der Geschwindigkeit $v$ bewegten Körpers mit Masse $m>0$ durch
+
+~~~
+\vec p = \frac{m \cdot \vec v}{\sqrt{1-{v^2 \over c^2}}} = \gamma\cdot m \cdot\vec v\qquad
+\ \gamma = \frac{1}{\sqrt{1-{v^2 \over c^2}}}
+~~~
+
+gegeben. Darin ist $c$ die Lichtgeschwindigkeit und $\gamma$ der Lorentz-Faktor. Der Impuls hängt von der Geschwindigkeit nichtlinear ab, er steigt bei Annäherung an die Lichtgeschwindigkeit gegen Unendlich.
+
+Allgemeingültig ist die Energie-Impuls-Beziehung
+
+~~~
+E^2 - p^2\cdot c^2=m^2\cdot c^4.
+~~~
+
+Für Objekte mit Masse folgt:
+
+~~~
+E = \frac{m \cdot c^2}{\sqrt{1-{v^2 \over c^2}}}
+~~~
+
+Für $v=0$ folgt $p=0$ und $E=m\cdot c^2$ (Ruheenergie).
+
+Objekte ohne Masse, zum Beispiel Photonen, bewegen sich stets mit Lichtgeschwindigkeit. Für diese folgt aus der Energie-Impuls-Beziehung
+
+~~~
+E = p\cdot c
+~~~
+
+und damit ergibt sich für sie der Impuls
+
+~~~
+p = {E \over c}.
+~~~
+
+## Elektromagnetisches Feld
+
+Ein elektromagnetisches Feld mit elektrischer Feldstärke $\vec E$ und magnetischer Feldstärke $\vec H$ hat die Energiedichte
+
+~~~
+u= \frac{1}{2}\varepsilon_0 E^2+\frac{1}{2}\mu_0 H^2.
+~~~
+
+Dazu gehören die Energiestromdichte (Poynting-Vektor)
+
+~~~
+\vec{S} = \vec{E}\times\vec{H}
+~~~
+
+und die Impulsdichte
+
+~~~
+\vec{g} = \frac{1}{c^2}\vec{E}\times\vec{H}.
+~~~
+
+Über ein bestimmtes Volumen integriert ergeben diese drei Ausdrücke die Energie $E$, den Energiestrom und den Impuls $p$, die mit dem gesamten in diesem Volumen befindlichen Feld verbunden sind. Für fortschreitende ebene Wellen ergibt sich wieder $E = p\,c$.
+
+# Geschichte
+
+Der Impulsbegriff wurde von Isaac Newton eingeführt: Er schreibt in den Principia Mathematica:
+
+Mit "Größe der Materie" ist die Masse gemeint, mit "Größe der Bewegung" der Impuls. Die "Vereinigung" entspricht der Multiplikation. In die moderne Formelsprache übersetzt heißt der Text
+
+~~~
+p = vm
+~~~
+
+was, bis auf die Vektorrechnung, der Definition des Impulses in der klassischen (Newton'schen) Mechanik entspricht.
+
+# Impulserhaltung
+
+In einem Inertialsystem ist der Impuls eine Erhaltungsgröße. In einem physikalischen System, auf das keine äußeren Kräfte wirken (in diesem Zusammenhang auch als abgeschlossenes System bezeichnet), bleibt die Summe aller Impulse der zum System gehörenden Bestandteile konstant.
+
+Der anfängliche Gesamtimpuls ist dann also auch gleich der Vektorsumme der zu irgendeinem späteren Zeitpunkt vorhandenen Einzelimpulse. Stöße und andere Vorgänge innerhalb des Systems, bei denen sich die Geschwindigkeiten der Bestandteile ändern, enden stets so, dass dieses Prinzip nicht verletzt wird (siehe Kinematik (Teilchenprozesse)).
+
+Die Impulserhaltung gilt auch beim unelastischen Stoß. Dabei nimmt durch plastische Verformung oder andere Prozesse die kinetische Energie zwar ab, aber der Impulserhaltungssatz ist vom Energieerhaltungssatz unabhängig und gilt sowohl bei elastischen als auch bei unelastischen Stößen.
+
+# Kraftstoß
+
+Wirkt eine Kraft eine gewisse Zeit auf einen Körper, so spricht man von einem Kraftstoß. Der Kraftstoß bewirkt nach dem Zweiten Newtonschen Gesetz eine Impulsänderung des Körpers.
+
+Ist die Kraft $\vec F$ im Zeitintervall $\Delta t :=t_2-t_1$ (mit $t_1<t_2$) konstant, so kann die Impulsänderung $\Delta \vec p:=\vec p(t_1)-\vec p (t_2)$ berechnet werden als
+
+~~~
+\Delta \vec p = \vec F \, \Delta t
+~~~
+
+Im allgemeinen Fall ist $\vec F$ zeitabhängig und die Impulsänderung durch das Zeitintegral über die Kraft zu ermitteln:
+
+~~~
+\Delta \vec p = \int_{t_1}^{t_2} \vec F(t) \, \mathrm{d}t
+~~~
+
+Der Zusammenhang zwischen Impulsänderung und verstrichener Zeit beträgt dann
+
+~~~
+\Delta \vec p = \overline F \, \Delta t
+~~~
+
+Dabei ist $\overline F:=\frac{1}{\Delta t}\int_{t_1}^{t_2} \vec F(t) \, \mathrm{d}t$ die mittlere Kraft, die im Zeitintervall $\Delta t$ auf den Körper wirkt.
+
+# Impuls im Lagrange- und Hamilton-Formalismus
+
+Im Lagrange- und Hamilton-Formalismus wird der generalisierte Impuls eingeführt; die drei Komponenten des Impulsvektors zählen zum generalisierten Impuls; aber auch beispielsweise der Drehimpuls.
+
+Im Hamilton-Formalismus und in der Quantenmechanik ist der Impuls die zum Ort kanonisch konjugierte Variable. Der (generalisierte) Impuls wird in diesem Zusammenhang auch als kanonischer Impuls bezeichnet. Die möglichen Paare $(q,p)$ von generalisierten Ortskoordinaten $q$ und kanonischen Impulsen $p$ eines physikalischen Systems bilden in der hamiltonschen Mechanik den Phasenraum.
+
+In Magnetfeldern enthält der kanonische Impuls eines geladenen Teilchens einen zusätzlichen Term, der mit dem Vektorpotential des B-Felds in Zusammenhang steht (siehe Generalisierter Impuls).
+
+# Impuls in strömenden Medien
+
+Bei kontinuierlich verteilter Masse, wie beispielsweise in der Strömungsmechanik, enthält ein kleines Gebiet um den Punkt $\vec{x}$ die Masse $\rho(t,\vec{x})\,\mathrm d^3 x.$ Dabei ist $\mathrm d^3 x$ das Volumen des Gebietes. $\rho(t,\vec{x})$ ist die Massendichte und $\vec{x} =(x_1,x_2,x_3)$ der Ortsvektor (Komponenten nummeriert). Sie kann sich mit der Zeit $t$ ändern.
+
+Wenn diese Masse sich mit der Geschwindigkeit $\vec{v}(t,\vec{x})$ bewegt, hat sie den Impuls $\rho(t,\vec{x})\,\vec{v}(t,\vec{x})\,\mathrm d^3 x$. Dividiert durch das Volumen ergibt sich die Impulsdichte als Massendichte mal Geschwindigkeit: $\rho\, \vec{v}$.
+
+Wegen der Impulserhaltung gilt für die Impulsdichte an einem festen Ort die Kontinuitätsgleichung
+
+~~~
+\frac{ \partial (\rho\, \vec{v}) }{\partial t} = \vec{f} - \sum_{i=1}^3 \frac{\partial}{\partial x_i} (\rho\, \vec{v}\,v_i),
+~~~
+
+die besagt, dass sich die zeitliche Änderung der Impulsdichte zusammensetzt aus der auf das Volumenelement wirkende Kraftdichte (zum Beispiel der Gradient des Drucks oder das Gewicht, $\vec{f}_{\text{Gravitation}}=\rho\, \vec{g}$) und dem Impulsstrom in das Gebiet hinein und heraus.
+
+Die Eulerschen Gleichungen sind das System von partiellen Differentialgleichungen, das zusammen mit Impulserhaltung und Energieerhaltung die Zeitentwicklung eines kontinuierlichen Systems zulässt. Die Navier-Stokes-Gleichungen erweitern diese Gleichungen, indem sie zusätzlich Viskosität beschreiben.
+
+Bemerkenswert an der Eulerschen Gleichung ist, dass es für den Impuls eine Erhaltungsgleichung gibt, für die Geschwindigkeit aber nicht. In der klassischen Mechanik spielt das keine besondere Rolle, da es den einfachen skalaren Zusammenhang $\vec p = m \vec v$ gibt. In den relativistischen Eulergleichungen hingegen mischt in jede Vektorkomponente der Lorentz-Faktor, der von $\vec v^2$ abhängt. Deswegen ist die Rekonstruktion des Geschwindigkeitsvektors (primitive Variablen) aus dem System von relativistischer Masse, Impuls und Energiedichte (konservierte Variablen) in der Regel mit der Lösung eines nichtlinearen Gleichungssystems verbunden.
+
+# Impuls in der Quantenmechanik
+
+In der Quantenmechanik spielt der Impuls eine entscheidende Rolle. Für Impuls- und Ortsbestimmung gilt die heisenbergsche Unschärferelation, nach der ein Teilchen nicht zugleich einen genauen Impuls und einen genauen Ort haben kann. Der Welle-Teilchen-Dualismus erfordert, bei quantenmechanischen Objekten gleichzeitig ihre Wellen- und Teilchennatur in Betracht zu ziehen. Während ein wohldefinierter Ort, aber ein wenig definierter Impuls intuitiv besser zum Teilchenverständnis passt, ist ein wohldefinierter Impuls (der Wellenvektor) eher eine Eigenschaft der Welle. Die Dualität bildet sich mathematisch darin ab, dass man die kanonische Quantenmechanik entweder im Ortsraum oder Impulsraum betreiben kann (auch Ortsdarstellung und Impulsdarstellung genannt). Je nach Darstellung ist der Impulsoperator dann ein gewöhnlicher Messoperator, oder es handelt sich um einen Differentialoperator. In beiden Beschreibungen bewirkt die Messung des Impulses die Delokalisierung des Objektes. Bei exakter Messung ist die Delokalisierung vollständig.
+
+Die Zustände mit wohlbestimmtem Impuls heißen Eigenzustände des Impulsoperators. Ihre Wellenfunktionen sind ebene Wellen mit der Wellenlänge
+
+~~~
+\lambda=\frac{h}{p},
+~~~
+
+wobei $h$ die Planck-Konstante ist. Die De-Broglie-Wellenlänge $\lambda$ von Materiewellen freier Teilchen ist also durch den Impuls bestimmt.

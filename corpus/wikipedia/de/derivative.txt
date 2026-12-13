@@ -1,0 +1,1179 @@
+title: Differentialrechnung
+qid: Q29175
+lang: de
+topic: mathematics
+revision: 272040481
+url: https://de.wikipedia.org/wiki/Differentialrechnung
+license: CC BY-SA 4.0
+
+Die Differential- oder Differenzialrechnung ist ein wesentlicher Bestandteil der Analysis und damit ein Gebiet der Mathematik. Zentrales Thema der Differentialrechnung ist die Berechnung lokaler Veränderungen von Funktionen. Während eine stetige Funktion ihren Eingabewerten kontinuierlich gewisse Ausgangswerte zuordnet, wird durch die Differentialrechnung ermittelt, wie stark sich die Ausgabewerte nach sehr kleinen Veränderungen der Eingabewerte ändern. Sie ist eng verwandt mit der Integralrechnung, mit der sie gemeinsam unter der Bezeichnung Infinitesimalrechnung zusammengefasst wird.
+
+Die Ableitung einer Funktion dient der Darstellung lokaler Veränderungen einer Funktion und ist gleichzeitig Grundbegriff der Differentialrechnung. Anstatt von der Ableitung spricht man auch vom Differentialquotienten, dessen geometrische Entsprechung die Tangentensteigung ist. Die Ableitung ist nach der Vorstellung von Leibniz der Proportionalitätsfaktor zwischen infinitesimalen Änderungen des Eingabewertes und den daraus resultierenden, ebenfalls infinitesimalen Änderungen des Funktionswertes. Eine Funktion wird als differenzierbar bezeichnet, wenn ein solcher Proportionalitätsfaktor existiert. Äquivalent wird die Ableitung in einem Punkt als die Steigung derjenigen linearen Funktion definiert, die unter allen linearen Funktionen die Änderung der Funktion am betrachteten Punkt lokal am besten approximiert. Entsprechend wird mit der Ableitung in dem Punkt eine lineare Näherung der Funktion gewonnen. Die Linearisierung einer möglicherweise komplizierten Funktion hat den Vorteil, dass eine einfacher behandelbare Funktion entsteht als die ursprüngliche Funktion.
+
+In vielen Fällen ist die Differentialrechnung ein unverzichtbares Hilfsmittel zur Bildung mathematischer Modelle, die die Wirklichkeit möglichst genau abbilden sollen, sowie zu deren nachfolgender Analyse.
+
+In der Sprache der Geometrie ist die Ableitung eine verallgemeinerte Steigung. Der geometrische Begriff Steigung ist ursprünglich nur für lineare Funktionen definiert, deren Funktionsgraph eine Gerade ist. Die Ableitung einer beliebigen Funktion an einer Stelle $x_0$ kann man als die Steigung der Tangente im Punkt $(x_0,f(x_0))$ des Graphen von $f$ definieren.
+
+In der Sprache der Arithmetik schreibt man $f'(x)$ für die Ableitung einer Funktion $f$ an der Stelle $x$. Sie gibt an, um welchen Faktor von $\Delta x$ sich $f(x)$ ungefähr ändert, wenn sich $x$ um einen "kleinen" Betrag $\Delta x$ ändert. Für die exakte Formulierung dieses Sachverhalts wird der Begriff Grenzwert oder Limes verwendet.
+
+# Einführung
+
+## Heranführung anhand eines Beispiels
+
+Fährt ein Auto auf einer Straße, so kann anhand dieses Sachverhalts eine Tabelle erstellt werden, in der zu jedem Zeitpunkt die Strecke, die seit dem Beginn der Aufzeichnung zurückgelegt wurde, eingetragen wird. In der Praxis ist es zweckmäßig, eine solche Tabelle nicht zu engmaschig zu führen, d. h. zum Beispiel in einem Zeitraum von 1 Minute nur alle 3 Sekunden einen neuen Eintrag zu machen, was lediglich 20 Messungen erfordern würde. Jedoch kann eine solche Tabelle theoretisch beliebig engmaschig gestaltet werden, wenn jeder Zeitpunkt berücksichtigt werden soll. Dabei gehen die vormals diskreten, also mit einem Abstand behafteten, abzählbaren Daten in ein Kontinuum über. Die Gegenwart wird dann als Zeitpunkt, d. h. als ein unendlich kurzer Zeitabschnitt, interpretiert. Gleichzeitig hat das Auto aber zu jedem Zeitpunkt eine theoretisch bekannte Strecke zurückgelegt, und wenn es nicht bis zum Stillstand abbremst oder gar zurück fährt, wird die Strecke kontinuierlich ansteigen, also zu keinem Zeitpunkt dieselbe sein wie zu einem anderen.
+
+Die Motivation hinter dem Begriff der Ableitung einer Weg-Zeit-Kurve oder -Funktion ist, dass nun angegeben werden kann, wie schnell sich das Auto zu einem momentanen Zeitpunkt bewegt. Aus einem Weg-Zeit-Verlauf soll also der passende Geschwindigkeit-Zeit-Verlauf abgeleitet werden. Hintergrund ist, dass die Geschwindigkeit ein Maß dafür ist, wie stark sich die zurückgelegte Strecke im Laufe der Zeit ändert. Bei einer hohen Geschwindigkeit ist ein starker Anstieg in der Kurve zu sehen, während eine niedrige Geschwindigkeit zu wenig Veränderung führt. Da jedem Messpunkt auch eine Strecke zugeordnet wurde, sollte eine solche Analyse grundsätzlich möglich sein, denn mit dem Wissen über die zurückgelegte Strecke $\Delta s$ innerhalb eines Zeitintervalls $\Delta t$ gilt für die Geschwindigkeit
+
+~~~
+v=\frac{\Delta s}{\Delta t}.
+~~~
+
+Sind also $t_0$ und $t_1$ zwei unterschiedliche Zeitpunkte, so lautet "die Geschwindigkeit" des Autos im Zeitintervall zwischen diesen
+
+~~~
+v=\frac{s(t_1) - s(t_0)}{t_1 - t_0}.
+~~~
+
+Die Differenzen in Zähler und Nenner müssen gebildet werden, da man sich nur für die innerhalb eines bestimmten Zeitintervalls $t_1-t_0$ zurückgelegte Strecke $s(t_1)-s(t_0)$ interessiert. Dennoch liefert dieser Ansatz kein vollständiges Bild, da zunächst nur Geschwindigkeiten für Zeitintervalle mit auseinander liegendem Anfangs- und Endpunkt gemessen wurden. Eine momentane Geschwindigkeit, vergleichbar mit einem Blitzerfoto, hingegen bezöge sich auf ein unendlich kurzes Zeitintervall. Dementsprechend ist der oben stehende Begriff "Geschwindigkeit" durch "durchschnittliche Geschwindigkeit" zu präzisieren. Auch wenn mit echten Zeitintervallen, also diskreten Daten, gearbeitet wird, vereinfacht sich das Modell insofern, als für ein Auto innerhalb der betrachteten Intervalle keine schlagartige Ortsänderung und keine schlagartige Geschwindigkeitsänderung möglich ist. (Auch eine Vollbremsung benötigt Zeit, und zwar länger als die Zeit, in der die Reifen quietschen.) Damit ist auch in der Zeichnung der stillschweigend durchgehend eingetragene Kurvenzug ohne Sprung und ohne Knick gerechtfertigt.
+
+Soll hingegen zu einem "perfekt passenden" Geschwindigkeit-Zeit-Verlauf übergegangen werden, so muss der Terminus "durchschnittliche Geschwindigkeit in einem Zeitintervall" durch "Geschwindigkeit zu einem Zeitpunkt" ersetzt werden. Dazu muss zunächst ein Zeitpunkt $t_0$ gewählt werden. Die Idee ist nun, "ausgedehnte Zeitintervalle" in einem Grenzwertprozess gegen ein unendlich kurzes Zeitintervall laufen zu lassen und zu studieren, was mit den betroffenen durchschnittlichen Geschwindigkeiten passiert. Obwohl der Nenner $t_1-t_0$ dabei gegen 0 strebt, ist dies anschaulich kein Problem, da sich das Auto in kürzer werdenden Zeitabschnitten bei stetigem Verlauf immer weniger weit bewegen kann, womit sich Zähler und Nenner gleichzeitig verkleinern und im Grenzprozess ein unbestimmter Ausdruck "$\tfrac00$" entsteht. Dieser kann unter Umständen als Grenzwert Sinn ergeben, beispielsweise drücken
+
+~~~
+\tfrac{5\ \mathrm{Meter}}{\mathrm{Sekunde}}\ \text{ und }\ \tfrac{5\ \mathrm{Millimeter}}{\mathrm{Millisekunde}}\ \text{ und }\ \tfrac{5\ \mathrm{Nanometer}}{\mathrm{Nanosekunde}}\ \text{ usw.}
+~~~
+
+exakt dieselben Geschwindigkeiten aus. Nun gibt es zwei Möglichkeiten beim Studium der Geschwindigkeiten. Entweder, sie lassen in dem betrachteten Grenzwertprozess keine Tendenz erkennen, sich einem bestimmten endlichen Wert anzunähern. In diesem Fall kann der Bewegung des Autos keine zum Zeitpunkt $t_0$ gültige Geschwindigkeit zugeordnet werden, d. h., der Ausdruck "$\tfrac00$" hat hier keinen eindeutigen Sinn. Gibt es hingegen eine zunehmende Stabilisierung in Richtung auf einen festen Wert, so existiert der Grenzwert
+
+~~~
+\frac{\mathrm ds}{\mathrm dt} (t_0) := \lim_{t_1 \to t_0} \frac{s(t_1) - s(t_0)}{t_1 - t_0} = \lim_{\Delta t \to 0} \frac{s(t_0+\Delta t) - s(t_0)}{\Delta t}
+~~~
+
+und drückt die exakt im Zeitpunkt $t_0$ bestehende Geschwindigkeit aus. Der unbestimmte Ausdruck "$\tfrac00$" nimmt in diesem Fall einen eindeutigen Wert an. Die dabei entstehende Momentangeschwindigkeit wird auch als Ableitung von $s$ an der Stelle $t_0$ bezeichnet; für diese wird häufig das Symbol $s'(t_0)$ benutzt. Mit dem Grenzwert wird die Momentangeschwindigkeit zu einem beliebigen Zeitpunkt definiert als
+
+~~~
+v=\frac{\mathrm ds}{\mathrm dt}.
+~~~
+
+## Prinzip der Differentialrechnung
+
+Das Beispiel des letzten Abschnitts ist dann besonders einfach, wenn die Zunahme der zurückgelegten Strecke mit der Zeit gleichförmig, also linear verläuft. Dann liegt speziell eine Proportionalität zwischen der Veränderung der Strecke und der Veränderung der Zeit vor. Die relative Veränderung der Strecke, also ihre Zunahme im Verhältnis zur Zunahme der Zeit, ist bei dieser Bewegung immer gleichbleibend. Die mittlere Geschwindigkeit ist zu jedem Zeitpunkt auch die momentane Geschwindigkeit. Beispielsweise legt das Auto zwischen 0 und 1 Sekunden eine gleich lange Strecke zurück wie zwischen 9 und 10 Sekunden und die zehnfache Strecke zwischen 0 und 10 Sekunden. Als Proportionalitätsfaktor über den ganzen Weg gilt die konstante Geschwindigkeit $v$, wobei sie im nebenstehenden Bild $v=2\,\mathrm{m/s}$ beträgt. Die zwischen beliebig weit auseinanderliegenden Zeitpunkten $t$ und $t+\Delta t$ zurückgelegte Strecke beträgt
+
+~~~
+\Delta s=s(t+\Delta t)-s(t) =v\cdot(t+\Delta t) -v\cdot t =v\cdot\Delta t
+~~~
+
+Allgemein bewegt sich das Auto in der Zeitspanne $\Delta t$ um die Strecke $\Delta s=v\,\Delta t$ vorwärts. Speziell bei $\Delta t =5\,\mathrm s$ ergibt sich ein Wegstück $\Delta s =v\,\Delta t =2\,\mathrm{\tfrac ms\cdot 5\,s =10\,m}$.
+
+Falls der Startwert bei $t=0$ nicht $s(0)=0$ sondern $s(0) = c\neq 0$ beträgt, ändert dies nichts, da sich in der Beziehung $s=v\,t+c$ die Konstante $c$ durch die Differenzbildung aus $\Delta s$ stets heraussubtrahiert. Auch anschaulich ist dies bekannt: Die Startposition des Autos ist unerheblich für seine Geschwindigkeit.
+
+Werden statt der Variablen $t$ und $s$ allgemein die Variablen $x$ und $y$ betrachtet, so lässt sich also festhalten:
+
+Schwieriger wird es, wenn eine Bewegung nicht gleichförmig verläuft. Dann ist das Diagramm der Zeit-Strecken-Funktion nicht geradlinig. Für derartige Verläufe muss der Ableitungsbegriff erweitert werden. Denn es gibt keinen Proportionalitätsfaktor, der überall die lokale relative Veränderung ausdrückt. Als einzig mögliche Strategie ist die Gewinnung einer linearen Näherung für die nicht-lineare Funktion gefunden worden, zumindest an einer interessierenden Stelle. (Im nächsten Bild ist das die Stelle $x = 1$.) Damit wird das Problem auf eine wenigstens an dieser Stelle lineare Funktion zurückgeführt. Die Methode der Linearisierung ist die Grundlage für den eigentlichen Kalkül der Differentialrechnung. Sie ist in der Analysis von sehr großer Bedeutung, da sie dabei hilft, komplizierte Vorgänge lokal auf leichter verständliche Vorgänge, nämlich lineare Vorgänge, zu reduzieren.
+
+Die Strategie soll exemplarisch an der nicht-linearen Funktion $f(x) = x^2$ erläutert werden. Die Tabelle zeigt Werte für diese Funktion und für ihre Näherungsfunktion an der Stelle $x=1$, das ist $g(x)=2x-1$. Darunter enthält die Tabelle die Abweichung der Näherung von der ursprünglichen Funktion. (Die Werte sind negativ, weil in diesem Fall die Gerade immer unter der Kurve liegt - außer im Berührpunkt.) In der letzten Zeile steht der Betrag der relativen Abweichung, das ist die Abweichung bezogen auf die Entfernung der Stelle $x$ vom Berührpunkt bei $x=1$. Diese kann am Berührpunkt nicht berechnet werden. Aber die Werte in der Umgebung zeigen, wie sich die relative Abweichung einem Grenzwert nähert, hier dem Wert null. Diese Null bedeutet: Selbst wenn sich $x$ ein wenig (infinitesimal) vom Berührpunkt entfernt, entsteht noch kein Unterschied zwischen $g(x)$ und $f(x)$.
+
+Die lineare Funktion $g(x)$ ahmt das Verhalten von $f(x)$ nahe der Stelle $x=1$ gut nach (besser als jede andere lineare Funktion). Die relative Veränderung $\tfrac{\Delta g}{\Delta x}$ hat überall den Wert $m=2$. Die nicht so einfach zu ermittelnde relative Veränderung $\tfrac{\Delta f}{\Delta x}$ stimmt aber im Berührpunkt mit dem Wert $m=2$ überein.
+
+Es lässt sich also festhalten:
+
+Während im Beispiel oben (Fahrzeugbewegung) für die durchschnittliche Geschwindigkeit die Zeitspanne $\Delta t$ angemessen willkürlich gewählt werden kann, ist die momentane Geschwindigkeit, wenn sie veränderlich ist, nur für kleine $\Delta t$ angebbar. Wie klein $\Delta t$ gewählt werden muss, hängt ab von der Anforderung an die Qualität der Näherung. In mathematischer Perfektion wird sie infinitesimal. Bei dieser wird für die relative Veränderung (wie schon oben angegeben) anstelle des Differenzenquotienten $\tfrac{\Delta y}{\Delta x}$ der Differenzialquotient $\tfrac{\mathrm dy}{\mathrm dx}$ geschrieben (in vereinfachter Schreibweise $y'$ oder $f'$).
+
+Die Gewinnung der linearen Näherung einer nicht-linearen Funktion an einer bestimmten Stelle ist zentrale Aufgabe des Kalküls der Differentialrechnung. Bei einer mathematisch angebbaren Funktion (im Beispiel war das $f(x) = x^2$) sollte sich die Ableitung ausrechnen lassen. Im Idealfall ist diese Berechnung sogar so allgemein, dass sie auf alle Punkte des Definitionsbereichs angewendet werden kann. Im Falle von $f(x) = x^2$ besitzt jede Stelle $x$ als beste lineare Näherung die Steigung $m = 2x$. Mit der Zusatzinformation, dass die lineare Funktion mit der Kurve im Punkt $(x_0, f(x_0))$ übereinstimmen muss, kann dann die vollständige Funktionsgleichung der linearen Näherungsfunktion aufgestellt werden.
+
+Der Ansatz zur Bestimmung des Differentialquotienten liegt in der Berechnung des Grenzwerts (wie oben bei der momentanen Geschwindigkeit):
+
+~~~
+\lim_{\Delta x\to 0} \frac{f(x_0 + \Delta x) - f(x_0)}{\Delta x} = f'(x_0)\quad
+\quad \lim_{h\to 0} \frac{f(x + h) - f(x)}h = f'(x).
+~~~
+
+Bei einigen elementaren Funktionen wie Potenzfunktion, Exponentialfunktion, Logarithmusfunktion oder Sinusfunktion ist jeweils der Grenzwertprozess durchgeführt worden. Dabei ergibt sich jeweils eine Ableitungsfunktion. Darauf aufbauend sind Ableitungsregeln für die elementaren und auch für weitere Funktionen wie Summen, Produkte oder Verkettungen elementarer Funktionen aufgestellt worden.
+
+Damit werden die Grenzübergänge nicht in jeder Anwendung neu vollzogen, sondern für die Rechenpraxis werden Ableitungsregeln angewendet. Die "Kunst" der Differentialrechnung besteht "nur" darin, kompliziertere Funktionen zu strukturieren und auf die Strukturelemente die jeweils zutreffende Ableitungsregel anzuwenden. Ein Beispiel folgt weiter hinten.
+
+## Berechnung von Grenzwerten
+
+Jeder Differenzialquotient an einer vorgesehenen Stelle erscheint als unbestimmter Ausdruck vom Typ "$\tfrac00$". Zu seiner Berechnung wird vom Differenzenquotient ausgegangen, und dessen Verhalten in der Umgebung der vorgesehenen Stelle wird dahingehend untersucht, ob er die Tendenz hat, einen bestimmten Wert anzunehmen. Einige Grenzwerte, die für Ableitungsregeln benötigt werden, werden nachfolgend hergeleitet. Selbstverständlich dürfen dazu keine Regeln der Differenzialrechnung verwendet werden, da diese erst nach der Kenntnis der Grenzwerte aufgestellt werden können.
+
+Ausgangspunkt ist der Differenzenquotient für die vorgesehene Funktion.
+
+~~~
+\frac{\Delta f}{\Delta x} =\frac{f(x+h) - f(x)}{(x+h)-x} = \frac{(x+h)^2 - x^2}{h}
+~~~
+
+Wird die binomische Formel $(x+h)^2 = x^2 + 2xh + h^2$ eingesetzt, so kürzt sich ein Summand heraus.
+
+~~~
+\frac{\Delta f}{\Delta x} =\frac{x^2 + 2xh + h^2 - x^2}h =\frac{2xh + h^2}h
+~~~
+
+Für $h=0$ ist dieser Bruch unbestimmt. Aber für $h\neq 0$ (dann und nur dann!) können Zähler und Nenner durch $h$ dividiert werden.
+
+~~~
+\frac{\Delta f}{\Delta x} =2x + h
+~~~
+
+Für jedes $h\neq0$ ist dieser Ausdruck bestimmt, auch wenn man dem Wert $h=0$ nahe kommt. Er strebt im Grenzübergang gegen
+
+~~~
+\lim_{h \to 0}\frac{\Delta f}{\Delta x} =2x
+~~~
+
+Im Weiteren werden hier nur Grenzwerte berechnet, und ihre Einsetzung in Differenzenquotienten erfolgt weiter unten im Abschnitt Ableitungsberechnung.
+
+Für $h=0$ ist dieser Bruch unbestimmt. Zur Berechnung bei $h>0$ wird die Fläche eines Kreissektors mit dem Bogen $h$ verglichen mit den Flächen eines innen liegenden und eines außen liegenden Dreiecks gemäß der Zeichnung. Im gezeigten Quadranten gilt offensichtlich
+
+~~~
+\frac12\sin h\cdot\cos h <\pi\cdot\frac h{2\pi} <\frac12\tan h\cdot1
+~~~
+
+Bei $\sin h\neq 0$ kann diese Ungleichung mit $\frac2{\sin h}$ multipliziert werden.
+
+~~~
+\cos h <\frac h{\sin h} <\frac1{\cos h}
+~~~
+
+Für $h\to 0$ streben sowohl der linke als auch der rechte Ausdruck gegen eins. Damit muss auch der dazwischen liegende Ausdruck gegen eins streben. Für seinen Kehrwert gilt das ebenfalls. Für $h>0$ strebt er im Grenzübergang nach
+
+~~~
+\lim_{h \to 0} \frac{\sin h}h =1
+~~~
+
+Der Logarithmus dieses Ausdrucks, das ist $n\cdot\log\left(1+\tfrac1n\right)$, strebt für $n\to\infty$ gegen "$\infty\cdot0$". Dieser Logarithmus ist dort unbestimmt und damit auch der Ausdruck selber. Es ist aber bewiesen, dass
+
+~~~
+\lim_{n\to\infty} \left(1+\frac1n\right)^n
+~~~
+
+einen bestimmten endlichen Wert annimmt, der als Eulersche Zahl $\mathrm e$ bezeichnet wird. Dieses wird unter dem verlinkten Stichwort behandelt und hier als bekannt vorausgesetzt.
+
+Für $h=0$ ist dieser Bruch unbestimmt. Aber für $a>1$ und $h>0$ ist die Substitution
+
+~~~
+a^h-1=\frac1z
+\quad a^h=1+\frac1z
+~~~
+
+zulässig. Aufgelöst nach $h$ unter Verwendung des natürlichen Logarithmus ergibt das
+
+~~~
+h=\frac{\ln(1+\frac1z)}{\ln a}
+\frac{a^h-1}h =\frac{\ln a}{z\,\ln(1+\frac1z)} =\frac{\ln a}{\ln\left(1+\frac1z\right)^z}
+~~~
+
+Für $h\to 0$ streben $z\to\infty$ und der Nenner gegen $\ln\mathrm e =1$. Für jedes $h>0$ ist dieser Ausdruck bestimmt, auch wenn man dem Wert $h=0$ nahe kommt. Er strebt im Grenzübergang nach
+
+~~~
+\lim_{h \to 0} \frac{a^h-1}h =\ln a
+~~~
+
+Als Voraussetzung für diese Herleitung muss $z$ positiv sein. Für $0<a<1$ ist dieses erfüllt mit negativem $h$. Nähert man sich bei $0<a<1$ dem Wert $h=0$ von der Seite $h<0$ her, so gilt derselbe Grenzübergang.
+
+Für $h=0$ ist dieser Bruch unbestimmt. Aber für $h>0$ ist die Substitution $h=\frac1z$ zulässig.
+
+~~~
+\frac{\log(1+h)}h =z\,\log\left(1+\frac1z\right) =\log\left(1+\frac1z\right)^z
+~~~
+
+Für $h\to 0$ strebt $z\to\infty$. Für jedes $h>0$ ist dieser Ausdruck bestimmt, auch wenn man dem Wert $h=0$ nahe kommt. Er strebt im Grenzübergang nach
+
+~~~
+\lim_{h \to 0} \frac{\log(1+h)}h =\log\mathrm e
+~~~
+
+## Einordnung der Anwendungsmöglichkeiten
+
+Eine wichtige Anwendung der Differentialrechnung besteht darin, dass mit Hilfe der Ableitung lokale Extremwerte einer Kurve bestimmt werden können. Anstatt also anhand einer Wertetabelle mechanisch nach Hoch- oder Tiefpunkten suchen zu müssen, liefert der Kalkül in einigen Fällen eine direkte Antwort. Liegt ein Hoch- oder Tiefpunkt vor, so besitzt die Kurve an dieser Stelle keinen "echten" Anstieg, weshalb die optimale Linearisierung eine Steigung von 0 besitzt. Für die genaue Klassifizierung eines Extremwertes sind jedoch weitere lokale Daten der Kurve notwendig, denn eine Steigung von 0 ist nicht hinreichend für die Existenz eines Extremwertes (geschweige denn eines Hoch- oder Tiefpunktes).
+
+In der Praxis treten Extremwertprobleme typischerweise dann auf, wenn Prozesse, zum Beispiel in der Wirtschaft, optimiert werden sollen. Oft liegen an den Randwerten jeweils ungünstige Ergebnisse, in Richtung "Mitte" kommt es aber zu einer stetigen Steigerung, die dann irgendwo maximal werden muss. Zum Beispiel die optimale Wahl eines Verkaufspreises: Bei einem zu geringen Preis ist die Nachfrage nach einem Produkt zwar sehr groß, aber die Produktion kann nicht finanziert werden. Ist er andererseits zu hoch, so wird es im Extremfall gar nicht mehr gekauft. Daher liegt ein Optimum irgendwo "in der Mitte". Voraussetzung dabei ist, dass der Zusammenhang in Form einer (stetig) differenzierbaren Funktion wiedergegeben werden kann.
+
+Die Untersuchung einer Funktion auf Extremstellen ist Teil einer Kurvendiskussion. Die mathematischen Hintergründe sind im Abschnitt Anwendung höherer Ableitungen bereitgestellt.
+
+In der mathematischen Modellierung sollen komplexe Probleme in mathematischer Sprache erfasst und analysiert werden. Je nach Fragestellung sind das Untersuchen von Korrelationen oder Kausalitäten oder auch das Geben von Prognosen im Rahmen dieses Modells zielführend.
+
+Besonders im Umfeld sog. Differentialgleichungen ist die Differentialrechnung zentrales Werkzeug bei der Modellierung. Diese Gleichungen treten zum Beispiel auf, wenn es eine kausale Beziehung zwischen dem Bestand einer Größe und deren zeitlicher Veränderung gibt. Ein alltägliches Beispiel könnte sein:
+
+Je mehr Einwohner eine Stadt besitzt, desto mehr Leute wollen dort hinziehen.
+
+Etwas konkreter könnte dies zum Beispiel heißen, dass bei $1 \, 000 \, 000$ jetzigen Einwohnern durchschnittlich $1 \, 000 \, 000$ Personen in den kommenden 10 Jahren zuziehen werden, bei $1 \, 000 \, 001$ Einwohnern durchschnittlich $1 \, 000 \, 001$ Personen in den kommenden 10 Jahren usw. - um nicht alle Zahlen einzeln ausführen zu müssen: Leben $n$ Personen in der Stadt, so wollen so viele Menschen hinzuziehen, dass nach 10 Jahren weitere $n$ hinzukommen würden. Besteht eine derartige Kausalität zwischen Bestand und zeitlicher Veränderung, so kann gefragt werden, ob aus diesen Daten eine Prognose für die Einwohnerzahl nach 10 Jahren abgeleitet werden kann, wenn die Stadt im Jahr 2020 zum Beispiel $1 \, 000 \, 000$ Einwohner hatte. Es wäre dabei falsch zu glauben, dass dies $2 \, 000 \, 000$ sein werden, da sich mit steigender Einwohnerzahl auch die Nachfrage nach Wohnraum wiederum zunehmend steigern wird. Der Knackpunkt zum Verständnis des Zusammenhangs ist demnach erneut dessen Lokalität: Besitzt die Stadt $1 \, 000 \, 000$ Einwohner, so wollen zu diesem Zeitpunkt $1 \, 000 \, 000$ Menschen pro 10 Jahre hinzuziehen. Aber einen kurzen Augenblick später, wenn weitere Menschen hinzugezogen sind, sieht die Lage wieder anders aus. Wird dieses Phänomen zeitlich beliebig engmaschig gedacht, ergibt sich ein "differentieller" Zusammenhang. Allerdings eignet sich die kontinuierliche Herangehensweise in vielen Fällen auch bei diskreten Problemstellungen.
+
+Mit Hilfe der Differentialrechnung kann aus so einem kausalen Zusammenhang zwischen Bestand und Veränderung in vielen Fällen ein Modell hergeleitet werden, was den komplexen Zusammenhang auflöst, und zwar in dem Sinne, dass zum Schluss eine Bestandsfunktion explizit angegeben werden kann. Setzt man in diese Funktion dann zum Beispiel den Wert 10 Jahre ein, so ergibt sich eine Prognose für die Stadtbewohneranzahl im Jahr 2030. Im Falle oberen Modells wird eine Bestandsfunktion $B$ gesucht mit $B(t) = B'(t)$, $t$ in 10 Jahren und $B(0) = 1 \, 000 \, 000$. Die Lösung ist dann
+
+~~~
+B(t) = 1 \, 000 \, 000 \, e^{t}
+~~~
+
+mit der natürlichen Exponentialfunktion (natürlich bedeutet, dass der Proportionalitätsfaktor zwischen Bestand und Veränderung einfach gleich 1 ist) und für das Jahr 2030 lautet die geschätzte Prognose $B(1) \approx 2{,}718$ Mio. Einwohner. Die Proportionalität zwischen Bestand und Änderungsrate führt also zu exponentiellem Wachstum und ist klassisches Beispiel eines selbstverstärkenden Effektes. Analoge Modelle funktionieren beim Populationswachstum (Je mehr Individuen, desto mehr Geburten) oder der Verbreitung einer ansteckenden Krankheit (Je mehr Erkrankte, desto mehr Ansteckungen). In vielen Fällen stoßen diese Modelle jedoch an eine Grenze, wenn sich der Prozess aufgrund natürlicher Beschränkungen (wie eine Obergrenze der Gesamtbevölkerung) nicht beliebig fortsetzen lässt. In diesen Fällen sind ähnliche Modelle, wie das logistische Wachstum, geeigneter.
+
+Die Eigenschaft einer Funktion, differenzierbar zu sein, ist bei vielen Anwendungen von Vorteil, da dies der Funktion mehr Struktur verleiht. Ein Beispiel ist das Lösen von Gleichungen. Bei einigen mathematischen Anwendungen ist es notwendig, den Wert einer (oder mehrerer) Unbekannten $x$ zu finden, die Nullstelle einer Funktion $f$ ist. Es ist dann $f(x) = 0$. Je nach Beschaffenheit von $f$ können Strategien entwickelt werden, eine Nullstelle zumindest näherungsweise anzugeben, was in der Praxis meist vollkommen ausreicht. Ist $f$ in jedem Punkt differenzierbar mit Ableitung $f'$, so kann in vielen Fällen das Newton-Verfahren helfen. Bei diesem spielt die Differentialrechnung insofern eine direkte Rolle, als beim schrittweisen Vorgehen immer wieder eine Ableitung explizit berechnet werden muss.
+
+Ein weiterer Vorteil der Differentialrechnung ist, dass in vielen Fällen komplizierte Funktionen, wie Wurzeln oder auch Sinus und Kosinus, anhand einfacher Rechenregeln wie Addition und Multiplikation gut angenähert werden können. Ist die Funktion an einem benachbarten Wert leicht auszuwerten, ist dies von großem Nutzen. Wird zum Beispiel nach einem Näherungswert für die Zahl $\sqrt{26}$ gesucht, so liefert die Differentialrechnung für $f(x) = \sqrt{x}$ die Linearisierung
+
+~~~
+f(25 + h) \approx f(25) + hf'(25) = \sqrt{25} + \frac{h}{2\sqrt{25}} = 5 + \frac{h}{10},
+~~~
+
+denn es gilt nachweislich $f'(x) = \tfrac{1}{2\sqrt{x}}$. Sowohl Funktion als auch erste Ableitung konnten an der Stelle $25$ gut berechnet werden, weil es sich dabei um eine Quadratzahl handelt. Einsetzen von $h=1$ ergibt $\sqrt{26} \approx 5 + \tfrac{1}{10} = 5{,}1$, was mit dem exakten Ergebnis $\sqrt{26} = 5{,}09901\dots$ bis auf einen Fehler kleiner als $\tfrac{1}{1000}$ übereinstimmt. Unter Einbezug höherer Ableitungen kann die Genauigkeit solcher Approximationen zusätzlich gesteigert werden, da dann nicht nur linear, sondern quadratisch, kubisch usw. angenähert wird, siehe auch Taylor-Reihe.
+
+Auch in der reinen Mathematik spielt die Differentialrechnung als ein Kern der Analysis eine bedeutende Rolle. Ein Beispiel ist die Differentialgeometrie, die sich mit Figuren beschäftigt, die eine differenzierbare Oberfläche (ohne Knicke usw.) haben. Zum Beispiel kann auf eine Kugeloberfläche in jedem Punkt tangential eine Ebene platziert werden. Anschaulich: Steht man an einem Erdpunkt, so hat man das Gefühl, die Erde sei flach, wenn man seinen Blick in der Tangentialebene schweifen lässt. In Wahrheit ist die Erde jedoch nur lokal flach: Die angelegte Ebene dient der (durch Linearisierung) vereinfachten Darstellung der komplizierteren Krümmung. Global hat sie als Kugeloberfläche eine völlig andere Gestalt.
+
+Die Methoden der Differentialgeometrie sind äußerst bedeutend für die theoretische Physik. So können Phänomene wie Krümmung oder Raumzeit über Methoden der Differentialrechnung beschrieben werden. Auch die Frage, was der kürzeste Abstand zwischen zwei Punkten auf einer gekrümmten Fläche (zum Beispiel der Erdoberfläche) ist, kann mit diesen Techniken formuliert und oft auch beantwortet werden.
+
+Auch bei der Erforschung von Zahlen als solchen, also im Rahmen der Zahlentheorie, hat sich die Differentialrechnung in der analytischen Zahlentheorie bewährt. Die grundlegende Idee der analytischen Zahlentheorie ist die Umwandlung von bestimmten Zahlen, über die man etwas lernen möchte, in Funktionen. Haben diese Funktionen "gute Eigenschaften" wie etwa Differenzierbarkeit, so hofft man, über die damit einhergehenden Strukturen Rückschlüsse auf die ursprünglichen Zahlen ziehen zu können. Es hat sich dabei häufig bewährt, zur Perfektionierung der Analysis von den reellen zu den komplexen Zahlen überzugehen (siehe auch komplexe Analysis), also die Funktionen über einem größeren Zahlenbereich zu studieren. Ein Beispiel ist die Analyse der Fibonacci-Zahlen $0, 1, 1, 2, 3, 5, 8, 13, 21,\dots$, deren Bildungsgesetz vorschreibt, dass eine neue Zahl stets aus der Summe der beiden vorangehenden entstehen soll. Ansatz der analytischen Zahlentheorie ist die Bildung der erzeugenden Funktion
+
+~~~
+F(x) = 0 + 1x + 1x^2 + 2x^3 + 3x^4 + 5x^5 + 8x^6 + 13x^7 + \dotsb,
+~~~
+
+also eines "unendlich langen" Polynoms (einer sog. Potenzreihe), dessen Koeffizienten genau die Fibonacci-Zahlen sind. Für hinreichend kleine Zahlen $x$ ist dieser Ausdruck sinnvoll, weil die Potenzen $x^n$ dann viel schneller gegen 0 gehen als die Fibonacci-Zahlen gegen Unendlich, womit sich langfristig alles bei einem endlichen Wert einpendelt. Es ist für diese Werte möglich, die Funktion $F$ explizit zu berechnen durch
+
+~~~
+F(x) = \frac{x}{1-x-x^2}.
+~~~
+
+Das Nennerpolynom $1-x-x^2$ "spiegelt" dabei genau das Verhalten $f_{n} - f_{n-1} - f_{n-2} = 0$ der Fibonacci-Zahlen $f_n$ "wider" - es ergibt sich in der Tat $F(x) - xF(x) - x^2F(x) = x$ durch termweises Verrechnen. Mit Hilfe der Differentialrechnung lässt sich andererseits zeigen, dass die Funktion $F$ ausreicht, um die Fibonacci-Zahlen (ihre Koeffizienten) eindeutig zu charakterisieren. Da es sich aber um eine schlichte rationale Funktion handelt, lässt sich dadurch die für jede Fibonacci-Zahl $f_n$ gültige exakte Formel
+
+~~~
+f_n = \frac{\Phi^n - \left(-\frac{1}{\Phi}\right)^n }{\sqrt{5}}
+~~~
+
+mit dem goldenen Schnitt $\Phi = \tfrac{1+\sqrt{5}}{2}$ herleiten, wenn $f_0 = 0, f_1 = 1$ und $f_{n} = f_{n-1} + f_{n-2}$ gesetzt wird. Die exakte Formel vermag eine Fibonacci-Zahl zu berechnen, ohne die vorherigen zu kennen. Der Schluss wird über einen sog. Koeffizientenvergleich gezogen und nutzt aus, dass das Polynom $x^2 + x - 1$ als Nullstellen $-\Phi$ und $\tfrac{1}{\Phi}$ besitzt.
+
+## Der höherdimensionale Fall
+
+Die Differentialrechnung kann auf den Fall "höherdimensionaler Funktionen" verallgemeinert werden. Damit ist gemeint, dass sowohl Eingabe- als auch Ausgabewerte der Funktion nicht bloß Teil des eindimensionalen reellen Zahlenstrahls, sondern auch Punkte eines höherdimensionalen Raums sind. Ein Beispiel ist die Vorschrift
+
+~~~
+\left( {x \atop y} \right) \mapsto \left( {x^2 + y^2 \atop x^2 - 2y} \right)
+~~~
+
+zwischen jeweils zweidimensionalen Räumen. Das Funktionsverständnis als Tabelle bleibt hier identisch, nur dass diese mit "vier Spalten" $(x,y,x^2+y^2,x^2-2y)$ "deutlich mehr" Einträge besitzt. Auch mehrdimensionale Abbildungen können in manchen Fällen an einem Punkt linearisiert werden. Allerdings ist dabei nun angemessen zu beachten, dass es sowohl mehrere Eingabedimensionen als auch mehrere Ausgabedimensionen geben kann: Der korrekte Verallgemeinerungsweg liegt darin, dass die Linearisierung in jeder Komponente der Ausgabe jede Variable auf lineare Weise berücksichtigt. Das zieht für obere Beispielfunktion eine Approximation der Form
+
+~~~
+f(x,y) := \left( {x^2 + y^2 \atop x^2 - 2y} \right) \approx \left( {m_1 (x-x_0) + m_2 (y-y_0) + c_1 \atop m_3(x-x_0) + m_4(y-y_0) + c_2} \right)
+~~~
+
+nach sich. Diese ahmt dann die gesamte Funktion in der Nähe der Eingabe $(x_0,y_0)$ sehr gut nach. In jeder Komponente wird demnach für jede Variable eine "Steigung" angegeben - diese wird dann das lokale Verhalten der Komponentenfunktion bei kleiner Änderung in dieser Variablen messen. Diese Steigung wird auch als partielle Ableitung bezeichnet. Die korrekten konstanten Abschnitte $c_1, c_2$ berechnen sich exemplarisch durch $c_1 = x_0^2 + y_0^2$ bzw. $c_2 = x_0^2 - 2y_0$. Wie auch im eindimensionalen Fall hängen die Steigungen (hier $m_1, m_2, m_3, m_4$) stark von der Wahl des Punktes (hier $(x_0, y_0)$) ab, an dem abgeleitet wird. Die Ableitung ist demnach keine Zahl mehr, sondern ein Verband aus mehreren Zahlen - in diesem Beispiel sind es vier - und diese Zahlen sind im Regelfall bei allen Eingaben unterschiedlich. Es wird allgemein für die Ableitung auch
+
+~~~
+f'(x_0,y_0) = \begin{pmatrix} m_1 & m_2 \\ m_3 & m_4\end{pmatrix}
+~~~
+
+geschrieben, womit alle "Steigungen" in einer sog. Matrix versammelt sind. Man bezeichnet diesen Term auch als Jacobi-Matrix oder Funktionalmatrix.
+
+Beispiel: Wird oben $(x_0,y_0) = (1,0)$ gesetzt, so kann man zeigen, dass folgende lineare Approximation bei sehr kleinen Änderungen von $x$ und $y$ sehr gut ist:
+
+~~~
+f(x,y) = \left( {x^2 + y^2 \atop x^2 - 2y} \right) \approx \left( {2x - 1 \atop 2x - 2y - 1} \right).
+~~~
+
+Zum Beispiel gilt
+
+~~~
+f(1{,}003; 0{,}002) = \left( {1{,}006013 \atop 1{,}002009} \right)
+~~~
+
+und
+
+~~~
+\left( {2 \cdot 1{,}003 - 1 \atop 2 \cdot 1{,}003 - 2\cdot 0{,}002 - 1} \right) = \left( {1{,}006 \atop 1{,}002} \right).
+~~~
+
+Hat man im ganz allgemeinen Fall $n$ Variablen und $m$ Ausgabekomponenten, so gibt es kombinatorisch gesehen insgesamt $n\cdot m$ "Steigungen", also partielle Ableitungen. Im klassischen Fall $n = m = 1$ gibt es wegen $1 \cdot 1 = 1$ eine Steigung $f'(x_0)$ und im oberen Beispiel $n = m = 2$ sind es $2 \cdot 2 = 4$ "Steigungen".
+
+# Geschichte
+
+Die Aufgabenstellung der Differentialrechnung bildete sich als Tangentenproblem ab dem 17. Jahrhundert heraus. Hierunter versteht man die Aufgabe, bei einer beliebigen Kurve in einem beliebigen Punkt die Tangente zu bestimmen. Ein naheliegender Lösungsansatz bestand darin, die Tangente an eine Kurve durch ihre Sekante über einem endlichen (endlich heißt hier: größer als null), aber beliebig kleinen Intervall zu approximieren. Dabei war die technische Schwierigkeit zu überwinden, mit einer solchen infinitesimal kleinen Intervallbreite zu rechnen. Die ersten Anfänge der Differentialrechnung gehen auf Pierre de Fermat zurück. Er entwickelte um 1628 eine Methode, Extremstellen algebraischer Terme zu bestimmen und Tangenten an Kegelschnitte und andere Kurven zu berechnen. Seine "Methode" war rein algebraisch. Fermat betrachtete keine Grenzübergänge und schon gar keine Ableitungen. Gleichwohl lässt sich seine "Methode" mit modernen Mitteln der Analysis interpretieren und rechtfertigen, und sie hat Mathematiker wie Newton und Leibniz nachweislich inspiriert. Einige Jahre später wählte Rene Descartes einen anderen algebraischen Zugang, indem er an eine Kurve einen Kreis anlegte. Dieser schneidet die Kurve in zwei nahe beieinanderliegenden Punkten; es sei denn, er berührt die Kurve. Dieser Ansatz ermöglichte es ihm, für spezielle Kurven die Steigung der Tangente zu bestimmen.
+
+Ende des 17. Jahrhunderts gelang es Isaac Newton und Gottfried Wilhelm Leibniz mit unterschiedlichen Ansätzen unabhängig voneinander, widerspruchsfrei funktionierende Kalküle zu entwickeln. Während Newton das Problem physikalisch über das Momentangeschwindigkeitsproblem anging, löste es Leibniz geometrisch über das Tangentenproblem. Ihre Arbeiten erlaubten das Abstrahieren von rein geometrischer Vorstellung und werden deshalb als Beginn der Analysis betrachtet. Bekannt wurden sie vor allem durch das Buch Analyse des Infiniment Petits pour l'Intelligence des Lignes Courbes des Adligen Guillaume Francois Antoine, Marquis de L'Hospital, der bei Johann I Bernoulli Privatunterricht nahm und dessen Forschung zur Analysis so publizierte. Darin heißt es:
+
+Die heute bekannten Ableitungsregeln basieren vor allem auf den Werken von Leonhard Euler, der den Funktionsbegriff prägte.
+
+Newton und Leibniz arbeiteten mit beliebig kleinen positiven Zahlen. Dies wurde bereits von Zeitgenossen als unlogisch kritisiert, beispielsweise von George Berkeley in der polemischen Schrift The analyst; or, a discourse addressed to an infidel mathematician. Erst in den 1960ern konnte Abraham Robinson diese Verwendung infinitesimaler Größen mit der Entwicklung der Nichtstandardanalysis auf ein mathematisch-axiomatisch sicheres Fundament stellen. Trotz der herrschenden Unsicherheit wurde die Differentialrechnung aber konsequent weiterentwickelt, in erster Linie wegen ihrer zahlreichen Anwendungen in der Physik und in anderen Gebieten der Mathematik. Symptomatisch für die damalige Zeit war das von der Preußischen Akademie der Wissenschaften 1784 veröffentlichte Preisausschreiben:
+
+Erst zum Anfang des 19. Jahrhunderts gelang es Augustin-Louis Cauchy, der Differentialrechnung die heute übliche logische Strenge zu geben, indem er von den infinitesimalen Größen abging und die Ableitung als Grenzwert von Sekantensteigungen (Differenzenquotienten) definierte. Die heute benutzte Definition des Grenzwerts wurde schließlich von Karl Weierstraß im Jahr 1861 formuliert.
+
+# Definition
+
+## Sekanten- und Tangentensteigung
+
+Ausgangspunkt für die Definition der Ableitung ist die Näherung der Tangentensteigung durch eine Sekantensteigung (manchmal auch Sehnensteigung genannt). Gesucht sei die Steigung einer Funktion $f$ in einem Punkt $(x_0,f(x_0))$. Man berechnet zunächst die Steigung der Sekante an $f$ über einem endlichen Intervall $[x_0,x_0+\Delta x]$ der Länge $\Delta x$:
+
+~~~
+\frac{f(x_0+\Delta x)-f(x_0)}{(x_0+\Delta x)-x_0}=\frac{f(x_0+\Delta x)-f(x_0)}{\Delta x}
+~~~
+
+Die Sekantensteigung ist also der Quotient zweier Differenzen; sie wird deshalb auch Differenzenquotient genannt. Mit der Kurznotation $\Delta y$ für $f(x_0+\Delta x)-f(x_0)$ kann man die Sekantensteigung abgekürzt als $\tfrac{\Delta y}{\Delta x}$ schreiben. Der Ausdruck $\Delta x$ verdeutlicht also die beliebig klein werdende Differenz zwischen der Stelle, an der abgeleitet werden soll, und einem benachbarten Punkt. In der Literatur wird jedoch, wie auch im Folgenden, in vielen Fällen aus Gründen der Einfachheit das Symbol $h$ statt $\Delta x$ verwendet.
+
+Um eine Tangentensteigung zu berechnen, muss man die beiden Punkte, durch die die Sekante gezogen wird, immer weiter aneinander rücken. Dabei gehen sowohl $\Delta x$ als auch $\Delta y$ gegen Null. Der Quotient $\tfrac{\Delta y}{\Delta x}$ bleibt aber in vielen Fällen endlich. Auf diesem Grenzübergang beruht die folgende Definition.
+
+## Differenzierbarkeit
+
+Eine Funktion $f \colon U \to \mathbb{R}$, die ein offenes Intervall $U$ in die reellen Zahlen abbildet, heißt differenzierbar an der Stelle $x_0 \in U$, falls der Grenzwert
+
+~~~
+\lim_{x\to x_0} \frac{f(x) - f(x_0)}{x - x_0} = \lim_{h\to 0} \frac{f(x_0+h) - f(x_0)}{h}
+h = x - x_0
+~~~
+
+existiert. Dieser Grenzwert heißt Differentialquotient oder Ableitung von $f$ nach $x$ an der Stelle $x_0$ und wird als
+
+~~~
+f'(x_0)
+\left.\frac{\mathrm df(x)}{\mathrm dx}\right|_{x=x_0}
+\frac{\mathrm df}{\mathrm dx}(x_0)
+\frac{\mathrm d}{\mathrm dx}f(x_0)
+~~~
+
+notiert. Gesprochen werden diese Notationen als "f Strich von x null", "d f von x nach d x an der Stelle x gleich x null", "d f nach d x von x null" respektive "d nach d x von f von x null". Im später folgenden Abschnitt Notationen werden noch weitere Varianten angeführt, um die Ableitung einer Funktion zu notieren.
+
+Im Laufe der Zeit wurde folgende gleichwertige Definition gefunden, die sich im allgemeineren Kontext komplexer oder mehrdimensionaler Funktionen als leistungsfähiger erwiesen hat: Eine Funktion heißt an einer Stelle $x_0$ differenzierbar, falls eine Konstante $L$ existiert, sodass
+
+~~~
+\lim_{h \to 0} \frac{f(x_{0}+h)-f(x_0)-Lh}{h}=0.
+~~~
+
+Der Zuwachs der Funktion $f$, wenn man sich von $x_0$ nur wenig entfernt, etwa um den Wert $h$, lässt sich also durch $Lh$ sehr gut approximieren. Man nennt deshalb die lineare Funktion $g\colon x\mapsto f(x_0)+L(x-x_0)$, für die also $g(x_0+h)=f(x_0)+Lh$ für alle $h$ gilt, auch die Linearisierung von $f$ an der Stelle $x_0$.
+
+Eine weitere Definition ist: Es gibt eine an der Stelle $x_0$ stetige Funktion $r$ mit $r(x_0)=0$ und eine Konstante $L$, sodass für alle $x$ gilt
+
+~~~
+f(x) = f(x_0) + L(x - x_0) + r(x)(x - x_0)
+~~~
+
+Die Bedingungen $r(x_0) = 0$ und dass $r$ an der Stelle $x_0$ stetig ist, bedeuten gerade, dass das "Restglied" $r(x)$ für $x$ gegen $x_0$ gegen $0$ konvergiert.
+
+In beiden Fällen ist die Konstante $L$ eindeutig bestimmt und es gilt $f'(x_0) = L$. Der Vorteil dieser Formulierung ist, dass Beweise einfacher zu führen sind, da kein Quotient betrachtet werden muss. Diese Darstellung der besten linearen Approximation wurde schon von Karl Weierstraß, Henri Cartan und Jean Dieudonne konsequent angewandt und wird auch Weierstraßsche Zerlegungsformel genannt.
+
+Bezeichnet man eine Funktion als differenzierbar, ohne sich auf eine bestimmte Stelle zu beziehen, dann bedeutet dies die Differenzierbarkeit an jeder Stelle des Definitionsbereiches, also die Existenz einer eindeutigen Tangente für jeden Punkt des Graphen.
+
+Jede differenzierbare Funktion ist stetig, die Umkehrung gilt jedoch nicht. Noch Anfang des 19. Jahrhunderts war man überzeugt, dass eine stetige Funktion höchstens an wenigen Stellen nicht differenzierbar sein könne (wie die Betragsfunktion). Bernard Bolzano konstruierte dann als erster Mathematiker tatsächlich eine Funktion, die später Bolzanofunktion genannt wurde, die überall stetig, aber nirgends differenzierbar ist, was in der Fachwelt allerdings nicht bekannt wurde. Karl Weierstraß fand dann in den 1860er Jahren ebenfalls eine derartige Funktion (siehe Weierstraß-Funktion), was diesmal unter Mathematikern Wellen schlug. Ein bekanntes mehrdimensionales Beispiel für eine stetige, nicht differenzierbare Funktion ist die von Helge von Koch 1904 vorgestellte Koch-Kurve.
+
+## Ableitungsfunktion
+
+Die Ableitung der Funktion $f\colon U \to \mathbb{R}$ an der Stelle $x_0$, bezeichnet mit $f'(x_0)$, beschreibt lokal das Verhalten der Funktion in der Umgebung der betrachteten Stelle $x_0$. Häufig ist es möglich, an jedem Punkt des Funktionsgraphen eine Linearisierung vorzunehmen. Dies erlaubt die Definition einer Ableitungsfunktion (oder kurz Ableitung) $f'\colon U \to \mathbb{R}$, die jedem Element des Definitionsbereichs $U$ der Ausgangsfunktion $f$ die Steigung der dortigen Linearisierung zuordnet. Man sagt in diesem Falle, "$f$ ist in $U$ differenzierbar".
+
+Beispielsweise hat die Quadratfunktion $f\colon \mathbb{R} \to \mathbb{R}$ mit $f(x) = x^2$ an einer beliebigen Stelle $x_0$ die Ableitung $f'(x_0) = 2 x_0,$ die Quadratfunktion ist also auf der Menge der reellen Zahlen differenzierbar. Die zugehörige Ableitungsfunktion $f'$ ist gegeben durch $f'\colon \mathbb{R} \to \mathbb{R}$ mit $f'(x) = 2x$.
+
+Die Ableitungsfunktion ist im Normalfall eine andere Funktion als die ursprünglich betrachtete. Einzige Ausnahme sind die Vielfachen $x \mapsto k\cdot e^x$ der natürlichen Exponentialfunktion mit beliebigem $k \in \mathbb{R}$ - unter denen, wie die Wahl $k = e^{-a}$ zeigt, auch alle Funktionen $x \mapsto e^{x-a}$ mit beliebigem $a \in \mathbb{R}$ enthalten sind (deren Graph aus dem der Exponentialfunktion $x \mapsto e^x$ durch "seitliche" Verschiebung um $a$ entsteht und zu diesem daher kongruent ist).
+
+Ist die Ableitung stetig, dann heißt $f$ stetig differenzierbar. In Anlehnung an die Bezeichnung $C(U)$ für die Gesamtheit (den Raum) der stetigen Funktionen mit Definitionsmenge $U$ wird der Raum der auf $U$ stetig differenzierbaren Funktionen mit $C^1(U)$ abgekürzt.
+
+## Notationen
+
+Geschichtlich bedingt gibt es unterschiedliche Notationen, um die Ableitung einer Funktion darzustellen.
+
+In diesem Artikel wurde bisher hauptsächlich die Notation $f'$ für die Ableitung von $f$ verwendet. Diese Notation geht auf den Mathematiker Joseph-Louis Lagrange zurück, der sie 1797 einführte. Bei dieser Notation wird die zweite Ableitung von $f$ mit $f''$ und die $n$-te Ableitung mittels $f^{(n)}$ bezeichnet.
+
+Isaac Newton - neben Leibniz der Begründer der Differentialrechnung - notierte die erste Ableitung von $x$ mit $\dot x$, entsprechend notierte er die zweite Ableitung durch $\ddot x$. Heutzutage wird diese Schreibweise häufig in der Physik, insbesondere in der Mechanik, für die Ableitung nach der Zeit verwendet.
+
+Gottfried Wilhelm Leibniz führte für die erste Ableitung von $f$ (nach der Variablen $x$) die Notation $\tfrac{\mathrm df(x)}{\mathrm dx}$ ein. Gelesen wird dieser Ausdruck als "d f von x nach d x". Für die zweite Ableitung notierte Leibniz $\tfrac{\mathrm d^2f(x)}{\mathrm dx^2}$ und die $n$-te Ableitung wird mittels $\tfrac{\mathrm d^nf(x)}{\mathrm dx^n}$ bezeichnet. Bei der Schreibweise von Leibniz handelt es sich nicht um einen Bruch. Die Symbole $\mathrm df(x)$ und $\mathrm dx$ werden "Differentiale" genannt, haben aber in der modernen Differentialrechnung (abgesehen von der Theorie der Differentialformen oder in der Nichtstandardanalysis) eine lediglich symbolische Bedeutung, im Differentialquotienten. In manchen Anwendungen (Kettenregel, Integration mancher Differentialgleichungen, Integration durch Substitution) rechnet man mit ihnen aber so, als wären sie gewöhnliche Terme.
+
+Die Notation $\mathrm Df$ oder $\mathrm D_x f(x)$ für die erste Ableitung von $f$ geht auf Leonhard Euler zurück. Dabei wird die Ableitung als Operator - also als eine besondere Funktion, die selbst auf Funktionen arbeitet, aufgefasst. Diese Idee geht auf den Mathematiker Louis Francois Antoine Arbogast zurück. Die zweite Ableitung wird in dieser Notation mittels $\mathrm D^2f$ oder $\mathrm D_x^2f(x)$ und die $n$-te Ableitung durch $\mathrm D^nf$ oder $\mathrm D_x^nf(x)$ dargestellt.
+
+# Ableitungsberechnung
+
+Das Berechnen der Ableitung einer Funktion wird Differentiation oder Differenziation genannt; sprich, man differenziert diese Funktion.
+
+Um die Ableitung elementarer Funktionen (z. B. $x^n$, $\sin(x)$, ...) zu berechnen, hält man sich eng an die oben angegebene Definition, berechnet explizit einen Differenzenquotienten und lässt dann $h$ gegen Null gehen. Dieses Verfahren ist jedoch meistens umständlich. Bei der Lehre der Differentialrechnung wird diese Art der Rechnung daher nur wenige Male vollzogen. Später greift man auf bereits bekannte Ableitungsfunktionen zurück oder schlägt Ableitungen nicht ganz so geläufiger Funktionen in einem Tabellenwerk nach (z. B. im Bronstein-Semendjajew, siehe auch Tabelle von Ableitungs- und Stammfunktionen) und berechnet die Ableitung zusammengesetzter Funktionen mit Hilfe von Ableitungsregeln.
+
+## Ableitungen elementarer Funktionen
+
+Für die Berechnung der Ableitungsfunktion einer elementaren Funktion an einer vorgesehenen Stelle $x$ wird der zugehörige Differenzenquotient gebildet, der in einer Umgebung $x+h$ mit $h\neq0$ gültig ist, und dann wird der Grenzübergang $h \to 0$ vollzogen.
+
+Der Fall $f(x) = x^2$ ist bereits weiter oben behandelt worden. Der zugehörige Differenzenquotient ergibt sich zu
+
+~~~
+\frac{\Delta f}{\Delta x} =\frac{f(x+h) - f(x)}{(x+h)-x} =\frac{x^2 + 2xh + h^2 - x^2}h.
+~~~
+
+Wenn $h\neq0$ ist, lässt sich $h$ kürzen,
+
+~~~
+\frac{\Delta f}{\Delta x} =2x+h,
+~~~
+
+und die Annäherung $h\to 0$ führt auf
+
+~~~
+f'(x) = \lim_{h \to 0} \frac{\Delta f}{\Delta x} = 2x.
+~~~
+
+Allgemein für eine natürliche Zahl $n$ mit $f(x) = x^n$ wird der binomische Lehrsatz herangezogen:
+
+~~~
+(x + h)^n = \sum_{k=0}^n \binom{n}{k} x^{n-k} h^k = x^n + nhx^{n-1} + h^2 g_n(x,h).
+~~~
+
+~~~
+\frac{\Delta f}{\Delta x} =\frac{(x + h)^n - x^n}{h} =\frac{x^n + nhx^{n-1} + h^2 g_n(x,h)- x^n}{h} =nx^{n-1} + hg_n(x,h).
+~~~
+
+Wenn $(x+h)^n$ für alle endlichen Werte von $h$ endlich ist, ist auch $g_n(x,h)$ endlich. Der in der letzten Gleichung vor $g_n(x,h)$ stehende Faktor $h$ führt auf $hg_n(x,h) \overset{h \to 0}{\longrightarrow}0$. Damit entsteht
+
+~~~
+f'(x) = \lim_{h \to 0} \frac{\Delta f}{\Delta x} =nx^{n-1}
+~~~
+
+Zwei Ergänzungen:
+
+Mit der Exponentialfunktion $f(x)=a^x =\exp_a x$ ergibt sich der Differenzenquotient
+
+~~~
+\frac{\Delta f}{\Delta x} =\frac{f(x+h) - f(x)}{(x+h)-x} =\frac{a^{x+h}- a^x}h
+~~~
+
+Für jedes $a > 0$ gilt
+
+~~~
+a^{x+h} = a^x\cdot a^h.
+~~~
+
+Damit kann im Zähler $a^x$ ausgeklammert werden.
+
+~~~
+\frac{\Delta f}{\Delta x} =a^x\,\frac{a^h-1}h.
+~~~
+
+Mit dem oben hergeleiteten Grenzübergang
+
+~~~
+\lim_{h\to 0}\frac{a^h-1}h = \ln a
+~~~
+
+entsteht
+
+~~~
+f'(x) = \lim_{h \to 0} \frac{\Delta f}{\Delta x} =a^x\,\ln a.
+~~~
+
+Darin ist $\ln a =\log_\mathrm e a$ der natürliche Logarithmus von $a$. Speziell für die Eulersche Zahl $\mathrm e$ ist $\ln \mathrm e=1$. Damit entsteht die auszeichnende Zusatzeigenschaft
+
+~~~
+\exp'_\mathrm e x =\exp_\mathrm e x.
+~~~
+
+Mit der Logarithmusfunktion $f(x) = \log_a x$ zur Basis $a>0,\ a\neq1$ ergibt sich der Differenzenquotient
+
+~~~
+\frac{\Delta f}{\Delta x} =\frac{\log_a(x+h) -\log_a x}{(x+h)-x} =\frac{\log_a\left(x\cdot(1 + \frac hx)\right) - \log_a x}h
+~~~
+
+Für jedes $a>0$ gilt
+
+~~~
+\log_a(u\cdot v) = \log_a u + \log_a v.
+~~~
+
+~~~
+\frac{\Delta f}{\Delta x} =\frac{\log_a x +\log_a(1 + \frac hx) -\log_a x}h =\frac{\log_a(1 + \frac hx)}{\frac hx\;x}.
+~~~
+
+Mit dem oben hergeleiteten Grenzübergang
+
+~~~
+\lim_{u \to 0} \frac{\log(1+u)}u =\log \mathrm e
+~~~
+
+und mit der Basisumrechnung $\log_a \mathrm e = \frac1{\log_\mathrm ea}$ entsteht
+
+~~~
+f'(x) =\lim_{h \to 0} \frac{\Delta f}{\Delta x} =\frac1x\,\log_a \mathrm e =\frac1{x\,\ln a}
+~~~
+
+Dieses existiert nur für $x>0$. Für $x<0$ existiert die Funktion $g(x) = \log_a (-x)$. Mit der Substitution $z(x)=-x>0$ und der Kettenregel ergibt ihre Ableitung
+
+~~~
+g'(x) =\frac{\mathrm dg}{\mathrm dz}\,\frac{\mathrm dz}{\mathrm dx} = \frac1{z\,\ln a} \cdot (-1) = \frac1{x\,\ln a}.
+~~~
+
+Beide Ableitungen können zusammengefasst werden für $x\neq0$ zu
+
+~~~
+\frac{\mathrm d\log_a|x|}{\mathrm dx} = \frac1{x\,\ln a}.
+~~~
+
+Speziell für den natürlichen Logarithmus gilt
+
+~~~
+\ln'|x| = \frac1x.
+~~~
+
+Mit der Sinusfunktion $f(x) = \sin x$ ergibt sich der Differenzenquotient
+
+~~~
+\frac{\Delta f}{\Delta x} = \frac{\sin(x+h)-\sin x}{(x+h)-x}.
+~~~
+
+Mit dem Additionstheorem
+
+~~~
+\sin u-\sin v =2\cos\frac{u+v}2 \sin\frac{u-v}2
+~~~
+
+gilt
+
+~~~
+\frac{\Delta f}{\Delta x} =2\frac{\cos\frac{2x+h}2 \sin\frac h2}h =\cos\tfrac{2x+h}2 \cdot\frac{\sin\frac h2}{\tfrac h2}.
+~~~
+
+Mit dem oben hergeleiteten Grenzübergang
+
+~~~
+\lim_{u \to 0} \frac{\sin u}u =1
+~~~
+
+und mit $u=\tfrac h2$ entsteht
+
+~~~
+f'(x) = \lim_{h \to 0} \frac{\Delta f}{\Delta x} =\cos\frac{2x}2\cdot1 =\cos x.
+~~~
+
+Für die Kosinusfunktion führt eine entsprechende Rechnung mit
+
+~~~
+\cos u-\cos v=-2\sin \frac{u+v}2 \sin \frac{u-v}2
+~~~
+
+auf $\quad\frac{\Delta f}{\Delta x} =\frac{\cos(x+h)-\cos x}{(x+h)-x} =-\sin\tfrac{2x+h}2 \cdot\frac{\sin\frac h2}{\tfrac h2}.$
+
+~~~
+f'(x) = \lim_{h \to 0} \frac{\Delta f}{\Delta x} =-\sin x.
+~~~
+
+## Weitere elementare Funktionen
+
+Mit den vorstehenden Ableitungen können Ableitungsfunktionen für weitere Funktionen aufgestellt werden. Dazu werden zusätzlich die Ableitungsregeln für die Grundrechenarten, die Kettenregel und die Umkehrregel benötigt.
+
+Die Funktion $f(x) = x^n$ ist bisher nur für $n$ als natürliche Zahl abgeleitet worden. Die Anwendbarkeit der zugehörigen Ableitungsregel lässt sich bei $x>0$ auf reelle Exponenten erweitern. Mit der Substitution
+
+~~~
+z(x)=n\,\ln x
+~~~
+
+ist $\;f(x) =x^n=\mathrm e^z.$
+
+Wird dieses mit der Kettenregel differenziert, so entsteht das bekannte Ergebnis:
+
+~~~
+f'(x)= \frac{\mathrm df}{\mathrm dz}\,\frac{\mathrm dz}{\mathrm dx}= \mathrm e^z\cdot n\;\frac1x =n\;\frac fx =n\,x^{n-1}.
+~~~
+
+Eine Anwendung ist die Ableitung der Wurzelfunktion. Für $f(x) = \sqrt[m]{x} = x^{\frac1m}$ gilt mit $n=\tfrac1m$
+
+~~~
+f'(x) = \frac1m\frac fx =\frac1m\; \frac{\sqrt[m]{x}}x.
+~~~
+
+Der Fall $m=2$ betrifft die Quadratwurzel:
+
+Für $f(x) = \sqrt x\quad$ gilt $\quad f'(x) = \frac1{2\sqrt x}.$
+
+Mit Hilfe der Quotientenregel und den Ableitungsfunktionen für Sinus und Kosinus können auch die Ableitungsfunktionen für Tangens und Kotangens aufgestellt werden. Es gilt
+
+~~~
+\tan'x =\left(\frac{\sin x}{\cos x}\right)' = \frac{\sin'x\cos x-\cos'x\sin x}{\cos^2x} = \frac{\cos^2x+\sin^2x}{\cos^2x} = \frac1{\cos^2x} = 1 + \tan^2x.
+~~~
+
+Dabei wurde die als "Trigonometrischer Pythagoras" bezeichnete Formel $\sin^2x+\cos^2x =1$ verwendet. Ebenso wird gewonnen
+
+~~~
+\cot'x = \frac{-\sin^2x-\cos^2x}{\sin^2x} = \frac{-1}{\sin^2x} = -1-\cot^2x.
+~~~
+
+Arkussinus und Arkuskosinus sind als Umkehrfunktionen von Sinus und Kosinus definiert. Die Ableitungen werden mittels der Umkehrregel berechnet. Setzt man $x = \sin y$, so folgt im Bereich $|x|<1$
+
+~~~
+\arcsin'x =\frac1{\sin'y} = \frac1{\cos y} =\frac1{\sqrt{1 -\sin^2y}} =\frac1{\sqrt{1-x^2}}.
+~~~
+
+Für den Arkuskosinus ergibt sich mit $x = \cos y$ ebenso
+
+~~~
+\arccos'x =\frac1{\cos'y} =\frac1{-\sin y} =-\frac1{\sqrt{1 -\cos^2y}} =-\frac1{\sqrt{1-x^2}}.
+~~~
+
+Arkustangens und Arkuskotangens sind als Umkehrfunktionen von Tangens und Kotangens definiert. Setzt man $x = \tan y$, so folgt mittels der Umkehrregel
+
+~~~
+\arctan'x = \frac{1}{\tan'y} = \frac{1}{1+\tan^2y} = \frac{1}{1+x^2}.
+~~~
+
+Für den Arkuskotangens ergibt sich mit $x = \cot y$ ebenso
+
+~~~
+\arccot'x = \frac1{\cot'y} = \frac1{-1-\cot^2y} = -\frac1{1+x^2}.
+~~~
+
+## Zusammengesetzte Funktion
+
+Zusammengesetzte Funktionen lassen sich so weit strukturieren, bis sich zu jedem Strukturelement die jeweils zutreffende elementare Ableitungsregel finden lässt. Dazu gibt es die Summenregel, die Produktregel, die Quotientenregel und die Kettenregel. Da diese in eigenen Artikeln erläutert werden, wird hier nur ein Beispiel vorgestellt.
+
+~~~
+f(x)= (1+\sin 2x)^2
+~~~
+
+~~~
+f(x)= f(u) =u^2 \quad
+u=1+\sin 2x \quad
+f(u)
+u
+f'=2u
+u=u(v) =1+v
+v=\sin 2x
+u(v)
+v
+u'=1
+v=v(w) =\sin w
+w=2x
+v(w)
+w
+v'=\cos w
+w=w(x) =2x
+w(x)
+x
+w'=2
+~~~
+
+Nach der Kettenregel ergibt sich
+
+~~~
+f'(x)= 4\,(1+\sin 2x)\,\cos 2x
+~~~
+
+## Zusammenfassung
+
+Hier werden die Ableitungsregeln elementarer und zusammengesetzter Funktionen zusammengefasst. Eine ausführliche Liste findet sich unter Tabelle von Ableitungs- und Stammfunktionen.
+
+# Höhere Ableitungen
+
+Ist die Ableitung $f'$ einer Funktion $f$ wiederum differenzierbar, so lässt sich die zweite Ableitung von $f$ als Ableitung der ersten definieren. Auf dieselbe Weise können dann auch dritte, vierte etc. Ableitungen definiert werden. Eine Funktion kann dementsprechend einmal differenzierbar, zweimal differenzierbar etc. sein.
+
+Ist die erste Ableitung eines Weges nach der Zeit eine Geschwindigkeit, so kann die zweite Ableitung als Beschleunigung und die dritte Ableitung als Ruck interpretiert werden.
+
+Höhere Ableitungen können auf verschiedene Weisen geschrieben werden:
+
+~~~
+f'' = f^{(2)} = \frac{\mathrm d^2f}{\mathrm dx^2}, \quad f''' = f^{(3)} = \frac{\mathrm d^3f}{\mathrm dx^3}, \quad \ldots
+~~~
+
+oder im physikalischen Fall (bei einer Ableitung nach der Zeit)
+
+~~~
+\ddot x(t)= \frac{\mathrm d^2 x}{\mathrm d t^2}, \quad \overset{...} x(t)= \frac{\mathrm d^3 x}{\mathrm d t^3}.
+~~~
+
+Für die formale Bezeichnung beliebiger Ableitungen $f^{(n)}$ legt man außerdem $f^{(1)}=f'$ und $f^{(0)}=f$ fest.
+
+## Höhere Differentialoperatoren
+
+Ist $n$ eine natürliche Zahl und $U \subset \mathbb{R}$ offen, so wird der Raum der in $U$ $n$-mal stetig differenzierbaren Funktionen mit $C^n(U)$ bezeichnet. Der Differentialoperator $\tfrac{\mathrm{d}}{\mathrm{d}x}$ induziert damit eine Kette von linearen Abbildungen
+
+~~~
+C^n(U) \, \, \, \, \overset{\tfrac{\mathrm{d}}{\mathrm{d}x}}{\longrightarrow} \, \, \, \, C^{n-1}(U) \, \, \, \, \overset{\tfrac{\mathrm{d}}{\mathrm{d}x}}{\longrightarrow} \, \, \, \, C^{n-2}(U) \, \, \, \, \overset{\tfrac{\mathrm{d}}{\mathrm{d}x}}{\longrightarrow} \, \, \, \, \cdots \, \, \, \, \overset{\tfrac{\mathrm{d}}{\mathrm{d}x}}{\longrightarrow} \, \, \, \, C^0(U),
+~~~
+
+und damit allgemein für $k \leq n$:
+
+~~~
+C^n(U) \, \, \, \, \overset{\tfrac{\mathrm{d}^k}{\mathrm{d}x^k}}{\longrightarrow} \, \, \, \, C^{n-k}(U).
+~~~
+
+Dabei bezeichnet $C^0(U)$ den Raum der in $U$ stetigen Funktionen. Exemplarisch: Wird ein $f \in C^n(U)$ durch Anwenden von $\tfrac{\mathrm{d}}{\mathrm{d}x}$ einmal abgeleitet, kann das Ergebnis $f'$ im Allgemeinen nur noch $(n-1)$-mal abgeleitet werden usw. Jeder Raum $C^k(U)$ ist eine $\mathbb{R}$-Algebra, da nach der Summen- bzw. der Produktregel Summen und auch Produkte von $k$-mal stetig differenzierbaren Funktionen wieder $k$-mal stetig differenzierbar sind. Es gilt zudem die aufsteigende Kette von echten Inklusionen
+
+~~~
+\cdots \, \, \, \, C^n(U) \, \, \, \, \subsetneq \, \, \, \, C^{n-1}(U) \, \, \, \, \subsetneq \, \, \, \, C^{n-2}(U) \, \, \, \, \subsetneq \, \, \, \, \cdots \, \, \, \, \subsetneq \, \, \, \, C^0(U),
+~~~
+
+denn offenbar ist jede mindestens $n$-mal stetig differenzierbare Funktion auch $(n-1)$-mal stetig differenzierbar usw., jedoch zeigen die Funktionen
+
+~~~
+f_n(x) = \begin{cases} x^{n+1} \sin\left(\frac{1}{x}\right), & x \in U \setminus \{0\}, \\ 0, & x = 0,\end{cases}
+~~~
+
+exemplarisch Beispiele für Funktionen aus $C^{n-1}(U)\setminus C^{n}(U)$, wenn - was ohne Beschränkung der Allgemeinheit möglich ist - $0 \in U$ angenommen wird.
+
+## Höhere Ableitungsregeln
+
+Die Ableitung $n$-ter Ordnung für ein Produkt aus zwei $n$-mal differenzierbaren Funktionen $f$ und $g$ ergibt sich aus
+
+~~~
+(fg)^{(n)} = \sum_{k=0}^n {n \choose k} f^{(k)} g^{(n-k)}
+~~~
+
+Die hier auftretenden Ausdrücke der Form $\tbinom{n}{k}$ sind Binomialkoeffizienten. Die Formel ist eine Verallgemeinerung der Produktregel.
+
+Diese Formel ermöglicht die geschlossene Darstellung der $n$-ten Ableitung der Komposition zweier $n$-mal differenzierbarer Funktionen. Sie verallgemeinert die Kettenregel auf höhere Ableitungen.
+
+## Taylorformeln mit Restglied
+
+Ist $f$ eine in einem Intervall $I$ $(n+1)$-mal stetig differenzierbare Funktion, dann gilt für alle $a$ und $x$ aus $I$ die sogenannte Taylorformel:
+
+~~~
+f(x) = T_n(a;x) + R_{n+1}(a;x)
+~~~
+
+mit dem $n$-ten Taylorpolynom an der Entwicklungsstelle $a$
+
+~~~
+\begin{align} T_n(a;x) &= \sum_{k=0}^n \frac{f^{(k)}(a)}{k!}(x-a)^k \\ &= f(a) + \frac{f'(a)}{1!}(x-a) + \frac{f''(a)}{2!}(x-a)^2 + \dotsb + \frac{f^{(n)}(a)}{n!}(x-a)^n \end{align}
+~~~
+
+und dem $(n+1)$-ten Restglied
+
+~~~
+R_{n+1}(a; x) = \frac{f^{(n+1)}(\xi)}{(n+1)!}(x-a)^{n+1}
+~~~
+
+mit einem $\xi = \xi(x) \in (\min\{a,x\}, \max\{a,x\}) \subset I$. Eine beliebig oft differenzierbare Funktion wird glatte Funktion genannt. Da sie alle Ableitungen besitzt, kann die oben angegebene Taylorformel zur Taylorreihe von $f$ mit Entwicklungspunkt $a$ erweitert werden:
+
+~~~
+\begin{align} (Tf)(a;x) &:= f(a) + f'(a) (x-a) + \frac{f''(a)}{2} (x-a)^2 + \dotsb + \frac{f^{(n)}(a)}{n!} (x-a)^n + \dotsb \\ & = \sum_{n=0}^\infty \frac{f^{(n)}(a)}{n!} (x-a)^n. \end{align}
+~~~
+
+Es ist jedoch nicht jede glatte Funktion durch ihre Taylorreihe darstellbar, siehe unten.
+
+## Glatte Funktionen
+
+Funktionen, die an jeder Stelle ihres Definitionsbereichs beliebig oft differenzierbar sind, bezeichnet man auch als glatte Funktionen. Die Menge aller in einer offenen Menge $U \subset \mathbb{R}$ glatten Funktionen $f\colon U \to \mathbb{R}$ wird meist mit $C^\infty(U)$ bezeichnet. Sie trägt die Struktur einer $\mathbb{R}$-Algebra (skalare Vielfache, Summen und Produkte glatter Funktionen sind wieder glatt) und ist gegeben durch
+
+~~~
+C^\infty(U) = \bigcap_{n \in \N} C^n(U),
+~~~
+
+wobei $C^n(U)$ alle in $U$ $n$-mal stetig differenzierbaren Funktionen bezeichnet. Häufig findet man in mathematischen Betrachtungen den Begriff hinreichend glatt. Damit ist gemeint, dass die Funktion mindestens so oft differenzierbar ist, wie es nötig ist, um den aktuellen Gedankengang durchzuführen.
+
+## Analytische Funktionen
+
+Der obere Begriff der Glattheit kann weiter verschärft werden. Eine Funktion $f\colon U \to \mathbb{R}$ heißt reell analytisch, wenn sie sich in jedem Punkt lokal in eine Taylorreihe entwickeln lässt, also
+
+~~~
+f(x) = \sum_{n=0}^\infty \frac{f^{(n)}(a)}{n!} (x - a)^n
+~~~
+
+für alle $a \in U$ und alle hinreichend kleinen Werte von $|x - a|$. Analytische Funktionen haben starke Eigenschaften und finden besondere Aufmerksamkeit in der komplexen Analysis. Dort werden dementsprechend keine reell, sondern komplex analytischen Funktionen studiert. Ihre Menge wird meist mit $C^\omega(U)$ bezeichnet und es gilt $C^\omega(U) \subsetneq C^\infty(U)$. Insbesondere ist jede analytische Funktion glatt, aber nicht umgekehrt. Die Existenz aller Ableitungen ist also nicht hinreichend dafür, dass die Taylorreihe die Funktion darstellt, wie das folgende Gegenbeispiel
+
+~~~
+f(x) = \begin{cases} 0 & \text{falls } x = 0 \\ \mathrm{e}^{-1/x^2} & \text{falls } x \neq 0 \end{cases}
+~~~
+
+einer nicht analytischen glatten Funktion zeigt. Alle reellen Ableitungen dieser Funktion verschwinden in 0, aber es handelt sich nicht um die Nullfunktion. Daher wird sie an der Stelle 0 nicht durch ihre Taylorreihe dargestellt.
+
+## Anwendungen
+
+Eine wichtige Anwendung der Differentialrechnung in einer Variablen ist die Bestimmung von Extremwerten, meist zur Optimierung von Prozessen, wie etwa im Kontext von Kosten, Material oder Energieaufwand. Die Differentialrechnung stellt eine Methode bereit, Extremstellen zu finden, ohne dabei unter Aufwand numerisch suchen zu müssen. Man macht sich zunutze, dass an einer lokalen Extremstelle $x_0$ notwendigerweise die erste Ableitung der Funktion $f$ gleich 0 sein muss. Es muss also $f'(x_0) = 0$ gelten, wenn $x_0$ eine lokale Extremstelle ist. Allerdings bedeutet andersherum $f'(x_0) = 0$ noch nicht, dass es sich bei $f(x_0)$ um ein Maximum oder Minimum handelt. In diesem Fall werden mehr Informationen benötigt, um eine eindeutige Entscheidung treffen zu können, was meist durch Betrachten höherer Ableitungen bei $x_0$ möglich ist.
+
+Eine Funktion kann einen Maximal- oder Minimalwert haben, ohne dass die Ableitung an dieser Stelle existiert, jedoch kann in diesem Falle die Differentialrechnung nicht verwendet werden. Im Folgenden werden daher nur zumindest lokal differenzierbare Funktionen betrachtet. Als Beispiel nehmen wir die Polynomfunktion $f$ mit dem Funktionsterm
+
+~~~
+f(x) = \frac 13 x^3 - 2 x^2 + 3 x = \frac x3 (x-3)^2.
+~~~
+
+Die Abbildung zeigt den Verlauf der Graphen von $f$, $f'$ und $f''$.
+
+Besitzt eine Funktion $f\colon (a,b) \to \mathbb{R}$ mit $(a,b) \subset \mathbb{R}$ an einer Stelle $x_0 \in (a,b)$ ihren größten Wert, gilt also für alle $x$ dieses Intervalls $f(x_0) \ge f(x)$, und ist $f$ an der Stelle $x_0$ differenzierbar, so kann die Ableitung dort nur gleich Null sein: $f'(x_0)=0$. Eine entsprechende Aussage gilt, falls $f$ in $x_0$ den kleinsten Wert annimmt.
+
+Geometrische Deutung dieses Satzes von Fermat ist, dass der Graph der Funktion in lokalen Extrempunkten eine parallel zur $x$-Achse verlaufende Tangente, auch waagerechte Tangente genannt, besitzt.
+
+Es ist somit für differenzierbare Funktionen eine notwendige Bedingung für das Vorliegen einer Extremstelle, dass die Ableitung an der betreffenden Stelle den Wert 0 annimmt:
+
+~~~
+f^{\prime}(x_0) = 0
+~~~
+
+Umgekehrt kann aber daraus, dass die Ableitung an einer Stelle den Wert Null hat, noch nicht auf eine Extremstelle geschlossen werden, es könnte auch beispielsweise ein Sattelpunkt vorliegen. Eine Liste verschiedener hinreichender Kriterien, deren Erfüllung sicher auf eine Extremstelle schließen lässt, findet sich im Artikel Extremwert. Diese Kriterien benutzen meist die zweite oder noch höhere Ableitungen.
+
+Im Beispiel ist
+
+~~~
+f'(x) = x^2 - 4 \cdot x + 3 = (x - 1) \cdot (x - 3).
+~~~
+
+Daraus folgt, dass $f^{\prime}(x)=0$ genau für $x=1$ und $x=3$ gilt. Die Funktionswerte an diesen Stellen sind $f(1)=\tfrac43$ und $f(3)=0$, d. h., die Kurve hat in den Punkten $(1,\tfrac43)$ und $(3,0)$ waagerechte Tangenten, und nur in diesen.
+
+Da die Folge
+
+~~~
+f(0) = 0, \quad f(1) = \frac{4}{3}, \quad f(3) = 0, \quad f(4) = \frac{4}{3}
+~~~
+
+abwechselnd aus kleinen und großen Werten besteht, muss in diesem Bereich ein Hoch- und ein Tiefpunkt liegen. Nach dem Satz von Fermat hat die Kurve in diesen Punkten eine waagerechte Tangente, es kommen also nur die oben ermittelten Punkte in Frage: Also ist $(1,\tfrac43)$ ein Hochpunkt und $(3,0)$ ein Tiefpunkt.
+
+Mit Hilfe der Ableitungen lassen sich noch weitere Eigenschaften der Funktion analysieren, wie die Existenz von Wende- und Sattelpunkten, die Konvexität oder die oben schon angesprochene Monotonie. Die Durchführung dieser Untersuchungen ist Gegenstand der Kurvendiskussion.
+
+Neben der Bestimmung der Steigung von Funktionen ist die Differentialrechnung durch ihren Kalkül ein wesentliches Hilfsmittel bei der Termumformung. Hierbei löst man sich von jeglichem Zusammenhang mit der ursprünglichen Bedeutung der Ableitung als Anstieg. Hat man zwei Terme als gleich erkannt, lassen sich durch Differentiation daraus weitere (gesuchte) Identitäten gewinnen. Ein Beispiel mag dies verdeutlichen:
+
+Aus der bekannten Partialsumme
+
+~~~
+\sum_{k=0}^n x^k = 1 + x + x^2 + \dotsb + x^n = \frac {x^{n+1}-1}{x-1}
+~~~
+
+der geometrischen Reihe soll die Summe
+
+~~~
+\sum_{k=1}^n kx^{k-1} = 1 + 2x + 3x^2 + \dotsb + nx^{n-1}
+~~~
+
+berechnet werden. Dies gelingt durch Differentiation mit Hilfe der Quotientenregel:
+
+~~~
+\sum_{k=1}^n kx^{k-1} = \sum_{k=0}^n kx^{k-1} = \frac{\mathrm d}{\mathrm dx}\sum_{k=0}^n x^k = \frac{\mathrm d}{\mathrm dx}\frac{x^{n+1}-1}{x-1} = \frac{(n+1)x^n(x-1) - (x^{n+1}-1)}{(x-1)^2} = \frac{nx^{n+1} - (n+1)x^n + 1}{(x-1)^2}
+~~~
+
+Alternativ ergibt sich die Identität auch durch Ausmultiplizieren und anschließendes dreifaches Teleskopieren, was aber nicht so einfach zu durchschauen ist.
+
+# Zentrale Aussagen der Differentialrechnung einer Variablen
+
+## Fundamentalsatz der Analysis
+
+Die wesentliche Leistung Leibniz' war die Erkenntnis, dass Integration und Differentiation zusammenhängen. Diese formulierte er im Hauptsatz der Differential- und Integralrechnung, auch Fundamentalsatz der Analysis genannt, der besagt:
+
+Ist $I\subset\mathbb R$ ein Intervall, $f\colon I\to\mathbb R$ eine stetige Funktion und $a\in I$ eine beliebige Zahl aus $I$, so ist die Funktion
+
+~~~
+F\colon I\to\mathbb R,\; x\mapsto \int_a^x f(t)\,\mathrm{d}t
+~~~
+
+stetig differenzierbar, und ihre Ableitung $F'$ ist gleich $f$.
+
+Hiermit ist also eine Anleitung zum Integrieren gegeben: Gesucht ist eine Funktion $F$, deren Ableitung $F'$ der Integrand $f$ ist. Dann gilt:
+
+~~~
+\int_a^b f(x)\,\mathrm dx = F(b)-F(a).
+~~~
+
+## Mittelwertsatz der Differentialrechnung
+
+Ein weiterer zentraler Satz der Differentialrechnung ist der Mittelwertsatz, der 1821 von Cauchy bewiesen wurde.
+
+Es sei $f\colon [a,b] \to \mathbb{R}$ eine Funktion, die auf dem abgeschlossenen Intervall $[a,b]$ (mit $a < b$) definiert und stetig ist. Außerdem sei die Funktion $f$ im offenen Intervall $(a,b)$ differenzierbar. Unter diesen Voraussetzungen gibt es mindestens ein $x_0 \in (a,b)$, sodass
+
+~~~
+f'(x_0) = \frac{f(b)-f(a)}{b-a}
+~~~
+
+gilt - geometrisch-anschaulich: Zwischen zwei Schnittpunkten einer Sekante gibt es auf der Kurve einen Punkt mit zur Sekante paralleler Tangente.
+
+## Monotonie und Differenzierbarkeit
+
+Ist $a < b$ und $f\colon (a,b) \to \mathbb{R}$ eine differenzierbare Funktion mit $f'(x) \not= 0$ für alle $a < x < b$, so gelten folgende Aussagen:
+
+Daraus lässt sich herleiten, dass eine stetig differenzierbare Funktion $f\colon (a,b) \to f((a,b))$, deren Ableitung nirgends verschwindet, bereits einen Diffeomorphismus zwischen den Intervallen $(a,b)$ und $f((a,b))$ definiert. In mehreren Variablen ist die analoge Aussage falsch. So verschwindet die Ableitung der komplexen Exponentialfunktion $z \mapsto \mathrm{exp}(z)$, nämlich sie selbst, in keinem Punkt, aber es handelt sich um keine (global) injektive Abbildung $\mathbb{C} \to \mathrm{exp}(\mathbb{C})$. Man beachte, dass diese als höherdimensionale reelle Funktion $\mathbb{R}^2\to \mathrm{\exp}(\mathbb{R}^2)$ aufgefasst werden kann, da $\mathbb{C}$ ein zweidimensionaler $\mathbb{R}$-Vektorraum ist.
+
+Allerdings liefert der Satz von Hadamard ein Kriterium, mit dem in manchen Fällen gezeigt werden kann, dass eine stetig differenzierbare Funktion $F\colon \R^n \to \R^n$ ein Homöomorphismus ist.
+
+## Die Regel von de L'Hospital
+
+Als eine Anwendung des Mittelwertsatzes lässt sich eine Beziehung herleiten, die es in manchen Fällen erlaubt, unbestimmte Ausdrücke der Gestalt $\tfrac00$ oder $\tfrac{\infty}{\infty}$ zu berechnen.
+
+Seien $f,g\colon (a,b) \to \mathbb{R}$ differenzierbar und $g$ habe keine Nullstelle. Ferner gelte entweder
+
+~~~
+\lim_{x \to a} f(x) = \lim_{x \to a} g(x) = 0
+~~~
+
+oder
+
+~~~
+\lim_{x \to a} f(x) = \lim_{x \to a} g(x) = \pm \infty
+~~~
+
+Dann gilt
+
+~~~
+\lim_{x \to a} \frac{f(x)}{g(x)} = \lim_{x \to a} \frac{f'(x)}{g'(x)},
+~~~
+
+unter der Bedingung, dass der letzte Grenzwert in $\mathbb{R} \cup \{\pm\infty \}$ existiert.
+
+# Differentialrechnung bei Funktionenfolgen und Integralen
+
+In vielen analytischen Anwendungen hat man es nicht mit einer Funktion $f$, sondern mit einer Folge $(f_n)_{n \in \mathbb{N}}$ zu tun. Dabei muss geklärt werden, inwieweit sich der Ableitungsoperator mit Prozessen wie Grenzwerten, Summen oder Integralen verträgt.
+
+## Grenzfunktionen
+
+Bei einer konvergenten, differenzierbaren Funktionenfolge $(f_n)_{n \in \mathbb{N}}$ ist es im Allgemeinen nicht möglich, Rückschlüsse auf den Grenzwert der Folge $(f_n')_{n \in \mathbb{N}}$ zu ziehen, selbst dann nicht, wenn $(f_n)_{n \in \mathbb{N}}$ gleichmäßig konvergiert. Die analoge Aussage in der Integralrechnung ist hingegen richtig: Bei gleichmäßiger Konvergenz können Limes und Integral vertauscht werden, zumindest dann, wenn die Grenzfunktion "gutartig" ist.
+
+Aus dieser Tatsache kann zumindest Folgendes geschlossen werden: Sei $f_n\colon [a,b] \to \mathbb{R}$ eine Folge stetig differenzierbarer Funktionen, sodass die Folge der Ableitungen $f_n'\colon [a,b] \to \mathbb{R}$ gleichmäßig gegen eine Funktion $g\colon [a,b] \to \mathbb{R}$ konvergiert. Es gelte außerdem, dass die Folge $f_n(x_0)$ für mindestens einen Punkt $x_0 \in [a,b]$ konvergiert. Dann konvergiert $f_n\colon [a,b] \to \mathbb{R}$ bereits gleichmäßig gegen eine differenzierbare Funktion $f\colon [a,b] \to \mathbb{R}$ und es gilt $f' = g$.
+
+## Vertauschen mit unendlichen Reihen
+
+Sei $f_n\colon [a,b] \to \mathbb{R}$ eine Folge stetig differenzierbarer Funktionen, sodass die Reihe $\textstyle \sum_{n=1}^\infty ||f_n'||_\infty$ konvergiert, wobei $||f_n'||_\infty := \sup_{x \in [a,b]} |f_n'(x)|$ die Supremumsnorm bezeichnet. Konvergiert außerdem die Reihe $\textstyle \sum_{n=1}^\infty f_n(x_0)$ für ein $x_0 \in [a,b]$, dann konvergiert die Funktionenreihe $\textstyle g_N := \sum_{n=1}^N f_n$ gleichmäßig gegen eine differenzierbare Funktion, und es gilt
+
+~~~
+\left( \sum_{n=1}^\infty f_n\right)'(x) = \sum_{n=1}^\infty f_n'(x).
+~~~
+
+Das Resultat geht auf Karl Weierstraß zurück.
+
+## Vertauschen mit Integration
+
+Es sei $f\colon [a,b] \times [c,d] \to \mathbb{R}$ eine stetige Funktion, sodass die partielle Ableitung
+
+~~~
+(t,x) \mapsto \frac{\partial}{\partial x}f(t,x)
+~~~
+
+existiert und stetig ist. Dann ist auch
+
+~~~
+g(x) := \int_a^b f(t,x)\mathrm{d}t
+~~~
+
+differenzierbar, und es gilt
+
+~~~
+g'(x) = \int_a^b \frac{\partial}{\partial x} f(t,x)\mathrm{d}t.
+~~~
+
+Diese Regel wird auch als Leibnizsche Regel bezeichnet.
+
+# Differentialrechnung über den komplexen Zahlen
+
+Bisher wurde nur von reellen Funktionen gesprochen. Alle behandelten Regeln lassen sich jedoch auf Funktionen mit komplexen Eingaben und Werten übertragen. Dies hat den Hintergrund, dass die komplexen Zahlen $\mathbb{C}$ genau wie die reellen Zahlen einen Körper bilden, dort also Addition, Multiplikation und Division erklärt ist. Diese zusätzliche Struktur bildet den entscheidenden Unterschied zu einer Herangehensweise mehrdimensionaler reeller Ableitungen, wenn $\mathbb{C}$ bloß als zweidimensionaler $\mathbb{R}$-Vektorraum aufgefasst wird. Ferner lassen sich die euklidischen Abstandsbegriffe der reellen Zahlen (siehe auch Euklidischer Raum) auf natürliche Weise auf komplexe Zahlen übertragen. Dies erlaubt eine analoge Definition und Behandlung der für die Differentialrechnung wichtigen Begriffe wie Folge und Grenzwert.
+
+Ist also $U \subset \mathbb{C}$ offen, $f\colon U \to \mathbb{C}$ eine komplexwertige Funktion, so heißt $f$ an der Stelle $z \in U$ komplex differenzierbar, wenn der Grenzwert
+
+~~~
+\lim_{h \to 0} \frac{f(z+h) - f(z)}{h}
+~~~
+
+existiert. Dieser wird mit $f'(z)$ bezeichnet und (komplexe) Ableitung von $f$ an der Stelle $z$ genannt. Es ist demnach möglich, den Begriff der Linearisierung ins Komplexe weiterzutragen: Die Ableitung $f'(z)$ ist die "Steigung" der linearen Funktion, die $f$ bei $z$ optimal approximiert. Allerdings ist darauf zu achten, dass der Wert $h$ im Grenzwert nicht nur reelle, sondern auch komplexe Zahlen (nahe bei 0) annehmen kann. Dies hat zur Folge, dass der Terminus der komplexen Differenzierbarkeit wesentlich restriktiver ist als jener der reellen Differenzierbarkeit. Während im Reellen nur zwei Richtungen im Differenzenquotienten betrachtet werden mussten, sind es im Komplexen unendlich viele Richtungen, da diese keine Gerade, sondern eine Ebene aufspannen. So ist beispielsweise die Betragsfunktion $z \mapsto |z|$ nirgends komplex differenzierbar. Eine komplexe Funktion ist genau dann komplex differenzierbar in einem Punkt, wenn sie dort die Cauchy-Riemannschen Differentialgleichungen erfüllt und total differenzierbar ist.
+
+Trotz (bzw. gerade wegen) des viel einschränkenderen Begriffs der komplexen Differenzierbarkeit übertragen sich alle üblichen Rechenregeln der reellen Differentialrechnung in die komplexe Differentialrechnung. Dazu gehören die Ableitungsregeln, also zum Beispiel Summen-, Produkt- und Kettenregel, wie auch die Umkehrregel für inverse Funktionen. Viele Funktionen, wie Potenzen, die Exponentialfunktion oder der Logarithmus, haben natürliche Fortsetzungen in die komplexen Zahlen und besitzen weiterhin ihre charakteristischen Eigenschaften. Von diesem Gesichtspunkt her ist die komplexe Differentialrechnung mit ihrem reellen Analogon identisch.
+
+Wenn eine Funktion $f$ in ganz $U$ komplex differenzierbar ist, nennt man sie auch eine in $U$ holomorphe Funktion. Holomorphe Funktionen haben bedeutende Eigenschaften. So ist zum Beispiel jede holomorphe Funktion bereits (in jedem Punkt) beliebig oft differenzierbar. Die daraus aufkommende Klassifizierungfrage holomorpher Funktionen ist Gegenstand der Funktionentheorie. Es stellt sich heraus, dass im komplex-eindimensionalen Fall der Begriff holomorph äquivalent zum Begriff analytisch ist. Demnach ist jede holomorphe Funktion analytisch und umgekehrt. Ist eine Funktion sogar in ganz $\mathbb{C}$ holomorph, so nennt man sie ganz. Beispiele für ganze Funktionen sind die Potenzfunktionen $z \mapsto z^n$ mit natürlichen Zahlen $n$ sowie $z \mapsto e^z$, $z \mapsto \sin(z)$ und $z \mapsto \cos(z)$.
+
+# Differentialrechnung mehrdimensionaler Funktionen
+
+Alle vorherigen Ausführungen legten eine Funktion in einer Variablen (also mit einer reellen oder komplexen Zahl als Argument) zugrunde. Funktionen, die Vektoren auf Vektoren oder Vektoren auf Zahlen abbilden, können ebenfalls eine Ableitung haben. Allerdings ist eine Tangente an den Funktionsgraph in diesen Fällen nicht mehr eindeutig bestimmt, da es viele verschiedene Richtungen gibt. Hier ist also eine Erweiterung des bisherigen Ableitungsbegriffs notwendig.
+
+## Mehrdimensionale Differenzierbarkeit und die Jacobi-Matrix
+
+Es sei $U \subset \R^n$ offen, $f\colon U \to \R^m$ eine Funktion, $x_0 \in U$ und $v \in \R^n \setminus \{0\}$ ein (Richtungs-)Vektor. Aufgrund der Offenheit von $U$ gibt es ein $\varepsilon > 0$ mit $x_0 + hv \in U$ für alle $|h| < \varepsilon$, weshalb die Funktion $(-\varepsilon, \varepsilon) \to \R^m$ mit $h \mapsto f(x_0 + hv)$ wohldefiniert ist. Ist diese Funktion in $h=0$ differenzierbar, so heißt ihre Ableitung Richtungsableitung von $f$ an der Stelle $x_0$ in der Richtung $v$ und wird meistens mit $D_vf(x_0)$ bezeichnet. Es gilt:
+
+~~~
+D_vf(x_0) = \lim_{h\to 0} \frac{f(x_0 + hv) - f(x_0)}{h}.
+~~~
+
+Es besteht ein Zusammenhang zwischen der Richtungsableitung und der Jacobi-Matrix. Ist $f$ differenzierbar, dann existiert $D_vf(x_0)$ und es gilt in einer Umgebung von $x_0$:
+
+~~~
+f(x_0 + hv) = f(x_0) + J_f(x_0)(hv) + o(|| hv ||) = f(x_0) + h J_f(x_0)v + o(|h|),
+~~~
+
+wobei die Schreibweise $o$ das entsprechende Landau-Symbol bezeichnet.
+
+Es werde als Beispiel eine Funktion $\mathbb{R}^3\to\mathbb{R}$ betrachtet, also ein Skalarfeld. Diese könnte eine Temperaturfunktion sein: In Abhängigkeit vom Ort wird die Temperatur im Zimmer gemessen, um zu beurteilen, wie effektiv die Heizung ist. Wird das Thermometer in eine bestimmte Raumrichtung bewegt, ist eine Veränderung der Temperatur festzustellen. Dies entspricht genau der entsprechenden Richtungsableitung.
+
+Die Richtungsableitungen in spezielle Richtungen $e_j$, nämlich in die der Koordinatenachsen mit der Länge $||e_j|| = ||v|| = 1$, nennt man die partiellen Ableitungen.
+
+Insgesamt lassen sich für eine Funktion in $n$ Variablen $n$ partielle Ableitungen errechnen:
+
+~~~
+\frac{\partial f(x_1, \dots, x_n)}{\partial x_i} = \lim_{h_i \to 0} \frac{f(x_1, \dots, x_i+h_i, \dots, x_n) - f(x_1, \dots, x_i, \dots, x_n)}{h_i};\quad i \in \{1, \dots, n\}
+~~~
+
+Die einzelnen partiellen Ableitungen einer Funktion lassen sich auch gebündelt als Gradient oder Nablavektor anschreiben:
+
+~~~
+\mathrm{grad}(f)(x_1, \dots, x_n) = \nabla f(x_1, \dots, x_n) = \left( \frac{\partial f(x_1, \dots, x_n)}{\partial x_1}, \frac{\partial f(x_1, \dots, x_n)}{\partial x_2}, \dots, \frac{\partial f(x_1, \dots, x_n)}{\partial x_n}\right).
+~~~
+
+Meist wird der Gradient als Zeilenvektor (also "liegend") geschrieben. In manchen Anwendungen, besonders in der Physik, ist jedoch auch die Schreibweise als Spaltenvektor (also "stehend") üblich. Partielle Ableitungen können selbst differenzierbar sein und ihre partiellen Ableitungen lassen sich dann in der sogenannten Hesse-Matrix anordnen.
+
+Eine Funktion $f\colon U \subset \mathbb{R}^n \to \mathbb{R}^m$ mit $(x_1, \dots, x_n) \mapsto (f_1(x_1, \dots, x_n), \dots, f_m(x_1, \dots, x_n))$, wobei $U$ eine offene Menge ist, heißt in einem Punkt $x_0 \in U$ total differenzierbar (oder auch nur differenzierbar, manchmal auch Frechet-differenzierbar), falls eine lineare Abbildung $L\colon \mathbb{R}^n \to \mathbb{R}^m$ existiert, sodass
+
+~~~
+\lim_{h \to 0} \frac{f(x_{0}+h)-f(x_0)-L(h)}{\|h\|} = 0
+~~~
+
+gilt. Für den eindimensionalen Fall stimmt diese Definition mit der oben angegebenen überein. Die lineare Abbildung $L$ ist bei Existenz eindeutig bestimmt, ist also insbesondere unabhängig von der Wahl äquivalenter Normen. Die Tangente wird daher durch die lokale Linearisierung der Funktion abstrahiert. Die Matrixdarstellung der ersten Ableitung von $f$ nennt man Jacobi-Matrix. Es handelt sich um eine $(m \times n)$-Matrix. Für $m=1$ erhält man den weiter oben beschriebenen Gradienten.
+
+Zwischen den partiellen Ableitungen und der totalen Ableitung besteht folgender Zusammenhang: Existiert in einem Punkt die totale Ableitung, so existieren dort auch alle partiellen Ableitungen. In diesem Fall stimmen die partiellen Ableitungen mit den Koeffizienten der Jacobi-Matrix überein:
+
+~~~
+L = J_f(x_0) = \begin{pmatrix} \frac{\partial f_1}{\partial x_1}(x_0) & \frac{\partial f_1}{\partial x_2}(x_0) & \ldots & \frac{\partial f_1}{\partial x_n}(x_0) \\ \vdots & \vdots & \ddots & \vdots \\ \frac{\partial f_m}{\partial x_1}(x_0) & \frac{\partial f_m}{\partial x_2}(x_0) & \ldots & \frac{\partial f_m}{\partial x_n} (x_0) \end{pmatrix}.
+~~~
+
+Umgekehrt folgt aus der Existenz der partiellen Ableitungen in einem Punkt $x_0$ nicht zwingend die totale Differenzierbarkeit, ja nicht einmal die Stetigkeit. Sind die partiellen Ableitungen jedoch zusätzlich in einer Umgebung von $x_0$ stetig, dann ist die Funktion in $x_0$ auch total differenzierbar.
+
+## Rechenregeln der mehrdimensionalen Differentialrechnung
+
+Es seien $U \subset \mathbb{R}^n$ und $V \subset \mathbb{R}^m$ offen sowie $f\colon U \to \R^m$ und $g\colon V \to \R^\ell$ in $x_0 \in U$ bzw. $y_0 := f(x_0)$ differenzierbar, wobei $f(U) \subset V$. Dann ist $h\colon U \to \R^\ell$ mit $h(x) := g(f(x))$ in $x_0$ differenzierbar mit Jacobi-Matrix
+
+~~~
+J_h(x_0) = J_{g \circ f}(x_0) = J_g(f(x_0)) J_f(x_0).
+~~~
+
+Mit anderen Worten, die Jacobi-Matrix der Komposition $h = g \circ f$ ist das Produkt der Jacobi-Matrizen von $g$ und $f$. Es ist zu beachten, dass die Reihenfolge der Faktoren im Gegensatz zum klassischen eindimensionalen Fall eine Rolle spielt.
+
+Mit Hilfe der Kettenregel kann die Produktregel auf reellwertige Funktionen mit höherdimensionalem Definitionsbereich verallgemeinert werden. Ist $U \subset \R^n$ offen und sind $f, g\colon U \to \R$ beide in $x_0 \in U$ differenzierbar, so folgt
+
+~~~
+J_{fg}(x_0) = f(x_0)J_g(x_0) + g(x_0)J_f(x_0)
+~~~
+
+oder in der Gradientenschreibweise
+
+~~~
+\nabla(fg)(x_0) = f(x_0)\nabla g(x_0) + g(x_0)\nabla f(x_0).
+~~~
+
+Sei $U \subset \R^n$ offen. Es bezeichne $f_k$ eine Folge stetig differenzierbarer Funktionen $f_k\colon U \to \R^m$, sodass es Funktionen $f\colon U \to \R^m$ und $g\colon U \to \mathcal{L}(\R^n, \R^m)$ gibt (dabei ist $\mathcal{L}(\R^n, \R^m)$ der Raum der linearen Abbildungen von $\R^n$ nach $\R^m$), sodass Folgendes gilt:
+
+Dann ist $f$ stetig differenzierbar auf $U$ und es gilt $J_f(x) = g(x)$.
+
+## Implizite Differentiation
+
+Ist eine Funktion $x \mapsto y(x)$ durch eine implizite Gleichung $F(x,y(x)) = 0$ gegeben, so folgt aus der mehrdimensionalen Kettenregel, die für Funktionen mehrerer Variablen gilt,
+
+~~~
+F_x + F_yy' = 0.
+~~~
+
+Für die Ableitung der Funktion $y$ ergibt sich daher
+
+~~~
+y' = -\frac{F_x}{F_y}
+~~~
+
+mit $F_x = \frac{\partial F}{\partial x}, F_y = \frac{\partial F}{\partial y}$ und $F_y \neq 0.$
+
+## Zentrale Sätze der Differentialrechnung mehrerer Veränderlicher
+
+Die Differentiationsreihenfolge ist bei der Berechnung partieller Ableitungen höherer Ordnung unerheblich, wenn alle partiellen Ableitungen bis zu dieser Ordnung (einschließlich) stetig sind. Dies bedeutet konkret: Ist $U \subset \R^n$ offen und die Funktion $f\colon U \to \R$ zweimal stetig differenzierbar (d. h., alle zweifachen partiellen Ableitungen existieren und sind stetig), so gilt für alle $1 \leq j,k \leq n$ und $x \in U$:
+
+~~~
+\frac{\partial}{\partial x_j} \frac{\partial}{\partial x_k} f(x_1, \dots, x_n) = \frac{\partial}{\partial x_k} \frac{\partial}{\partial x_j} f(x_1, \dots, x_n).
+~~~
+
+Der Satz wird falsch, wenn die Stetigkeit der zweifachen partiellen Ableitungen weggelassen wird.
+
+Der Satz von der impliziten Funktion besagt, dass Funktionsgleichungen auflösbar sind, falls die Jacobi-Matrix bezüglich bestimmter Variablen lokal invertierbar ist.
+
+Über den höherdimensionalen Mittelwertsatz gelingt es, eine Funktion entlang einer Verbindungsstrecke abzuschätzen, wenn die dortigen Ableitungen bekannt sind. Seien $U \subset \R^n$ offen und $f\colon U \to \R^m$ differenzierbar. Gegeben seien zudem zwei Punkte $x,y \in U$, sodass die Verbindungsstrecke $\{ x + t(y-x) \mid 0 \leq t \leq 1 \}$ eine Teilmenge von $U$ ist. Dann postuliert der Mittelwertsatz die Ungleichung:
+
+~~~
+||f(y) - f(x) || \leq \sup_{0 \leq t \leq 1} || J_f(x + t(y-x))|| \cdot ||y - x||.
+~~~
+
+Eine präzisere Aussage ist indes für den Fall reellwertiger Funktionen in mehreren Veränderlichen möglich, siehe auch Mittelwertsatz für reellwertige Funktionen mehrerer Variablen.
+
+## Höhere Ableitungen im Mehrdimensionalen
+
+Auch im Fall höherdimensionaler Funktionen können höhere Ableitungen betrachtet werden. Die Konzepte haben jedoch einige starke Unterschiede zum klassischen Fall, die besonders im Falle mehrerer Veränderlicher in Erscheinung treten. Bereits die Jacobi-Matrix lässt erkennen, dass die Ableitung einer höherdimensionalen Funktion an einer Stelle nicht mehr die gleiche Gestalt wie der dortige Funktionswert haben muss. Wird nun die erste Ableitung $x \mapsto J_f(x)$ erneut abgeleitet, so ist die erneute "Jacobi-Matrix" im Allgemeinen ein noch umfangreicheres Objekt. Für dessen Beschreibung ist das Konzept der multilinearen Abbildungen bzw. des Tensors erforderlich. Ist $\partial^0 f := f$, so ordnet $\partial f\colon U \to \mathcal{L}(\R^n, \R^m)$ jedem Punkt eine $(m\times n)$-Matrix (lineare Abbildung von $\R^n$ nach $\R^m$) zu. Induktiv definiert man für die höheren Ableitungen
+
+~~~
+\partial^\ell f(x_0) := \partial (\partial^{\ell-1} f)(x_0) \in \mathcal{L}(\R^n, \mathcal{L}^{\ell-1}(\R^n, \R^m)) = \mathcal{L}^{\ell}(\R^n, \R^m),
+~~~
+
+wobei $\mathcal{L}^{\ell}(\R^n, \R^m)$ der Raum der $\ell$-multilinearen Abbildungen von $\underbrace{\R^n \times \cdots \times \R^n}_{\ell-\mathrm{mal}}$ nach $\R^m$ bezeichnet. Analog wie im eindimensionalen Fall definiert man die Räume der $\ell$-mal stetig differenzierbaren Funktionen auf $U \subset \R^n$ durch $C^\ell(U, \R^m)$ und die glatten Funktionen via
+
+~~~
+C^\infty(U, \R^m) := \bigcap_{\ell = 1}^\infty C^\ell(U, \R^m).
+~~~
+
+Auch die Konzepte der Taylor-Formeln und der Taylorreihe lassen sich auf den höherdimensionalen Fall verallgemeinern, siehe auch Taylor-Formel im Mehrdimensionalen bzw. mehrdimensionale Taylorreihe.
+
+## Anwendungen
+
+Ein Anwendungsbeispiel der Differentialrechnung mehrerer Veränderlicher betrifft die Fehlerrechnung, zum Beispiel im Kontext der Experimentalphysik. Während man im einfachsten Falle die zu bestimmende Größe direkt messen kann, wird es meistens der Fall sein, dass sie sich durch einen funktionalen Zusammenhang aus einfacher zu messenden Größen ergibt. Typischerweise hat jede Messung eine gewisse Unsicherheit, die man durch Angabe des Messfehlers zu quantifizieren versucht.
+
+Bezeichnet zum Beispiel $V\colon \R_{>0}^3 \to \R$ mit $(l,b,h) \mapsto lbh$ das Volumen eines Quaders, so könnte das Ergebnis $V$ experimentell ermittelt werden, indem man Länge $l$, Breite $b$ und Höhe $h$ einzeln misst. Treten bei diesen die Fehler $\Delta l$, $\Delta b$ und $\Delta h$ auf, so gilt für den Fehler in der Volumenberechnung:
+
+~~~
+\Delta V = bh \Delta l + hl \Delta b + lb \Delta h.
+~~~
+
+Allgemein gilt, dass wenn eine zu messende Größe funktional von einzeln gemessenen Größen $x_1, \dots, x_n$ durch $f\colon \R^n \to \R$ abhängt und bei deren Messungen jeweils die Fehler $\Delta x_k$ entstehen, der Fehler der daraus errechneten Größe ungefähr bei
+
+~~~
+\Delta f = \sum_{k=1}^n \left| \frac{\partial f}{\partial x_k}(\boldsymbol{m})\right| \Delta x_k
+~~~
+
+liegen wird. Dabei bezeichnet der Vektor $\boldsymbol{m}$ die exakten Terme der einzelnen Messungen.
+
+Viele höhere Gleichungssysteme lassen sich nicht algebraisch geschlossen lösen. In manchen Fällen kann man aber zumindest eine ungefähre Lösung ermitteln. Ist das System durch $f(\boldsymbol{x}) = \boldsymbol{0}$ gegeben, mit einer stetig differenzierbaren Funktion $f\colon \R^m \to \R^m$, so konvergiert die Iterationsvorschrift
+
+~~~
+\boldsymbol{x}_{n+1} := \boldsymbol{x}_n - J_f(\boldsymbol{x}_n)^{-1} f(\boldsymbol{x}_n)
+~~~
+
+unter gewissen Voraussetzungen gegen eine Nullstelle. Dabei bezeichnet $J_f(\boldsymbol{x}_n)^{-1}$ das Inverse der Jacobi-Matrix zu $f$. Der Prozess stellt eine Verallgemeinerung des klassischen eindimensionalen Newton-Verfahrens dar. Aufwendig ist allerdings die Berechnung dieser Inversen in jedem Schritt. Unter Verschlechterung der Konvergenzrate kann in manchen Fällen die Modifikation $J_f(\boldsymbol{x}_0)^{-1}$ statt $J_f(\boldsymbol{x}_n)^{-1}$ vorgenommen werden, womit nur eine Matrix invertiert werden muss.
+
+Auch für die Kurvendiskussion von Funktionen $f\colon \R^m \to \R$ ist die Auffindung von Minima bzw. Maxima, zusammengefasst Extrema, ein wesentliches Anliegen. Die mehrdimensionale Differentialrechnung liefert Möglichkeiten, diese zu bestimmen, sofern die betrachtete Funktion zweimal stetig differenzierbar ist. Analog zum Eindimensionalen besagt die notwendige Bedingung für die Existenz für Extrema, dass im besagten Punkt $\boldsymbol{x}$ alle partiellen Ableitungen 0 sein müssen, also
+
+~~~
+\frac{\partial f}{\partial x_j}(\boldsymbol{x}) = 0
+~~~
+
+für alle $1 \leq j \leq m$. Dieses Kriterium ist nicht hinreichend, dient aber dazu, diese kritischen Punkte als mögliche Kandidaten für Extrema zu ermitteln. Unter Bestimmung der Hesse-Matrix, der zweiten Ableitung, kann anschließend in manchen Fällen entschieden werden, um welche Art Extremstelle es sich handelt. Im Gegensatz zum Eindimensionalen ist die Formenvielfalt kritischer Punkte größer. Mittels einer Hauptachsentransformation, also einer detaillierten Untersuchung der Eigenwerte, der durch eine mehrdimensionale Taylor-Entwicklung im betrachteten Punkt gegebenen quadratischen Form lassen sich die verschiedenen Fälle klassifizieren.
+
+Häufig ist bei Optimierungsproblemen die Zielfunktion $f\colon \R^m \to \R$ lediglich auf einer Teilmenge $D \subset \R^m$ zu minimieren, wobei $D$ durch sog. Nebenbedingungen bzw. Restriktionen bestimmt ist. Ein Verfahren, das zur Lösung solcher Probleme herangezogen werden kann, ist die Lagrangesche Multiplikatorregel. Diese nutzt die mehrdimensionale Differentialrechnung und lässt sich sogar auf Ungleichungsnebenbedingungen ausweiten.
+
+In der Mikroökonomie werden beispielsweise verschiedene Arten von Produktionsfunktionen analysiert, um daraus Erkenntnisse für makroökonomische Zusammenhänge zu gewinnen. Hier ist vor allem das typische Verhalten einer Produktionsfunktion von Interesse: Wie reagiert die abhängige Variable Output $y$ (z. B. Output einer Volkswirtschaft), wenn die Inputfaktoren (hier: Arbeit und Kapital) um eine infinitesimal kleine Einheit erhöht werden?
+
+Ein Grundtyp einer Produktionsfunktion ist etwa die neoklassische Produktionsfunktion. Sie zeichnet sich unter anderem dadurch aus, dass der Output bei jedem zusätzlichen Input steigt, dass aber die Zuwächse abnehmend sind. Es sei beispielsweise für eine Volkswirtschaft die Cobb-Douglas-Funktion
+
+~~~
+F(K,L) = T\cdot K^\alpha L^{1-\alpha}
+\alpha \in (0,1)
+~~~
+
+maßgebend. Zu jedem Zeitpunkt wird in der Volkswirtschaft unter dem Einsatz der Produktionsfaktoren Arbeit $L$ und Kapital $K$ mithilfe eines gegebenen Technologielevels $T$ Output produziert. Die erste Ableitung dieser Funktion nach den Produktionsfaktoren ergibt:
+
+~~~
+\frac{\partial F(K,L)}{\partial L} = (1-\alpha)\cdot T\cdot K^\alpha L^{-\alpha}
+~~~
+
+~~~
+\frac{\partial F(K,L)}{\partial K} = \alpha\cdot T\cdot K^{-(1-\alpha)} L^{1-\alpha}
+~~~
+
+Da die partiellen Ableitungen aufgrund der Beschränkung $\alpha \in (0,1)$ nur positiv werden können, sieht man, dass der Output bei einer Erhöhung der jeweiligen Inputfaktoren steigt. Die partiellen Ableitungen 2. Ordnung ergeben:
+
+~~~
+\frac{\partial^2 F(K,L)}{\partial L^2} = -\alpha(1-\alpha)\cdot T\cdot K^\alpha L^{-(1+\alpha)}
+~~~
+
+~~~
+\frac{\partial^2 F(K,L)}{\partial K^2} = -\alpha(1-\alpha)\cdot T\cdot K^{-(2-\alpha)} L^{1-\alpha}
+~~~
+
+Sie werden für alle Inputs negativ sein, also fallen die Zuwachsraten. Man könnte also sagen, dass bei steigendem Input der Output unterproportional steigt. Die relative Änderung des Outputs im Verhältnis zu einer relativen Änderung des Inputs ist hier durch die Elastizität $\eta_{i}\equiv\tfrac{\partial f(x)}{\partial x_i}\tfrac{x_i}{f(x)}$ gegeben. Vorliegend bezeichnet $\eta_{K}\equiv\tfrac{\partial F(K,L)}{\partial K}\tfrac{K}{F(K,L)}$ die Produktionselastizität des Kapitals, die bei dieser Produktionsfunktion dem Exponenten $\alpha$ entspricht, der wiederum die Kapitaleinkommensquote repräsentiert. Folglich steigt der Output bei einer infinitesimal kleinen Erhöhung des Kapitals um die Kapitaleinkommensquote.
+
+# Weiterführende Theorien
+
+## Differentialgleichungen
+
+Eine wichtige Anwendung der Differentialrechnung besteht in der mathematischen Modellierung physikalischer Vorgänge. Wachstum, Bewegung oder Kräfte haben alle mit Ableitungen zu tun, ihre formelhafte Beschreibung muss also Differentiale enthalten. Typischerweise führt dies auf Gleichungen, in denen Ableitungen einer unbekannten Funktion auftauchen, sogenannte Differentialgleichungen.
+
+Beispielsweise verknüpft das newtonsche Bewegungsgesetz
+
+~~~
+\vec{F}(t) = m \vec{a}(t) = m \ddot{\vec{r}}(t) = m\frac{\mathrm{d}^2\vec{r}(t)} {\mathrm{d}t^2}
+~~~
+
+die Beschleunigung $\vec{a}$ eines Körpers mit seiner Masse $m$ und der auf ihn einwirkenden Kraft $\vec{F}$. Das Grundproblem der Mechanik lautet deshalb, aus einer gegebenen Beschleunigung die Ortsfunktion eines Körpers herzuleiten. Diese Aufgabe, eine Umkehrung der zweifachen Differentiation, hat die mathematische Gestalt einer Differentialgleichung zweiter Ordnung. Die mathematische Schwierigkeit dieses Problems rührt daher, dass Ort, Geschwindigkeit und Beschleunigung Vektoren sind, die im Allgemeinen nicht in die gleiche Richtung zeigen, und dass die Kraft von der Zeit $t$ und vom Ort $\vec{r}$ abhängen kann.
+
+Da viele Modelle mehrdimensional sind, sind bei der Formulierung häufig die weiter oben erklärten partiellen Ableitungen sehr wichtig, mit denen sich partielle Differentialgleichungen formulieren lassen. Mathematisch kompakt werden diese mittels Differentialoperatoren beschrieben und analysiert.
+
+## Differentialgeometrie
+
+Zentrales Thema der Differentialgeometrie ist die Ausdehnung der klassischen Analysis auf höhere geometrische Objekte. Diese sehen lokal so aus wie zum Beispiel der euklidische Raum $\R^n$, können aber global eine andere Gestalt haben. Der Begriff hinter diesem Phänomen ist die Mannigfaltigkeit. Mit Hilfe der Differentialgeometrie werden Fragestellungen über die Natur solcher Objekte studiert - zentrales Werkzeug ist weiterhin die Differentialrechnung. Gegenstand der Untersuchung sind oftmals die Abstände zwischen Punkten oder die Volumina von Figuren. Beispielsweise kann mit ihrer Hilfe der kürzestmögliche Weg zwischen zwei Punkten auf einer gekrümmten Fläche bestimmt und gemessen werden, die sogenannte Geodätische. Für die Messung von Volumina wird der Begriff der Differentialform benötigt. Differentialformen erlauben unter anderem eine koordinatenunabhängige Integration.
+
+Sowohl die theoretischen Ergebnisse als auch Methoden der Differentialgeometrie haben bedeutende Anwendungen in der Physik. So beschrieb Albert Einstein seine Relativitätstheorie mit differentialgeometrischen Begriffen.
+
+# Verallgemeinerungen
+
+In vielen Anwendungen ist es wünschenswert, Ableitungen auch für stetige oder sogar unstetige Funktionen bilden zu können. So kann beispielsweise eine sich am Strand brechende Welle durch eine partielle Differentialgleichung modelliert werden, die Funktion der Höhe der Welle ist aber noch nicht einmal stetig. Zu diesem Zweck verallgemeinerte man Mitte des 20. Jahrhunderts den Ableitungsbegriff auf den Raum der Distributionen und definierte dort eine schwache Ableitung. Eng verbunden damit ist der Begriff des Sobolew-Raums.
+
+Der Begriff der Ableitung als Linearisierung lässt sich analog auf Funktionen $f$ zwischen zwei normierbaren topologischen Vektorräumen $X$ und $Y$ übertragen (s. Hauptartikel Frechet-Ableitung, Gateaux-Differential, Lorch-Ableitung): $f$ heißt in $\xi$ Frechet-differenzierbar, wenn ein stetiger linearer Operator $L_\xi \in \mathcal L(X,Y)$ existiert, sodass
+
+~~~
+\lim_{h \to 0} \frac{\|f(\xi + h) - f(\xi) - L_{\xi}h\|}{\|h\|} = 0
+~~~
+
+Eine Übertragung des Begriffes der Ableitung auf andere Ringe als $\mathbb R$ und $\mathbb C$ (und Algebren darüber) führt zur Derivation.

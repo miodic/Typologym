@@ -2,7 +2,10 @@
 
 use alloc::string::{String, ToString};
 
-use api::{AttemptResult, NewAttempt, PassageId, PassageResponse, Player, PlayerId};
+use api::{
+    AttemptResult, CodeDomainId, NewAttempt, PassageId, PassageResponse, Player, PlayerId,
+    ProblemId,
+};
 use corpus::{CC_BY_SA_4_0, Category, Lang, ParagraphIdx, Revision};
 use leptos::either::{Either, EitherOf3};
 use leptos::prelude::*;
@@ -13,7 +16,6 @@ use crate::client::{self, Failure};
 use crate::i18n::{self, Msg, text};
 use crate::typing_view::{End, focus_input, typing_view};
 
-/// What the page shows; one signal holds it, and no URL routing exists.
 #[derive(Debug, Clone, PartialEq)]
 pub(crate) enum Screen {
     Players,
@@ -24,6 +26,21 @@ pub(crate) enum Screen {
     },
     Result(AttemptResult),
     Profile,
+    Code,
+    CodeProblem {
+        domain: CodeDomainId,
+        problem: ProblemId,
+    },
+}
+
+impl Screen {
+    const fn is_code(&self) -> bool {
+        matches!(self, Self::Code | Self::CodeProblem { .. })
+    }
+
+    const fn is_typing(&self) -> bool {
+        matches!(self, Self::Library | Self::Typing { .. } | Self::Result(_))
+    }
 }
 
 #[derive(Debug, Clone, PartialEq)]
@@ -32,7 +49,7 @@ pub(crate) enum Exit {
     SwitchPlayer,
 }
 
-/// The state every screen reads: all signals, so the struct is `Copy`.
+/// The state every screen reads: signals and one stored value, all arena handles, so the struct is `Copy`.
 #[derive(Debug, Clone, Copy)]
 pub(crate) struct Ctx {
     pub(crate) lang: RwSignal<Lang>,
@@ -181,6 +198,14 @@ pub(crate) fn header(ctx: Ctx) -> impl IntoView {
     view! {
         <header class="top">
             <button class="brand" on:click=move |_| ctx.exit(Exit::To(Screen::Library))>"Typologym"</button>
+            <div class="lang mode" role="group">
+                <button class="lang-option" aria-pressed=move || ctx.screen.with(Screen::is_typing).to_string() on:click=move |_| ctx.exit(Exit::To(Screen::Library))>
+                    {move || ctx.text(Msg::Typing)}
+                </button>
+                <button class="lang-option" aria-pressed=move || ctx.screen.with(Screen::is_code).to_string() on:click=move |_| ctx.exit(Exit::To(Screen::Code))>
+                    {move || ctx.text(Msg::Code)}
+                </button>
+            </div>
             <nav class="nav">
                 <button class="nav-link" aria-current=move || current(Screen::Library).then_some("page") on:click=move |_| ctx.exit(Exit::To(Screen::Library))>
                     {move || ctx.text(Msg::Library)}
@@ -219,7 +244,6 @@ pub(crate) fn revision_url(url: &str, revision: Revision) -> String {
     }
 }
 
-/// The state of a finished session on its way to the server.
 #[derive(Debug, Clone, Copy, PartialEq)]
 enum Saving {
     Idle,
@@ -342,7 +366,6 @@ pub(crate) fn typing_screen(ctx: Ctx, id: PassageId, from: Option<ParagraphIdx>)
     }
 }
 
-/// The name of a length category in the current language.
 pub(crate) fn category_name(ctx: Ctx, category: Category) -> &'static str {
     ctx.text(i18n::category(category))
 }

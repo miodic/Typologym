@@ -1,0 +1,181 @@
+title: Verbrennung (Chemie)
+qid: Q133235
+lang: de
+topic: chemistry
+revision: 272888617
+url: https://de.wikipedia.org/wiki/Verbrennung_(Chemie)
+license: CC BY-SA 4.0
+
+Eine Verbrennung ist eine exotherme Redoxreaktion, bei der ein brennbarer Brennstoff oxidiert wird. Meist wird hierbei das Oxidationsmittel Sauerstoff bei der Verbrennung reduziert, dieser Vorgang setzt durch Aufnahme von Elektronen und Bildung von Oxiden seinen Oxidationszustand herab. Ein Bestandteil des Brennstoffs bildet bei der Verbrennung das Reduktionsmittel und erhöht durch Bildung von Oxiden seinen Oxidationszustand. Beispiel:
+
+Die vollständige Verbrennung von Methan erfolgt nach folgender Reaktionsformel:
+
+~~~
+\mathrm{ CH_4 + 2\,O_2 \rightarrow CO_2 + 2\,H_2O} \qquad \Delta H^0 = - 802{,}4 \;\mathrm{kJ\cdot mol^{-1}}
+~~~
+
+Bei den Reaktionsschritten wird Energie freigesetzt, die zum Teil als Strahlung (Flammenbildung) und Wärme abgeführt wird. "Vollständig" bedeutet, dass keine CO-Produkte aufgrund von zu geringer Luft- bzw. Sauerstoffzufuhr entstehen.
+
+Im Gegensatz zur Explosion wird die kontrollierte exotherme Oxidation eines Brennstoffes als Verbrennung bezeichnet. Eine Explosion ist gekennzeichnet durch eine schnelle Reaktion größerer Brennstoffmengen. In geschlossenen Räumen können durch den kurzzeitig auftretenden Temperaturanstieg erhebliche Explosionsdrücke auftreten, die zerstörerische Auswirkungen haben können; siehe auch Deflagration und Detonation.
+
+Bei Substanzen, die der menschliche Körper als Energiequelle d. h. als Brennstoff benutzt, wie z. B. Glucose oder Fette, finden in den Körperzellen schrittweise und langsam verlaufende Oxidationsreaktionen mit Sauerstoff als Oxidationsmittel statt, die einer Verbrennung ähnlich sind. Diese Reaktionen verlaufen bei passend niedriger Körpertemperatur und könnten als Kalte Verbrennungen bezeichnet werden. Wegen ihrer großen physiologischen Bedeutung haben diese Reaktionen aber die spezielle Bezeichnung katabolische Stoffwechselreaktionen. Aus chemischer Sicht handelt es sich bei diesen Reaktionen ebenfalls um Redoxreaktionen.
+
+# Begriffe, Einteilung
+
+## Chemie der Verbrennung
+
+Die Flamme emittiert elektromagnetische Strahlung aus dem ultravioletten, sichtbaren und infraroten Strahlungsbereich. Es ist zu unterscheiden zwischen der Festkörperstrahlung und der Strahlung gasförmiger Moleküle. Als Festkörper ist der Festbrennstoff oder gebildeter Ruß (z. B. Feinstaub bei der Heizölverbrennung) zu betrachten. Der Festkörper emittiert Strahlung über dem gesamten Spektralbereich. Dieses Spektrum entspricht näherungsweise dem eines schwarzen Strahlers. Den gasförmigen Molekülen und Atomen werden durch die exotherme Reaktion der Verbrennung Energie zugeführt, und es werden durch Stoßprozesse höhere Energieniveaus der Teilchen eingenommen. Wenn das Elektron wieder einen energetisch tiefer liegenden Zustand einnimmt, wird die Energiedifferenz als Strahlung emittiert und ein Photon ausgesandt. Diese Leuchterscheinung bildet die Flamme. Bei Molekülen werden Vibrations- und Molekülbanden besetzt; bei Atomen wird ein Linienspektrum emittiert. Diese Gasstrahlung ist selektiv und abhängig von den Bestandteilen des Brenngases. Das besteht aus einer Vielzahl von Radikalen, die teilweise auch nur als Zwischenprodukt bis zur vollständigen Verbrennung existieren. Im Gegensatz zur Festkörperstrahlung ist die emittierte Gasstrahlung nicht gleichmäßig über das Spektrum verteilt. Das Spektrum einer Flamme ist abhängig von der Teilchenzusammensetzung in der Flamme. So ist die Strahlung einer Wasserstoffflamme insbesondere im sichtbaren Bereich sehr schwach, da die Radikalen (H2, OH^-, H, H^+) im sichtbaren Wellenlängenbereich kaum elektronische Übergänge besitzen.
+
+Langsame "kalte Oxidation" lässt sich beim Verrosten von Metallen oder in Lebewesen bei der Oxidation von Nährstoffen, also deren "Verbrennung" feststellen.
+
+## Technische Verbrennungsprozesse
+
+Technische Verbrennungsprozesse werden für Heizzwecke, Stromerzeugung, Stofftrennung (Schmelzen) und Metallurgie eingesetzt. Zur Optimierung einer Verbrennung wird angestrebt, den Wirkungsgrad der Verbrennung zu erhöhen und die Bildung von Schadstoffen zu reduzieren. Die Emission von Kohlenstoffdioxid aus Verbrennungsprozessen in die Atmosphäre ist die Hauptursache der globalen Erwärmung. Im Rahmen der Dekarbonisierung wird angestrebt, den Kohlenstoffanteils im Brennstoff zu verringern. Dies kann durch Verwendung von Brennstoffen erfolgen, die weniger Kohlenstoff (Erdgas statt Kohle) oder keinen Kohlenstoff enthalten (Wasserstoff).
+
+Beim Verbrennungsprozess wird die Brennstoff- und Luftzuführung so geregelt, dass eine kontrollierte chemische Reaktion in einem definierten Brennraum stattfindet. Zur Anlagensicherheit muss gewährleistet sein, dass sich der gasförmige oder flüssige Brennstoff nach dem Einströmen in den Brennraum sicher entzündet und vollständig ausbrennt. Andernfalls ist die Bildung eines größeren explosionsfähigen Gasvolumens möglich, das bei einer Durchzündung einen schnellen Druckanstieg auslösen kann und eine Explosion zur Folge hat.
+
+Der maximale Explosionsdruck von Kohlen- und Wasserstoffhaltigen Brennstoffen in geschlossenen Räumen mit ursprünglichem Umgebungsdruck (Volumendeflagration) beträgt 10 bar; die Flammengeschwindigkeit liegt im Bereich von 0,5 m/s (Kohlenwasserstoffe) bis 2,5 m/s (Wasserstoff). Explosionen mit geringem Druckanstieg (atmosphärische Deflagration) werden als Verpuffung bezeichnet.
+
+In der Technik wird für die Wärmeerzeugung eine geregelte Verbrennung genutzt, die gleitend an den Wärmebedarf angepasst wird. Als Führungsgröße wird z. B. die Temperatur eines Wärmeträgers oder der Dampfdruck einer siedenden Flüssigkeit genutzt und der Massenstrom des Brennstoffes und der Verbrennungsluft wird dem Wärmebedarf angepasst.
+
+Bei industriellen technischen Prozessen, bei denen exotherme Reaktionen zur Stoffumwandlung eingesetzt werden (Thermoprozessanlagen) fällt Abwärme an. Es wird angestrebt, die Wärme möglichst wirtschaftlich zu nutzen. Diese Abwärme wird z. B. zur internen betrieblichen Nutzung, zur Stromerzeugung (über einer Abhitzedampferzeuger und Turbine) oder zur Fernwärmeeinkopplung genutzt. Nicht nutzbare Wärme muss z. B. über Kühltürme an die Umgebung abgegeben werden.
+
+## Offene Freistrahlflamme
+
+Bei der offenen Freistrahlflamme wird Brennstoff aus einer Düse in die Atmosphäre geleitet und gezündet. Von der Zündstelle wandert die Flammenfront in Richtung der Austrittsdüse und hier stabilisiert sich die Flamme. In einem Bunsenbrenner kann bei Luftzuführung in das Brennerrohr eine heiße Vormischflamme eingestellt werden. Durch Schließen der Luftzuführung wird die Flamme diffuser und die Flammentemperatur ist geringer (Diffusionsflamme). Es erfolgt eine Mischung des Brennstoffes mit der Luft durch laminare und turbulente Diffusionsvorgänge. Dieser Flammentyp wird als Diffusionsflamme bezeichnet. In der Regel sind die chemischen Kettenreaktionen sehr viel schneller als die Diffusionsprozesse. Somit bestimmt die Diffusion die Dynamik der Verbrennung.
+
+## Brennraum
+
+Hinsichtlich der Verbrennungsführung kann zwischen einer offenen Verbrennung und der Verbrennung in einem Brennraum unterschieden werden.
+
+## Schadfeuer (Brand)
+
+Abgesehen von Explosivstoffen oder pyrophoren Stoffen sind die verwendeten natürlichen und künstlichen Stoffe und Materialien bei Umgebungstemperaturen nicht brennbar, da die thermische Energie nicht ausreicht, stabile Reaktionsketten für eine Oxidation aufrechtzuerhalten. Durch Abweichung der bestimmungsgemäßen Verwendung oder technische Fehler können Zündquellen entstehen, die brennbare Stoffe entzünden können. Dies sind z. B. elektrische Mängel (Kurzschluss, thermische Überlastung, elektrische Entladungen/Lichtbögen), Reibungsvorgänge, hohe Strahlungsstärken, chemische Reaktionen, Blitzeinschläge.
+
+# Brennstoffcharakterisierung
+
+Brennstoffe bestehen im Wesentlichen aus den Elementen Kohlenstoff (C), Wasserstoff (H) und Schwefel (S). In den Brennstoffen sind oft noch nicht brennbare Bestandteile enthalten wie Stickstoff (N), Sauerstoff (O), Wasser (H2O) oder anorganische Stoffe, die teilweise als Asche nach dem Verbrennungsprozess anfallen. Der hygroskopisch oder chemisch gebundene Wasseranteil muss bei der Verbrennung verdampft werden und erhöht den Abgasmassenstrom. Soweit der Wasseranteil im Abgas nicht kondensiert wird, wird durch das Wasser der Wirkungsgrad der Verbrennung gemindert.
+
+Brennstoffe können in den Aggregatzuständen fest, flüssig oder gasförmig vorliegen. Zur Charakterisierung von Fest- und Flüssigbrennstoffen wird zumeist eine Elementaranalyse der atomaren Bestandteile verwendet. Bei gasförmigen Brennstoffen verwendet man zumeist den Molanteil der Gaskomponenten, um den Verbrennungsprozess rechnerisch zu erfassen.
+
+## Feste Brennstoffe
+
+Zu den festen Brennstoffen gehören Kohle, Holz, Torf, Stroh und Müll. Je nach der Stückigkeit können feste Brennstoffe auf Rosten, in Wirbelschichten oder staubförmig verbrannt werden. Je kleiner die Korngröße umso schneller verläuft die Verbrennungsreaktion. Die Rostfeuerung verläuft in verschiedenen Schritten: Verdampfen des Wasseranteils, Freisetzen flüchtiger brennbarer Komponenten und dem Ausbrand. Trockene feste Brennstoffe entzünden sich bei Temperaturen oberhalb von 200 {°}C.
+
+## Flüssige Brennstoffe
+
+Die Kohlenwasserstoffe mit längeren Molekülketten und Alkohole liegen bei Normalbedingungen als Flüssigkeit vor und werden als Brennstoffe verwendet. Höher viskose Kohlenwasserstoffe müssen erwärmt werden, um die Stoffe pumpfähig zu nutzen (schweres Heizöl). Flüssige Brennstoffe werden vor der Verbrennung zerstäubt, um mit einer kleinen Tröpfchengröße eine hohe Oberfläche und somit eine schnelle Oxidation zu erreichen. Die Zerstäubung kann als Druckzerstäubung oder Zerstäubung mit einem Hilfsmedium (Wasserdampf, Druckluft) erfolgen. Die Verbrennungsluft wird mit einem Luftgebläse der Verbrennungszone zugeführt.
+
+## Gasförmige Brennstoffe
+
+Als gasförmige Brennstoffe werden Kohlenwasserstoffe mit kürzeren Molekülketten, Wasserstoff oder Kohlenmonoxid verwendet. Die Luftzuführung kann ungeregelt oder durch Einsatz eines Verbrennungsluftgebläses erfolgen.
+
+## Voraussetzungen für eine Verbrennung
+
+Für eine Verbrennung ist in ausreichender Menge brennbares Material nötig, das mit dem Oxidationsmittel reagiert, meist ist dies der Sauerstoff (siehe Sauerstoffindex). Darüber hinaus ist das richtige Mengenverhältnis des brennbaren Stoffes mit der Umgebungsluft oder dem reaktiven Gas und eine geeignete Zündquelle nötig. Ein Katalysator kann die Aktivierungsenergie, die für den Start der chemischen Reaktion erforderlich ist, herabsetzen. Dadurch kann die Verbrennung beschleunigt oder die zur Zündung notwendige Energie herabgesetzt werden.
+
+# Verbrennungsvorgang
+
+## Zünden
+
+Zur Einleitung eines Verbrennungsvorgangs muss der Brennstoff in der sauerstoffhaltigen Atmosphäre entzündet werden Die Aktivierungsenergie ist notwendig, um die Kettenreaktionen einzuleiten. Bei Feststofffeuerungen wird leicht entzündliches Material mit großer Oberfläche verwendet, um den Festbrennstoff auf die Zündtemperatur zu erwärmen. Technische Feuerungen für gasförmige und flüssige Brennstoffe in Brennkammern werden mit reduziertem Brennstoffmengenstrom gezündet, um einen größeren Druckimpuls zu vermeiden. Die Zeit zwischen dem Öffnen der Brennstoffventile und der Ausbildung der Flamme ist in der Brennersteuerung begrenzt. Bei längerzeitigen unkontrolliertem Ausströmen kann sich das Brennstoff-Luft-Gemisch explosionsartig entzünden und die Brennkammer zerstören. Für die Überwachung der Flammenausbildung werden Flammenwächter eingesetzt, die den Ionisationsstrom in der Flamme oder die Strahlung der Flamme mit einer Fotozelle überwachen.
+
+## Verbrennungsvorgang und Schadstoffbildung
+
+Nach dem Zünden halten die Kettenreaktionen den Verbrennungsprozess aufrecht, solange ein ausreichender Sauerstoffgehalt in der Verbrennungsatmosphäre vorhanden ist. Bei einer Feuerung zur Wärmeerzeugung wird ein Luftüberschuss eingestellt, um einerseits die Verbrennungsenthalpie des Brennstoffes für die Wärmeübertragung auszunutzen und den Abgasvolumenstrom zu begrenzen. Ein höherer Abgasvolumenstrom erhöht den Wärmeverlust, da die Abgastemperatur über der Umgebungstemperatur liegt. Die Einstellung des Luftüberschusses bzw. Luftzahl ist ein Kompromiss zwischen möglichst hohem Wirkungsgrad und vollständigem Ausbrand. Bei der vollständigen Verbrennung von Kohlenwasserstoffen entstehen Wasser und Kohlendioxid als Abgas. Daneben entstehen die Schadstoffe Ruß, Kohlenmonoxid CO und Stickoxide NOx. Zur Beschränkung der Emissionen von Kohlenstoff und Kohlenmonoxid wird der Brennstoff extensiv mit der Verbrennungsluft vermischt. Thermische Stickoxide werden durch die Reaktion von molekularem Stickstoff mit atomarem Sauerstoff gebildet. Da Sauerstoff erst bei Temperaturen oberhalb von 1300 {°}C bis 1600 {°}C in größerem Umfang dissoziiert, kann durch eine Aufspaltung der Luftaufgabe (Primär-, Sekundärluft) der Ausbrand über eine längere Zone gestreckt werden und die Flammentemperatur gesenkt werden. Als weitere technische Maßnahme wird die Abgasrezirkulation angewandt, in dem das Abgas wieder in die Flamme zurückgeleitet wird und somit die Flammentemperatur reduziert wird. Heizöle und in größerem Umfang Kohlesorten enthalten chemisch gebundenen Stickstoff. Dieser Stickstoff zerfällt in der Pyrolysephase zu Aminen und Cyaniden und reagiert anschließend mit Sauerstoffträgern zu NOx.
+
+Insbesondere können sich bei Feststofffeuerungen flüchtige organische Verbindungen wie polycyclische aromatische Kohlenwasserstoffe (PAK), Dioxine und Furane bilden. Um die Bildung dieser PAK zu minimieren, muss in der Verbrennungszone eine Mindesttemperatur (ca. 850 {°}C) und eine Mindestverweilzeit (ca. 2 s) eingehalten werden.
+
+# Chemie der Verbrennung
+
+Die Enthalpiebilanz der Verbrennung wird aus folgenden Größen berechnet:
+
+Die stoffspezifischen Größen werden bei gasförmigen Brennstoffen zumeist auf die Molzahl bezogen. Bei flüssigen und festen Brennstoffen werden die spezifischen auf die Masse bezogenen Größen verwendet.
+
+Die adiabate Flammentemperatur ist eine Größe, die sich auf das heiße Reaktionsgas ohne Wärmeauskopplung und Vernachlässigung der Kühlung durch die Strahlung der Flamme bezieht. Durch Sauerstoffanreicherung der Verbrennungsluft kann die adiabate Flammentemperatur deutlich gesteigert werden, da das Abgas weniger inerten Stickstoff enthält.
+
+## Luftzahl
+
+Für die Verbrennung an Luft wird die sogenannte Luftzahl benötigt. Diese ist ein Verhältniswert aus den Anteilen der Umgebungsluft, also Sauerstoff zu Stickstoff und Argon:
+
+~~~
+c_\mathrm{O_2}=21\,\%; c_\mathrm{N_2}=78\,\%; c_\mathrm{Ar}=1\,\% \rightarrow \frac{79}{21} = 3{,}76\, \frac{\mathrm{mol N_2 Ar}}{\mathrm{mol O_2}}
+~~~
+
+## Sauerstoffbedarf
+
+Bezogen auf 1 mol Brennstoff erhält man den zur vollständigen Verbrennung erforderlichen Anteil Sauerstoff $\nu_\mathrm {O_2}$ über:
+
+~~~
+\mathrm {C_a H_b O_c N_d F_e Cl_f Br_g J_h P_i S_j}+\nu_{O_2}(O_2+3{,}76\,\mathrm{N_2})\Rightarrow
+~~~
+
+~~~
+\mathrm {aCO_2 + jSO_2 +\frac{i}{4} P_4O_{1 0} + eHF + fHCl + gHBr + hHJ + \frac{b - (e+f+g+h)}{2} H_2 O + \left(\frac{d}{2} + 3{,}76\, \nu_{O_2}\right) N_2}
+~~~
+
+Löst man obige Gleichung nach $\nu_{O_2}$ auf, so erhält man:
+
+~~~
+\nu_{O_2} = C + S + \frac{5}{4} P + \frac{\mathrm{H-(F+Cl+Br+J)}}{4} - \frac{O}{2}
+~~~
+
+beziehungsweise
+
+$\nu_{O_2} = a + j + \frac{5}{4} i + \frac{b-(e+f+g+h)}{4} - \frac{c}{2}$, wobei die Kleinbuchstaben die Anzahl der im Brandstoff enthaltenen Elemente angeben.
+
+## Stöchiometrische Konzentrationen
+
+Die für die vollständige Verbrennung rechnerisch nötige Konzentration von Brennstoff erhält man über
+
+~~~
+\mathrm{c_\text{stöch} = \frac{100}{1 + (1 + 3{,}76)\times\nu_{O_2}}\,[\text{Vol.-}\%]}
+~~~
+
+beziehungsweise
+
+~~~
+\mathrm{c_\text{stöch} = \frac{\text{Vol.-}\% \times M\times10^{-2}}{0{,}02405}}\,[\mathrm{g/m}^3]
+~~~
+
+## Beispiel
+
+Als Beispiel sei hier die vollständige Verbrennung von 1-Propanol ($C_3H_8O$, Molmasse 60,1 g{·}mol^-1) genannt:
+
+~~~
+\nu_{O_2} = 3C + 0S + \frac{0}{4} 0P+ \frac{\mathrm{8H - (0F + 0Cl + 0Br + 0J)}}{4} - \frac{1O}{2}
+~~~
+
+~~~
+\nu_{O_2} = 3 + 0 + 0 + \frac{8-(0+0+0+0)}{4} - \frac{1}{2} = 3 + 2 - 0{,}5 = 4{,}5
+~~~
+
+Somit sind zur vollständigen Verbrennung von 1 mol Propanol 4,5 mol Sauerstoff nötig. Weiterhin lässt sich die stöchiometrische Konzentration, die für die Verbrennung nötig ist, berechnen:
+
+~~~
+\mathrm{c_\text{stöch} = \frac{100}{1 + (1 + 3{,}76)\times 4{,}5} = 4{,}46\,\text{Vol.-}\%}
+~~~
+
+beziehungsweise
+
+~~~
+\mathrm{c_\text{stöch} = \frac{4{,}46 \times 60{,}1\times 10^{-2}}{0{,}02405}} = 111{,}45\,\mathrm{g/m}^3
+~~~
+
+## Verbrennungsrechnung und Abgaszusammensetzung
+
+Verbrennungsrechnungen mit den entsprechenden Abgaszusammensetzungen sind mit einem Rechenalgorithmus nach Werner Boie für den Anwendungsbereich Wärmetechnik besonders effizient möglich.
+
+# Physik der Verbrennung
+
+Die chemischen Vorgänge bei einer Verbrennung, wie sie wissenschaftlich von Robert Boyle erstmals untersucht wurde, wurden erst, nachdem lange Zeit die von Georg Ernst Stahl begründete Phlogiston-Theorie als Erklärung herangezogen worden war, von Lavoisier richtig interpretiert.
+
+Beim brennbaren Material kann es nur zur Oxidation kommen, wenn ein einzelnes Atom oder Molekül des Brennstoffs mit Sauerstoff in direkten Kontakt kommt. Daher sind für die Verbrennungsgeschwindigkeit (Abbrandgeschwindigkeit) die Verfügbarkeit von Sauerstoff und sein inniger Kontakt mit dem Brennmaterial maßgeblich. Einige Löschverfahren beruhen darauf, die Sauerstoffzufuhr zu unterbrechen (Löschdecke, Schaum, CO2-Löschanlage).
+
+Die Versorgung mit Sauerstoff kann man durch stete Zufuhr von Frischluft erreichen. In einem sich verengenden Kamin steigen die erwärmten Abgase schnell auf und erzeugen einen steten Unterdruck um das Feuer. Dieser saugt permanent frische Luft heran. Eine extreme Ausprägung sind Feuersturm und Waldbrände, die durch Winde, wie den Mistral, angefacht werden.
+
+Um innigen Kontakt herzustellen, kann die Oberfläche des Brennstoffs vergrößert werden, das Vergasen des Brennstoffs in ein Gas ist eine geeignete Möglichkeit. Bei der Kerze schmilzt das Wachs am Boden des Dochts, steigt als Flüssigkeit auf und verdampft an der heißen Spitze. Das verdampfte Wachs verbrennt. Ein anschauliches Beispiel ist die Mehlstaubexplosion. Wird etwas Mehl in eine Kerzenflamme geblasen, wird das ansonsten unbrennbare Mehl durch die Zerstäubung brennbar und reagiert heftig. Beim Ottomotor erfolgt im Vergaser eine Verdampfung und im Dieselmotor wird der Brennstoff zerstäubt. Flüssiger Dieselkraftstoff lässt sich bei Raumtemperatur kaum entflammen. Durch die schnelle Verdichtung mit der daraus resultierenden Erhitzung der Luft im Verbrennungsraum auf etwa 800 {°}C zündet der eingespritzte Diesel selbst und verbrennt.
+
+Über Flüssigkeiten entsteht in Abhängigkeit von der Stoffeigenschaft spezifischer Dampfdruck und den Umgebungsfaktoren Druck und Temperatur eine Dampfwolke. Handelt es sich um eine brennbare Flüssigkeit, so ist diese Dampfschicht in einem bestimmten Bereich (zwischen unterer und oberer Explosionsgrenze) entzündlich. Die kurzkettigen Kohlenwasserstoffe, das Benzin, haben einen hohen spezifischen Dampfdruck, sind leicht flüchtig, bilden also schon bei niedrigen Temperaturen eine brennbare Dampfschicht über der Oberfläche aus. Der längerkettige Diesel zündet schwerer, da der Dampfdruck geringer ist.
+
+In einigen chemischen Verbindungen sind das "Oxidationsmittel" (Sauerstoff) und das zu oxidierende "Material" in demselben Molekül enthalten, so in vielen Sprengstoffen. Nitroglyzerin mit der Summenformel C3H5N3O9 enthält pro Molekül neun Sauerstoffatome (in drei Nitrat- und Salpetersäureester-Gruppen) und damit mehr als genug, um die im Molekül enthaltenen Kohlen- und Wasserstoffatome vollständig zu Kohlendioxid und Wasser zu oxidieren. Die Verbindung ist instabil und zerfällt explosionsartig schon bei leichten Erschütterungen. Die gasförmigen Oxidationsprodukte nehmen ein Vielfaches des ursprünglichen Volumens ein und erzeugen einen sehr hohen Druck, der die Sprengwirkung verursacht. Auch in den Treibmitteln von Raketentriebwerken ist Sauerstoff in verschiedenen Trägersubstanzen als Oxidationsmittel vorhanden, da dies im Vakuum des Weltalls erforderlich ist.

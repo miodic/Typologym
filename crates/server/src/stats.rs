@@ -1,45 +1,94 @@
 use alloc::collections::{BTreeMap, BTreeSet};
 
-use api::{Attempt, Best, Category, Collected, Lang, PassageId, Player, Qid, Resume, Stats};
+use api::{
+    Attempt, Best, Category, Collected, DomainId, Lang, PassageId, Player, Profile, Qid, Resume,
+    Stats, Totals,
+};
+
+use typing::Score;
 
 use crate::CorpusIndex;
 use crate::store::StoredAttempt;
 
-pub(crate) fn build(player: &Player, attempts: &[StoredAttempt], corpus: &CorpusIndex) -> Stats {
-    let title = |qid: Qid, lang: Lang| {
+pub(crate) fn profile(
+    player: &Player,
+    attempts: &[StoredAttempt],
+    corpus: &CorpusIndex,
+) -> Profile {
+    let mut domains: Vec<DomainId> = corpus.domains().iter().map(|domain| domain.id).collect();
+    let stored: BTreeSet<DomainId> = attempts
+        .iter()
+        .map(|attempt| attempt.passage.domain)
+        .filter(|domain| !domains.contains(domain))
+        .collect();
+    domains.extend(stored);
+    let total = attempts.iter().fold(Totals::default(), |total, attempt| {
+        let elapsed_ms = u64::try_from(attempt.counts.elapsed.as_millis()).unwrap_or(u64::MAX);
+        Totals {
+            chars_typed: total
+                .chars_typed
+                .saturating_add(u64::from(attempt.counts.typed)),
+            time_typed_ms: total.time_typed_ms.saturating_add(elapsed_ms),
+        }
+    });
+    let domains = domains
+        .into_iter()
+        .map(|domain| {
+            let of_domain: Vec<&StoredAttempt> = attempts
+                .iter()
+                .filter(|attempt| attempt.passage.domain == domain)
+                .collect();
+            build(domain, player, &of_domain, corpus)
+        })
+        .collect();
+    Profile { domains, total }
+}
+
+fn build(
+    domain: DomainId,
+    player: &Player,
+    attempts: &[&StoredAttempt],
+    corpus: &CorpusIndex,
+) -> Stats {
+    let title = |id: PassageId| {
         corpus
-            .title(qid, lang)
-            .map_or_else(|| qid.to_string(), str::to_string)
+            .title(id.domain, id.qid, id.lang)
+            .map_or_else(|| id.qid.to_string(), str::to_string)
     };
-    let mut bests: BTreeMap<PassageId, (f64, f64)> = BTreeMap::new();
-    let mut longest: BTreeMap<Qid, Category> = BTreeMap::new();
+    let mut bests: BTreeMap<PassageId, (Score, f64, f64)> = BTreeMap::new();
+    let mut longest: BTreeMap<(DomainId, Qid), Category> = BTreeMap::new();
     for attempt in attempts.iter().filter(|attempt| attempt.completed) {
         let id = attempt.passage;
         let current = corpus
-            .get(id.qid, id.lang)
+            .get(id.domain, id.qid, id.lang)
             .is_some_and(|entry| entry.header().revision == attempt.revision);
         if current && id.category != Category::Marathon {
-            let best = bests.entry(id).or_insert((attempt.wpm, attempt.accuracy));
-            if attempt.wpm > best.0 {
-                *best = (attempt.wpm, attempt.accuracy);
+            let score = Score::of(&attempt.counts);
+            let best = bests
+                .entry(id)
+                .or_insert((score, attempt.wpm, attempt.accuracy));
+            if score > best.0 {
+                *best = (score, attempt.wpm, attempt.accuracy);
             }
         }
         longest
-            .entry(id.qid)
+            .entry((id.domain, id.qid))
             .and_modify(|category| *category = (*category).max(id.category))
             .or_insert(id.category);
     }
-    let mut category_bests: BTreeMap<Category, f64> = BTreeMap::new();
-    for (id, &(wpm, _)) in &bests {
-        let best = category_bests.entry(id.category).or_insert(wpm);
+    let mut category_bests: BTreeMap<(Lang, Category), f64> = BTreeMap::new();
+    for (id, &(_, wpm, _)) in &bests {
+        let best = category_bests.entry((id.lang, id.category)).or_insert(wpm);
         *best = best.max(wpm);
     }
     let collection = longest
         .into_iter()
-        .filter_map(|(qid, longest)| {
-            let entry = corpus
-                .get(qid, player.lang)
-                .or_else(|| Lang::ALL.into_iter().find_map(|lang| corpus.get(qid, lang)))?;
+        .filter_map(|((domain, qid), longest)| {
+            let entry = corpus.get(domain, qid, player.lang).or_else(|| {
+                Lang::ALL
+                    .into_iter()
+                    .find_map(|lang| corpus.get(domain, qid, lang))
+            })?;
             let header = entry.header();
             Some(Collected {
                 qid,
@@ -50,11 +99,12 @@ pub(crate) fn build(player: &Player, attempts: &[StoredAttempt], corpus: &Corpus
         })
         .collect();
     Stats {
+        domain,
         history: attempts
             .iter()
             .map(|attempt| Attempt {
                 passage: attempt.passage,
-                title: title(attempt.passage.qid, attempt.passage.lang),
+                title: title(attempt.passage),
                 counts: attempt.counts,
                 wpm: attempt.wpm,
                 accuracy: attempt.accuracy,
@@ -66,32 +116,43 @@ pub(crate) fn build(player: &Player, attempts: &[StoredAttempt], corpus: &Corpus
             .collect(),
         bests: bests
             .into_iter()
-            .map(|(passage, (wpm, accuracy))| Best {
+            .map(|(passage, (_, wpm, accuracy))| Best {
                 passage,
-                title: title(passage.qid, passage.lang),
+                title: title(passage),
                 wpm,
                 accuracy,
             })
             .collect(),
-        category_bests: category_bests.into_iter().collect(),
+        category_bests: category_bests
+            .into_iter()
+            .map(|((lang, category), wpm)| (lang, category, wpm))
+            .collect(),
         collection,
     }
 }
 
-pub(crate) fn resume(attempts: &[StoredAttempt], lang: Lang, corpus: &CorpusIndex) -> Vec<Resume> {
+pub(crate) fn resume(
+    attempts: &[StoredAttempt],
+    domain: Option<DomainId>,
+    lang: Lang,
+    corpus: &CorpusIndex,
+) -> Vec<Resume> {
     let mut seen = BTreeSet::new();
     attempts
         .iter()
         .filter(|attempt| {
-            attempt.passage.category == Category::Marathon && attempt.passage.lang == lang
+            attempt.passage.category == Category::Marathon
+                && attempt.passage.lang == lang
+                && domain.is_none_or(|domain| attempt.passage.domain == domain)
         })
         .filter_map(|attempt| {
-            let qid = attempt.passage.qid;
-            let entry = corpus.get(qid, lang)?;
-            if entry.header().revision != attempt.revision || !seen.insert(qid) {
+            let PassageId { domain, qid, .. } = attempt.passage;
+            let entry = corpus.get(domain, qid, lang)?;
+            if entry.header().revision != attempt.revision || !seen.insert((domain, qid)) {
                 return None;
             }
             (!attempt.completed).then_some(Resume {
+                domain,
                 qid,
                 lang,
                 from: attempt.end_paragraph,

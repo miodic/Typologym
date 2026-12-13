@@ -1,0 +1,297 @@
+title: Menge (Mathematik)
+qid: Q36161
+lang: de
+topic: mathematics
+revision: 272497599
+url: https://de.wikipedia.org/wiki/Menge_(Mathematik)
+license: CC BY-SA 4.0
+
+Der Begriff der Menge (englisch set, französisch ensemble, spanisch conjunto) ist ein grundlegender Begriff der Mathematik. Damit eng verwandt ist der Begriff der Klasse. Das mathematische Gebiet, welches sich mit der Untersuchung von Mengen und Klassen befasst, ist die Mengenlehre.
+
+# Allgemeines
+
+Eine Menge ist ein abstraktes Objekt, das aus der Zusammenfassung einer Anzahl einzelner Objekte hervorgeht. Diese werden dann als die Elemente der Menge bezeichnet. Die Anzahl der Elemente einer Menge kann von Null über ein oder mehrere Elemente bis hin zu unendlich vielen reichen. Die erste Abbildung symbolisiert eine Menge mit neun Elementen. Die vorhandenen Elemente bestimmen vollständig, um was für eine Menge es sich handelt; hierbei ist jedoch die Menge selbst ein eigener Gegenstand und nicht dasselbe wie ihre Elemente. Dies sieht man deutlich an einigen besonderen Grenzfällen: Eine Menge kann null Elemente enthalten, diese heißt "leere Menge". Im Gegensatz zu der Vielzahl sonstiger Mengen gibt es nur genau eine leere Menge. Es ist auch möglich, dass eine Menge genau ein einziges Element enthält; wenn z. B. ein Apfel auf dem Tisch liegt, kann man die Menge bilden, die nur diesen Apfel als Element hat. Der Apfel und die Menge, die nur diesen Apfel enthält, sind aber zwei verschiedene Gegenstände - zum Beispiel: Einen Apfel kann man essen, eine Menge nicht.
+
+Bei der Bildung einer Menge geht es ausschließlich um die Frage, welche Elemente in ihr enthalten sind. Es muss für jedes Objekt zweifelsfrei feststehen, ob es zur betrachteten Menge gehört oder nicht (wird diese Bedingung aufgeweicht, gelangt man zu den nicht klassischen Fuzzy-Mengen).
+
+Beim Begriff der Menge bleibt außer Betracht, ob es unter den Elementen zusätzlich irgendeine Ordnung geben könnte, Mengen sind zunächst ungeordnete Gebilde. Ist eine Reihenfolge der Elemente von Bedeutung, dann spricht man stattdessen von einer endlichen oder unendlichen Folge, wenn sich die Folgenglieder mit den natürlichen Zahlen aufzählen lassen (das erste, das zweite usw.). Endliche Folgen heißen auch Tupel. In einem Tupel oder einer Folge können Elemente auch mehrfach vorkommen, da in der Hauptsache eine Anzahl von Plätzen vergeben wird, die zu besetzen sind. In einer Menge ist dies nicht der Fall, hier geht es nur darum, ob ein bestimmter Gegenstand enthalten oder nicht enthalten ist. Daher gibt es keine Möglichkeit, dass eine Menge ein Element "mehrmals enthalten" könnte (Wenn ein Konstrukt gewünscht ist, das wie eine Menge Elemente enthält und zusätzlich eine bestimmte Anzahl von Exemplaren jedes Elements vorsieht, so heißt dies eine Multimenge).
+
+In der Mathematik werden häufig Mengen betrachtet, deren Elemente Zahlen oder Punkte eines Raumes sind. Das Konzept ist aber auf beliebige Objekte anwendbar: z. B. in der Statistik auf Stichproben, in der Medizin auf Patientenakten, am Marktstand auf eine Tüte mit Früchten. Sogar Mengen können als Elemente einer anderen Menge dienen. Die Elemente einer Menge müssen auch nicht von gleichartiger Sorte sein: Möglich ist z. B. auch die Menge, die aus einem Apfel, der Zahl Fünf, dem Patienten Maier und der leeren Menge besteht. Diese Menge enthält 4 Elemente. Wie in diesem Beispiel kann eine Menge durch reine Aufzählung ihrer Elemente definiert sein; sie kann aber auch durch eine Beschreibung definiert sein, die die Bedingungen nennt, die von Objekten erfüllt werden müssen, um Element der Menge zu sein. In einem solchen Fall gehören die Elemente einer einheitlichen Sorte an.
+
+# Geschichte
+
+Der Mengenbegriff und die Bezeichnung "Menge" gehen auf Bernard Bolzano und Georg Cantor zurück. In Bolzanos Manuskripten aus den Jahren zwischen 1830 und 1848 heißt es: "Inbegriffe nun, bey welchen auf die Art, wie ihre Theile mit einander verbunden sind, gar nicht geachtet werden soll, an denen somit Alles, was wir an ihnen unterscheiden, bestimmt ist, sobald nur ihre Theile [selbst] bestimmt sind, verdienen es eben um dieser Beschaffenheit willen, mit einem eigenen Nahmen bezeichnet zu werden. In Ermangelung eines andern tauglichen Wortes erlaube ich mir das Wort Menge zu diesem Zwecke zu brauchen;".
+
+Georg Cantor beschrieb eine Menge in einer Art und Weise, die man heute als "naiv" bezeichnet. (Vgl. Cantors Mengenaxiome!) Nach dieser Beschreibung ist eine Menge die "Zusammenfassung bestimmter, wohlunterschiedener Objekte unserer Anschauung oder unseres Denkens zu einem Ganzen". Hierbei werden die Objekte der Menge als Elemente bezeichnet. Weder der Begriff "Menge" noch der Begriff "Element" werden dabei in einer (nach moderner Auffassung) axiomatischen Weise verknüpft.
+
+Die moderne axiomatische Behandlung des Themas geschah erst im Rahmen der Mengenlehre auf Basis der Axiomensysteme von Zermelo-Fraenkel (ZF, ZFC), Neumann-Bernays-Gödel (NBG) und anderer. Dies diente nicht zuletzt dazu, Antinomien wie etwa die Russell'sche zu vermeiden.
+
+Eine Veranschaulichung des Mengenbegriffs, die Richard Dedekind zugeschrieben wird, ist das Bild eines Sackes, der gewisse (als Einzelne abgrenzbare) Dinge enthält. Nützlich ist diese Vorstellung zum Beispiel für die leere Menge: ein leerer Sack. Die leere Menge ist also nicht "nichts", sondern der Inhalt eines Behältnisses, das keine der für es als Inhalt vorgesehenen Dinge enthält. Das "Behältnis" selbst verweist nur auf die bestimmte zusammenzufassende Sorte und Art von Elementen. Diese Vorstellung hat aber ihre Grenzen. Ein Behältnis bleibt nämlich dasselbe, auch wenn man seinen Inhalt ändert. Dies ist bei Mengen anders: Diese ändern ihre Identität, wenn man neue Elemente hinzufügt oder bestehende entfernt. Insofern ist es besser, wenn man sich die Menge als "Inhalt eines Behältnisses" vorstellt.
+
+# Schreibweisen
+
+## Aufzählende Schreibweisen
+
+Endliche Mengen können (insbesondere wenn sie relativ wenig Elemente haben) durch Aufzählen ihrer Elemente (aufzählende Mengenschreibweise) angegeben werden, etwa $M = \{\text{blau}, \, \text{gelb}, \,\text{rot} \}$, wobei es wie gesagt nicht auf eine Reihenfolge ankommt oder darauf, ob ein Element mehr als einmal genannt wird. Das heißt, es gilt beispielsweise $\{\text{blau},\,\text{rot},\, \text{gelb} \} = \{\text{blau}, \, \text{gelb}, \, \text{rot} \} = \{ \text{blau}, \, \text{blau}, \, \text{gelb}, \, \text{rot}\}$. Statt Kommata werden häufig als Trennzeichen für die Elemente Semikola benutzt, um eine mögliche Verwechslung mit Dezimalzahlen zu verhindern.
+
+## Beschreibende Schreibweise
+
+Oft ist es praktisch oder prinzipiell (bei unendlichen Mengen) unmöglich, die Elemente einer Menge aufzuzählen. Es gibt aber eine andere Notation, in der die Elemente einer Menge durch eine Eigenschaft festgelegt werden, zum Beispiel $M = \{x \, |\,x \, \text{ ist eine Grundfarbe} \}$. (Sprich: "M ist die Menge aller x, für die gilt: 'x ist eine Grundfarbe'.")
+
+## Andere Schreibweisen
+
+Andere Schreibweisen für Mengen können als Abkürzungen für die intensionale Notation angesehen werden:
+
+## Mächtigkeit
+
+Für endliche Mengen ist die Mächtigkeit (oder Kardinalität) gleich der Anzahl der Elemente der Menge; das ist eine natürliche Zahl einschließlich der Null. Der Begriff lässt sich auch auf unendliche Mengen verallgemeinern; es stellt sich heraus, dass zwei unendliche Mengen nicht gleichmächtig sein müssen. Die Mächtigkeit einer Menge $M$ wird im Allgemeinen mit $|M|$, gelegentlich auch mit $\#M$ notiert.
+
+# Grundlegende Beziehungen zwischen Mengen
+
+Die Dinge, die in einer Menge enthalten sind, heißen Elemente. Ist ein Objekt $x$ Element einer Menge $M$, so schreibt man dafür formal: $x \in M$. Die Verneinung ($x$ ist kein Element von $M$) schreibt man als: $x \notin M$. Historisch geht das Elementzeichen $\in$ zurück auf den griechischen Buchstaben {ε} als Anfangsbuchstabe von {εστί} (esti, es ist) und wurde 1889 von Giuseppe Peano zum ersten Mal verwendet.
+
+## Gleichheit von Mengen und Extensionalität
+
+Zwei Mengen heißen gleich, wenn sie dieselben Elemente enthalten.
+
+Diese Definition bezeichnet die Extensionalität und damit die grundlegende Eigenschaft von Mengen. Formal:
+
+~~~
+A=B :\Longleftrightarrow \forall x \left(x \in A \,\Leftrightarrow x \in B \right)
+~~~
+
+Tatsächlich wird eine Menge $A$ aber meist intensional beschrieben. Das heißt: Es wird eine Aussageform $P(x)$ angegeben (mit einer Objektvariablen $x$ aus der wohlbestimmten Definitionsmenge $D$ von $P$), sodass $x \in A$ genau dann gilt, wenn $P(x)$ zutrifft. Dafür schreibt man dann:
+
+~~~
+A = \{x\mid x \in D \land P(x) \}
+~~~
+
+oder auch kürzer
+
+~~~
+A = \{x \in D \mid P(x) \}
+~~~
+
+Zu jeder Menge $A$ gibt es viele verschiedene Aussageformen $P(x)$, die diese beschreiben. Die Frage, ob zwei gegebene Aussageformen $P(x)$ und $Q(x)$ dieselbe Menge beschreiben, ist keineswegs trivial. Im Gegenteil: Viele Fragestellungen der Mathematik lassen sich in dieser Form formulieren: "Sind $\{x \in D \mid P(x) \}$ und $\{x \in D \mid Q(x) \}$ die gleiche Menge?"
+
+Viele Gleichheitsbeweise benutzen die Äquivalenz $A=B\iff(A\subseteq B\land B\subseteq A)$.
+
+Wenn zwei Mengen dieselben Elemente enthalten, so sind sie gleich. Auf die Art und Weise, wie die Zugehörigkeit der Elemente zu den Mengen beschrieben ist, kommt es dabei nicht an. Die für Mengen charakteristische Eigenschaft, dass es auf die Art der Beschreibung nicht ankommt, nennt man ihre Extensionalität (von lateinisch extensio = Ausdehnung; betrifft den Umfang des Inhaltes).
+
+Unendliche Mengen müssen aber meist "intensional" (beschreibende Mengenschreibweise) beschrieben werden (von lateinisch intensio = Spannung; betrifft die Merkmale des Inhaltes). Das heißt: Eine Menge wird durch eine bestimmte Bedingung oder Eigenschaft beschrieben, die alle Elemente der Menge (und nur diese) erfüllen: beispielsweise $G := \{ x \in \mathbb{N} \mid x \bmod 2 = 0 \land x > 2 \}$, gelesen "sei $G$ die Menge aller $x$, für die gilt: $x$ ist eine gerade natürliche Zahl und größer als 2" oder kürzer: "sei $G$ die Menge aller geraden natürlichen Zahlen $>2$".
+
+Es ist teilweise schwer zu entscheiden, ob zwei intensional beschriebene Mengen gleich sind. Dafür muss festgestellt werden, ob die Eigenschaften aus den intensionalen Beschreibungen logisch äquivalent sind (wenn die eine Eigenschaft wahr ist, ist es auch die andere, und umgekehrt).
+
+## Leere Menge
+
+Die Menge, die kein Element enthält, heißt leere Menge. Sie wird mit $\emptyset$ oder auch $\{\}$ bezeichnet und hat die Mächtigkeit $|\emptyset| = 0$. Aus der Extensionalität folgt unmittelbar, dass es nur eine leere Menge gibt: Jede "andere" leere Menge, die die gleichen (also keine) Elemente enthält, wäre dieser gleich. Folglich sind $\emptyset$ und $\{\emptyset\}$ verschieden, da letztere Menge eine andere Menge als Element enthält.
+
+## Nichtleere Menge
+
+Eine nichtleere Menge ist eine Menge, die nicht die leere Menge ist. Eine nichtleere Menge enthält daher mindestens ein Element. Die Mächtigkeit einer nichtleeren Menge ist größer als 0.
+
+## Allklasse
+
+Gewissermaßen das Gegenstück zur Leeren Menge ist die Allklasse. Sie umfasst alle Elemente des betrachteten Grundbereichs einer mathematischen Theorie; in der Mengenlehre ist das die Klasse aller Mengen. Die Allklasse ist unter den üblichen Voraussetzungen keine Menge, sondern eine echte Klasse.
+
+## Bewohnte Menge
+
+Eine bewohnte Menge ist eine Menge, die ein Element enthält. Das ist im Kontext klassischer Logik gleichbedeutend dazu, nichtleer zu sein. Die naheliegende Formalisierung von "$A$ ist nichtleer" ist dieselbe wie die von "$A$ ist nicht unbewohnt". In Kontexten, in denen die logische Negation nicht zwingend eine Involution ist (wie z. B. konstruktive Mathematik auf der Basis intuitionistischer Logik), sind bewohnte Mengen zwar stets nichtleer, es lässt sich allerdings nicht beweisen, dass nichtleere Mengen stets bewohnt sind. Die Begriffe müssen also unterschieden werden.
+
+## Teilmenge
+
+Eine Menge $A$ heißt Teilmenge einer Menge $B$, wenn jedes Element von $A$ auch Element von $B$ ist.
+
+$B$ wird dann Obermenge (selten: Übermenge) von $A$ genannt. Formal:
+
+~~~
+{A}\subseteq {B} :\Longleftrightarrow \forall x \left( {x} \in A \rightarrow x \in B \right)
+~~~
+
+Insbesondere ist also auch jede Menge A Teilmenge von sich selbst: ${A}\subseteq {A}$. Die leere Menge ist Teilmenge einer jeden Menge.
+
+$A$ ist echte Teilmenge von $B$ (oder $B$ ist echte Obermenge von $A$), wenn $A$ Teilmenge von $B$ ist, aber von $B$ verschieden, also jedes Element aus $A$ auch Element von $B$ ist, aber (mindestens) ein Element in $B$ existiert, das nicht in $A$ enthalten ist.
+
+Die Relation "ist Teilmenge von" bildet eine Halbordnung. Die Relation "echte Teilmenge" ist eine strenge Halbordnung.
+
+Es sind zwei Notationen für Teilmengen gebräuchlich:
+
+Das erstgenannte System entspricht dem vom Bertrand Russell (vgl. Principia Mathematica) eingeführten und verdeutlicht die Analogie zu den Zeichen $\leq$ und $<$. Es wird in diesem Artikel verwendet, es sind jedoch beide Systeme weit verbreitet.
+
+Die Negation der Relationen $\in$, $\subset$ und $\subseteq$ kann durch das durchgestrichene jeweilige Relationssymbol bezeichnet werden, also zum Beispiel durch $\notin$. Außerdem ist es möglich, die Reihenfolge der beiden Argumente zu vertauschen, wenn dabei auch das Relationssymbol umgedreht wird. So kann also anstelle von $x\in A$ auch $A\ni x$, anstelle von $A\subseteq B$ auch $B\supseteq A$ und anstelle von $A\subset B$ auch $B\supset A$ geschrieben werden. Auch ein gleichzeitiges Durchstreichen und Umdrehen dieser Relationssymbole ist denkbar.
+
+## Schnittmenge (Schnitt, auch "Durchschnitt")
+
+Gegeben ist eine nichtleere Menge $U$ von Mengen. Die Schnittmenge (auch Durchschnittsmenge) von $U$ ist die Menge der Elemente, die in jeder Elementmenge von $U$ enthalten sind. Formal definiert man für ein nichtleeres $U$
+
+~~~
+\bigcap U := \bigcap_{a\in U} a = \{x \mid \forall a\in U : x\in a\}
+~~~
+
+Für $U = \emptyset$ ergibt die obige Definition die Allklasse $\{x \mid x = x\}$. Da die Allklasse in der Regel keine Menge ist, wird in Analogie zu $\textstyle \bigcup \emptyset = \emptyset$ gelegentlich $\textstyle \bigcap \emptyset := \emptyset$ gesetzt.
+
+Die Schnittmenge von $U$ ist auch dadurch charakterisiert, dass für jede Menge $X$ gilt:
+
+~~~
+X \subseteq \bigcap U \iff \forall a \in U : X \subseteq a
+~~~
+
+Elementmengen ohne gemeinsame Elemente heißen elementfremd oder disjunkt. Ihre Schnittmenge ist die leere Menge.
+
+Ist $U$ eine Paarmenge, also $U\,=\{A,B\}$, so schreibt man für $\textstyle\bigcap U$
+
+~~~
+\bigcap \, \{A,B\} = \{ x \mid \left( x \in {A} \right) \land \left( x \in {B} \right) \} =: {A}\cap{B}
+~~~
+
+und liest dies: $A$ geschnitten mit $B$ (oder: Der Durchschnitt von $A$ und $B$) ist die Menge aller Elemente, die sowohl in $A$ als auch in $B$ enthalten sind.
+
+Diese Schreibweise lässt sich leicht auf den Durchschnitt aus endlich vielen Mengen ${A_1, A_2,\dotsc, A_n}$ verallgemeinern.
+
+Abweichende Schreibweise für den Durchschnitt aus beliebig vielen Mengen:
+
+Die Elemente der Menge $U$, die ja selbst wieder Mengen sind, werden mit $A_\lambda$ bezeichnet. Es wird eine "Indexmenge" $\Lambda$ (Lambda) eingeführt, sodass $U = \{A_\lambda \mid \lambda \in \Lambda \}$ ist. Die Schnittmenge $\textstyle\bigcap U$ wird dann geschrieben als:
+
+~~~
+\bigcap_{\lambda\in\Lambda} A_\lambda := \{x \mid \forall\lambda\in\Lambda: x\in A_\lambda\}
+~~~
+
+also die Menge aller Elemente, die in sämtlichen Mengen $A_\lambda$ enthalten sind.
+
+Eine ältere Bezeichnung für den Durchschnitt ist inneres Produkt oder Produkt erster Art. Dieses wird dann auch als
+
+~~~
+A_1 \cdot A_2 \cdot \dotsc \cdot A_n
+\prod_{i=1}^n A_i
+~~~
+
+geschrieben. Insbesondere die letzte Schreibweise ist von vielen Autoren für das kartesische Produkt (siehe unten) reserviert und sollte daher nicht für die Schnittmenge verwendet werden, um Missverständnisse zu vermeiden.
+
+## Vereinigung (Vereinigungsmenge)
+
+Dies ist der zur Schnittmenge duale Begriff: Die Vereinigungsmenge von $U$ ist die Menge der Elemente, die in mindestens einer Elementmenge von $U$ enthalten sind. Formal:
+
+~~~
+\bigcup U := \bigcup_{a\in U} a = \{x \mid \exists a\in U : x\in a\}
+~~~
+
+Die Vereinigungsmenge von $U$ ist auch dadurch charakterisiert, dass für jede Menge $X$ gilt:
+
+~~~
+\bigcup U \subseteq X \iff \forall a \in U : a \subseteq X
+~~~
+
+Im Gegensatz zu $\textstyle\bigcap U$ ist $\textstyle\bigcup U$ auch dann erklärt, wenn $U$ leer ist, und zwar ergibt sich $\textstyle\bigcup \emptyset = \emptyset$.
+
+Für $U\,=\{A,B\}$ schreibt man (analog zum Durchschnitt):
+
+~~~
+\bigcup \, \{A,B\} = \{ x \mid \left( x \in {A} \right) \lor \left( x \in {B} \right) \} =: {A}\cup{B}
+~~~
+
+und liest dies: $A$ vereinigt mit $B$ (oder: Die Vereinigung von $A$ und $B$) ist die Menge aller Elemente, die in $A$ oder in $B$ enthalten sind. Das "oder" ist hier nicht-ausschließend zu verstehen: Die Vereinigung umfasst auch die Elemente, die in beiden Mengen enthalten sind.
+
+Wenn Mengen keine gemeinsamen Elemente enthalten, sie also disjunkt sind, verwendet man auch das Zeichen $\dot{\cup}$ für die Vereinigung dieser disjunkten Mengen. Während jedoch das Zeichen für die Vereinigung $A \cup B$ intuitiv mit dem des Junktors $\lor$ (oder) identifiziert werden kann, muss zwischen dem Zeichen für die disjunkte Vereinigung $A\mathbin{\dot{\cup}} B$ und dem Junktor $\dot\vee$ (ausschließendes oder) unterschieden werden.
+
+Unter Verwendung einer geeigneten Indexmenge $\Lambda$ schreibt man
+
+~~~
+\bigcup_{\lambda\in\Lambda} A_\lambda := \{x \mid \exists\lambda\in\Lambda: x\in A_\lambda\}
+~~~
+
+Diese Schreibweise ist auch für die Vereinigung endlich vieler Mengen ${A_1, A_2,\dotsc, A_n}$ geeignet.
+
+Als ältere Bezeichnung hierfür wird zuweilen noch die Summe verwendet und dann geschrieben
+
+~~~
+A_1 + A_2 + \dotsb + A_n
+\sum_{i=1}^n A_i
+~~~
+
+Vorsicht: Der Begriff Summe wird heute auch für die disjunkte Vereinigung von Mengen benutzt.
+
+## Differenz und Komplement
+
+Die Differenz wird gewöhnlich nur für zwei Mengen definiert: Die Differenzmenge (auch Restmenge) von $A$ und $B$ (in dieser Reihenfolge) ist die Menge der Elemente, die in $A$, aber nicht in $B$ enthalten sind. Formal:
+
+~~~
+A \setminus B := \{ x \mid \left( x\in A \right) \land \left( x\not\in B \right) \}.
+~~~
+
+Die Differenzmenge $A \setminus B$ ist auch dadurch charakterisiert, dass für jede Menge $X$ gilt:
+
+~~~
+A \setminus B \subseteq X \iff A \subseteq B\cup X
+~~~
+
+Die Differenz ist im Gegensatz zu Schnitt und Vereinigung weder kommutativ noch assoziativ.
+
+Ist $B \subseteq A$, so heißt die Differenz $\!\ A \setminus B$ auch Komplement von $B$ in $A$. Dieser Begriff wird vor allem dann verwendet, wenn $A$ eine Grundmenge ist, die alle in einer bestimmten Untersuchung in Frage stehenden Mengen umfasst. Diese Menge muss dann im Folgenden nicht mehr erwähnt werden, und
+
+~~~
+B^{\mathsf C}:=\{ x \mid x \not\in B \}
+~~~
+
+heißt einfach das Komplement von $B$. Andere Schreibweisen für $B^{\mathsf C}$ sind $\overline B$, $\complement B$ oder $\displaystyle B'$.
+
+## Symmetrische Differenz
+
+Die Menge
+
+~~~
+A \bigtriangleup B := \left( A \setminus B \right) \cup \left( B \setminus A \right) = ( A \cup B) \setminus (A \cap B)
+~~~
+
+wird als symmetrische Differenz von $A$ und $B$ bezeichnet. Es handelt sich um die Menge aller Elemente, die jeweils in einer, aber nicht in beiden Mengen liegen. Bei Verwendung des ausschließenden Oder ("entweder-oder": $\veebar$ bzw. $\nleftrightarrow$) kann man dafür auch
+
+~~~
+A \bigtriangleup B := \{ x \mid \left( x\in A \right) \veebar \left( x\in B \right) \}
+~~~
+
+schreiben.
+
+## Kartesisches Produkt
+
+Die Produktmenge oder das kartesische Produkt ist eine weitere Art der Verknüpfung von Mengen. Die Elemente des kartesischen Produkts zweier Mengen sind allerdings keine Elemente der Ausgangsmengen, sondern komplexere Objekte. Formal ist die Produktmenge von $A$ und $B$ definiert als
+
+~~~
+A\times B := \{\left(a,b\right) \mid a\in A, b\in B\}
+~~~
+
+und damit die Menge aller geordneten Paare, deren erstes Element aus $A$ und deren zweites Element aus $B$ ist. Unter der Verwendung von n-Tupeln lässt sich das kartesische Produkt auch für die Verknüpfung endlich vieler Mengen $A_1, \ldots , A_n$ verallgemeinern:
+
+~~~
+A_1\times \dotsb \times A_n := \{\left(a_1,\dotsc,a_n\right) \mid a_i\in A_i ~\text{für}~ i=1, \ldots , n\}
+~~~
+
+Sind die Mengen $A_1, \ldots , A_n$ alle gleich einer Menge $A$, so schreibt man für die Produktmenge auch kurz $A^n$. Für die Produktmenge einer Familie von Mengen $(A_\lambda)_{\lambda \in \Lambda}$ mit einer beliebigen Indexmenge $\Lambda$ wird ein allgemeiner Funktionsbegriff benötigt. Sie ist die Menge aller Funktionen, die jedem Indexelement $\lambda$ ein Element der Menge $A_\lambda$ zuordnet, also
+
+~~~
+\prod_{\lambda\in \Lambda} A_\lambda := \{f\colon\Lambda\to \bigcup_{\lambda\in \Lambda} A_\lambda \mid \forall \lambda\in\Lambda : f\left(\lambda\right)\in A_\lambda\}
+~~~
+
+Ob ein solches kartesisches Produkt nicht leer ist, das heißt, ob es überhaupt stets solche Funktionen wie auf der rechten Seite dieser Definitionsgleichung angegeben gibt, hängt eng mit dem Auswahlaxiom zusammen.
+
+Wenn die Mengen $A_\lambda$ alle gleich einer Menge $A$ sind, schreibt man die Produktmenge auch kurz als $A^\Lambda$.
+
+## Potenzmenge
+
+Die Potenzmenge $\mathcal P(A)$ von $A$ ist die Menge aller Teilmengen von $A$.
+
+Eine Menge $\mathcal S$ von Teilmengen von A heißt Mengensystem über A und ist also eine Teilmenge der Potenzmenge: $\mathcal S \subseteq \mathcal P(A)$.
+
+Die Potenzmenge von $A$ enthält immer die leere Menge und die Menge $A$. Somit ist $\mathcal P(\emptyset)=\{\emptyset\}$, also eine einelementige Menge. Die Potenzmenge einer einelementigen Menge $\{a\}$ ist $\mathcal P(\{a\})=\{\emptyset, \{a\}\}$, enthält also zwei Elemente. Allgemein gilt: Besitzt $A$ genau $n$ Elemente, so hat $\mathcal P(A)$ die Elementanzahl $2^n$, das heißt $|\mathcal P(A)| = 2^{|A|}$. Dies motiviert auch die Schreibweise $2^A$ anstelle $\mathcal P(A)$.
+
+Bei unendlichen Mengen ist der Begriff nicht unproblematisch: Es gibt nachweislich kein Verfahren, das alle Teilmengen auflisten könnte. (Siehe dazu: Cantors zweites Diagonalargument.) Bei einem axiomatischen Aufbau der Mengenlehre (etwa ZFC) muss die Existenz der Potenzmenge durch ein eigenes Potenzmengenaxiom gefordert werden.
+
+Konstruktive Mathematiker betrachten deshalb die Potenzmenge einer unendlichen Menge als einen grundsätzlich unabgeschlossenen Bereich, zu dem - je nach Fortgang der mathematischen Forschung - immer noch neue Mengen hinzugefügt werden können.
+
+# Beispiele für Mengenoperationen
+
+Wir betrachten die Mengen $X = \{1,2,3\}$, $A = \{1,2\}$ und $B = \{1,3\}$. Es gelten beispielsweise:
+
+Konkrete Beispiele seien hier nochmals benannt.
+
+# Pädagogische Kontroverse um "Neue Mathematik"
+
+Die Unterrichtung der Mengenlehre an westdeutschen Schulen Anfang der 1970er Jahre führte zu pädagogischen und gesellschaftlichen Kontroversen. Für weitergehende Informationen siehe Neue Mathematik.

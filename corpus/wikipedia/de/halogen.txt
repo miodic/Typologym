@@ -1,0 +1,105 @@
+title: Halogene
+qid: Q19605
+lang: de
+topic: chemistry
+revision: 266138125
+url: https://de.wikipedia.org/wiki/Halogene
+license: CC BY-SA 4.0
+
+Die Halogene [haloge{ː}n{ə}] ("Salzbildner", von altgriechisch {ἅλς} hals "Salz" und {γεννᾶν} gennan "erzeugen") bilden die 7. Hauptgruppe oder nach neuer Gruppierung des Periodensystems die Gruppe 17 im Periodensystem der Elemente, die aus folgenden sechs Elementen besteht: Fluor, Chlor, Brom, Iod, dem äußerst seltenen radioaktiven Astat und dem 2010 erstmals künstlich erzeugten, sehr instabilen Tenness. Die Gruppe der Halogene steht am rechten Rand des Periodensystems zwischen den Chalkogenen (6. Hauptgruppe) und Edelgasen (8. Hauptgruppe). Die Namensgebung dieser Gruppe geht auf Jöns Jakob Berzelius zurück, der die Bezeichnung corpora halogenia vorschlug.
+
+Diese Nichtmetalle sind im elementaren Zustand sehr reaktionsfreudig (Fluor kann unter Feuererscheinung reagieren), farbig und reagieren mit Metallen zu Salzen (Namensherkunft) und mit Wasserstoff unter Normalbedingung zu Halogenwasserstoffen (gasförmige, einprotonige Säuren).
+
+Fluor, Chlor, Brom und Iod spielen wichtige Rollen in Chemie, Biologie und Medizin. Astat dient in organischen Verbindungen in der Nuklearmedizin zur Bestrahlung von bösartigen Tumoren.
+
+# Vorkommen
+
+Halogene kommen in der Natur vor allem als einfach negativ geladene Anionen in Salzen vor. Das zugehörige Kation ist meist ein Alkali- oder Erdalkalimetall, insbesondere die Natriumsalze der Halogene sind häufig anzutreffen. Aus diesen können dann die Halogene mittels Elektrolyse gewonnen werden. Ein nicht unbeträchtlicher Teil der Halogenide ist im Meerwasser gelöst.
+
+Wichtige Halogenid-Verbindungen:
+
+Im Gegensatz zu den anderen Halogenen kommt Iod auch in der Natur als Iodat vor. Astat, das seltenste natürlich vorkommende Element, ist Zwischenprodukt der Uran- und Thoriumzerfallsreihen. Die Gesamtmenge in der Erdkruste beträgt lediglich 25 g.
+
+# Gewinnung der Reinelemente
+
+Fluorgas F2 lässt sich nur durch elektrochemische Vorgänge gewinnen, da es kein Element und keine Verbindung gibt, die ein größeres Redox-Potential als Fluor hat und dieses oxidieren könnte (Oxidation, weil Elektronenabgabe von 2 F^- zu F2, andere Halogene analog).
+
+Alle anderen Halogene lassen sich neben der elektrochemischen Darstellung (z. B. Chloralkalielektrolyse) auch mit Oxidationsmittel wie MnO2 (Braunstein), KMnO4 (Kaliumpermanganat) herstellen.
+
+Eine weitere Möglichkeit zur Gewinnung von Brom oder Iod ist das Einleiten von Chlorgas als Oxidationsmittel in konzentrierte Bromid- bzw. Iodidlösungen:
+
+~~~
+\mathrm{Cl_2 + 2 \ Br^- \longrightarrow 2 \ Cl^- + Br_2}
+~~~
+
+~~~
+\mathrm{Cl_2 + 2 \ I^- \longrightarrow 2 \ Cl^- + I_2}
+~~~
+
+Hier sei zur Gewinnung von Chlor auch das Deacon-Verfahren erwähnt (Redoxreaktion von Salzsäuregas mit Luft als Oxidationsmittel zu Wasser und Chlorgas):
+
+~~~
+\mathrm{4 \ HCl + O_2 \ \xrightarrow {450 \, ^{\circ}C, \ Kat} \ 2 \ Cl_2 + 2 \ H_2O}
+~~~
+
+# Eigenschaften
+
+## Physikalische Eigenschaften
+
+Elementare Halogene sind farbige, leicht flüchtige bis gasförmige Substanzen, die in Wasser löslich sind (Fluor reagiert). Ihre Farbintensität, Siedepunkte und Dichte nehmen mit der Ordnungszahl zu. Sie liegen in Form von zweiatomigen Molekülen der Form X2 vor (z. B. F2 und Cl2) und sind daher Nichtleiter (Isolatoren).
+
+## Chemische Eigenschaften
+
+Halogene sind sehr reaktionsfreudige Nichtmetalle, da ihnen nur noch ein einziges Valenzelektron zur Vollbesetzung der Valenzschale fehlt. Da die Halogen-Halogen-Bindung nicht sehr stabil ist, reagieren auch Halogenmoleküle heftig. Die Reaktivität nimmt, wie die Elektronegativität, von Fluor zu Iod ab. Gleichzeitig steigt die 1. Ionisierungsenergie nach oben hin an. Die Eigenschaften von Astat sind jedoch größtenteils unerforscht, wahrscheinlich ist es aber aus chemischer Sicht dem Iod sehr ähnlich.
+
+~~~
+\mathrm{2 \ Na + Cl_2 \longrightarrow 2 \ NaCl}
+~~~
+
+~~~
+\mathrm{H_2 + Cl_2 \longrightarrow 2 \ HCl}
+~~~
+
+~~~
+\mathrm{2 \ F_2 + 2 \ H_2O \longrightarrow 4 \ HF + O_2}
+~~~
+
+Chlor reagiert mit Wasser zu Chlorwasserstoff und Hypochloriger Säure.
+
+~~~
+\mathrm{Cl_2 + H_2O \longrightarrow HCl + HClO}
+~~~
+
+Ebenso reagiert Brom mit Wasser zu Bromwasserstoff und Hypobromiger Säure.
+
+~~~
+\mathrm{Br_2 + H_2O \longrightarrow HBr + HBrO}
+~~~
+
+Iod ist kaum löslich in Wasser und reagiert nicht.
+
+# Verwendung
+
+In der organischen Chemie werden sie zur Synthese von Halogenverbindungen verwendet. Das Verfahren wird allgemein als Halogenierung bezeichnet.
+
+Durch Zugabe von Halogenen in Glühlampen wird durch den Wolfram-Halogen-Kreisprozess deren Lebensdauer und Lichtausbeute erhöht. Man spricht dann auch von Halogenlampen.
+
+# Verbindungen
+
+## Halogenide
+
+Ionische Halogenverbindungen wie z. B. die Fluoride, Chloride, Bromide und Iodide sind salzartige Stoffe. Dementsprechend haben sie hohe Schmelzpunkte, sind spröde und elektrische Nichtleiter außer in Schmelze und Lösung. Die meisten Halogenide sind wasserlöslich (wie z. B. Kochsalz, Natriumchlorid. Wasserunlöslich sind Blei-, Quecksilber- und Silberhalogenide (siehe Salzsäuregruppe) sowie Kupfer(I)-halogenide. Viele Halogenide kommen in der Natur in Form von Mineralien vor.
+
+## Halogensauerstoffsäuren
+
+Mit Ausnahme von Fluor, dessen einzige Sauerstoffsäure die instabile Hypofluorige Säure ist, bilden die Halogene vier Arten von Sauerstoffsäuren, die wie folgt benannt werden:
+
+Die Säurestärke wächst mit steigender Zahl der Sauerstoffatome, ebenso die oxidierende Wirkung. Die meisten Sauerstoffsäuren der Halogene sind sehr instabil und zersetzen sich exotherm.
+
+## Interhalogenverbindungen
+
+Interhalogenverbindungen sind Verbindungen der Halogene untereinander. Es gibt folgende Arten (Y ist das elektronegativere Element):
+
+Interhalogenverbindungen sind bei Standardbedingungen instabil oder äußerst reaktiv.
+
+Es existieren auch Interhalogenidionen wie beispielsweise BrF6^- und IF6^-. Auch Sauerstoffsäurehalogenide wie z. B. Perchlorylfluorid ClO3F oder Iodoxipentafluorid IOF5 sind bekannt.

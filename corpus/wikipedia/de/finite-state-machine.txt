@@ -1,0 +1,206 @@
+title: Endlicher Automat
+qid: Q176452
+lang: de
+topic: computer-science
+revision: 267937844
+url: https://de.wikipedia.org/wiki/Endlicher_Automat
+license: CC BY-SA 4.0
+
+Ein endlicher Automat (EA, auch Zustandsmaschine, Zustandsautomat; englisch finite state machine, FSM) ist ein Modell eines Verhaltens, bestehend aus Zuständen, Zustandsübergängen und Aktionen. Ein Automat heißt endlich, wenn die Menge der Zustände, die er annehmen kann (später S genannt), endlich ist. Ein endlicher Automat ist ein Spezialfall aus der Menge der Automaten.
+
+Ein Zustand kann Information über die Vergangenheit beinhalten, da das System ihn ja auf dessen bisherigem Weg erreicht hat, d. h., er reflektiert in gewissem Umfang die Änderungen der Eingabe seit dem Systemstart bis zum aktuellen Zeitpunkt.
+
+Ein Zustandsübergang ist ein Übergang aus dem aktuellen Zustand in einen neuen (anderen) Zustand. Zu diesem Übergang kommt es, wenn die angegebenen logischen Bedingungen/"Eingaben" vorliegen, die erfüllt sein müssen, um den Übergang zu ermöglichen.
+
+Eine Aktion ist die "Ausgabe" des EA, die in einer bestimmten Situation erfolgt. Es gibt vier Typen von Aktionen:
+
+Ein EA kann als Zustandsübergangsdiagramm wie in Abbildung 1 dargestellt werden. Zusätzlich werden mehrere Typen von Übergangstabellen (bzw. Zustandsübergangstabellen) benutzt. Die folgende Tabelle zeigt eine sehr verbreitete Form von Übergangstabellen: Die Kombination aus dem aktuellen Zustand (B) und Eingabe (Y) führt zum nächsten Zustand (C). Die komplette Information über die möglichen Aktionen wird mit Hilfe von Fußnoten angegeben. Eine Definition des EA, die auch die volle Ausgabeinformation beinhaltet, ist mit Zustandstabellen möglich, die für jeden Zustand einzeln definiert werden (siehe auch virtueller EA).
+
+Die Definition des EA wurde ursprünglich in der Automatentheorie eingeführt und später in der Computertechnik übernommen.
+
+Zustandsmaschinen werden hauptsächlich in der Entwicklung digitaler Schaltungen, Modellierung des Applikationsverhaltens (Steuerungen), generell in der Softwaretechnik sowie Wort- und Spracherkennung benutzt.
+
+Das Testen der Qualität eines Systems umfasst die Überprüfung aller Zustände und Zustandsübergänge, indem alle potenziellen Eingaben in Betracht gezogen werden, die eingegeben werden können. In einigen Fällen wird der endliche Automat unter Verwendung einer Programmiersprache eingerichtet und Zustandsübergangsfunktionen werden ausgeführt. Darüber hinaus kann künstliche Intelligenz verwendet werden, um Daten über Systeme mit Mustererkennung und automatisierten Modellen zu sammeln. Bei einfacheren Problemen können die gleichen Informationen in Tabellen, Matrizen, Abbildungen und Programmablaufplänen angezeigt werden, aber mit endlichen Automaten können größere und kompliziertere Szenarien modelliert werden.
+
+# Klassifizierung
+
+Generell werden zwei Gruppen von EA unterschieden: Akzeptoren und Transduktoren.
+
+## Akzeptoren
+
+Sie akzeptieren und erkennen die Eingabe und signalisieren durch ihren Zustand das Ergebnis nach außen. In der Regel werden Symbole (Buchstaben) als Eingabe benutzt. Das Beispiel in der Abbildung 2 zeigt einen EA, der das Wort "gut" akzeptiert. Akzeptoren werden vorwiegend in der Wort- und Spracherkennung eingesetzt.
+
+## Transduktoren (Transducer)
+
+Transduktoren generieren Ausgaben in Abhängigkeit von Zustand und Eingabe mit Hilfe von Aktionen. Sie werden vorwiegend für Steuerungsaufgaben eingesetzt, wobei grundsätzlich zwei Typen unterschieden werden:
+
+Sofern das zeitliche Verhalten unberücksichtigt bleiben kann, sind Moore- und Mealy-Automaten gleichwertig. Unter dieser Voraussetzung kann der eine in den jeweils anderen überführt werden; oft werden in der Praxis Mischmodelle benutzt. Im Bereich des synchronen Systemdesigns (Digitalelektronik) dagegen gibt es wichtige Unterschiede, die nicht außer Acht gelassen werden dürfen. Diese betreffen sowohl die unterschiedliche Zahl von Zuständen als auch die zeitliche Charakteristik der generierten Kontrollsignale.
+
+Eine weitere Klassifizierung der EA wird durch die Unterscheidung zwischen deterministischen (DEA) und nicht-deterministischen (NEA) Automaten gemacht. In den deterministischen Automaten existiert für jeden Zustand genau ein Übergang für jede mögliche Eingabe. Bei den nicht-deterministischen Automaten kann es keinen oder auch mehr als einen Übergang für die mögliche Eingabe geben.
+
+Ein EA, der nur aus einem Zustand besteht, wird als kombinatorischer EA bezeichnet. Er benutzt nur Eingabeaktionen.
+
+# Die Logik des EA
+
+Der nächste Zustand und die Ausgabe des EA ist eine Funktion der Eingabe und des aktuellen Zustandes. Abbildung 5 zeigt den Ablauf der Logik.
+
+# Das mathematische Modell
+
+Es gibt unterschiedliche Definitionen, je nach Typ des DEA. Ein Akzeptor ist ein 5-Tupel ($Q, s, \Sigma, F, \delta$), wobei:
+
+~~~
+Q
+q_0 - q_x
+~~~
+
+~~~
+s
+s \in Q
+~~~
+
+~~~
+\Sigma
+~~~
+
+~~~
+F
+F \subset Q
+~~~
+
+$\delta$ ist die Übergangsfunktion, sie lässt sich als Automatentafel oder als Zustandsübergangsgraph darstellen.
+
+Ein Transduktor ist ein 7-Tupel ($\Sigma, \Gamma, S, s_0, F, \delta, \omega$), wobei:
+
+~~~
+\Sigma
+~~~
+
+~~~
+\Gamma
+~~~
+
+~~~
+S
+~~~
+
+~~~
+F
+F \subset S
+~~~
+
+~~~
+s_0
+S
+~~~
+
+~~~
+\delta
+\delta\colon S \times \Sigma \to S
+~~~
+
+~~~
+\omega
+\omega\colon S \times \Sigma \to \Gamma
+~~~
+
+Falls die Ausgabefunktion eine Funktion von Zustand und Eingabealphabet ist ($\omega\colon S \times \Sigma \to \Gamma$), dann handelt es sich um ein Mealy-Modell. Falls die Ausgabefunktion nur vom Zustand abhängt ($\omega\colon S \to \Gamma$), dann ist es ein Moore-Modell.
+
+# Beispiele
+
+## Abstraktes Beispiel
+
+Der EA in Abbildung 6 hat die Zustandsmenge $S := \{q_1, q_2, q_3\}$, den Startzustand $q_1$, das Eingabealphabet $\Sigma := \{a, b\}$, das Ausgabealphabet $\Gamma := \{0, 1\}$, die Zustandsübergangsfunktion $\delta\colon S \times \Sigma \to S$ mit $\delta(q_1, a) = q_3$, $\delta(q_1, b) = q_2$, $\delta(q_2, a) = q_1$, $\delta(q_2, b) = q_2$, $\delta(q_3, a) = q_1$, $\delta(q_3, b) = q_2$ und die Ausgabefunktion $\omega\colon S \times \Sigma \to \Gamma$ mit $\omega(q_1, a) = 0$, $\omega(q_1, b) = 1$, $\omega(q_2, a) = 1$, $\omega(q_2, b) = 1$, $\omega(q_3, a) = 0$, $\omega(q_3, b) = 0$.
+
+## Stark vereinfachter Verkaufsautomat
+
+Ein Verkaufsautomat kann stark vereinfacht mit den Zuständen
+
+~~~
+w
+~~~
+
+~~~
+a
+~~~
+
+~~~
+r
+~~~
+
+und den Eingabesymbolen
+
+~~~
+p
+~~~
+
+~~~
+s
+~~~
+
+~~~
+t
+~~~
+
+~~~
+c
+~~~
+
+modelliert werden. Die Zustandsübergangsfunktion ist wie folgt definiert:
+
+~~~
+\delta(w, p) = a
+\delta(a, s) = r
+\delta(a, c) = w
+\delta(r, t) = w
+~~~
+
+# Optimierung
+
+Ein EA wird optimiert, indem die Zustandsmaschine mit der geringsten Anzahl von Zuständen gefunden wird, die die gleiche Funktion erfüllt. Dieses Problem kann zum Beispiel mit Hilfe von Färbungsalgorithmen gelöst werden.
+
+# Homing-Folgen und UIO-Folgen
+
+## Homing-Folgen
+
+Eine Homing-Folge (auch Homing-Sequenz) ist eine Folge von Eingaben, sodass sich anhand der Ausgaben bestimmen lässt, in welchem Zustand sich die Maschine danach befindet. Dadurch kann bei stark zusammenhängenden Zustandsmaschinen sehr leicht eine Folge gefunden werden, um wieder zum Initialzustand zurückzukehren, also nach Hause (englisch home). Jede minimale Zustandsmaschine besitzt eine Homing-Folge.
+
+## UIO-Folgen
+
+Eine UIO-Folge (Unique-Input-Output-Folge) ist eine Folge von Eingaben, um anhand der Ausgaben zu bestimmen, aus welchem Zustand man gestartet ist. Eine solche Folge existiert nicht immer, das Problem, eine zu finden, ist PSPACE-vollständig.
+
+Beispiel UIO-Folgen zu Abbildung 6:
+
+~~~
+q_1
+a/0
+a/0
+b/1
+~~~
+
+~~~
+q_2
+a/1
+~~~
+
+~~~
+q_3
+b/0
+~~~
+
+# Implementierung
+
+## Hardware
+
+In digitalen Schaltungen werden EA mit Hilfe von speicherprogrammierbaren Steuerungen, logischen Gattern, Flip-Flops oder Relais gebaut. Eine Hardwareimplementation benötigt normalerweise ein Register, um die Zustandsvariable zu speichern, eine Logikeinheit, die die Zustandsübergänge bestimmt, eine zweite Logikeinheit, die für die Ausgabe verantwortlich ist, sowie einen Taktgeber oder ein Verzögerungsglied, um zwischen vorherigem, aktuellem und nachfolgendem Zustand weiterschalten/unterscheiden zu können.
+
+## Software
+
+In der Softwareentwicklung werden meist folgende Konzepte verwendet, um Applikationen mit Hilfe von Zustandsmaschinen zu modellieren bzw. implementieren:
+
+## Reale Computer als EA-Server
+
+Alle in der wirklichen Welt existenten digitalen Computer haben eine endliche Speichergröße und können somit nur eine endliche (wenn auch sehr hohe) Zahl von digitalen Schaltzuständen annehmen. Sie lassen sich daher als Teilmenge der endlichen Automaten betrachten. Jedoch ist es für theoretische Betrachtungen oft nützlicher, sie stattdessen als Teilmenge leistungsfähigerer Automatenmodelle, wie etwa der Turingmaschine, zu betrachten.
+
+# Darstellung endlicher Automaten
+
+Die allgemeinen Regeln für das Zeichnen eines Zustandsübergangsdiagramms sind wie folgt:

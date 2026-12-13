@@ -1,0 +1,329 @@
+title: Elektrische Spannung
+qid: Q25428
+lang: de
+topic: physics
+revision: 272055128
+url: https://de.wikipedia.org/wiki/Elektrische_Spannung
+license: CC BY-SA 4.0
+
+Die elektrische Spannung (kurz Spannung, fachsprachlich falsch auch Stromspannung genannt) ist eine grundlegende physikalische Größe der Elektrotechnik und Elektrodynamik. Ihr Formelzeichen ist das $U$ (von lateinisch urgere: drängen, drücken). Sie wird im internationalen Einheitensystem in der Einheit Volt (Einheitenzeichen: V) angegeben. Im englischen wird manchmal das Formelzeichen $V$ verwendet. Zur Kennzeichnung einer Zeitabhängigkeit verwendet man den Kleinbuchstaben $u$ für den Augenblickswert der Spannung.
+
+Vereinfacht gesagt - und in alltäglichen Stromkreisen passend - charakterisiert die Spannung die "Stärke" einer Spannungsquelle; sie ist die Ursache für den elektrischen Strom, der die elektrische Ladung transportiert. Wenn beispielsweise die zwei Pole einer Batterie oder einer Steckdose durch ein elektrisch leitfähiges Bauelement miteinander verbunden werden, fließt Strom. Wie groß sich die elektrische Stromstärke dabei einstellt, hängt von der Größe der Spannung und von einer Eigenschaft des leitfähigen Bauelementes ab, die als elektrischer Widerstand bezeichnet wird. In umgekehrter Betrachtungsweise tritt an einem stromdurchflossenen Körper eine Spannung auf, die dann Spannungsabfall oder Spannungsfall genannt wird. Dieser hat am Verbraucher eine Energieabgabe nach außen zur Folge; dagegen ist eine Quellenspannung in der Regel mit einer Energiezufuhr in einen Stromkreis verbunden. Nach der elektro-hydraulischen Analogie kann man sich die Spannung, die die elektrische Ladung durch den Leiter treibt, durch die Druckdifferenz zwischen zwei Stellen einer Rohrleitung vorstellen, die die Flüssigkeit durch das Rohr treibt.
+
+Nach den physikalischen Grundlagen drückt die Spannung die Fähigkeit aus, Ladungen zu verschieben, sodass durch den angeschlossenen Verbraucher ein Strom fließt und Arbeit verrichtet wird. Die elektrische Spannung zwischen zwei Punkten wird definiert als das Linienintegral der elektrischen Feldstärke längs eines festgelegten Weges von dem einen Punkt zum anderen. Sie ist zugleich die Differenz der potentiellen elektrischen Energie, die eine Ladung an den zwei Punkten hat, bezogen auf diese Ladung. Das wird auch vereinfachend als "Spannung = Energie pro Ladung" bezeichnet.
+
+Auf "natürliche" Weise entsteht elektrische Spannung zum Beispiel durch Reibung, bei der Bildung von Gewittern, durch Ionentransport durch eine Biomembran und bei chemischen Redoxreaktionen. Zur technischen Nutzung werden Spannungen meistens durch elektromagnetische Induktion sowie durch Prozesse der Elektrochemie erzeugt.
+
+Elektrische Spannungen gibt es in einem weiten Größenordnungsbereich. Sie können für den Menschen lebensgefährliche Ströme verursachen.
+
+# Definition
+
+Die elektrische Spannung $U_\mathrm{AB}$ zwischen zwei Punkten A und B in einem elektrischen Feld mit der Feldstärke $\vec E$ ist definiert als räumliches Linienintegral längs eines festgelegten Weges von Punkt A zu Punkt B
+
+~~~
+U_\mathrm{AB} =\int\limits_\mathrm A^\mathrm B \vec E \cdot \mathrm d \vec s
+~~~
+
+In diesem Feld befinde sich eine Ladung $q$, die so klein sei, dass sie die felderzeugende Ladungsverteilung (z. B. durch Influenz oder Polarisation) nicht merklich beeinflusst und das vorgegebene Feld somit unverändert bleibt. Ein mit $q$ geladenes Objekt werde über einen gegebenen Weg von A nach B bewegt. Die Ursache für die Bewegung des Objekts spielt für die Definition keine Rolle.
+
+Auf diese Ladung wirkt eine Kraft $\vec F = q\;\vec E$, sodass bei der Bewegung eine Arbeit $W_\mathrm{AB}$ verrichtet wird. Mit "Arbeit gleich Kraft mal Weg" gilt bei einer vom Ort abhängigen Kraft und Bewegungsrichtung für diese Arbeit $W_\mathrm{AB} = \int\limits_\mathrm A^\mathrm B \vec F \cdot \mathrm d \vec s$.
+
+Damit ergibt sich eine zur Spannungs-Definition oben gleichwertige Aussage
+
+~~~
+U_\mathrm{AB} = \int\limits_\mathrm A^\mathrm B \vec E \cdot \mathrm d \vec s = \frac1q \int\limits_\mathrm A^\mathrm B \vec F \cdot \mathrm d\vec s = \frac{W_\mathrm{AB}}q
+~~~
+
+Das Vorzeichen von $U_\mathrm{AB}$ ergibt sich aus den Vorzeichen von Arbeit und Ladung. Dabei ist die Arbeit negativ, wenn das Feld vom geladenen Objekt bei Verschiebung von A nach B Energie aufnimmt, sie ist positiv, wenn Feldenergie auf die Probeladung übergeht. Aufgrund des Bezugs der Spannung auf $q$ wird diese ein vom Betrag und vom Vorzeichen der Probeladung unabhängiger Parameter des elektrischen Feldes.
+
+Diese Spannungsdefinition gilt für alle elektrischen Felder, also sowohl für Wirbelfelder wie für wirbelfreie (Potential-)Felder. Bei Wirbelfeldern hängt die Spannung $U_\mathrm{AB}$ im Allgemeinen vom Weg ab.
+
+Wenn ein elektrisches Feld jedoch ein Quellen- oder Potentialfeld ist (siehe auch konservative Kraft), so ist die Arbeit für die Verschiebung einer Ladung von einem Ort zu einem anderen unabhängig vom Weg zwischen den zwei Orten. Die Spannung ist also nur von den Endpunkten des Integrationsweges abhängig. Das ist in der Elektrostatik und vielen Gebieten der Elektrotechnik der Fall, wodurch der Begriff der elektrischen Spannung erst seine typische praktische Bedeutung erlangt: Man spricht nicht nur von der elektrischen Spannung $U_\mathrm{AB}$ zwischen zwei Punkten A und B, sondern von der elektrischen Spannung $U_\mathrm{AB}$ zwischen zwei (idealen) Leitern oder Polen A und B. Allgemein gilt dann $U_\mathrm{AB} = - U_\mathrm{BA}$.
+
+# Elektrisches Potential
+
+Formelzeichen für das elektrische Potential sind $V$ und $\varphi$. Dieses Potential an einem Punkt P im Raum wird mittels der elektrischen Feldstärke $\vec E$ und des magnetischen Vektorpotentials $\vec A$ definiert durch
+
+~~~
+-\vec{\nabla} V=\vec E +\frac{\partial \vec A}{\partial t}
+~~~
+
+mit der Anmerkung: Das elektrische Potential ist nicht eindeutig, weil zu einem gegebenen Potential eine beliebige konstante skalare Größe addiert werden kann, ohne seinen Gradienten zu ändern.
+
+Zur Eindeutigkeit wird ein Bezugspunkt P0 festgelegt, der das Nullpotential $V_\mathrm {P_0}=0$ erhält. Für die Wahl des Bezugspunkts bestehen in vielen Gebieten Konventionen, sodass er sprachlich oft nicht erwähnt wird. In der Elektrotechnik wird der Bezugspunkt auf dasjenige Leiterstück gelegt, das mit "Masse" bezeichnet wird; in der Theorie der elektrischen Felder wird der Bezugspunkt oft "ins Unendliche" gelegt.
+
+Der Integralwert in Bezug auf den Bezugspunkt P0 wird als elektrisches Potential bezeichnet.
+
+~~~
+V=-\int\limits_\mathrm {P_0}^\mathrm P\left(\vec E +\frac{\partial \vec A}{\partial t}\right)\cdot \mathrm d\vec s
+~~~
+
+Mit den Potentialen $V_\mathrm A$ und $V_\mathrm B$ an den Punkten A und B ergibt sich aus der Definition der Spannung
+
+~~~
+U_\mathrm{AB} =\int\limits_\mathrm A^\mathrm B \vec E \cdot \mathrm d \vec s=-(V_\mathrm B- V_\mathrm A) -\int\limits_\mathrm A^\mathrm B\frac{\partial \vec A}{\partial t}\cdot \mathrm d\vec s
+~~~
+
+In einem Potentialfeld ist $\frac{\partial \vec A}{\partial t}=0$. In den folgenden Ausführungen wird ausschließlich von der elektrischen Spannung in einem Potentialfeld ausgegangen. Dort gelten
+
+~~~
+V_A=-\int\limits_\mathrm {P_0}^\mathrm A \vec E \cdot \mathrm d \vec s=\int\limits_\mathrm A^\mathrm{P_0} \vec E \cdot \mathrm d \vec s\quad ; \qquad V_B=\int\limits_\mathrm B^\mathrm{P_0} \vec E \cdot \mathrm d \vec s
+~~~
+
+~~~
+U_\mathrm{AB}=V_\mathrm A-V_\mathrm B
+~~~
+
+Die elektrische Spannung zwischen diesen Orten ist folglich gleich der Differenz der elektrischen Potentiale an diesen Orten.
+
+Die Angabe einer Spannung an einem Punkt ist nur im Ausnahmefall möglich, wenn der zweite Punkt für die Spannung aus den Umständen bekannt ist; sonst lässt sich die Spannung immer nur zwischen zwei Punkten angeben. Im Gegensatz dazu hängt das Potential nur vom gewählten Punkt im Raum ab und kann deshalb als ortsabhängige Funktion angegeben werden. Es stellt damit ein Skalarfeld dar, welches (bis auf eine Konstante) aus dem elektrischen Feld ermittelt werden kann und umgekehrt das elektrische Feld eindeutig bestimmt.
+
+Positive Ladungsträger bewegen sich - wenn keine weiteren Kräfte auf sie einwirken - in Richtung der Feldstärke. Weil sie dabei an potentieller Energie verlieren, sinkt in diese Richtung das elektrische Potential. Negativ geladene Objekte bewegen sich dagegen bei Abwesenheit anderer Kräfte entgegen der Feldstärke, in Richtung steigenden Potentials.
+
+Bei einer Verschiebung längs einer Äquipotentiallinie ist das Integral gleich null, weil auf diesem Weg $\vec E \perp \mathrm d\vec s$ steht, so dass das Skalarprodukt gleich null ist.
+
+Wird eine Ladung von A nach B und über einen beliebig anderen Weg wieder nach A transportiert, so verschwindet im Potentialfeld das Ringintegral über den geschlossenen Umlauf:
+
+~~~
+\oint \vec E \cdot \mathrm d\vec s=0
+~~~
+
+# Zählrichtung
+
+Wenn ein Gerät in der Lage ist, eine Spannung aufzubauen, spricht man von einer Spannungsquelle; die Spannung heißt auch Quellenspannung. Anderenfalls ist das Gerät ein elektrischer Verbraucher; die Spannung heißt dann auch Spannungsabfall. Da die Spannung eine skalare Größe ist, legen die in den Darstellungen verwendeten Spannungspfeile lediglich das Vorzeichen fest. Man kann in einer Masche einen Umlaufsinn willkürlich festlegen. Dann ist eine Spannung, deren Pfeil in Richtung des Umlaufs zeigt, positiv und sonst negativ anzusetzen.
+
+Die zwei folgenden Zeichnungen kann man sich jeweils in den Punkten A mit A und B mit B zu einem Stromkreis verbunden denken, wodurch ein elektrischer Strom fließen kann.
+
+Die Richtung der elektrischen Stromstärke wird als diejenige Richtung definiert, in die sich positive elektrische Ladung bewegt, siehe elektrische Stromrichtung. Auch bei Wechselstrom ist eine bestimmte Richtung sinnvoll, wenn Strompfeile die Richtung des Energieflusses anzeigen sollen; die Spannungspfeile ergeben sich sinngemäß wie bei Gleichgrößen.
+
+Die folgende Tabelle zeigt die in der Elektrotechnik weitgehend übliche, im Prinzip willkürliche Richtungsfestlegung gemäß. Es gibt durchaus Anwendungen, in denen es angebracht ist, die Spannungsrichtung (bei gegebener Stromrichtung) entgegengesetzt festzulegen, siehe Zählpfeil. So werden etwa in der Elektrokardiographie Spannungen in Richtung steigenden Potentials positiv gewertet, damit die Richtung des Spannungspfeils der Projektion des summierten Dipolmoments entspricht.
+
+# Zusammenhänge
+
+Sowohl die Spannung an sich als auch Zusammenhänge mit anderen Größen im elektrischen Stromkreis werden mithilfe didaktischer Modelle veranschaulicht. Für die Spannung ist vor allem die Analogie zur Höhenenergie (als "Antrieb" hinabgleitender Kugeln oder Skifahrer) und die Elektro-Hydraulische Analogie (mit der Druckdifferenz zwischen zwei Stellen einer Rohrleitung als "Antrieb" der Flüssigkeit) verbreitet.
+
+## Elektrische Spannung mit Stromstärke
+
+Wenn zwischen zwei Punkten eine elektrische Spannung herrscht, existiert stets ein elektrisches Feld, das eine Kraft auf Ladungsträger ausübt. Befinden sich die Punkte auf einem elektrisch leitfähigen Material, in dem die Ladungsträger beweglich sind, so bewirkt die Spannung eine gerichtete Bewegung der Ladungsträger, und ein elektrischer Strom fließt. Ist die elektrische Stromstärke proportional mit der elektrischen Spannung verknüpft wie bei den meisten Metallen, also wenn
+
+~~~
+U \sim I,
+~~~
+
+dann erhält man mit dem Proportionalitätsfaktor $R$ das ohmsche Gesetz
+
+~~~
+U = R \cdot I.
+~~~
+
+Wo immer die Proportionalität für jeden Augenblickswert gilt, bei Gleichgrößen wie bei Wechselgrößen, heißt der Faktor Widerstand, zur Betonung seiner Idealform als Konstante auch ohmscher Widerstand.
+
+An Induktivitäten und Kapazitäten ist bei sinusförmiger Spannung die Stromstärke ebenfalls sinusförmig, aber gegenüber der Spannung ist die Stromstärke in ihrem Phasenwinkel verschoben. Das ohmsche Gesetz gilt bei diesen nicht für die Augenblickswerte, aber für die Effektivwerte und Scheitelwerte. Insoweit zählt ein solches Bauelement als linearer Widerstand. Der Proportionalitätsfaktor heißt hierbei Scheinwiderstand $Z$. In Blick auf Augenblickswerte lässt sich zur Beschreibung ein ohmsches Gesetz der Wechselstromtechnik verwenden, wobei hier die komplexe elektrische Impedanz $\underline Z$ des Bauelements den Proportionalitätsfaktor liefert
+
+~~~
+\underline U = \underline Z \cdot \underline I.
+~~~
+
+Nichtlineare Bauelemente, bei denen der Widerstand von der Momentanspannung abhängt, gehorchen entsprechend komplizierteren Gesetzen, beispielsweise bei der idealen Diode der Shockley-Gleichung.
+
+## Elektrische Spannung mit Leistung und Energie
+
+Die elektrische Ladung kann als Eigenschaft eines Elementarteilchens und damit als quantisierte Größe angesehen werden oder außerhalb atomarer Strukturen in der Regel als stetige und differenzierbare Größe (siehe Elektrische Ladung#Quantencharakter). Beim Durchfluss einer Ladungsmenge $\mathrm dQ$ durch einen Widerstand wird infolge der Verschiebungsarbeit eine Energie $\mathrm dW$ umgesetzt. Aus der Definitionsgleichung für die Spannung
+
+~~~
+U = \frac{\mathrm dW}{\mathrm dQ}
+~~~
+
+und aus dem Zusammenhang zwischen Ladung $Q$ und elektrischer Stromstärke $I$
+
+~~~
+I = \frac{\mathrm dQ}{\mathrm dt}
+~~~
+
+ergibt sich
+
+~~~
+U\cdot I= \frac{\mathrm dW}{\mathrm dQ}\cdot \frac{\mathrm dQ}{\mathrm dt} = \frac{\mathrm dW}{\mathrm dt}\;;\quad \Delta W = \int\limits_{t_A}^{t_B} U\cdot I\ \mathrm dt.
+~~~
+
+Aus der Definition der Leistung $P$ folgt weiter
+
+~~~
+P=\frac{\mathrm dW}{\mathrm dt} \quad \Rightarrow \quad P = U \cdot I,
+~~~
+
+und speziell bei ohmschen Widerständen mit $I=\frac UR$ ergibt sich
+
+~~~
+P = \frac{U^2}R \quad ;\quad \quad \Delta W = \frac1R \int\limits_{t_A}^{t_B} U^2 \ \mathrm dt.
+~~~
+
+## Elektrische Spannung am Spannungs- und Stromteiler
+
+In nebenstehender Abbildung zeigt die obere Schaltung einen Spannungsteiler, der aus genau einem Umlauf besteht. Nach der Maschenregel gilt
+
+~~~
+U_1 +U_2 +(-U_0) =0.
+~~~
+
+Die Quellenspannung ist gleich der Summe der Teilspannungen, und bei ohmschen Widerständen ist die Spannung an jedem der Widerstände kleiner als die Quellenspannung. Wie sich die Spannung an den Widerständen aufteilt, ergibt sich daraus, dass sich der Strom in dieser Schaltung nicht verzweigt und somit in der Masche überall mit derselben Stärke $I_0$ fließt. Dazu besagt das ohmsche Gesetz
+
+~~~
+I_0 =\frac{U_0}{R_1+R_2} =\frac{U_1}{R_1} =\frac{U_2}{R_2}.
+~~~
+
+Damit ist das Verhältnis der Teilspannungen gleich dem Verhältnis der zugehörigen ohmschen Widerstände
+
+~~~
+\frac{U_1}{U_2} =\frac{R_1}{R_2}.
+~~~
+
+Die untere Schaltung zeigt einen Stromteiler, bei dem die Quelle und jeder der Widerstände jeweils oben und unten an derselben Leitung liegen, so dass an allen drei Bauteilen dieselbe Spannung $U_0$ abfällt.
+
+# Messung von elektrischer Spannung
+
+Das zur Messung einer Spannung verwendete Spannungsmessgerät wird parallel zu dem Objekt geschaltet, dessen Spannung gemessen werden soll.
+
+Bei Verwendung eines Drehspulmesswerks, das von seiner Physik her ein Strommessgerät ist, entsteht zur Spannungsmessung eine Stromteiler-Schaltung. Gemessen wird der Strom durch den Innenwiderstand $R_\text{i}$ des Messgerätes als Maß für die Spannung. Da jedes Messgerät einen beschränkten Messbereich hat, muss bei Überschreitung des maximal messbaren Wertes über einen Vorwiderstand $R_\text{v}$ der Strom vermindert und so der Messbereich erweitert werden.
+
+Die durch die Stromverzweigung entstehende Messabweichung (die Rückwirkungsabweichung durch das Messgerät) wird klein gehalten, wenn $R_\text{i} +R_\text{v}$ im Vergleich zum Messobjekt $R_1$ groß ist. Denn nur so bleibt der Gesamtwiderstand der Messschaltung annähernd unverändert, und die Messschaltung beeinflusst die restliche Schaltung vernachlässigbar wenig. Für den Vergleich wird hier der Faktor $x$ eingeführt
+
+~~~
+R_\text{i} + R_\text{v} = x \cdot R_1\ .
+~~~
+
+Bei einer Parallelschaltung addieren sich die Ströme in den Parallelzweigen zum Gesamtstrom und die Leitwerte der Zweige zum Gesamtleitwert.
+
+~~~
+\frac1{R_\mathrm{ges}} = \frac1{R_1} + \frac1{R_\text{i} + R_\text{v}}
+~~~
+
+und mit Verwendung von $x$ ergibt das
+
+~~~
+\frac1{R_\mathrm{ges}} = \frac1{R_1} + \frac1{x \cdot R_1} \quad \Rightarrow R_\mathrm{ges} = \frac{x}{x+1} \cdot R_1\ .
+~~~
+
+Wird der Begriff der relativen Messabweichung
+
+~~~
+f=\frac{x_\text{a}-x_\text{r}}{x_\text{r}}
+~~~
+
+mit dem richtigen Wert $x_\text{r}$ und dem davon abweichenden Wert $x_\text{a}$ auf diese Schaltung übertragen, so ergibt sich
+
+~~~
+f=\frac{R_\mathrm{ges} - R_1}{R_1} = \frac{x}{x+1} - 1 = \frac{-1}{x + 1}\quad \Rightarrow \quad x= \frac1{-f} -1\ .
+~~~
+
+Wird für diese stets negative Abweichung beispielsweise gefordert, dass $|f| < 1\;\%= 0{,}01$ sein soll, so muss $x>99$ sein. Wenn $R_\text{i} + R_\text{v}$ 100-mal so groß wie $R_1$ ist, dann ist $R_\mathrm{ges}$ um 1 % kleiner als $R_1$ .
+
+Falls der Strom von A nach B aus einer Konstantstromquelle kommt, wird in diesem Fall die Spannung mit einer relativen Abweichung $f$ = -1 % gemessen. Falls zwischen A und B eine Konstantspannungsquelle anliegt, ist $f$ = 0. Bei jeder anderen Speisung liegt die Messabweichung dazwischen.
+
+Wird die relative Abweichung $f$ vorgegeben, die jemand bereit ist zu akzeptieren, so lautet die Forderung an den Widerstand im Messzweig:
+
+~~~
+R_\text{i} + R_\text{v} \ge \left(\frac1{|f|}-1 \right) \cdot R_1\ .
+~~~
+
+Bei elektronischen Spannungsmessgeräten (Digitalmessgerät, Oszilloskop oder Kompensations-Messschreiber) ist die Messbereichserweiterung mit einem Vorwiderstand nicht üblich; der Innenwiderstand bei diesen Messgeräten liegt typisch bei 1 bis 20 M{Ω} in allen Bereichen. Der Vorwiderstand käme in eine Größenordnung, die nicht zuverlässig realisierbar wäre. Stattdessen muss bei Überschreitung des maximal messbaren Spannungswertes $U_\mathrm{max}$ ein Spannungsteiler verwendet werden. An einem in der nebenstehenden Schaltung weiter rechts liegenden Abgriff kann eine kleinere Spannung dem anzeigenden Teil zugeführt und so der Messbereichsendwert $U_\mathrm{MBE}$ vergrößert werden.
+
+Das Problem, dass das Messgerät wie oben zu $R_1$ parallel geschaltet wird, und so der Gesamtwiderstand der Messschaltung verändert wird, ist dasselbe wie oben bei der Messung mit Drehspulmesswerk. Lediglich der je nach Messbereich unterschiedlich große Vorwiderstand $R_\text{v}$ entfällt.
+
+# Klassifizierung
+
+## Zeitabhängigkeit
+
+Zeitabhängige Größen können periodisch zeitabhängige Größen, Übergangsgrößen oder Zufallsgrößen sein. Periodische Spannungen treten in Form einer Wechselspannung oder Mischspannung auf. Nach einem anderen Gesichtspunkt unterscheidet man zwischen harmonischer Spannung (Sinusspannung) und nicht harmonischer Spannung (z. B. Rechteckspannung).
+
+Zu den nicht periodisch zeitabhängigen Größen gehören unter anderem Impulse, Schaltsprünge oder stochastische Größen. Sie lassen sich mathematisch meist nur schlecht oder gar nicht beschreiben.
+
+Spannungen, die ihren Wert in einem größeren zeitlichen Rahmen nicht verändern, werden als Gleichspannung bezeichnet.
+
+## Spannungshöhe
+
+Die Europäische Normung unterscheidet drei Spannungsebenen:
+
+Die Angaben gelten bei Wechselspannung für den Effektivwert, sonst für oberschwingungsfreie Gleichspannung.
+
+Innerhalb der Hochspannung wird weiter unterschieden zwischen Mittelspannung, Hochspannung und Höchstspannung.
+
+## Eingeprägte Spannung
+
+Eine Spannung, die sich an einem Bauelement einstellt, hängt ab vom inneren Aufbau der Spannungsquelle. Ihr Quellenwiderstand bildet mit dem Bauelement-Widerstand einen Spannungsteiler. Die sich an der "Last" der Quelle einstellende Spannung ist in einem ungewissen Maße kleiner als die Leerlaufspannung, solange man die Widerstände nicht kennt. Batterien, Akkumulatoren, fast alle Netzgeräte und sonstige elektronische Stromversorgungsschaltungen liefern eine konstante Spannung - im Sinne von lastunabhängiger Spannung - , beispielsweise 12 V (fest bis zu einer maximal zulässigen Stromstärke). In diesem Fall spricht man von eingeprägter Spannung.
+
+Auch bei Wechselspannung spricht man von eingeprägter Spannung, beispielsweise 230 V im mitteleuropäischen Niederspannungsnetz, wenn sich bei einer Laständerung nur der Strom ändert.
+
+# Wechselspannungstechnik
+
+Wechselspannung ist definitionsgemäß periodisch und enthält keinen Gleichanteil. Die Wechselspannungstechnik beschäftigt sich hauptsächlich mit Anwendungen in der Energie- und der Nachrichtentechnik.
+
+Die Angaben zur Definition und alle folgenden Größen entsprechen der Normung.
+
+## Kennwerte
+
+Zur Beschreibung einer Wechselspannung ist oft die Kenntnis des zeitlichen Verlaufs erforderlich; zu dessen Messung ist ein Oszilloskop notwendig. Daran sind ablesbar:
+
+~~~
+T
+~~~
+
+~~~
+\hat u = u_\mathrm{max}
+~~~
+
+~~~
+\check u = u_\mathrm{min}
+~~~
+
+~~~
+\underset{{ }^\lor}{\overset{{ }_\land}{\!u}}= u_\mathrm{max} - u_\mathrm{min}
+~~~
+
+oder elementar zu berechnen:
+
+~~~
+f=1/T
+~~~
+
+~~~
+\omega = 2\pi f
+~~~
+
+Bei der Vielzahl zeitlicher Verläufe von Spannungen mit unterschiedlichen Kurvenformen dienen zu einer ersten Bewertung, wie sie in vergleichbaren Anwendungen wirken, gemittelte Werte, die mit einfacheren Spannungsmessgeräten bestimmbar sind. Ferner gibt es mehrere Bewertungsfaktoren.
+
+## Harmonische Wechselspannung
+
+In der Elektrotechnik hat die Sinusfunktion, die auch als harmonische Funktion bezeichnet wird, neben allen anderen möglichen Funktionen die größte Bedeutung. Gründe hierfür werden unter Wechselstrom aufgeführt.
+
+Zur mathematischen Beschreibung verwendet man die Darstellung als reellwertige Größe
+
+~~~
+u(t) = \hat u \;\sin(\omega t + \varphi_u)
+~~~
+
+~~~
+u(t) = \hat u \;\cos(\omega t + \varphi_u)
+~~~
+
+oder die - vielfach Berechnungen vereinfachende - Darstellung als komplexwertige Größe
+
+~~~
+\underline u(t) = \hat u \ \mathrm e^{\mathrm j\varphi(t)} =\hat u \,(\cos \varphi(t) +\mathrm j\,\sin \varphi(t))
+~~~
+
+mit $\varphi(t)=\omega t+\varphi_u$ = Phasenwinkel; $\varphi_u$ = Nullphasenwinkel; $\mathrm j$ = imaginäre Einheit ($\mathrm j^2=-1$)
+
+Als gemittelte Werte ergeben sich unabhängig von Frequenz und Nullphasenwinkel
+
+# Gefahren
+
+Obwohl für die Auswirkungen eines Stromunfalls die Stromstärke pro Körperfläche, also die Stromdichte, sowie deren Einwirkdauer verantwortlich sind, wird in der Regel die Spannung als Hinweis auf mögliche Gefahren angegeben. Bei Spannungsquellen lässt sich diese Spannung einfach beziffern, während die Stromstärke - beispielsweise durch einen Körper, der mit Leitungen in Kontakt kommt - nur indirekt (in einfachen Fällen mithilfe des ohmschen Gesetzes) berechnet werden kann und stark von der konkreten Situation abhängt (beispielsweise vom Körperwiderstand und der Frequenz). Außerdem bestimmt die Höhe der Spannung den Mindestabstand zu blanken, nicht isolierten elektrischen Leitern wegen potentiellen Überschlags.
+
+Die allgemeine Regel lautet: 50 V Wechselspannung oder 120 V Gleichspannung sind jeweils die höchstzulässige Berührungsspannung.
+
+# Spannung in der Chemie und Kernphysik
+
+Elektrische Spannungen in der Elektrochemie liegen meist im unteren einstelligen Voltbereich. Für jede Reaktion besteht ein Standardpotential als Differenz der Elektrodenpotentiale. Deren Konzentrationsabhängigkeiten werden mit der Nernst-Gleichung beschrieben.
+
+Elektrische Spannungen in der Kernphysik werden zur Beschleunigung von elektrisch geladenen Teilchen verwendet, die Spannungen liegen im Hochspannungsbereich von einigen 10 Kilovolt bis zu einigen Megavolt. Die in diesem Zusammenhang verwendete Maßeinheit "Elektronenvolt" dagegen ist keine Spannungs-, sondern eine Energieeinheit: 1 Elektronenvolt (auch Elektronvolt; Einheitenzeichen eV) entspricht der (kinetischen) Energie der Elementarladung $e$ (z. B. eines einzelnen Elektrons), das in einem elektrischen Feld durch eine Spannung von 1 Volt beschleunigt wurde.

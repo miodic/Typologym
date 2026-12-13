@@ -1,0 +1,529 @@
+title: Normalverteilung
+qid: Q133871
+lang: de
+topic: mathematics
+revision: 272273509
+url: https://de.wikipedia.org/wiki/Normalverteilung
+license: CC BY-SA 4.0
+
+Die Normal- oder Gauß-Verteilung (nach Carl Friedrich Gauß) ist in der Stochastik ein wichtiger Typ stetiger Wahrscheinlichkeitsverteilungen. Ihre Wahrscheinlichkeitsdichtefunktion wird auch Gauß-Funktion, gaußsche Normalverteilung, gaußsche Verteilungskurve, Gauß-Kurve, gaußsche Glockenkurve, gaußsche Glockenfunktion, Gauß-Glocke oder schlicht Glockenkurve genannt. Sie hat die Form
+
+~~~
+f(x)= \frac{1}{\sigma\sqrt{2\pi}} \mathrm e^{-\frac{1}{2}\left(\frac{x-\mu}{\sigma}\right)^2}, \quad x \in \R
+~~~
+
+mit dem Erwartungswert $\mu$ und der Standardabweichung $\sigma$.
+
+Die besondere Bedeutung der Normalverteilung beruht unter anderem auf dem zentralen Grenzwertsatz, dem zufolge Verteilungen, die durch additive Überlagerung einer großen Zahl von unabhängigen Einflüssen entstehen, unter schwachen Voraussetzungen annähernd normalverteilt sind.
+
+In der Messtechnik wird häufig eine Normalverteilung angesetzt, um die Streuung von Messwerten zu beschreiben. Die Abweichungen der Messwerte vieler natur-, wirtschafts- und ingenieurwissenschaftlicher Vorgänge vom Erwartungswert lassen sich durch die Normalverteilung in guter Näherung beschreiben (vor allem Prozesse, die in mehreren Faktoren unabhängig voneinander in verschiedene Richtungen wirken).
+
+Zufallsvariablen mit Normalverteilung benutzt man zur Beschreibung zufälliger Vorgänge wie:
+
+Der Erwartungswert kann als Schwerpunkt der Verteilung interpretiert werden. Die Standardabweichung gibt ihre Breite an.
+
+# Geschichte
+
+Im Jahre 1733 zeigte Abraham de Moivre in seiner Schrift The Doctrine of Chances im Zusammenhang mit seinen Arbeiten am Grenzwertsatz für Binomialverteilungen eine Abschätzung des Binomialkoeffizienten, die als Vorform der Normalverteilung gedeutet werden kann.
+
+Die für die Normierung der Normalverteilungsdichte zur Wahrscheinlichkeitsdichte notwendige Berechnung des nicht elementaren Integrals
+
+~~~
+\int_{-\infty}^{+\infty}\mathrm e^{-\frac 12 t^2}\mathrm dt = \sqrt{2\pi}
+~~~
+
+gelang Pierre-Simon Laplace im Jahr 1782 (nach anderen Quellen Poisson).
+
+Im Jahr 1809 publizierte Gauß sein Werk Theoria motus corporum coelestium in sectionibus conicis solem ambientium (deutsch Theorie der Bewegung der in Kegelschnitten sich um die Sonne bewegenden Himmelskörper), das neben der Methode der kleinsten Quadrate und der Maximum-Likelihood-Schätzung die Normalverteilung definiert. Wiederum Laplace war es, der 1810 den Satz vom zentralen Grenzwert bewies, der die Grundlage der theoretischen Bedeutung der Normalverteilung darstellt und de Moivres Arbeit am Grenzwertsatz für Binomialverteilungen abschloss.
+
+Adolphe Quetelet erkannte schließlich bei Untersuchungen des Brustumfangs von mehreren tausend Soldaten im Jahr 1845 eine verblüffende Übereinstimmung mit der Normalverteilung und brachte die Normalverteilung in die angewandte Statistik.
+
+Zunächst wurde die Normalverteilung als Fehlergesetz (Law of Error) oder Fehlerkurve (error curve) bezeichnet. Die erste unzweideutige Verwendung der Bezeichnung "Normalverteilung" für die Verteilung mit der Formulierung "Normal Curve of Distribution" wird Francis Galton (1889) zugeschrieben. Der Wissenschaftshistoriker Stephen M. Stigler identifizierte drei frühere - vermutlich voneinander unabhängige - Verwendungen des Wortes normal im Zusammenhang mit der später Normalverteilung genannten Verteilung durch Charles S. Peirce (1873), Francis Galton (1877) und Wilhelm Lexis (1877), dabei werden eher die beobachteten Werte oder Teile der beobachteten Werte als "normal" bezeichnet.
+
+# Definition
+
+Eine Zufallsvariable $X$ hat eine Normalverteilung mit Erwartungswert $\mu$ und Standardabweichung $\sigma$ bzw. Varianz $\sigma^2$, wobei $\mu,\sigma \in \R ,\; \sigma > 0$, oft geschrieben als $X\sim\mathcal{N}\left(\mu,\sigma^2\right)$, wenn $X$ die folgende Wahrscheinlichkeitsdichte hat:
+
+~~~
+f(x \mid\mu,\sigma^2)=\frac{1}{\sigma \sqrt{2\pi}}\, \mathrm{e}^{-\frac{1}{2}\left(\frac{x-\mu}{\sigma}\right)^2}
+~~~
+
+Eine Zufallsvariable, deren Wahrscheinlichkeitsverteilung eine Normalverteilung ist, heißt normalverteilt. Eine normalverteilte Zufallsvariable heißt auch gaußsche Zufallsvariable.
+
+Eine Normalverteilung mit den Parametern $\mu = 0$ und $\sigma^2 = 1$ heißt Standardnormalverteilung, standardisierte Normalverteilung oder normierte Normalverteilung. Eine Zufallsvariable, deren Wahrscheinlichkeitsverteilung eine Standardnormalverteilung ist, heißt standardnormalverteilt. Eine standardnormalverteilte Zufallsvariable hat die Dichtefunktion
+
+~~~
+\varphi(x)=\frac{1}{\sqrt{2\pi}} \mathrm{e}^{-\frac{1}{2} x^2}
+~~~
+
+siehe auch Fehlerintegral.
+
+Zur mehrdimensionalen Verallgemeinerung siehe Mehrdimensionale Normalverteilung.
+
+## Alternative Definition
+
+Alternativ lässt sich die Normalverteilung auch über ihre charakteristische Funktion definieren:
+
+~~~
+\mathbb{E} \left[\mathrm{e}^{\mathrm{i}tX}\right] = \mathrm{e}^{\mathrm{i}t\mu-\frac{1}{2}\sigma^2t^2}, \quad t \in \R\;.
+~~~
+
+Diese Definition erweitert die obige Definition zusätzlich um den Fall $\sigma^2=0$.
+
+# Eigenschaften
+
+## Erwartungswert und Varianz
+
+Ist $X \sim \mathcal{N}\left(\mu, \sigma^2\right)$, dann gilt für den Erwartungswert
+
+~~~
+\operatorname{E}(X)=\frac{1}{\sqrt{2\pi \sigma^2}}\int_{-\infty}^{+\infty} x \mathrm e^{ -\frac{(x-\mu)^2}{2\sigma^2} } \, \mathrm dx=\mu
+~~~
+
+und für die Varianz
+
+~~~
+\operatorname{Var}(X)=\frac{1}{\sqrt{2\pi \sigma^2}}\int_{-\infty}^{+\infty}(x-\mu)^2 \mathrm e^{ -\frac{(x-\mu)^2}{2\sigma^2} } \, \mathrm dx=\sigma^2
+~~~
+
+Insbesondere ist der Erwartungswert der Standardnormalverteilung $0$, denn für $Z \sim \mathcal N\left(0,1\right)$ gilt
+
+~~~
+\operatorname{E}(Z) =\frac{1}{\sqrt{2\pi}}\int\limits_{-\infty}^{+\infty}x\ \mathrm e^{-\frac 12 x^2}\mathrm dx = 0, \quad \operatorname{Var}(Z)=1,
+~~~
+
+da der Integrand integrierbar und punktsymmetrisch ist.
+
+## Standardisierung
+
+Eine Zufallsvariable $X\sim\mathcal{N}(\mu,\sigma^2)$ wird durch Standardisierung in eine standardnormalverteilte Zufallsvariable $Z = (X-\mu)/\sigma\sim\mathcal{N}(0,1)$ überführt.
+
+## Verteilungsfunktion
+
+Die Wahrscheinlichkeitsdichte einer normalverteilten Zufallsvariable ist nicht elementar integrierbar, sodass Wahrscheinlichkeiten numerisch berechnet werden müssen. Die Wahrscheinlichkeiten können mithilfe einer Standardnormalverteilungstabelle berechnet werden, die eine Standardform verwendet. Dabei bedient man sich der Tatsache, dass die lineare Transformation einer normalverteilten Zufallsvariablen zu einer neuen Zufallsvariable führt, die ebenfalls normalverteilt ist. Konkret heißt das, wenn $X\sim\mathcal{N}\left(\mu,\sigma^2\right)$ und $Y=aX+b$, wobei $a$ und $b$ Konstanten sind mit $a \ne 0$, dann gilt $Y\sim\mathcal{N}\left(a\mu+b,a^2\sigma^2\right)$. Damit bilden Normalverteilungen eine Lage-Skalen-Familie.
+
+Die Verteilungsfunktion der Normalverteilung ist durch
+
+~~~
+\begin{array}{rcl} F(x) & = & \displaystyle \frac{1}{\sigma\sqrt{2\pi}} \int_{-\infty}^x \mathrm e^{-\frac{1}{2} \left(\frac{t-\mu}{\sigma}\right)^2} \mathrm dt , \quad x \in \mathbb{R}\\ \end{array}
+~~~
+
+gegeben. Die Wahrscheinlichkeit, dass $X\sim\mathcal{N}(\mu,\sigma^2)$ eine Realisierung im Intervall $[a,b]$ hat, ist damit $P(X \in [a,b]) = F(b)-F(a)$.
+
+Wenn man durch die Substitution $t=\sigma z + \mu$ statt $t$ eine neue Integrationsvariable $z := \tfrac{t-\mu}{\sigma}$ einführt, ergibt sich mit $\mu = 0$ und $\sigma = 1$ (gemäß dem oben angeführten Linearitätskriterium)
+
+~~~
+F(x) = \frac{1}{\sqrt{2\pi}} \int\limits_{-\infty}^{(x-\mu)/\sigma} \mathrm e^{-\frac 12 z^2} \mathrm d z = \Phi \left(\frac{x-\mu}{\sigma}\right).
+~~~
+
+Dabei ist $\Phi$ die Verteilungsfunktion der Standardnormalverteilung:
+
+~~~
+\Phi(x) = \frac{1}{\sqrt{2\pi}} \int_{-\infty}^x \mathrm e^{-\frac{1}{2} t^2} \mathrm dt.
+~~~
+
+Mit der Fehlerfunktion $\operatorname{erf}$ lässt sich $\Phi$ darstellen als
+
+~~~
+\Phi(x) = \frac 12\left(1+\operatorname{erf}\left(\frac x{\sqrt 2}\right)\right).
+~~~
+
+## Potenzreihendarstellung der Dichtefunktion
+
+Für die Dichtefunktion der Standardnormalverteilung erhält man die Potenzreihendarstellung durch Einsetzen und der Verkettung der zwei ganzen Funktionen $f(x)=\mathrm e^x$ und $g(x)=-\frac{1}{2}x^2$.
+
+~~~
+\varphi(x) = \frac{1}{\sqrt{2\pi}}\cdot \mathrm e^{-\frac{x^2}{2}} = \frac{1}{\sqrt{2\pi}}\cdot \sum_{n=0}^\infty \frac{(-1)^n}{n!\cdot 2^n} \cdot x^{2n}
+~~~
+
+## Potenzreihendarstellung der Verteilungsfunktion
+
+Die Verteilungsfunktion lässt sich als Potenzreihe darstellen:
+
+~~~
+\Phi(x) = \frac{1}{2} + \frac{1}{\sqrt{2\pi}}\cdot \sum_{n=0}^\infty \frac{(-1)^n}{n!\cdot (2n+1)}\cdot \frac{x^{2n+1}}{2^n}
+~~~
+
+Zur numerischen Berechnung greift man gewöhnlich auf andere, angepasste Formeln zurück.
+
+## Funktionsgraph
+
+Der Graph der Dichtefunktion $f(x \mid\mu,\sigma^2)$ bildet eine Gaußsche Glockenkurve und ist achsensymmetrisch mit dem Parameter $\mu$ als Symmetriezentrum, der auch den Erwartungswert, den Median und den Modus der Verteilung darstellt. Vom zweiten Parameter $\sigma$ hängen Höhe und Breite der Wahrscheinlichkeitsdichte ab, die Wendepunkte liegen bei $x=\mu\pm\sigma$.
+
+Der Graph der Verteilungsfunktion $F$ ist punktsymmetrisch zum Punkt $(\mu ; 0{,}5).$ Für $\mu=0$ gilt insbesondere $\varphi(-x) =\varphi(x)$ und $\Phi(-x) = 1 - \Phi(x)$ für alle $x \in \R$.
+
+Als Wahrscheinlichkeitsverteilung ist die Gesamtfläche unter der Kurve gleich $1$. Dass jede Normalverteilung normiert ist, ergibt sich über die lineare Substitution $z= \tfrac{x-\mu}\sigma$:
+
+~~~
+\int_{-\infty}^{+\infty}\frac 1{\sigma \sqrt{2\pi}} \mathrm e^{-\frac 12 \left(\frac{x-\mu}\sigma\right)^2} \mathrm dx= \frac 1{\sqrt{2\pi}} \int_{-\infty}^{+\infty} \mathrm e^{-\frac 12 z^2} \mathrm dz=1
+~~~
+
+Für die Normiertheit des letzteren Integrals siehe Fehlerintegral.
+
+## Momenterzeugende Funktion und höhere Momente
+
+Die momenterzeugende Funktion der $\mathcal{N}(\mu,\sigma^2)$-verteilten Normalverteilung $X$ lautet
+
+~~~
+m_X(t)=\exp\left(\mu t+\frac{\sigma^2 t^2}2\right)
+~~~
+
+Nach dem stochastischen Moment 1. Ordnung, dem Erwartungswert, und dem zentralen Moment 2. Ordnung, der Varianz, ist die Schiefe das zentrale Moment 3. Ordnung. Es hat unabhängig von den Parametern $\mu$ und $\sigma$ immer den Wert $0$. Die Wölbung als zentrales Moment 4. Ordnung ist ebenfalls von $\mu$ und $\sigma$ unabhängig und ist gleich $3$. Um die Wölbungen anderer Verteilungen besser einschätzen zu können, werden sie oft mit der Wölbung der Normalverteilung verglichen. Dabei wird die Wölbung der Normalverteilung auf $0$ normiert (Subtraktion von 3); diese Größe wird als Exzess bezeichnet.
+
+Die ersten Momente wie sind folgt:
+
+Alle zentralen Momente $\mu_n$ lassen sich durch die Standardabweichung $\sigma$ darstellen:
+
+~~~
+\mu_{n}=\begin{cases} 0 & \text{wenn }n\text{ ungerade}\\ (n-1)!! \cdot \sigma^n & \text{wenn }n\text{ gerade}\end{cases}
+~~~
+
+dabei wurde die Doppelfakultät verwendet:
+
+~~~
+(n-1)!! = (n-1)\cdot(n-3)\cdot\ldots\cdot 3\cdot 1 \quad \mathrm{f\ddot ur}\; n \text{ gerade}.
+~~~
+
+Auch für $X \sim \mathcal N(\mu,\sigma^2)$ kann eine Formel für nicht-zentrale Momente angegeben werden. Dafür transformiert man $Z \sim \mathcal N(0,1)$ und wendet den binomischen Lehrsatz an.
+
+~~~
+\operatorname E(X^k) = \operatorname E((\sigma Z + \mu)^k) = \sum_{j=0}^k {k \choose j} \operatorname E(Z^j) \sigma^j \mu^{k-j} = \sum_{i=0}^{\lfloor k/2 \rfloor} {k \choose 2i} \operatorname E(Z^{2i}) \sigma^{2i} \mu^{k-2i} = \sum_{i=0}^{\lfloor k/2 \rfloor} {k \choose 2i} (2i-1)!! \sigma^{2i} \mu^{k-2i}.
+~~~
+
+Die mittlere absolute Abweichung ist $\sqrt{\frac{2}{\pi}}\,\sigma \approx 0{,}80\sigma$ und der Interquartilsabstand $\approx 1{,}349\sigma$.
+
+## Standardabweichung
+
+Aus der Standardnormalverteilungstabelle ist ersichtlich, dass für normalverteilte Zufallsvariablen jeweils ungefähr
+
+~~~
+\mu\pm\sigma
+~~~
+
+~~~
+\mu\pm 2\sigma
+~~~
+
+~~~
+\mu\pm 3\sigma
+~~~
+
+liegen. Da in der Praxis viele Zufallsvariablen annähernd normalverteilt sind, werden diese Werte aus der Normalverteilung oft als Faustformel benutzt. So wird beispielsweise $\sigma$ oft als die halbe Breite des Intervalls angenommen, das die mittleren zwei Drittel der Werte in einer Stichprobe umfasst.
+
+Realisierungen außerhalb der zwei- bis dreifachen Standardabweichung gelten oft als verdächtig, Ausreißer zu sein. Sie können ein Hinweis auf grobe Fehler der Datenerfassung oder auch auf das Nichtvorhandensein einer Normalverteilung sein. Andererseits liegt bei einer Normalverteilung im Durchschnitt ca. jeder 20. Messwert außerhalb der zweifachen Standardabweichung und ca. jeder 370. Messwert außerhalb der dreifachen Standardabweichung, ohne dass es sich dabei um Ausreißer handelt.
+
+Die Wahrscheinlichkeit, dass eine normalverteilte Zufallsvariable $X \sim \mathcal{N}(\mu,\sigma^2)$ einen Wert im Intervall $[\mu -z\sigma,\mu+z\sigma]$ annimmt, ist genau so groß, wie die Wahrscheinlichkeit, dass ein standardnormalverteilte Zufallsvariable $Z$ einen Wert im Intervall $[-z,z]$ annimmt, es gilt also
+
+~~~
+p = P(X \in [\mu - z \sigma,\mu + z \sigma]) = P(Z \in [-z,z])
+~~~
+
+Damit können bestimmte Wahrscheinlichkeitsaussagen für Normalverteilungen mit beliebigen Parametern $\mu$ und $\sigma^2$ auf die Standardnormalverteilung zurückgeführt werden.
+
+Die Wahrscheinlichkeit $p$ kann alternativ durch die Verteilungsfunktion $\Phi$ der Standardnormalverteilung oder durch die Fehlerfunktion $\operatorname{erf}$ ausgedrückt werden:
+
+~~~
+p = 2 \Phi(z) - 1 = \operatorname{erf}(z/\sqrt 2).
+~~~
+
+Umgekehrt ist zu einer vorgegebenen Wahrscheinlichkeit $p \in (0,1)$ die Stelle $z$, für die $p = P(Z \in [- z,z])$ gilt, durch
+
+~~~
+z = \Phi^{-1}\left(\frac{p+1}{2}\right) = \sqrt 2\cdot \operatorname{erf}^{-1}(p)
+~~~
+
+gegeben.
+
+## Halbwertsbreite
+
+Der Wert der Dichtefunktion der Standardnormalverteilung fällt auf die Hälfte des Maximums, wenn $\mathrm e^{-t^2/2} = \frac{1}{2}$, also bei $t = \sqrt{2 \ln 2} \approx 1{,}177$. Die Halbwertsbreite ist damit das $2 \sqrt{2 \ln 2} \approx 2{,}355$fache der Standardabweichung.
+
+## Variationskoeffizient
+
+Aus Erwartungswert $\mu$ und Standardabweichung $\sigma$ der $\mathcal N(\mu,\sigma^2)$-Verteilung erhält man unmittelbar den Variationskoeffizienten
+
+~~~
+\operatorname{VarK} = \frac{\sigma}{\mu}.
+~~~
+
+## Kumulanten
+
+Die kumulantenerzeugende Funktion ist
+
+~~~
+g_X(t)= \mu t+\frac{\sigma^2 t^2}2
+~~~
+
+Damit ist die erste Kumulante $\kappa_1=\mu$, die zweite ist $\kappa_2=\sigma^2$ und alle weiteren Kumulanten verschwinden.
+
+## Charakteristische Funktion
+
+Die charakteristische Funktion für eine standardnormalverteilte Zufallsvariable $Z \sim \mathcal N(0,1)$ ist
+
+~~~
+\psi_Z(t) = \mathrm e^{-\frac 12 t^2}
+~~~
+
+Für eine Zufallsvariable $X \sim \mathcal N(\mu, \sigma^2)$ erhält man daraus mit $X = \sigma Z + \mu$:
+
+~~~
+\psi_X(t)=\operatorname E(\mathrm e^{\mathrm it(\sigma Z + \mu)})=\operatorname E(\mathrm e^{\mathrm it\sigma Z}\mathrm e^{\mathrm it\mu})= \mathrm e^{\mathrm it\mu}\operatorname{E}(\mathrm e^{\mathrm it\sigma Z})=\mathrm e^{\mathrm it\mu}\psi_Z(\sigma t)= \exp\left(\mathrm it\mu-\tfrac 12 \sigma^2 t^2\right)
+~~~
+
+## Invarianz gegenüber Faltung
+
+Die Normalverteilung ist invariant gegenüber der Faltung, d. h., die Summe unabhängiger normalverteilter Zufallsvariablen ist wieder normalverteilt (siehe dazu auch unter stabile Verteilungen bzw. unter unendliche teilbare Verteilungen). Somit bildet die Normalverteilung eine Faltungshalbgruppe in ihren beiden Parametern. Eine veranschaulichende Formulierung dieses Sachverhaltes lautet: Die Faltung einer Gaußkurve der Standardabweichung $\sigma_a$ mit einer Gaußkurve der Standardabweichung $\sigma_b$ ergibt wieder eine Gaußkurve mit der Standardabweichung
+
+~~~
+\sigma_c = \sqrt{\sigma_a^2 + \sigma_b^2}
+~~~
+
+Sind also $X, Y$ zwei unabhängige Zufallsvariablen mit
+
+~~~
+X \sim \mathcal N(\mu_X,\sigma_X^2),\ Y \sim \mathcal N(\mu_Y,\sigma_Y^2),
+~~~
+
+so ist deren Summe ebenfalls normalverteilt:
+
+~~~
+X+Y \sim \mathcal N(\mu_X+\mu_Y,\sigma_X^2+\sigma_Y^2)
+~~~
+
+Das kann beispielsweise mit Hilfe von charakteristischen Funktionen gezeigt werden, indem man verwendet, dass die charakteristische Funktion der Summe das Produkt der charakteristischen Funktionen der Summanden ist (vgl. Faltungssatz der Fouriertransformation).
+
+Damit ist jede Linearkombination wieder normalverteilt. Nach dem Satz von Cramer gilt sogar die Umkehrung: Ist eine normalverteilte Zufallsvariable die Summe von unabhängigen Zufallsvariablen, dann sind die Summanden ebenfalls normalverteilt. Man spricht davon, dass die Normalverteilung reproduktiv ist bzw. die Reproduktivitätseigenschaft besitzt.
+
+Die Dichtefunktion der Normalverteilung ist ein Fixpunkt der Fourier-Transformation, d. h., die Fourier-Transformierte einer Gaußkurve ist wieder eine Gaußkurve. Das Produkt der Standardabweichungen dieser korrespondierenden Gaußkurven ist konstant; es gilt die Heisenbergsche Unschärferelation.
+
+## Entropie
+
+Eine normalverteilte Zufallsvariable hat die Shannon-Entropie $\log_2\left(\sigma\sqrt{2\,\pi\,\mathrm e}\right)$. Sie hat für gegebenen Erwartungswert und gegebene Varianz die größte Entropie unter allen stetigen Verteilungen.
+
+# Anwendung
+
+## Beispiel zur Standardabweichung
+
+Die Körpergröße des Menschen ist näherungsweise normalverteilt. Bei einer Stichprobe von 1.284 Mädchen und 1.063 Jungen zwischen 14 und 18 Jahren wurde bei den Mädchen eine durchschnittliche Körpergröße von 166,3 cm (Standardabweichung 6,39 cm) und bei den Jungen eine durchschnittliche Körpergröße von 176,8 cm (Standardabweichung 7,46 cm) gemessen.
+
+Demnach lässt obige Schwankungsbreite erwarten, dass 68,3 % der Mädchen eine Körpergröße im Bereich 166,3 cm {±} 6,39 cm und 95,4 % im Bereich 166,3 cm {±} 12,8 cm haben, also
+
+Für die Jungen lässt sich erwarten, dass 68,3 % eine Körpergröße im Bereich 176,8 cm {±} 7,46 cm und 95,4 % im Bereich 176,8 cm {±} 14,92 cm haben, also
+
+## Kontaminierte Normalverteilung
+
+Von der Verteilung
+
+~~~
+P = 0{,}9\cdot\mathcal{N}(\mu,\sigma^2)+0{,}1\cdot\mathcal{N}(\mu,(10\sigma)^2)
+~~~
+
+ist die Standardabweichung $\overline\sigma$. Die Verteilung ist optisch kaum von der Normalverteilung zu unterscheiden (siehe Bild), aber bei ihr liegen im Intervall $\mu\pm\overline\sigma$ 92,5 % der Werte. Solche kontaminierten Normalverteilungen sind in der Praxis häufig; das genannte Beispiel beschreibt die Situation, wenn zehn Präzisionsmaschinen etwas herstellen, aber eine davon schlecht justiert ist und mit zehnmal so hohen Abweichungen wie die anderen neun produziert.
+
+## Gestutzte Normalverteilung
+
+Bei der gestutzten Normalverteilung ist die Wahrscheinlichkeitsdichte $f$ außerhalb eines Intervalls $[a,b]$ mit $a,b\in\R$ gleich Null. Entsprechend erhöht sich $f$ in dem Intervall, so dass das Integral $\int_a^bf=1$ bleibt.
+
+## Six Sigma
+
+Da der Anteil der Werte außerhalb der sechsfachen Standardabweichung mit ca. 2 ppb verschwindend klein wird, gilt ein solches Intervall als gutes Maß für eine nahezu vollständige Abdeckung aller Werte. Das wird im Qualitätsmanagement durch die Methode Six Sigma genutzt, indem die Prozessanforderungen Toleranzgrenzen von mindestens $6\sigma$ vorschreiben. Allerdings geht man dort von einer langfristigen Erwartungswertverschiebung um 1,5 Standardabweichungen aus, sodass der zulässige Fehleranteil auf 3,4 ppm steigt. Dieser Fehleranteil entspricht einer viereinhalbfachen Standardabweichung ($4{,}5\ \sigma$). Ein weiteres Problem der $6\sigma$-Methode ist, dass die $6\sigma$-Punkte praktisch nicht bestimmbar sind. Bei unbekannter Verteilung (d. h., wenn es sich nicht ganz sicher um eine Normalverteilung handelt) grenzen zum Beispiel die Extremwerte von 1.400.000.000 Messungen ein 75-%-Konfidenzintervall für die $6\sigma$-Punkte ein.
+
+# Beziehungen zu anderen Verteilungsfunktionen
+
+## Normalverteilung als Grenzverteilung der Binomialverteilung
+
+Die Binomialverteilung ist eine diskrete Verteilung, die sich aus einer Anzahl an Versuchen $n$ ergibt. Jeder einzelne Versuch hat die Wahrscheinlichkeit eines Erfolges $p$. Die Binomialverteilung $B(k \mid p,n)$ gibt dann die Wahrscheinlichkeit an, dass die $n$ Versuche genau $k$-mal ein Erfolg war, mit $0\leq k\leq n$.
+
+Durch einen Grenzübergang für $n \to \infty$ ergeben sich die Dichtefunktion einer Normalverteilung aus der Wahrscheinlichkeitsfunktion der Binomialverteilung (lokaler Grenzwertsatz von Moivre-Laplace) und die Verteilungsfunktion einer Normalverteilung aus der Verteilungsfunktion der Binomialverteilung (globaler Grenzwertsatz von Moivre-Laplace). Dies ist eine Rechtfertigung dafür, die Binomialverteilung mit den Parametern $n$ und $p$ für hinreichend große $n$ durch die Normalverteilung $\mathcal{N}(np, np(1-p))$ zu approximieren.
+
+## Approximation der Binomialverteilung durch die Normalverteilung
+
+Die Normalverteilung kann zur Approximation der Binomialverteilung verwendet werden, wenn der Stichprobenumfang hinreichend groß und in der Grundgesamtheit der Anteil der gesuchten Eigenschaft weder zu groß noch zu klein ist (Satz von Moivre-Laplace, zentraler Grenzwertsatz, zur experimentellen Bestätigung siehe auch unter Galtonbrett).
+
+Ist ein Bernoulli-Versuch mit $n$ voneinander unabhängigen Stufen (bzw. Zufallsexperimenten) mit einer Erfolgswahrscheinlichkeit $p$ gegeben, so lässt sich die Wahrscheinlichkeit für $k$ Erfolge allgemein durch $P(X=k) = \tbinom{n}{k} \cdot p^k \cdot (1-p)^{n-k},\quad k = 0, 1, \dotsc, n$ berechnen (Binomialverteilung).
+
+Diese Binomialverteilung kann durch eine Normalverteilung approximiert werden, wenn $n$ hinreichend groß und $p$ weder zu groß noch zu klein ist. Als Faustregel dafür gilt $np(1-p)\geq 9$. Für den Erwartungswert $\mu$ und die Standardabweichung $\sigma$ gilt dann:
+
+~~~
+\mu=n\cdot p
+\sigma=\sqrt{n \cdot p \cdot (1-p)}
+~~~
+
+Damit gilt für die Standardabweichung $\sigma\geq 3$.
+
+Falls diese Bedingung nicht erfüllt sein sollte, ist die Ungenauigkeit der Näherung immer noch vertretbar, wenn gilt: $np\geq 4$ und zugleich $n(1-p)\geq 4$.
+
+Folgende Näherung ist dann brauchbar:
+
+~~~
+\begin{align} P(x_1 \leq X \leq x_2) &= \underbrace{\sum_{k=x_1}^{x_2} {n \choose k} \cdot p^k\cdot (1-p)^{n-k}}_{\mathrm{BV}}\\ &\approx \underbrace{\Phi\left(\frac{x_2+0{,}5-\mu}{\sigma}\right) -\Phi\left(\frac{x_1-0{,}5-\mu}{\sigma}\right)}_{\mathrm{NV}}. \end{align}
+~~~
+
+Bei der Normalverteilung wird die untere Grenze um 0,5 verkleinert und die obere Grenze um 0,5 vergrößert, um eine bessere Approximation gewährleisten zu können. Dies nennt man auch "Stetigkeitskorrektur". Nur wenn $\sigma$ einen sehr hohen Wert besitzt, kann auf sie verzichtet werden.
+
+Da die Binomialverteilung diskret ist, muss auf einige Punkte beim Rechnen mit einer binomialverteilten Zufallsvariablen $X$ geachtet werden:
+
+~~~
+P(X<x)=P(X\leq x-1)
+P(X >x)=P(X\geq x+1)
+~~~
+
+damit mit der Normalverteilung weitergerechnet werden kann.
+
+~~~
+P(X<70) = P(X\leq 69)
+~~~
+
+~~~
+P(X \leq x) = P(0 \leq X \leq x)
+~~~
+
+~~~
+P(X \geq x) = P(x \leq X \leq n)
+~~~
+
+~~~
+P(X = x) = P(x \leq X \leq x)
+~~~
+
+und lässt sich somit durch die oben angegebene Formel berechnen.
+
+Der große Vorteil der Approximation liegt darin, dass sehr viele Stufen einer Binomialverteilung sehr schnell und einfach bestimmt werden können.
+
+## Beziehung zur Cauchy-Verteilung
+
+Der Quotient von zwei stochastisch unabhängigen $\mathcal{N}(0,1)$-standardnormalverteilten Zufallsvariablen ist Cauchy-verteilt.
+
+## Beziehung zur Chi-Quadrat-Verteilung
+
+Das Quadrat einer standardnormalverteilten Zufallsvariablen hat eine Chi-Quadrat-Verteilung mit einem Freiheitsgrad. Also: Wenn $Z\sim\mathcal{N}(0,1)$, dann $Z^2\sim\chi^2(1)$. Weiterhin gilt: Wenn $\chi^2(r_1), \chi^2(r_2), \dotsc, \chi^2(r_n)$ gemeinsam stochastisch unabhängige Chi-Quadrat-verteilte Zufallsvariablen sind, dann gilt
+
+~~~
+Y=\chi^2(r_1)+\chi^2(r_2)+\dotsb+\chi^2(r_n)\sim\chi^2(r_1+\dotsb+r_n)
+~~~
+
+Daraus folgt mit unabhängig und standardnormalverteilten Zufallsvariablen $Z_1,Z_2,\dotsc,Z_n$:
+
+~~~
+Y=Z_1^2+\dotsb+Z_n^2\sim\chi^2(n)
+~~~
+
+Weitere Beziehungen sind:
+
+## Beziehung zur Rayleigh-Verteilung
+
+Der Betrag $Z = \sqrt{X^2 + Y^2}$ zweier unabhängiger normalverteilter Zufallsvariablen $X, Y$, jeweils mit Mittelwert $\mu_X = \mu_Y = 0$ und gleichen Varianzen $\sigma_X^2 = \sigma_Y^2 = \sigma^2$, ist Rayleigh-verteilt mit Parameter $\sigma > 0$.
+
+## Beziehung zur logarithmischen Normalverteilung
+
+Ist die Zufallsvariable $X$ normalverteilt mit $\mathcal{N}(\mu,\sigma^{2})$, dann ist die Zufallsvariable $Y=\mathrm e^{X}$ logarithmisch-normalverteilt, also $Y \sim \mathcal{LN}(\mu,\sigma^{2})$.
+
+Die Entstehung einer logarithmischen Normalverteilung ist auf multiplikatives, die einer Normalverteilung auf additives Zusammenwirken vieler Zufallsvariablen zurückführen.
+
+## Beziehung zur F-Verteilung
+
+Wenn die stochastisch unabhängigen und normalverteilten Zufallsvariablen $X_1^{(1)}, X_2^{(1)}, \dotsc, X_{n_1}^{(1)}$ und $X_1^{(2)}, X_2^{(2)}, \dotsc, X_{n_2}^{(2)}$ die Parameter
+
+~~~
+\operatorname E(X_{i}^{(1)})=\mu_{1},\quad\operatorname{Var}(X_{i}^{(1)})=\sigma^2_{1}\quad\text{für }i=1,\dots,n_1
+~~~
+
+und
+
+~~~
+\operatorname E(X_{i}^{(2)})=\mu_{2},\quad\operatorname{Var}(X_{i}^{(2)})=\sigma_{2}^2 \quad\text{für }i=1,\dots, n_2
+~~~
+
+besitzen, dann unterliegt die Zufallsvariable
+
+~~~
+Y_{n_{1}-1,n_{2}-1}:=\frac{\sigma_{2}^2(n_{2}-1)\sum\limits_{i=1}^{n_{1}}(X_{i}^{(1)}-\overline{{X}}^{(1)})^{2}} {\sigma_{1}^2(n_{1}-1)\sum\limits_{j=1}^{n_{2}}(X_{i}^{(2)}-\overline{{X}}^{(2)})^{2}}
+~~~
+
+einer F-Verteilung mit $((n_{1}-1,n_{2}-1))$ Freiheitsgraden. Dabei sind
+
+~~~
+\overline{X}^{(1)}=\frac{1}{n_{1}}\sum_{i=1}^{n_{1}}X_{i}^{(1)},\quad \overline{X}^{(2)}=\frac{1}{n_{2}}\sum_{i=1}^{n_{2}}X_{i}^{(2)}
+~~~
+
+## Beziehung zur studentschen t-Verteilung
+
+Wenn die stochastisch unabhängigen Zufallsvariablen $X_1, X_2, \dotsc, X_n$ identisch normalverteilt sind mit den Parametern $\mu$ und $\sigma$, dann unterliegt die stetige Zufallsvariable
+
+~~~
+Y_{n-1}=\frac{\overline{X}-\mu}{S/\sqrt{n}}
+~~~
+
+mit dem Stichprobenmittel $\overline{X}=\frac{1}{n}\sum_{i=1}^nX_i$, der Stichprobenvarianz $S^2=\frac 1{n-1}\sum_{i=1}^n(X_i-\overline{X})^2$ und $S := \sqrt{S^2}$ einer studentschen t-Verteilung mit $(n-1)$ Freiheitsgraden.
+
+Für eine zunehmende Anzahl an Freiheitsgraden nähert sich die studentsche t-Verteilung der Normalverteilung immer näher an. Als Faustregel gilt, dass man ab ca. $df > 30$ die studentsche t-Verteilung bei Bedarf durch die Normalverteilung approximieren kann.
+
+Die studentsche t-Verteilung wird zur Konfidenzschätzung für den Erwartungswert einer normalverteilten Zufallsvariable bei unbekannter Varianz verwendet.
+
+# Testen auf Normalverteilung
+
+Um zu überprüfen, ob vorliegende Daten normalverteilt sind, können unter anderen folgende Methoden und Tests angewandt werden:
+
+Die Tests haben unterschiedliche Eigenschaften hinsichtlich der Art der Abweichungen von der Normalverteilung, die sie erkennen. So erkennt der Kolmogorov-Smirnov-Test Abweichungen in der Mitte der Verteilung eher als Abweichungen an den Rändern, während der Jarque-Bera-Test ziemlich sensibel auf stark abweichende Einzelwerte an den Rändern ("schwere Ränder") reagiert.
+
+Beim Lilliefors-Test muss im Gegensatz zum Kolmogorov-Smirnov-Test nicht standardisiert werden, d. h., $\mu$ und $\sigma$ der angenommenen Normalverteilung dürfen unbekannt sein.
+
+Mit Hilfe von Quantil-Quantil-Diagrammen bzw. Normal-Quantil-Diagrammen ist eine einfache grafische Überprüfung auf Normalverteilung möglich.Mit der Maximum-Likelihood-Methode können die Parameter $\mu$ und $\sigma$ der Normalverteilung geschätzt und die empirischen Daten mit der angepassten Normalverteilung grafisch verglichen werden.
+
+# Erzeugung normalverteilter Zufallszahlen
+
+Alle folgenden Verfahren erzeugen standardnormalverteilte Zufallszahlen. Durch lineare Transformation lassen sich hieraus beliebige normalverteilte Zufallszahlen erzeugen: Ist die Zufallsvariable $x \sim \mathcal{N}(0,1)$-verteilt, so ist $a \cdot x + b$ schließlich $\mathcal{N}(b,a^2)$-verteilt.
+
+## Box-Muller-Methode
+
+Nach der Box-Muller-Methode lassen sich zwei unabhängige, standardnormalverteilte Zufallsvariablen $X$ und $Y$ aus zwei unabhängigen, gleichverteilten Zufallsvariablen $U_1,U_2 \sim U(0,1)$, sogenannten Standardzufallszahlen, simulieren:
+
+~~~
+X= \cos( 2 \pi U_1) \sqrt{-2\ln U_2}
+~~~
+
+und
+
+~~~
+Y = \sin ( 2 \pi U_1 ) \sqrt{-2 \ln U_2}.
+~~~
+
+## Polar-Methode
+
+Die Polar-Methode von George Marsaglia ist auf einem Computer schneller, da sie keine Auswertungen von trigonometrischen Funktionen benötigt:
+
+## Ziggurat-Algorithmus
+
+Der Ziggurat-Algorithmus, der ebenfalls von George Marsaglia entwickelt wurde, ist effizienter als die Box-Muller-Methode. Er ist der voreingestellte Algorithmus, mit dem in Matlab und Octave normalverteilte Zufallszahlen erzeugt werden.
+
+## Verwerfungsmethode
+
+Normalverteilungen lassen sich mit der Verwerfungsmethode (siehe dort) simulieren.
+
+## Inversionsmethode
+
+Die Normalverteilung lässt sich auch mit der Inversionsmethode berechnen.
+
+Mit der $[-1,1]$-gleichverteilten Verteilung $X$ wird über die Inverse Verteilungsfunktion die Standardnormalverteilung erzeugt:
+
+~~~
+Y = \sqrt{2} \cdot \mathbb{erf}^{-1}\left(X\right)
+~~~
+
+Da die inverse Verteilungsfunktion nicht explizit mit elementaren Funktionen darstellbar ist, muss man auf eine komplexere numerische Darstellung zurückgreifen, mit relativ hohem Aufwand. Reihenentwicklungen sind in der Literatur zu finden.
+
+## Zwölferregel
+
+Die Zwölferregel liefert keine exakte Normalverteilung, diese wird nur genähert. Der zentrale Grenzwertsatz besagt, dass sich unter bestimmten Voraussetzungen die Verteilung der Summe unabhängig und identisch verteilter Zufallszahlen einer Normalverteilung nähert.
+
+Nach der Zwölferregel wird die Standardnormalverteilung durch die Verteilung der Zufallsvariablen $Y-6$ approximiert, wobei $Y$ die Summe von zwölf stochastisch unabhängigen, im Intervall [0,1] gleichverteilten Zufallszahlen $X_1,\dots,X_{12}$ ist. Der Erwartungswert von $Y$ ist 6 und die Varianz von $Y$ ist 1, sodass die Zufallsvariable $Y - 6$ den Erwartungswert 0 und die Varianz 1 hat. Dies führt für viele Anwendungen zu einer akzeptablen Approximation einer Standardnormalverteilung durch die Verteilung der Zufallsvariablen $Y-6$. Das Verfahren ist allerdings weder effizient noch wird eine echte Normalverteilung erreicht.
+
+Zudem ist die geforderte Unabhängigkeit der zwölf Zufallsvariablen $X_i$ bei den immer noch häufig verwendeten Linearen Kongruenzgeneratoren (LKG) nicht garantiert. Im Gegenteil wird vom Spektraltest für LKG meist nur die Unabhängigkeit von maximal vier bis sieben der $X_i$ garantiert. Für numerische Simulationen ist die Zwölferregel daher sehr bedenklich und sollte, wenn überhaupt, dann ausschließlich mit aufwändigeren, aber besseren Pseudo-Zufallsgeneratoren wie z. B. dem Mersenne-Twister (Standard in Python, GNU R) oder WELL genutzt werden. Andere, sogar leichter zu programmierende Verfahren sind daher der Zwölferregel vorzuziehen.
+
+# Anwendungen außerhalb der Wahrscheinlichkeitsrechnung
+
+In der Statistik ist die Normalverteilung eine wichtige Wahrscheinlichkeitsverteilung. Sie wird verwendet zur Modellierung einer Merkmalsverteilung in der Grundgesamtheit und zur Modellierung der Verteilung von Messfehlern. Außerdem entsteht sie als asymptotische Verteilung von Schätzfunktionen und allgemeineren Statistiken, siehe dazu zentrale Grenzwertsätze der Statistik.
+
+Die Normalverteilung lässt sich auch zur Beschreibung nicht direkt stochastischer Sachverhalte verwenden, etwa in der Physik für das Amplitudenprofil der Gauß-Strahlen und andere Verteilungsprofile.
+
+Zudem findet sie Verwendung in der Gabor-Transformation im Bereich der Signal- und Bildbearbeitung.

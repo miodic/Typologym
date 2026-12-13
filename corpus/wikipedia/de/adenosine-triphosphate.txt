@@ -1,0 +1,63 @@
+title: Adenosintriphosphat
+qid: Q80863
+lang: de
+topic: biology
+revision: 271279902
+url: https://de.wikipedia.org/wiki/Adenosintriphosphat
+license: CC BY-SA 4.0
+
+Adenosintriphosphat, kurz ATP, ist ein Nukleotid, nämlich das Triphosphat des Nucleosids Adenosin.
+
+Adenosintriphosphat ist der universelle und unmittelbar verfügbare Energieträger in Zellen und wichtiger Regulator energieliefernder Prozesse. Das Molekül besteht aus einem Adeninrest, dem Zucker Ribose und drei Phosphaten ({α} bis {γ}) in Ester- ({α}) bzw. Anhydridbindung ({β} und {γ}).
+
+# Geschichte
+
+Adenosintriphosphat wurde 1929 von dem deutschen Biochemiker Karl Lohmann entdeckt. Eine chemische Synthese von ATP wurde erstmals 1949 von James Baddiley und Alexander Robertus Todd veröffentlicht. Die Rolle als Hauptenergiequelle in Zellen wurde 1939 bis 1941 von Fritz Lipmann aufgeklärt, nachdem schon Wladimir Alexandrowitsch Engelhardt 1935 gezeigt hatte, dass ATP für Muskelkontraktionen notwendig ist und Herman Moritz Kalckar 1937 die Kopplung der Zellatmung mit der Biosynthese von ATP nachgewiesen hatte. Untereinheiten der dafür zuständigen ATP-Synthase wurden erstmals von Efraim Racker ab 1960 isoliert.
+
+# Energieträger
+
+Auch Prozesse in Zellen benötigen Energie, um chemische Arbeit wie Synthese organischer Moleküle, osmotische Arbeit wie aktiven Stofftransport durch Biomembranen und mechanische Arbeit wie bei der Muskelkontraktion zu leisten. Als Überträger von Energie wird vornehmlich ATP genutzt. Die Phosphatreste dieses Nukleosidtriphosphats sind über Phosphoranhydrid-Bindungen (Säureanhydrid-Bindungen) miteinander verbunden. Durch enzymkatalysierte Hydrolyse können eine oder zwei Phosphatgruppen abgespalten werden und es entsteht Adenosindiphosphat (ADP) und Monophosphat oder Adenosinmonophosphat (AMP) und Pyrophosphat. Bei der Spaltung der Phosphatbindungen wird unter Standardbedingungen jeweils 32,3 kJ/mol bei Spaltung einer Bindung oder 64,6 kJ/mol bei Spaltung beider Bindungen für Arbeitsleistungen nutzbar.
+
+# Signalmolekül
+
+## Intrazellulär
+
+ATP ist ein Cosubstrat der Kinasen, einer Gruppe von phosphatübertragenden Enzymen, die im Metabolismus und bei dessen Regulation eine Schlüsselrolle spielen und die als Proteinkinasen abhängig vom Aktivierungsmechanismus zum Beispiel als Proteinkinase A (PKA, cAMP-abhängig), Proteinkinase C (PKC, Calcium-abhängig), Calmodulin-abhängige Kinase oder Insulin-stimulierte Proteinkinase (ISPK, ein Enzym der Klasse Proteinkinase B) bezeichnet werden. Bei der Regulation des Blutzuckers wird beispielhaft gezeigt, wie Kinasen in Serie in der Art einer "Enzymkaskade" wirken.
+
+## Extrazellulär
+
+ATP (wie auch ADP und Adenosin) ist Agonist purinerger Rezeptoren, die sowohl im zentralen als auch im peripheren Nervensystem eine Rolle spielen. Somit ist es beteiligt an Prozessen wie der Durchblutungsregulation oder der Vermittlung von Entzündungsreaktionen. Es wird nach neuronalen Verletzungen ausgeschüttet und kann die Proliferation von Astrozyten und Neuronen stimulieren.
+
+# Regeneration
+
+Aus dem bei der Energieabgabe aus ATP entstandenen AMP bzw. ADP regeneriert die Zelle das ATP. Dafür gibt es zwei verschiedene Wege, die als Substratkettenphosphorylierung und Elektronentransportphosphorylierung (Atmungskette) bezeichnet werden.
+
+Bei der Substratkettenphosphorylierung wird ein Phosphatrest an ein Zwischenprodukt des Abbaus von stofflichen Energiequellen gebunden und nach weiterem Umbau des Zwischenprodukts auf ADP übertragen.
+
+Bei der Elektronentransportphosphorylierung werden durch einen Transport von Elektronen entlang eines Redoxgradienten über verschiedene Elektronen- und Wasserstoff-Überträger in einer Membran Protonen von einem durch die Membran umschlossenen Raum der Zelle in einen anderen transportiert. In Bakterien werden so Protonen nach außen gepumpt. In Eukaryoten finden diese Prozesse in den Mitochondrien statt. Dort werden aus der Matrix des Mitochondriums Protonen in den Intermembranraum exportiert. In beiden Fällen wird ein Protonengradient erzeugt und als chemiosmotisches Potenzial {Δ}P genutzt, das sich aus einem Protonenkonzentrationsunterschied {Δ}pH und einer elektrischen Potentialdifferenz {ΔΨ} zusammensetzt. Der Rückfluss der Protonen durch das ebenfalls in der Membran lokalisierte Enzym ATP-Synthase treibt die von diesem Enzym katalysierte energieverbrauchende Bindung anorganischer Phosphatreste an das ADP an. In manchen Organismen werden anstatt Protonen Natriumionen verwendet, sie verfügen analog über eine Na^+-abhängige ATP-Synthase.
+
+Bei chemotrophen Organismen werden die Elektronen in Form der Reduktionsmittel NADH, NADPH, FADH2 oder reduziertes Ferredoxin in die Atmungskette eingespeist. Diese stammen aus dem oxidativen Abbau energiereicher Verbindungen, wie beispielsweise Kohlenhydraten oder Fettsäuren. Die Elektronen werden bei aeroben Organismen auf Sauerstoff übertragen, dabei entsteht Wasser. In der anaeroben Atmung werden andere Elektronenakzeptoren verwendet, beispielsweise Schwefel oder Eisen(II). In beiden Fällen entsteht eine elektrochemische Differenz, die zur ATP-Bildung genutzt wird. Bei Eukaryoten findet der Vorgang in den Mitochondrien, bei Prokaryoten im Cytoplasma statt.
+
+Bei phototrophen Organismen werden nach Absorption von Licht durch Chlorophylle von diesen Elektronen auf einem hohen Energieniveau abgegeben. Die Lichtenergie wird damit genutzt, um eine elektrochemische Differenz zu erzeugen. Bei grünen Pflanzen findet dies in den Chloroplasten, bei Bakterien im Cytoplasma statt. Wegen der Nutzung des Lichts spricht man in diesem Fall von Photophosphorylierung.
+
+## Kurzzeitregeneration in Muskelzellen
+
+Da die oxidative Phosphorylierung in der Atmungskette ein relativ langsamer Prozess ist, muss der ATP-Vorrat in stark beanspruchten Zellen (Muskelzellen) auch kurzfristig wieder aufgefüllt werden. Der ATP-Vorrat (in der Muskelzelle ca. 6 mmol/kg Muskel) reicht bei maximaler Kontraktion nur etwa 2-3 Sekunden. Eine Reserve stellen hier Moleküle mit höherem Gruppenübertragungspotenzial als ATP dar. Säugetiermuskelzellen halten einen Vorrat an Kreatinphosphat (21 mmol/kg Muskel; 0,08 % pro Körpergewicht) bereit. Die Creatin-Kinase katalysiert die Übertragung der Phosphorylgruppe vom Kreatinphosphat an das ADP. Ist dieser Vorrat nach 6-10 Sekunden verbraucht, müssen die oben genannten Mechanismen die ATP-Regeneration allein tragen.
+
+## Energiebereitstellung in Muskelzellen
+
+Während starker Muskelbeanspruchung bauen Muskelzellen Glucose zu Lactat in der Milchsäuregärung ab, um schnell ATP zu erzeugen. Lactat selbst wird in der Leber wieder zu Pyruvat und dann zu Glucose unter ATP-Verbrauch aufgebaut (Gluconeogenese). Diese Glucose wird dann wieder dem Muskel als Energiequelle zur Verfügung gestellt. Dieser Kreislauf wird auch als Cori-Zyklus bezeichnet.
+
+Im Notfall werden zur Energieerzeugung auch körpereigene Proteine abgebaut. Proteine werden in Aminosäuren zerlegt, und diese meistens zu Pyruvat abgebaut. In einem dem Cori-Zyklus ähnlichen Weg wird Pyruvat zunächst zu Alanin transaminiert und zur Leber transportiert. Dort kehren sich diese Schritte um und die Leber erzeugt aus Pyruvat wieder Glucose, die dem Muskel bereitgestellt wird. Dieser Zyklus wird auch als Glucose-Alanin-Zyklus bezeichnet.
+
+## Energiebereitstellung im Herzmuskel
+
+Der Herzmuskel nutzt Fettsäuren als Brennstoff, diese werden in der {β}-Oxidation in den zahlreichen Mitochondrien abgebaut. Des Weiteren können auch Glucose, Lactat (über Reoxidation zu Pyruvat), Ketonkörper und Glykogen abgebaut werden. Bei hoher Belastung können bis zu 60 % der Energie aus der Oxidation von Lactat gewonnen werden.
+
+# Konzentrationen
+
+In der Zelle ist die ATP-Konzentration eine Regelgröße: Das Absinken unter 4-5 mmol/l aktiviert energieliefernde Reaktionen (siehe Phosphofructokinase); das Übersteigen des Schwellenwertes bewirkt Energiespeicherung, z. B. durch Bildung von Kreatinphosphat als schnell verfügbaren (ATP-liefernden) Speicher im Muskel oder Aufbau von Glykogen als "Energiepolster" in der Leber. Kohlenhydrat- und Proteinspeicher sind allerdings limitiert. Weiterer Energieüberschuss führt (über Acetyl-CoA) zur Speicherung von Fett.
+
+# Umsatz
+
+Bei einem durchschnittlichen Erwachsenen entspricht die Menge ATP, die täglich in seinem Körper auf- und abgebaut wird, etwa seiner halben Körpermasse. So setzt ein 80 kg schwerer Mann etwa 40 kg ATP am Tag um, was etwa 78,8 mol oder 4,75 x 10^25 Molekülen entspricht, die wieder neu gebildet werden. Bei intensiver körperlicher Arbeit kann der ATP-Umsatz auf 0,5 kg pro Minute ansteigen.

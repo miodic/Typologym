@@ -1,0 +1,37 @@
+id = "merge"
+domain = "lists"
+title.de = "Sortierte Listen zusammenführen"
+title.en = "Merge sorted lists"
+task.de = "`left` und `right` sind aufsteigend sortiert. Gib eine aufsteigend sortierte Liste mit allen Elementen beider Listen zurück, ohne `sorted` und ohne `sort`."
+task.en = "`left` and `right` are sorted in ascending order. Return a list sorted in ascending order with every element of both lists, without `sorted` and without `sort`."
+difficulty = 3
+function = "merge"
+params = ["left", "right"]
+starter = '''
+def merge(left, right):
+    pass
+'''
+target_instructions = 650
+
+[[tests]]
+args = [[1, 4, 7], [2, 3, 8]]
+expected = [1, 2, 3, 4, 7, 8]
+
+[[tests]]
+args = [[-3, 0], [-5, 10]]
+expected = [-5, -3, 0, 10]
+
+[[tests]]
+args = [[1, 1], [1]]
+expected = [1, 1, 1]
+edge = true
+
+[[tests]]
+args = [[], [1, 2]]
+expected = [1, 2]
+edge = true
+
+[[tests]]
+args = [[], []]
+expected = []
+edge = true

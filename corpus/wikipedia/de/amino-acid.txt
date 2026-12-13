@@ -1,0 +1,187 @@
+title: Aminosäuren
+qid: Q8066
+lang: de
+topic: biology
+revision: 272764234
+url: https://de.wikipedia.org/wiki/Aminos%C3%A4uren
+license: CC BY-SA 4.0
+
+Aminosäuren (AS), unüblich, aber genauer auch Aminocarbonsäuren, veraltet Amidosäuren genannt, sind chemische Verbindungen mit einer Stickstoff (N) enthaltenden Aminogruppe und einer Kohlenstoff (C) und Sauerstoff (O) enthaltenden Carbonsäuregruppe.
+
+Wenn bei einem Molekül angegeben ist, aus wie vielen Aminosäuren das Molekül besteht, steht "aa" für (englisch) amino acids Aminosäuren (z. B. bei Ghrelin: "28 aa").
+
+Aminosäuren kommen in allen bekannten Lebewesen vor. Sie sind die Bausteine von Proteinen und werden bei deren Zerlegung (Proteolyse) frei. Essentielle Aminosäuren kann ein Organismus nicht selbst herstellen, sie müssen daher mit der Nahrung aufgenommen werden.
+
+Zur Klasse der Aminosäuren zählen organische Verbindungen, die zumindest eine Aminogruppe ( - NH2 bzw. substituiert - NR2) und eine Carboxygruppe ( - COOH) als funktionelle Gruppen enthalten, also Strukturmerkmale der Amine und der Carbonsäuren aufweisen. Chemisch lassen sie sich nach der Stellung ihrer Aminogruppe zur Carboxygruppe unterscheiden - steht die Aminogruppe am C{α}-Atom unmittelbar benachbart zur endständigen Carboxygruppe, nennt man dies {α}-ständig und spricht von {α}-Aminosäuren.
+
+Ausgewählte {α}-Aminosäuren sind die natürlichen Bausteine von Proteinen. Sie werden miteinander zu Ketten verknüpft, indem die Carboxygruppe der einen Aminosäure mit der Aminogruppe der nächsten eine Peptidbindung eingeht. Die auf diese Weise zu einem Polymer verketteten Aminosäuren unterscheiden sich in ihren Seitenketten und bestimmen zusammen die Form, mit der das Polypeptid im wässrigen Milieu dann zum nativen Protein auffaltet. Diese Biosynthese von Proteinen findet in allen Zellen an den Ribosomen nach Vorgabe genetischer Information statt, die in Form von mRNA vorliegt.
+
+Die Basensequenz der mRNA codiert in Tripletts die Aminosäurensequenz, wobei jeweils ein Basentriplett ein Codon darstellt, das für eine bestimmte proteinogene Aminosäure steht. Die hiermit als Bausteine für die Bildung von Proteinen in einer bestimmten Reihenfolge angegebenen Aminosäuren formen die Proteine. Beim Menschen sind es 21 verschiedene proteinogene Aminosäuren, neben den standardmäßig 20 (kanonischen) Aminosäuren auch Selenocystein. Nach der Translation können die Seitenketten einiger im Protein eingebauter Aminosäuren noch modifiziert werden.
+
+Das Spektrum der Aminosäuren geht allerdings über diese rund zwanzig proteinogenen weit hinaus. So sind bisher über 400 nichtproteinogene natürlich vorkommende Aminosäuren bekannt, die biologische Funktionen haben. Die vergleichsweise seltenen D-Aminosäuren stellen hierbei eine spezielle Gruppe dar. Die Vielfalt der synthetisch erzeugten und die der theoretisch möglichen Aminosäuren ist noch erheblich größer.
+
+Einige Aminosäuren spielen als Neurotransmitter eine besondere Rolle, ebenso verschiedene Abbauprodukte von Aminosäuren; biogene Amine treten nicht nur als Botenstoffe im Nervensystem auf, sondern entfalten auch als Hormone und Gewebsmediatoren vielfältige physiologische Wirkungen im Organismus.
+
+Die einfachste Aminosäure, Glycin, konnte nicht nur auf der Erde, sondern auch auf Kometen, Meteoriten und in Gaswolken im interstellaren Raum nachgewiesen werden.
+
+# Geschichte
+
+Die erste Aminosäure wurde 1805 im Pariser Labor von Louis-Nicolas Vauquelin und dessen Schüler Pierre Jean Robiquet aus dem Saft von Spargel (Asparagus officinalis) isoliert und danach Asparagin genannt. Als letzte der üblichen proteinaufbauenden Aminosäuren wurde das Threonin 1931 im Fibrin entdeckt sowie 1935 seiner Struktur nach geklärt von William Rose. Rose hatte durch Experimente mit verschiedenen Futtermitteln herausgefunden, dass die bis dato entdeckten 19 Aminosäuren als Zusatz nicht ausreichten. Er stellte auch die Essentialität anderer Aminosäuren fest und ermittelte je die für ein optimales Wachstum mindestens erforderliche Tagesdosis.
+
+In der Zeit zwischen 1805 und 1935 waren viele der damals bekannten Chemiker und Pharmazeuten daran beteiligt, Aminosäuren erstmals zu isolieren sowie deren Struktur aufzuklären. So gelang Emil Fischer, auf den auch die Fischer-Projektion zurückgeht, die finale Aufklärung der Struktur von Serin (1901), Lysin (1902), Valin (1906) und Cystein (1908). Auch Albrecht Kossel (1896 Histidin aus Störsperma), Richard Willstätter (1900 Prolin via Synthese) und Frederick Hopkins (1901 Tryptophan aus Casein) wurden später Nobelpreisträger. Der deutsche Chemiker Ernst Schulze isolierte drei Aminosäuren erstmals - 1877 Glutamin aus Rüben, 1881 Phenylalanin und 1886 Arginin aus Lupinen - und war an der Strukturaufklärung weiterer Aminosäuren beteiligt. Zuvor hatte Heinrich Ritthausen 1866 Glutaminsäure aus Getreideprotein, dem Gluten, kristallin gewonnen. Wilhelm Dittmar klärte 1872 die Struktur von Glutamin und Glutaminsäure, deren Salze Glutamate sind, auf.
+
+Bereits 1810 entdeckte William Hyde Wollaston das schwefelhaltige Cystin als "cystic oxide" in Blasensteinen, doch erst 1884 Eugen Baumann das monomere Cystein. 1819 trennte Henri Braconnot das Glycin aus Leim ab und Joseph Louis Proust das Leucin aus Getreide. Eugen von Gorup-Besanez isolierte 1856 das Valin aus Pankreassaft. Schon 1846 hatte Justus von Liebig aus Casein erstmals das Tyrosin abtrennen können, dessen Struktur 1869 Ludwig von Barth klärte. Im Hydrolysat des Casein entdeckte Edmund Drechsel 1889 auch das Lysin und später John Howard Mueller 1922 das schwefelhaltige Methionin als 19. Aminosäure, deren Strukturformel George Barger und Philip Coine 1928 angaben. In Melasse hatte Felix Ehrlich schon 1903 als 18. das Isoleucin gefunden, ein Strukturisomer des Leucin.
+
+Friedrich Wöhler, dessen Synthesen in den 1820er Jahren das Gebiet der Biochemie eröffneten, entdeckte keine Aminosäure, doch waren drei seiner Schüler daran beteiligt, neben den erwähnten Gorup-Besanez und Schulze auch Georg Städeler (1863 Serin aus Rohseide). 18 der 20 entdeckten Aminosäuren wurden aus pflanzlichem oder tierischem Material isoliert, nur die beiden Aminosäuren Alanin (1850 Adolph Strecker) und Prolin (Willstätter) durch organische Synthese erhalten. Während die Analyse der stofflichen Zusammensetzung bis hin zur Summenformel mit den damaligen Methoden gut zu bewerkstelligen war, konnte die Strukturformel vieler Aminosäuren oftmals nur durch Teilschritte der Synthese endgültig aufgeklärt werden, was manchmal erst Jahre später gelang. Die Struktur des Asparagins und die von Asparaginsäure klärte Hermann Kolbe erst 1862 auf, 57 Jahre nach der ersten Beschreibung.
+
+Den Gattungsnamen verdanken Aminosäuren zwei funktionellen Gruppen, ihre Einzelnamen mal einem hellen Aussehen (z. B. Arginin, Leucin), einem süßen Geschmack (z. B. Glycin) oder dem Material, in dem sie gefunden wurden (z. B. Asparagin, Cystein, Serin, Tyrosin), Merkmalen der chemischen Struktur (z. B. Prolin, Valin, Isoleucin) bzw. beidem (z. B. Glutamin, Glutaminsäure) und mal auch den Edukten ihrer Synthese (z. B. Alanin).
+
+Dass Proteine als Ketten aus Aminosäuren, verbunden durch Peptidbindungen, aufgebaut sind, schlugen zuerst 1902 auf der Versammlung deutscher Naturforscher und Ärzte in Karlsbad gleichzeitig und unabhängig voneinander sowohl Emil Fischer als auch Franz Hofmeister vor (Hofmeister-Fischer-Theorie).
+
+Zu den Pionieren der Chromatographie der Aminosäuren gehören seit Ende der 1940er Jahre William Howard Stein und Stanford Moore. 1967 publizierte der Braunschweiger Biologe Franz Heilinger (* 1921) eine Methode zur zeitlichen Verkürzung der automatischen Analyse von Aminosäuren.
+
+# Struktur
+
+Aminosäuren bestehen aus mindestens zwei Kohlenstoffatomen. Die instabile Kohlensäureamid Carbamidsäure besitzt lediglich ein Kohlenstoffatom und ist damit keine Aminosäure.
+
+Aminosäuren werden je nach Ständigkeit ({α}, {β}, {γ} ...) bzw. Nummer des Kohlenstoffatoms (2, 3, 4 ...), an dem sich die Aminogruppe (H2N - ) relativ zur Carboxygruppe ( - COOH) befindet, in Klassen eingeteilt. In Molekülen mit mehreren Aminogruppen bestimmt die der Carboxygruppe nächststehende Aminogruppe die Klasse der Aminosäure.
+
+Die Aminogruppe der {α}-Aminosäuren befindet sich am {α}-Kohlenstoffatom (bzw. am zweiten Kohlenstoffatom, wenn man das Carboxy-Kohlenstoffatom mitzählt). Die IUPAC-Bezeichnung lautet daher 2-Aminocarbonsäuren.
+
+Mit R = H ist der einfachste Vertreter der {α}-Aminosäuren die proteinogene (protein-bildende) Aminosäure Glycin. Alle proteinogenen Aminosäuren sind {α}-Aminosäuren.
+
+Mit dem Ausdruck Aminosäuren ist oft eine bestimmte Gruppe von {α}-Aminosäuren gemeint, die hauptsächlich aus L-{α}-Aminosäuren besteht: die proteinogenen Aminosäuren. Diese sind die Bausteine sämtlicher Proteine allen Lebens auf der Erde und neben den Nukleinsäuren Grundbausteine des Lebens.
+
+Die Aminogruppe der {β}-Aminosäuren befindet sich am {β}-Kohlenstoffatom (bzw. am dritten Kohlenstoffatom, wenn man das Carboxy-Kohlenstoffatom mitzählt). Die IUPAC-Bezeichnung lautet 3-Aminocarbonsäuren.
+
+Mit R = H ist der einfachste Vertreter das {β}-Alanin. Aus {β}-Aminosäuren werden {β}-Peptide synthetisiert.
+
+Die Aminogruppe der {γ}-Aminosäuren befindet sich am {γ}-Kohlenstoffatom (bzw. am vierten Kohlenstoffatom, wenn man das Carboxy-Kohlenstoffatom mitzählt). Die IUPAC-Bezeichnung lautet 4-Aminocarbonsäuren.
+
+Mit R = H ist der einfachste Vertreter die {γ}-Aminobuttersäure (GABA).
+
+Die Bezeichnung weiterer Klassen der Aminosäuren folgt dem gleichen Schema.
+
+Die Aminosäuren einer Klasse unterscheiden sich durch ihre Seitenkette R. Ist die Seitenkette R verschieden von den anderen Substituenten, die sich am Kohlenstoff mit der Amino-Gruppe befinden, so befindet sich hier ein Stereozentrum und es existieren von der entsprechenden Aminosäure zwei Enantiomere. Enthält die Seitenkette R selbst weitere Stereozentren, so ergeben sich auch Diastereomere und die Zahl möglicher Stereoisomerer nimmt entsprechend zur Anzahl der weiteren Stereozentren zu. Von Aminosäuren mit zwei verschieden substituierten Stereozentren gibt es vier Stereoisomere. Unter bestimmten Bedingungen können alle drei ionogenen Gruppen geladen werden (z. B. Histidin), dann bilden sie Doppelsalze.
+
+# Aminoacyl-Gruppe
+
+Aminoacyl-Gruppe bezeichnet die einwertige Gruppe, die aus einer Aminosäure durch Entfernen der Hydroxygruppe ( - OH) aus der Carboxygruppe ( - COOH) entsteht, also das univalente Radikal. Aus einer {α}-Aminosäure wird so eine {α}-Aminoacyl-Gruppe gebildet; aus der Aminosäure Tyrosin beispielsweise entsteht so die Tyrosylgruppe als eine spezielle {α}-Aminoacyl-Gruppe.
+
+# Proteinogene Aminosäuren
+
+Als proteinogene Aminosäuren werden Aminosäuren bezeichnet, die in Lebewesen als Bausteine der Proteine während der Translation nach Vorgabe genetischer Information verwendet werden. Bei der Biosynthese von Proteinen, die an den Ribosomen einer Zelle stattfindet, werden im Zuge der Proteinbiosynthese ausgewählte Aminosäuren durch Peptidbindungen in bestimmter Reihenfolge zur Polypeptidkette eines Proteins verknüpft. Die Aminosäurensequenz des ribosomal gebildeten Peptids wird dabei vorgegeben durch die in der Basensequenz einer Nukleinsäure enthaltene genetische Information, wobei nach dem genetischen Code eine Aminosäure durch ein Basentriplett codiert wird.
+
+Die proteinogenen Aminosäuren sind stets {α}-Aminosäuren. Bis auf die kleinste, Glycin, sind sie chiral und treten mit besonderer räumlicher Anordnung auf. Eine Besonderheit weist die Aminosäure Prolin auf, deren Aminogruppe ein sekundäres Amin besitzt und die sich daher nicht so flexibel in eine Proteinfaltung einfügt wie andere proteinogene Aminosäuren - Prolin gilt beispielsweise als Helixbrecher bei {α}-helikalen Strukturen in Proteinen. Aufgrund der sekundären Aminogruppe wird Prolin auch als sekundäre Aminosäure - öfters fälschlicherweise bzw. veraltet auch als Iminosäure - bezeichnet.
+
+Von den spiegelbildlich verschiedenen Enantiomeren sind jeweils nur die L-Aminosäuren proteinogen (zur D / L-Nomenklatur siehe Fischer-Projektion; in Fällen wie Hydroxyprolin gibt es weitere Stereoisomere). Die molekularen Komponenten des zum Aufbau der Proteine notwendigen zellulären Apparats - neben Ribosomen noch tRNAs und diese mit Aminosäuren beladende Aminoacyl-tRNA-Synthetasen - sind selber auch chiral und erkennen allein die L-Variante.
+
+Dennoch kommen in Lebewesen vereinzelt auch D-Aminosäuren vor. Diese werden jedoch unabhängig von proteinogenen Stoffwechselwegen synthetisiert und dienen nicht dem ribosomalen Aufbau von Proteinen. So wird zum Beispiel D-Alanin in Peptidoglycane der bakteriellen Zellwand eingebaut oder D-Valin in bakterielle Cyclo-Depsipeptide wie Valinomycin. Verschiedene Arten von Archaeen, Bakterien, Pilzen und Nacktkiemern verfügen über nichtribosomale Peptidsynthetasen genannte Multienzymkomplexe, mit denen solche (nichtproteinogenen) Aminosäuren in ein nichtribosomales Peptid eingebaut werden können.
+
+## Kanonische Aminosäuren
+
+Für 20 der proteinogenen Aminosäuren finden sich Codons in der (am häufigsten gebrauchten) Standardversion des genetischen Codes. Diese werden daher als Standardaminosäuren oder auch kanonische Aminosäuren bezeichnet.
+
+In Aminosäuresequenzen werden die Aminosäuren meist mit einem Namenskürzel im Dreibuchstabencode angegeben oder im Einbuchstabencode durch ein Symbol dargestellt.
+
+Der Einbuchstabencode wurde von IUPAC-IUB auf Grundlage der folgenden Regeln gewählt:
+
+Neben den oben angegebenen Codes werden zusätzliche Zeichen als Platzhalter benutzt, wenn aus der Proteinsequenzierung oder Röntgenstrukturanalyse nicht auf die genaue Aminosäure geschlossen werden kann.
+
+## Nichtkanonische Aminosäuren
+
+Zu den natürlich vorkommenden Aminosäuren gehören außer den kanonischen die übrigen als nichtkanonische Aminosäuren bezeichneten Aminosäuren, wozu proteinogene und nicht-proteinogene zählen. Hierbei lassen sich mehrere Gruppen unterscheiden:
+
+Das übliche Startcodon AUG codiert für die Aminosäure Methionin. Bakterien verfügen neben der tRNA^Met über eine besondere tRNA^fMet, die ebenfalls mit Methionin beladen wird und als Initiator-tRNA dient. Die an tRNAi^fMet gebundene Aminosäure aber wird in Bakterien am N-Terminus formyliert zu N-Formylmethionin (fMet), noch bevor sie bei der Initiation am Ribosom zur ersten Aminosäure einer Peptidkette werden kann. Dieses Aminosäurederivat Formylmethionin wird daher gelegentlich auch als (23.) proteinogene Aminosäure gezählt. Auch Mitochondrien und Chloroplasten nutzen fMet initial. Dagegen wird es im Cytosol eukaryotischer Zellen und in Archaeen nicht bei der Translation verwendet.
+
+Der Mensch nutzt neben den 20 kanonischen auch Selenocystein als proteinogene Aminosäure. Von den 20 kanonischen Aminosäuren werden 12 vom menschlichen Organismus beziehungsweise durch im menschlichen Verdauungstrakt lebende Mikroorganismen synthetisiert. Die restlichen 8 Aminosäuren sind für den Menschen essentiell, das heißt, er muss sie über die Nahrung aufnehmen. Für den Säugling gilt auch Histin als essenzielle Aminosäure.
+
+Der Einbau künstlicher, nahezu beliebig gebauter Aminosäuren im Zuge eines Proteindesigns ist unter anderem über die Ersetzung des Liganden in der entsprechenden Aminoacyl-tRNA-Synthetase möglich. Diese Verfahren sind teilweise so weit fortgeschritten, dass damit gezielt bestimmte Proteine eine Markierung erhalten können, die beispielsweise das Protein nach Behandlung mit spezifischen Reagenzien zur Fluoreszenz anregen (Beispiel: Einbau von Norbornen-Aminosäure via Pyrrolysyl-tRNA-Synthetase/Codon CUA). Damit ist eine genaue Lokalisierung des Proteins auch ohne Produktion und Reaktion mit Antikörpern möglich.
+
+## Biochemische Bedeutung
+
+L-Aminosäuren sind in der Biochemie von großer Bedeutung, da sie die Bausteine von Peptiden und Proteinen sind. Aminosäuren kommen natürlich vor allem in Proteinen gebunden vor; ungebundene Aminosäuren kommen zwar auch immer vor, jedoch in vergleichsweise geringen Mengen, nur gelegentlich bis zu einigen Prozent der Gesamtmenge an Aminosäuren. Bisher sind über zwanzig sogenannte proteinogene Aminosäuren bekannt. Dies sind zunächst jene 20 L-{α}-Aminosäuren, die als Standard-Aminosäuren durch Codons von je drei Nukleinbasen in der DNA nach dem Standard-Code codiert werden. Zu diesen kanonisch genannten Aminosäuren sind inzwischen zwei weitere hinzugekommen, Selenocystein und Pyrrolysin. Beide nicht-kanonischen sind ebenfalls {α}-Aminosäuren, bezogen auf die endständige Carboxygruppe ist die Aminogruppe am unmittelbar benachbarten Kohlenstoffatom gebunden (C{α}). Darüber hinaus gibt es noch weitere Aminosäuren, die als Bestandteil von Proteinen oder Peptiden auftreten, jedoch nicht codiert werden.
+
+Aminosäureketten mit einer Kettenlänge unter zirka 100 Aminosäuren werden meist als Peptide bezeichnet, bei den größeren ribosomal gebildeten spricht man von Makropeptiden oder Proteinen. Die einzelnen Aminosäuren sind dabei innerhalb der Kette je über Peptidbindungen (Säureamid) verknüpft. Ein automatisiertes Verfahren zur Synthese von Peptiden liefert die Merrifield-Synthese.
+
+In Form von Nahrung aufgenommene Proteine werden bei der Verdauung in L-Aminosäuren zerlegt. In der Leber werden sie weiter verwertet. Entweder werden sie zur Proteinbiosynthese verwendet oder abgebaut (siehe auch: Aminosäureindex). Die wichtigsten Mechanismen des Aminosäurenabbaus sind:
+
+Aminosäuren, die ein Organismus benötigt, jedoch nicht selbst herstellen kann, heißen essentielle Aminosäuren und müssen mit der Nahrung aufgenommen werden. Alle diese essentiellen Aminosäuren sind L-{α}-Aminosäuren. Für Menschen sind Valin, Methionin, Leucin, Isoleucin, Phenylalanin, Tryptophan, Threonin und Lysin essentielle Aminosäuren. Seit 1985 wird von der WHO auch die Aminosäure Histidin als essenzielle Aminosäure eingestuft. Es gibt somit neun essenzielle Aminosäuren. Bedingt essentielle oder semi-essentielle Aminosäuren müssen nur in bestimmten Situationen mit der Nahrung aufgenommen werden, zum Beispiel während des Wachstums oder nach schweren Verletzungen. Die übrigen Aminosäuren werden entweder direkt synthetisiert oder aus anderen Aminosäuren durch Modifikation gewonnen. So kann Cystein aus der essentiellen Aminosäure Methionin synthetisiert werden. Solange das Vermögen, aus Phenylalanin die Aminosäure Tyrosin herzustellen, noch nicht ausgereift ist, zählt auch diese neben den anderen zu den essentiellen Aminosäuren im Kindesalter. Aus ähnlichem Grund muss auch bei einer Phenylketonurie Tyrosin zugeführt werden. Daneben gibt es andere Erkrankungen, die den Aminosäurestoffwechsel beeinträchtigen und die Aufnahme einer eigentlich nicht-essentiellen Aminosäure unter Umständen erfordern.
+
+Pflanzen und Mikroorganismen können alle für sie notwendigen Aminosäuren selbst synthetisieren. Daher gibt es für sie keine essentiellen Aminosäuren.
+
+## Chemisch-physikalische Eigenschaften
+
+Die proteinogenen Aminosäuren lassen sich nach ihren Resten in Gruppen aufteilen (siehe Tabellenübersicht der Eigenschaften). Dabei kann eine Aminosäure in verschiedenen Gruppen gleichzeitig auftauchen. In einem Mengendiagramm lassen sich die Überlappungen der Gruppen grafisch darstellen.
+
+Die Eigenschaften der Seitenkette von Cystein betreffend haben die Autoren unterschiedliche Ansichten: Löffler hält sie für polar, während Alberts sie für unpolar hält. Richtigerweise handelt es sich bei Schwefel um ein Heteroatom, folglich gilt: Die Seitenkette von Cystein hat schwach polare Eigenschaften.
+
+Aufgrund der basischen Aminogruppe und der sauren Carbonsäuregruppe sind Aminosäuren zugleich Basen und Säuren. Als Feststoffe und in neutralen wässrigen Lösungen liegen Aminosäuren als Zwitterionen vor, das heißt, die Aminogruppe ist protoniert und die Carboxygruppe ist deprotoniert. Verallgemeinert lässt sich das Zwitterion so darstellen:
+
+Als Zwitterion kann die protonierte Aminogruppe als Säure (Protonendonator) und die Carboxylatgruppe kann als Base (Protonenakzeptor) reagieren. In sauren Lösungen liegen Aminosäuren als Kationen und in basischen Lösungen als Anionen vor:
+
+Die Ladung eines Aminosäuremoleküls hängt vom pH-Wert der Lösung ab. Bei einem Zwitterion mit einer sauren und einer basischen Gruppe ist bei neutralem pH-Wert die Gesamtladung des Moleküls null. Daneben besitzen die Seitenketten der Aminosäuren teilweise saure oder basische geladene Gruppen. Der pH-Wert mit einer Nettoladung von Null ist der isoelektrische Punkt (pHI, pI) einer Aminosäure. Am isoelektrischen Punkt ist die Wasserlöslichkeit einer Aminosäure am geringsten.
+
+Für das Säure-Base-Verhalten proteinogener Aminosäuren ist vor allem das Verhalten ihrer Seitenkette (fortan mit R bezeichnet) interessant. In Proteinen sind die NH2- und COOH-Gruppen bei physiologischem pH-Wert (um pH 7) wegen der Peptidbindung nicht protonierbar und damit auch nicht titrierbar. Ausnahmen sind der Amino- und der Carboxy-Terminus des Proteins. Daher ist für das Säure-Base-Verhalten von Proteinen und Peptiden der Seitenkettenrest R maßgeblich.
+
+Das Verhalten der Seitenkette R hängt von ihrer Konstitution ab, das heißt, ob die Seitenkette selbst wieder als Protonenakzeptor oder als Protonendonator wirken kann. Die proteinogenen Aminosäuren werden nach den funktionellen Gruppen eingeteilt in solche mit unpolarer oder polarer Aminosäureseitenkette und weiter unterteilt in nach Polarität sortierte Untergruppen: aliphatische, aromatische, amidierte, Schwefel-enthaltende, hydroxylierte, basische und saure Aminosäuren.
+
+Die Seitenketten von Tyrosin und Cystein sind zwar im Vergleich zu den anderen unpolaren Seitenketten relativ sauer, neigen aber erst bei unphysiologisch hohen pH-Werten zum Deprotonieren. Prolin ist eine sekundäre Aminosäure, da der N-Terminus mit der Seitenkette einen fünfatomigen Ring schließt. Innerhalb eines Proteins bindet der Carboxy-Terminus einer vorhergehenden Aminosäure an den Stickstoff des Prolins, welcher aufgrund der bereits erwähnten Peptidbindung nicht protonierbar ist. Histidin, Tyrosin und Methionin kommen jeweils in zwei Untergruppen vor.
+
+Der pK-Wert ist der pH-Wert, bei dem die titrierbaren Gruppen zu gleichen Teilen protoniert und deprotoniert vorliegen; die titrierbare Gruppe liegt dann zu gleichen Teilen in ihrer basischen wie in ihrer sauren Form vor (siehe auch: Henderson-Hasselbalch-Gleichung).
+
+Es ist meist üblich, anstatt vom pKS vom pK zu sprechen, so vom pK der Säure. In diesem Sinne müsste allerdings vom pK des Lysins als pKB, vom pK der Base gesprochen werden. Aus Gründen der Vereinfachung wird diese Notation aber allgemein weggelassen, da sich auch aus dem Sinnzusammenhang ergibt, ob die Gruppe als Base oder Säure wirkt.
+
+Der pK ist keine Konstante, sondern hängt von der Temperatur, der Aktivität, der Ionenstärke und der unmittelbaren Umgebung der titrierbaren Gruppe ab und kann daher stark schwanken.
+
+Ist der pH höher als der pK einer titrierbaren Gruppe, so liegt die titrierbare Gruppe in ihrer basischen (deprotonierten) Form vor. Ist der pH niedriger als der pK der titrierbaren Gruppe, so liegt die titrierbare Gruppe in ihrer sauren (protonierten) Form vor:
+
+Die Seitenketten basischer Aminosäuren sind in ihrer protonierten (sauren) Form einfach positiv geladen und in ihrer deprotonierten (basischen) Form ungeladen. Die Seitenketten der sauren Aminosäuren (einschließlich Cystein und Tyrosin) sind in ihrer protonierten (sauren) Form ungeladen und in ihrer deprotonierten (basischen) Form einfach negativ geladen. Da das Verhalten der Seitenkette ein ganz anderes ist, wenn sie geladen bzw. ungeladen ist, spielt der pH-Wert für die Eigenschaften der Seitenkette eine so wichtige Rolle.
+
+Die titrierbaren Seitenketten beeinflussen zum Beispiel das Löslichkeitsverhalten der entsprechenden Aminosäure. In polaren Lösungsmitteln gilt: Geladene Seitenketten machen die Aminosäure löslicher, ungeladene Seitenketten machen die Aminosäure unlöslicher.
+
+In Proteinen kann das dazu führen, dass bestimmte Abschnitte hydrophiler oder hydrophober werden, wodurch die Faltung und damit auch die Aktivität von Enzymen vom pH-Wert abhängt. Durch stark saure oder basische Lösungen können Proteine daher denaturiert werden.
+
+18 der 20 proteinogenen Aminosäuren haben gemäß der Cahn-Ingold-Prelog-Konvention am {α}-Kohlenstoff-Atom die (S)-Konfiguration, lediglich Cystein besitzt die (R)-Konfiguration, da hier der Kohlenstoff mit der Thiolgruppe eine höhere Priorität als die Carbonsäuregruppe hat. Glycin ist achiral, daher kann keine absolute Konfiguration bestimmt werden.
+
+Zusätzlich zum Stereozentrum am {α}-C-Atom besitzen Isoleucin und Threonin in ihrem Rest R je ein weiteres stereogenes Zentrum. Proteinogenes Isoleucin [R = - C*H(CH3)CH2CH3] ist dort (S)-konfiguriert, Threonin [R = - C*H(OH)CH3] (R)-konfiguriert.
+
+# Nichtproteinogene Aminosäuren
+
+Es sind bislang über 400 nichtproteinogene (d. h. nicht während der Translation in Proteine eingebaute) Aminosäuren, die in Organismen vorkommen, bekannt. Dazu gehört etwa das L-Thyroxin, ein Hormon der Schilddrüse, L-DOPA, L-Ornithin oder das in fast allen Arten von Cyanobakterien nachgewiesene Neurotoxin {β}-Methylaminoalanin (BMAA).
+
+Die meisten nichtproteinogenen Aminosäuren leiten sich von den proteinogenen ab, die L-{α}-Aminosäuren sind. Dennoch können dabei auch {β}-Aminosäuren ({β}-Alanin) oder {γ}-Aminosäuren (GABA) entstehen.
+
+Zu den nichtproteinogenen Aminosäuren zählen auch alle D-Enantiomere der proteinogenen L-Aminosäuren. D-Serin wird im Hirn durch die Serin-Racemase aus L-Serin (seinem Enantiomer) erzeugt. Es dient sowohl als Neurotransmitter als auch als Gliotransmitter durch die Aktivierung des NMDA-Rezeptors, was zusammen mit Glutamat die Öffnung des Kanals erlaubt. Zum Öffnen des Ionenkanals muss Glutamat und entweder Glycin oder D-Serin binden. D-Serin ist an der Glycin-Bindungsstelle des Glutamatrezeptors vom NMDA-Typ ein stärkerer Agonist als Glycin selbst, war aber zum Zeitpunkt der Erstbeschreibung der Glycin-Bindungsstelle noch unbekannt. D-Serin ist nach D-Aspartat die zweite D-Aminosäure, die in Menschen gefunden wurde.
+
+Zu den synthetischen Aminosäuren gehört die 2-Amino-5-phosphonovaleriansäure (APV), ein Antagonist des NMDA-Rezeptors und das ökonomisch wichtige D-Phenylglycin [Synonym: (R)-Phenylglycin], das in der Seitenkette vieler semisynthetischer {β}-Lactamantibiotica als Teilstruktur enthalten ist. (S)- und (R)-tert-Leucin [Synonym: (S)- und (R)-{β}-Methylvalin] sind synthetische Strukturisomere der proteinogenen Aminosäure (S)-Leucin und werden als Edukt in stereoselektiven Synthesen eingesetzt.
+
+Es gibt auch Aminosulfonsäuren [Beispiel: 2-Aminoethansulfonsäure (Synonym: Taurin)], {α}-Aminophosphonsäuren und {α}-Aminophosphinsäuren. Das sind auch {α}-Aminosäuren, jedoch keine {α}-Aminocarbonsäuren. Statt einer Carboxygruppe ( - COOH) ist eine Sulfonsäure-, Phosphonsäure- bzw. Phosphinsäuregruppe in diesen {α}-Aminosäuren enthalten.
+
+# Nachweis
+
+Ein quantitativer photometrischer Nachweis von Aminosäuren kann unter anderem per Kaiser-Test mit Ninhydrin oder mit dem Folin-Reagenz erfolgen, wodurch primäre Amine nachgewiesen werden. Für sekundäre Amine werden der Isatin-Test oder der Chloranil-Test verwendet. Ebenso können Trennung und Nachweis von Aminosäuren per Kapillarelektrophorese oder per HPLC erfolgen, teilweise als Flüssigchromatographie mit Massenspektrometrie-Kopplung. Während die meisten Aminosäuren kein UV-Licht mit Wellenlängen über 220 nm absorbieren, sind die Aminosäuren Phenylalanin, Tyrosin, Histidin und Tryptophan aromatisch und absorbieren UV-Licht mit einem Maximum zwischen 260 nm und 280 nm. Die Aminosäurezusammensetzung eines Proteins kann durch Hydrolyse des Proteins untersucht werden. Die langsam eintretende Racemisierung der Aminosäuren in den ursprünglich ausschließlich aus L-Aminosäuren aufgebauten Proteinen wird bei der Aminosäuredatierung untersucht.
+
+# Gewinnung und Produktion
+
+Aminosäuren werden entweder aus Naturstoffen durch Auftrennung eines hydrolysierten Proteins oder auf synthetischem Wege gewonnen. Ursprünglich diente die Entwicklung einer Synthese für die diversen Aminosäuren hauptsächlich der Strukturaufklärung. Inzwischen sind diese Strukturfragen gelöst und mit den verschiedenen Synthesen, soweit sie noch aktuell sind, werden gezielt die gewünschten Aminosäuren dargestellt. Bei den Synthesen entstehen zunächst racemische Gemische, die getrennt werden können. Eine Methode hierfür ist eine selektive enzymatische Hydrolyse, die zur Racematspaltung eingesetzt wird.
+
+Nachfolgend ein Überblick über diverse Synthesen, die von Chemikern bereits ab Mitte des 19. Jahrhunderts entwickelt wurden. Einige dieser älteren Synthesen sind wegen geringer Ausbeuten oder sonstiger Probleme nur von historischem Interesse. Allerdings wurden diese alten Verfahren teilweise weiterentwickelt und einige sind auch noch heute zur Darstellung von Aminosäuren aktuell. Weitergehende Einzelheiten zu diesen Synthesen einschließlich der Gleichungen für die Synthesen sind unter den Links zu den Synthesen und den angegebenen Aminosäuren angeführt.
+
+Industriell werden Aminosäuren heute nach folgenden Verfahren hergestellt:
+
+# Verwendung
+
+Aminosäuren haben für die Ernährung des Menschen eine fundamentale Bedeutung, insbesondere solche, die als essentielle Aminosäuren nicht selbst erzeugt werden können. In der Regel wird im Zuge einer ausgewogenen Ernährung der Bedarf an essentiellen Aminosäuren durch tierische oder eine geeignete Kombination verschiedener pflanzlicher Proteine (etwa aus Getreide und Hülsenfrüchten) vollkommen gedeckt. Pflanzliche Proteine haben meist hinsichtlich ihrer Aminosäurenzusammensetzung eine geringere biologische Wertigkeit. Futtermittel in der Nutztierhaltung werden daher oft angereichert durch Zusatz bestimmter Aminosäuren, beispielsweise Methionin und Lysin sowie verzweigtkettige Aminosäuren (Leucin, Isoleucin und Valin), wodurch der Nährwert erhöht wird. Verschiedene Aminosäuren werden als Nahrungsergänzungsmittel verkauft.
+
+Aminosäuren bzw. ihre Derivate finden Verwendung als Zusatz für Lebensmittel. Die menschliche Zunge besitzt einen Glutamatrezeptor, dessen Aktivierung allgemein mit einem gesteigerten Geschmack assoziiert ist. Daher wird als Geschmacksverstärker Natriumglutamat verwendet. Der Süßstoff Aspartam enthält eine Aminosäure. Aminosäuren sind Vorstufen für bestimmte Aromastoffe, die beim trockenen Garen von Speisen über die Maillard-Reaktion entstehen.
+
+Aminosäuren werden in der Zellbiologie und Mikrobiologie als Bestandteile von Zellkulturmedien verwendet. In der Biochemie werden Derivate von Aminosäuren wie Photo-Leucin oder Photo-Methionin zur Strukturaufklärung von Proteinen und andere zur Molekülmarkierung verwendet. Daneben werden Aminosäuren auch als Hilfsstoffe eingesetzt, z. B. als Salzbildner, Puffer. In der Pharmazie bzw. Medizin werden L-Aminosäuren als Infusionslösungen für die parenterale Ernährung und als Stabilisatoren bei bestimmten Lebererkrankungen angewendet. Bei Krankheiten mit einem Mangel von Neurotransmittern verwendet man L-Dopa. Für synthetische Peptidhormone und für die Biosynthese von Antibiotika sind Aminosäuren notwendige Ausgangsstoffe. Magnesium- und Kalium-Aspartate spielen bei der Behandlung von Herz- und Kreislauferkrankungen eine Rolle.
+
+Cystein, beziehungsweise die Derivate Acetylcystein und Carbocystein, finden zudem eine Anwendung bei infektiösen Bronchialerkrankungen mit erhöhtem Bronchialsekret. Zudem wird L-Cystein als Reduktionsmittel in der Dauerwelle eingesetzt. Aminosäuren werden in der Kosmetik Hautpflegemitteln und Shampoos zugesetzt.
+
+# Metabolismus
+
+Aminosäuren können nach ihren Abbauwegen in ketogene, glucogene und gemischt keto- und glucogene Aminosäuren eingeteilt werden. Ketogene Aminosäuren werden beim Abbau dem Citrat-Zyklus zugeführt, glucogene Aminosäuren der Gluconeogenese. Weiterhin werden im Stoffwechsel aus Aminosäuren verschiedene Abbauprodukte mit biologischer Aktivität (z. B. Neurotransmitter) gebildet. Tryptophan ist der Vorläufer von Serotonin. Tyrosin und sein Vorläufer Phenylalanin sind Vorläufer der Catecholamine Dopamin, Epinephrin (synonym Adrenalin) und Norepinephrin (synonym Noradrenalin). Phenylalanin ist der Vorläufer von Phenethylamin in Menschen. In Pflanzen ist Phenylalanin der Vorläufer der Phenylpropanoide. Glycin ist der Ausgangsstoff der Porphyrinsynthese (Häm). Aus Arginin wird der sekundäre Botenstoff Stickstoffmonoxid gebildet. Ornithin und S-Adenosylmethionin sind Vorläufer der Polyamine. Aspartat, Glycin und Glutamin sind Ausgangsstoffe der Biosynthese von Nukleotiden.
+
+Bei verschiedenen Infektionen des Menschen mit Pathogenen wurde eine Konkurrenz mit dem Wirt um die Aminosäuren Asparagin, Arginin und Tryptophan beschrieben.

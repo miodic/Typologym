@@ -1,0 +1,206 @@
+title: Rationale Zahl
+qid: Q1244890
+lang: de
+topic: mathematics
+revision: 267673268
+url: https://de.wikipedia.org/wiki/Rationale_Zahl
+license: CC BY-SA 4.0
+
+Eine rationale Zahl ist eine reelle Zahl, die als Verhältnis (lateinisch ratio) zweier ganzer Zahlen dargestellt werden kann. Um die Menge aller rationalen Zahlen zu bezeichnen, wird das Formelzeichen $\mathbb Q$ (Unicode U+211A: {ℚ}) verwendet (von "Quotient", siehe Buchstabe mit Doppelstrich). Sie umfasst alle Zahlen, die sich als Bruch darstellen lassen, der sowohl im Zähler als auch im Nenner ganze Zahlen enthält. Die genaue mathematische Definition beruht auf Äquivalenzklassen von Paaren ganzer Zahlen.
+
+Die positiven rationalen Zahlen werden in der Schulmathematik auch Bruchzahlen (oder auch gebrochene Zahlen) genannt. Durch ihre Einführung wird die Division auch dann durchführbar, wenn bspw. der Dividend kleiner ist als der Divisor. Beispielsweise ist die Divisionsaufgabe 3 : 4 = ? innerhalb der natürlichen oder ganzen Zahlen nicht lösbar.
+
+Der Bruch ^3{⁄}4 beispielsweise stellt dar:
+
+Die Begriffe gewöhnlicher Bruch, Stammbruch, echter Bruch, unechter Bruch, gekürzter Bruch, erweiterter Bruch, Dezimalbruch, Binärbruch ... werden dagegen für besondere Schreibweisen oder Formen von rationalen Zahlen verwendet. Die Dezimalbruchentwicklung einer rationalen Zahl ist endlich oder unendlich periodisch.
+
+Eine reelle Zahl, die keine rationale Zahl ist, wird als irrationale Zahl bezeichnet. Dazu gehören etwa $\sqrt2$, $\pi$, $\mathrm e$ und $\Phi$. Die Dezimalbruchentwicklung einer irrationalen Zahl ist unendlich nicht periodisch.
+
+Da die rationalen Zahlen eine abzählbare Menge bilden, die reellen Zahlen jedoch eine überabzählbare Menge, sind "fast alle" reellen Zahlen irrational.
+
+# Definition
+
+Die Menge der rationalen Zahlen besteht aus der Menge der negativen rationalen Zahlen, der Zahl Null und der Menge der positiven rationalen Zahlen. Die Definition der rationalen Zahlen basiert auf der Darstellung rationaler Zahlen durch Brüche, also Paare ganzer Zahlen. Sie ist so aufgebaut, dass das Rechnen mit rationalen Zahlen wie gewohnt mit Hilfe ihrer Bruchdarstellungen durchgeführt werden kann, abstrahiert aber zugleich die rationale Zahl von ihren Bruchdarstellungen. Die rationalen Zahlen werden dabei nicht als vollkommen neuartige Objekte postuliert, sondern auf die ganzen Zahlen zurückgeführt.
+
+Die Definition beginnt mit der Menge aller geordneten Paare $(a,b)$ ganzer Zahlen mit $b\not=0$. Wichtig: Diese Paare sind nicht die rationalen Zahlen.
+
+Man definiert Addition und Multiplikation auf dieser Menge wie folgt:
+
+~~~
+(a, b) + (c, d) := (a \cdot d + b \cdot c,\, b \cdot d)
+(a, b) \cdot (c, d) := (a \cdot c,\, b \cdot d)
+~~~
+
+Das sind die bekannten Rechenregeln der Bruchrechnung. Die Zahlenpaare kann man damit als Brüche auffassen.
+
+Ein Ziel der Definition rationaler Zahlen ist, dass zum Beispiel die Brüche $2/3$ und $4/6$ dieselbe "Zahl" bezeichnen. Man betrachtet also Brüche, die untereinander äquivalent (von gleichem Wert) sind. Dies wird ausgedrückt durch eine Äquivalenzrelation, die man wie folgt definiert:
+
+~~~
+(a, b) \sim (c, d) \;:\!\iff a \cdot d = b \cdot c\;
+~~~
+
+Wichtig ist, dass diese Relation tatsächlich eine Äquivalenzrelation ist, also die Gesamtmenge in Teilmengen (hier Äquivalenzklassen genannt) untereinander äquivalenter Elemente zerlegt; dies kann man beweisen.
+
+Für die Äquivalenzklassen definiert man wieder Rechenregeln, die auf der Bruchrechnung basieren und dafür sorgen, dass das, was man unter einer rationalen Zahl versteht, von der konkreten Bruchdarstellung abstrahiert wird. Die Addition $q+r=:s$ der Äquivalenzklassen $q$ und $r$ wird wie folgt definiert:
+
+Aus $q$ wählt man ein beliebiges Element, also ein geordnetes Paar $(a,b)$ ganzer Zahlen (man wählt also ein einziges Element von $q$ und nicht etwa zwei). Ebenso wählt man aus $r$ das Element $(c,d)$.
+
+$(a,b)$ und $(c,d)$ addiert man nun gemäß der Bruchrechnung und erhält ein Paar $(e,f)$. Dieses ist Element einer Äquivalenzklasse $s$, welche das Ergebnis der Addition ist.
+
+Wichtig ist, dass unabhängig von der konkreten Wahl von $(a,b)\in q$ und $(c,d)\in r$ stets ein Element ein und derselben Äquivalenzklasse $s\ni (e,f)$, herauskommt; diese Eigenschaft der Addition, ihre Wohldefiniertheit, muss und kann bewiesen werden.
+
+Analog wird die Multiplikation $q \cdot r = t$ definiert.
+
+Die Äquivalenzklassen $q,r,s,t$ fasst man als Elemente einer neuen Menge $\Q$ auf und nennt sie rationale Zahlen. Eine einzelne rationale Zahl $q\in\Q$ ist also eine unendliche Menge von geordneten Paaren $(a,b)$. Diese Menge wird sehr häufig als Bruch $(a,b) =: \tfrac{a}{b} =: a/b$ geschrieben, der die Äquivalenzklasse
+
+~~~
+\frac{a}{b} := \bigl\{(c,d) \; \big| \; c\in\Z \; \wedge \; d\in\Z \setminus \{0\} \; \wedge \; (c,d) \sim (a,b) \bigr\}
+~~~
+
+aller zu $(a,b)$ äquivalenten Paare bezeichnet. Der waagrechte oder (von rechts oben nach links unten) schräge Trennstrich zwischen den zwei ganzen Zahlen heißt Bruchstrich. Die erstgenannte ganze Zahl ist der Zähler, die zweite der Nenner des Bruchs. Der Nenner ist stets von $0$ verschieden und kann wegen $(a,b) \sim (-a,-b)$ positiv gewählt werden. Die bevorzugte Darstellung der rationalen Zahl $\tfrac{a}{b}$ ist der (maximal) gekürzte Bruch
+
+~~~
+\frac{c}{d} \; := \; \frac{a\div e}{b\div e}
+~~~
+
+mit
+
+~~~
+e := \sgn(b) \cdot \operatorname{abs}\bigl(\operatorname{ggT}(a,b)\bigr)
+~~~
+
+mit positivem Nenner, wobei $\operatorname{ggT}(a,b)$ für den größten gemeinsamen Teiler von $a$ und $b$ steht. Damit besteht die Äquivalenzklasse $\tfrac{a}{b}$ genau aus den Paaren von ganzem Zahlen
+
+~~~
+\bigl\{(c \cdot f,d \cdot f) \; \big| f \in \Z\setminus \{0\} \bigr\}
+~~~
+
+Identifiziert man die ganze Zahl $n\in\Z$ mit der rationalen Zahl $\tfrac n1 \in \Q$, dann hat man eine Zahlbereichserweiterung der ganzen Zahlen, die auch als Bildung des Quotientenkörpers bezeichnet wird. Sind $n$ und $m$ zwei ganze Zahlen und $s=n+m$, $p=n\cdot m$ deren Summe und Produkt, so sind die Rechenregeln für Brüche gerade so gestaltet, dass $\tfrac n1+\tfrac m1=\tfrac s1$ und $\tfrac n1\cdot\tfrac m1=\tfrac p1$ gilt. Außerdem ist vermöge dieser Identifikation ein Bruch in der Tat der Quotient von Zähler und Nenner. In diesem Sinn wird der Bruchstrich auch als ganz gewöhnliches Divisionszeichen anstelle von $\div$ verwendet.
+
+# Ordnungsrelation
+
+Man definiert
+
+~~~
+\frac{a}{b} < \frac{c}{d} \qquad :\Longleftrightarrow \qquad a\sgn(b)\operatorname{abs}(d) < \operatorname{abs}(b)c\sgn(d)
+~~~
+
+mit den bekannten auf der Anordnung der ganzen Zahlen beruhenden Vergleichszeichen $<$ und Funktionen $\sgn$ und $\operatorname{abs}$. Diese Definition ist unabhängig von Kürzung oder Erweiterung der Brüche, da diese sich stets gleichsinnig auf beide Seiten des rechten $<$-Zeichens auswirken. Mit $b=\sgn(b)=\operatorname{abs}(b)=d=\sgn(d)=\operatorname{abs}(d)=1$ ergibt sich sofort, dass $<$ in $\Z$ mit $<$ in $\Q$ kompatibel ist, so dass dasselbe Zeichen verwendet werden kann.
+
+Sind zwei Paare äquivalent, dann ist weder
+
+~~~
+\frac{a}{b} < \frac{c}{d}
+\frac{c}{d} < \frac{a}{b}
+~~~
+
+Die Trichotomie der Ordnung besagt:
+
+~~~
+\frac{a}{b} < \frac{c}{d}
+\frac{a}{b} \sim \frac{c}{d}
+\frac{c}{d} < \frac{a}{b}
+~~~
+
+Damit sind die rationalen Zahlen $(\Q,<)$ eine total geordnete Menge.
+
+{→} Auf dieser Ordnungsrelation basiert die Konstruktion der reellen Zahlen mittels Dedekindscher Schnitte.
+
+# Eigenschaften
+
+Die rationalen Zahlen enthalten die ganzen Zahlen $\Z$ als Teilmenge, da für $z\in\Z$ die Bruchdarstellung $\tfrac z1$ existiert.
+
+Der Körper $\Q$ ist der kleinste Körper, der die natürlichen Zahlen $\N$ enthält. $\Q$ ist nämlich der Quotientenkörper des Ringes der ganzen Zahlen $\Z$, der der kleinste $\N$ enthaltende Ring ist. Damit ist $\Q$ der kleinste Teilkörper eines jeden Oberkörpers, so auch des Körpers $\R$ der reellen Zahlen - und also dessen Primkörper. Und als Primkörper ist $\Q$ starr, das heißt, sein einziger Automorphismus ist der triviale (die Identität).
+
+Eine reelle Zahl ist genau dann rational, wenn sie algebraisch ersten Grades ist. Damit sind die rationalen Zahlen selbst eine Teilmenge der algebraischen Zahlen $\mathbb A$.
+
+Zwischen (im Sinne der oben definierten Ordnungsrelation) zwei rationalen Zahlen $\tfrac{a}{b}$ und $\tfrac{c}{d}$ liegt stets eine weitere rationale Zahl, beispielsweise das arithmetische Mittel
+
+~~~
+\frac{ad+bc}{2bd}
+~~~
+
+dieser beiden Zahlen, und somit beliebig viele.
+
+Die rationalen Zahlen liegen dicht auf der Zahlengerade, das heißt: Jede reelle Zahl (anschaulich: jeder Punkt auf der Zahlengerade) kann beliebig genau durch rationale Zahlen angenähert werden.
+
+Trotz der Dichtheit von $\Q$ in $\R$ kann es keine Funktion geben, die nur auf den rationalen Zahlen stetig (und auf allen irrationalen Zahlen $\R \! \setminus \! \Q$ unstetig) ist - umgekehrt geht das schon (für beide Aussagen s. den Artikel Thomaesche Funktion).
+
+Die Menge der rationalen Zahlen ist gleichmächtig zur Menge der natürlichen Zahlen, also abzählbar. Mit anderen Worten: Es gibt eine bijektive Abbildung zwischen $\Q$ und $\N$, die jeder rationalen Zahl $q$ eine natürliche Zahl $n$ zuweist und umgekehrt. Cantors erstes Diagonalargument und der Stern-Brocot-Baum liefern solche bijektiven Abbildungen. (Die Existenz gleichmächtiger echter Teilmengen ist gleichbedeutend mit unendlicher Mächtigkeit.)
+
+{→} Als abzählbare Menge ist $\Q$ eine Lebesgue-Nullmenge.
+
+# Divisionsalgorithmen
+
+Eine rationale Zahl in Gestalt des geordneten Paares Zähler/Nenner stellt eine nicht ausgeführte Division dar. Die rationale Zahl ist dadurch zwar exakt und ohne Genauigkeitsverlust beschrieben und in der reinen Mathematik ist man häufig damit zufrieden. Aber schon das Vergleichen zweier rationaler Zahlen fällt wesentlich leichter, wenn die Division zumindest teilweise als Division mit Rest ausgeführt ist, was ggf. zur gemischten Zahl führt.
+
+Als vollständig ausgeführt betrachtet wird eine Division dann, wenn die rationale Zahl in einem Stellenwertsystem zu einer bestimmten Basis entwickelt ist. Hierfür sind unterschiedlichste Algorithmen entworfen worden, die sich grob in drei Gruppen einteilen lassen:
+
+Beispiele für die letzteren sind
+
+Die letzteren beiden Verfahren bilden zuerst eine Art Kehrwert des Nenners, der dann mit dem Zähler multipliziert wird. Alle Verfahren eignen sich auch für kurze Divisionen und werden dort auch eingesetzt. Die SRT-Division wurde bspw. in der Divisionseinheit des Pentium-Prozessors von Intel zunächst fehlerhaft implementiert.
+
+# Dezimalbruchentwicklung
+
+Jeder rationalen Zahl lässt sich eine Dezimalbruchentwicklung zuordnen. Rationale Zahlen besitzen eine periodische Dezimalbruchentwicklung, irrationale dagegen eine nichtperiodische (was auch für die $g$-adischen Bruchentwicklungen zu anderen (von $10$ verschiedenen) Zahlenbasen (Grundzahlen) $g\in \Z \setminus \{-1,0,1\}$ gilt). Dabei ist eine endliche (also abbrechende) Dezimalbruchentwicklung nur ein Spezialfall der periodischen Dezimalbruchentwicklung, indem sich nach der endlichen Ziffernfolge die Dezimalziffer 0 oder $g-1$ periodisch wiederholt. Die Periode (der sich wiederholende Teil) wird (in vielen Ländern, aber international nicht einheitlich) mit einem Überstrich kenntlich gemacht.
+
+Beispiele sind:
+
+~~~
+\tfrac 13
+= 0{,}\overline{3}
+= 0{,}33333 \dotso
+= \left[0{,}\overline{01}\right]_2
+\tfrac 97
+= 1{,}\overline{285714}
+= 1{,}285714 \ 285714 \dotso
+= \left[1{,}\overline{010}\right]_2
+\tfrac 15
+= 0{,}2\overline{0} = 0{,}1\overline{9}
+= 0{,}20000 \dotso = 0{,}19999 \dotso
+= \left[0{,}\overline{0011}\right]_2
+\tfrac 12
+= 0{,}5\overline{0} = 0{,}4\overline{9}
+= 0{,}50000 \dotso = 0{,}49999 \dotso
+= \left[0{,}1\overline{0}\right]_2 = \left[0{,}0\overline{1}\right]_2
+1 = \tfrac 11
+= 1{,}\overline{0} = 0{,}\overline{9}
+= 1{,}00000 \dotso = 0{,}99999 \dotso
+= \left[1{,}\overline{0}\right]_2 = \left[0{,}\overline{1}\right]_2
+~~~
+
+In den eckigen Klammern sind die entsprechenden Entwicklungen im Binärsystem (Basis $g=2$) angegeben.
+
+Die endlichen Dezimal- resp. Binärbruchentwicklungen sind genau diejenigen, die mindestens zwei wesentlich verschiedene Entwicklungen haben (s. a. den {§} Darstellung rationaler Zahlen). Sie gehören zu den Brüchen, deren gekürzter Nenner $d$ in einer Potenz $g^r$ der Basis aufgeht, so dass der zu $g$ teilerfremde Teiler $n|d$ sich zu $1$ ergibt. Zur Unterscheidung von den unten folgenden Fällen mit $n > 1$ (und nicht abbrechender Entwicklung) sei der Periodenlänge einer solchen abbrechenden Entwicklung die $0$ zugewiesen.
+
+Nach dem Satz von Euler gilt für einen Nenner $n\in \N_{>1}$ und eine zu ihm teilerfremde Basis $g\in \N$
+
+~~~
+g^{\varphi(n)} \equiv 1 \pmod n
+~~~
+
+mit der eulerschen Phi-Funktion $\varphi$. Die Periodenlänge von $1/n$ ist die Ordnung $l:=\operatorname{ord}_n(g)$ der Restklasse $\left[g\right]$ in der Einheitengruppe $(\Z/n\Z)^\times$ des Restklassenringes $\Z/n\Z$ modulo $n$. Nach dem Satz von Lagrange ist $l$ ein Teiler der Gruppenordnung $\varphi(n)$ und daher nicht größer als diese. Die Carmichael-Funktion $\lambda(n)$ ist definiert als die maximale Elementordnung in $(\Z/n\Z)^\times$, ist damit ebenfalls ein Teiler von $\varphi(n)$, und es gilt für alle $g,n$
+
+~~~
+\operatorname{ord}_n(g) \; | \; \lambda(n) \; | \; \varphi(n)
+~~~
+
+Die Zahl
+
+~~~
+x := (g^l-1)/n
+~~~
+
+ist ganz, positiv und $< g^l$, und ihre $l$ zur Basis $g$ entwickelten Ziffern wiederholen sich ständig in der $g$-adischen Darstellung von $1/n$, also:
+
+~~~
+x \cdot \sum_{i=1}^{\infty} \left( g^l \right)^{-i} = \frac{x}{ g^l -1} = \frac1n
+~~~
+
+Das obige Beispiel 1/3 hat bei der Basis $g=10$ die Periodenlänge $\operatorname{ord}_3(10)=1$ und die Ziffernfolge $x=\overline{3}$ sowie bei der Basis $g=2$ die Periodenlänge $\operatorname{ord}_3(2)=2$ und die Ziffernfolge $x=\overline{01}\;$.
+
+Zu gegebenem Nenner $n>1$ tritt die Periodenlänge $l:=\operatorname{ord}_n(g)=\lambda(n)=\varphi(n)$ genau dann auf, wenn die Basis $g$ eine Primitivwurzel modulo $n$ ist. Primitivwurzeln gibt es nur, wenn die prime Restklassengruppe $(\Z/n\Z)^\times$ zyklisch ist, also wenn $n \in \{2, 4, p^r, 2p^r \; \; | \; \; 2 < p \in \mathbb{P}; \; r \in \mathbb{N}\}$. Sonst ist $\lambda(n)$ und die Periodenlänge $l$ ein echter Teiler von $\varphi(n)\quad$.
+
+Die untenstehende Tabelle gibt am Beispiel der Basen $g = 2, 3, 5$ und $10$ einen Eindruck, für welche Nenner $n$ die Periodenlänge (bei passendem Zähler) maximal ist (fett gesetzt). Bspw. haben die Dezimalbruchentwicklungen der Kehrwerte der Primzahlen $n = 7, 17, 19, 23, 29$ die Periodenlänge $\lambda(n) = \varphi(n) = n-1 = 6, 16, 18, 22, 28$. Bei den zusammengesetzten Zahlen $n = 12, 15, 21, 33, 35$ ist das maximale $\operatorname{ord}_n(g)\le\varphi(n)/2$; bei ihnen sind die Werte für $\varphi(n)$ und $\lambda(n)$ kursiv gesetzt. Die worst case Periodenlänge ist in $\mathcal{O}(n)$, während die (zum Vergleich ebenfalls in der Tabelle angegebene) Länge $\scriptstyle \operatorname{len}_g(n)$ der Zahl $n$ im $g$-adischen Zahlsystem in $\mathcal{O}(\log n)$ liegt. Der Kehrwert 1/802787 der Primzahl 802787 benötigt im Dualsystem mindestens 802786 Bits und im Dezimalsystem mindestens 401393 Ziffern - zu viele, um sie hier anzuzeigen.
+
+S. a. den Algorithmus zur $g$-adischen Entwicklung einer rationalen Zahl für eine beliebige Basis $g \in \N_{>1}\;$.

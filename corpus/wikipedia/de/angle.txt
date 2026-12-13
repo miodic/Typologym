@@ -1,0 +1,338 @@
+title: Winkel
+qid: Q11352
+lang: de
+topic: mathematics
+revision: 270204059
+url: https://de.wikipedia.org/wiki/Winkel
+license: CC BY-SA 4.0
+
+Ein Winkel ist in der Geometrie ein Teil der Ebene, der von zwei in der Ebene liegenden Strahlen (Halbgeraden) mit gemeinsamem Anfangspunkt begrenzt wird.
+
+Der gemeinsame Anfangspunkt der beiden Strahlen wird Scheitelpunkt des Winkels, Winkelscheitel oder kurz Scheitel genannt; die Strahlen heißen Schenkel des Winkels oder Winkelschenkel. Ein Winkel kann durch drei Punkte festgelegt werden, von denen einer den Scheitel des Winkels bildet und die beiden anderen auf je einem Schenkel des Winkels liegen.
+
+Die physikalische Größe, die die relative Lage der Strahlen zueinander beschreibt, wird als Winkelweite oder Winkelabstand (Winkeldistanz) bezeichnet, üblicherweise auch verkürzend als Winkel, wenn eine Unterscheidung von dem geometrischen Objekt nicht notwendig ist, beispielsweise in der Physik. Die Größe des Winkels wird mit einem Winkelmaß angegeben.
+
+Die Winkelweite kann auch als Maß einer ebenen Drehung definiert werden.
+
+Zur Unterscheidung vom Raumwinkel wird der hier definierte Winkel auch als ebener Winkel bezeichnet.
+
+# Definition
+
+In der Geometrie sind zur Definition des Winkels als Objekt verschiedene Ansätze möglich. Dabei lassen sich zwei Typen unterscheiden:
+
+## Darstellung als Strahlenpaar
+
+Die eingangs angeführte Definition zweier von einem Punkt ausgehenden Strahlen ist in die Anwendungen wie etwa die Koordinatensysteme und deren Achsen eingebunden.
+
+## Darstellung als Halbgeradenpaar
+
+Der Winkel ist ein geometrisches Gebilde bestehend aus zwei Halbgeraden mit demselben Ursprung.
+
+Sind $f$, $g$ zwei Geraden, die sich in einem Punkt $S$ schneiden, so teilt der Punkt $S$ die Geraden $f$, $g$ in Halbgeraden. Je eine Halbgerade von $f$ und $g$ (die Schenkel) zusammen mit $S$ (dem Scheitel) bilden einen Winkel.
+
+Über die "ursprünglichen" Geraden ermöglicht diese Darstellung etwa Betrachtungen über die verschiedenen Winkelpaare.
+
+## Darstellung als Teil der Ebene
+
+Der Winkel (besser: das Winkelfeld) ist ein Teilbereich der Zeichenebene, der von zwei Halbstrahlen oder Halbgeraden begrenzt wird. Diese bilden den Rand, und der Rest des Winkelfeldes das Innere. Diese Definition wird im Schulunterricht verwendet und betont das "Körperhafte" des Gebildes und dient - über die Festlegung eines Innen- und Außenraums - der Einführung in die Dreiecksgeometrie: Das Dreieck lässt sich als Schnittmenge zweier Winkel mit einem gemeinsamen Schenkel definieren.
+
+Ad hoc ist bei diesen drei Ansätzen der Winkel ein ungerichteter Winkel, erst eine zusätzliche Auszeichnung einer der beiden Halbstrahlen oder Halbgeraden als die "erste" ermöglicht die Angabe eines gerichteten Winkels.
+
+## Darstellung als Drehung
+
+Man kann auch sagen, dass ein Winkel durch die Drehung eines Strahls oder einer Halbgeraden in einer Ebene um seinen bzw. ihren Anfangspunkt entsteht.
+
+Es gibt folgende zwei Drehrichtungen:
+
+In der Mathematik ist die Linksdrehung - also gegen den Uhrzeigersinn - als positive Drehrichtung definiert. Soll die Drehung andersherum erfolgen, bekommen die Winkel ein negatives Vorzeichen.
+
+In der Geodäsie (Vermessungswesen) wird der Winkel im Uhrzeigersinn, also rechtsdrehend von 0 gon bis 400 gon gezählt. Da in der Geodäsie per Definition der Hochwert in Gauß-Krüger-Koordinaten mit X oder H sowie der Rechtswert mit Y oder R bezeichnet werden, und keine negativen Winkel existieren, ist der Drehsinn von X nach Y (ähnlich dem mathematisch positiven Drehsinn) positiv - nur dass die Achsen eben vertauscht sind. Analog zur Uhr, auch hier wird von 0 bis 24 h positiv, rechtsdrehend gezählt. Alle geodätischen Messinstrumente werden zur Richtungs- oder Winkelmessung rechtsherum gedreht.
+
+## Bezeichnung von Winkeln
+
+Die Angabe eines Winkels erfolgt nach DIN 1302 oder ISO 80000-2.
+
+Für den Formelsatz steht das Zeichen "{∠}" (HTML &ang;/&#8736;, TeX \\angle, Unicode U+2220) zur Verfügung, für den gerichteten Winkel auch "{∡}" (TeX \\measuredangle, U+2221 measured angle, keine HTML-Entität), die sich beide im Unicode-Block Mathematische Operatoren finden. Das liegende Winkelzeichen entspricht den angloamerikanischen Gewohnheiten, im europäischen Formelsatz ist ein Zeichen üblich, das dem amerikanischen "{∢}" U+2222 für den Raumwinkel zum Verwechseln ähnlich sieht. "{∠}" findet auch für Neigung und Winkligkeit (Lagetoleranz, DIN EN ISO 1101) Verwendung. Speziell für den rechten Winkel verwendet man alternativ einen Winkel ohne Zusatz "{∟}", einen Winkel mit Bogen und Punkt "{⦝}" oder einen Winkel mit Bogen "{⊾}", in der Technik auch einen Winkel mit Quadrat "{⦜}" oder das Zeichen für Orthogonalität $\perp$.
+
+# Winkelmaße und Maßeinheiten für Winkel
+
+Ausführliche Informationen bietet der Hauptartikel Winkelmaß, Umrechnungen sind in den Artikeln zu den einzelnen Maßen zu finden.
+
+Weitere Formen der Angabe eines Winkels:
+
+# Arten von Winkeln
+
+Der Vollwinkel ist in Deutschland, Österreich und der Schweiz eine gesetzliche Einheit im Messwesen, er besitzt kein Einheitenzeichen.
+
+## Schnittwinkel
+
+Zwischen zwei sich schneidenden Geraden existieren vier Winkel. Jeweils zwei nebeneinander liegende summieren sich dabei zu 180{°}. Der rechte Winkel hat die Besonderheit, dass diese beiden Winkel genau gleich sind. Jeweils zwei gegenüberliegende Winkel sind gleich. Der Vollwinkel hat die Besonderheit, dass zwei der Winkel null sind.
+
+Zwei Geraden oder Strecken, die sich im rechten Winkel schneiden, nennt man zueinander orthogonal. In einer Zeichnung wird der rechte Winkel durch einen Viertelkreis mit Punkt oder durch ein Quadrat dargestellt.
+
+## Spezielle Winkelpaare
+
+Die Geometrie kennt besondere Bezeichnungen für Paare von Winkeln, die zueinander in einer besonderen Beziehung stehen. Die für solche Winkel geltenden Gesetze helfen bei der Untersuchung komplexerer geometrischer Objekte.
+
+Zwei Winkel heißen Komplementwinkel oder Komplementärwinkel, wenn sie sich zu einem rechten Winkel (90{°}) ergänzen.
+
+Zwei Winkel heißen Supplementwinkel (auch: Supplementärwinkel), Supplement oder Ergänzungswinkel, wenn sie sich zu 180{°} ergänzen.
+
+Schneiden sich zwei Geraden, so bezeichnet man ein Paar benachbarter Winkel als Nebenwinkel.
+
+Sie sind also Supplementwinkel.
+
+Schneiden sich zwei Geraden, so bezeichnet man das Paar gegenüberliegender Winkel als Scheitelwinkel oder Gegenwinkel.
+
+Die Bezeichnung Scheitelwinkel kommt daher, dass die beiden Winkel durch Punktspiegelung am Scheitelpunkt aufeinander abgebildet werden.
+
+Schneidet eine Gerade $g$ zwei Geraden $h$ und $h'$, so heißen die Winkel, die auf derselben Seite von $g$ und auf einander entsprechenden Seiten von $h$ bzw. $h'$ liegen, Stufen- oder F-Winkel. Für den Fall, dass die Geraden $h$ und $h'$ parallel sind, gilt der Stufenwinkelsatz:
+
+Aus der Winkelgleichheit kann umgekehrt auf die Parallelität von Geraden geschlossen werden: Wird ein Geradenpaar $h$, $h'$ von einer weiteren Geraden $g$ so geschnitten, dass die Schnittwinkel auf derselben Seite von $g$ und auf einander entsprechenden Seiten von $h$ und $h'$ gleich groß sind, so sind die Geraden $h$ und $h'$ parallel.
+
+Schneidet eine Gerade $g$ zwei Geraden $h$ und $h'$, so heißen die Winkel, die auf unterschiedlichen Seiten von $g$ und entgegengesetzten Seiten von $h$ bzw. $h'$ liegen, Wechsel- oder Z-Winkel. Für den Fall, dass die Geraden $h$ und $h'$ parallel sind, gilt:
+
+Aus der Winkelgleichheit kann umgekehrt auf die Parallelität von Geraden geschlossen werden: Wird ein Geradenpaar $h$, $h'$ von einer weiteren Geraden $g$ so geschnitten, dass die Schnittwinkel auf unterschiedlichen Seiten von $g$ und unterschiedlichen Seiten von $h$ bzw. $h'$ gleich groß sind, so sind die Geraden $h$ und $h'$ parallel.
+
+Schneidet eine Gerade $g$ zwei weitere parallele Geraden $h$ und $h'$, so bezeichnet man die Winkel, die auf derselben Seite von $g$, aber auf unterschiedlichen Seiten von $h$ und $h'$ liegen, als Nachbar- oder E-Winkel.
+
+Aus der Ergänzung der Winkel zu 180{°} kann umgekehrt auf die Parallelität von Geraden geschlossen werden: Wird ein Geradenpaar $h$, $h'$ von einer weiteren Geraden $g$ so geschnitten, dass sich die Schnittwinkel, die auf derselben Seite von $g$, aber jeweils auf unterschiedlichen Seiten von $h$ und $h'$ liegen, zu 180{°} ergänzen, so sind die Geraden $h$ und $h'$ parallel.
+
+Die Eigenschaft, dass sich Nachbarwinkel zu 180{°} ergänzen, folgt direkt aus dem Parallelenaxiom der euklidischen Geometrie. Die oben genannten Eigenschaften von Stufen- und Wechselwinkeln lassen sich aus der Betrachtung von Neben- und Scheitelwinkeln von Nachbarwinkeln herleiten.
+
+Winkel, deren Schenkel paarweise aufeinander normal stehen werden Normalwinkel genannt. Sie sind gleich groß oder ergänzen sich zu 180{°}. Vergleiche nebenstehende Abbildungen.
+
+## Winkel nach Dimensionen
+
+Der einfachste Fall für Winkel sind die in diesem Artikel ausführlich beschriebenen Winkel in der zweidimensionalen euklidischen Ebene. Sie sind meistens die intuitive und umgangssprachliche Vorstellung, wenn von Winkeln die Rede ist.
+
+Im dreidimensionalen euklidischen Raum existieren ebenfalls Winkel, die der klassischen Vorstellung von Winkeln entsprechen. Das können zum Beispiel die Innenwinkel der Seitenflächen (Polygone) von Polyedern sein.
+
+Dazu kommen die Neigungswinkel zwischen zwei Flächen oder Halbebenen, die Diederwinkel, Flächenwinkel oder Torsionswinkel. Diese Begriffe hängen vom fachlichen Kontext ab. Diederwinkel werden von zwei Flächen begrenzt, die jeweils von drei Punkten aufgespannt werden. Wenn diese Flächen orthogonal von einer Ebene geschnitten werden, entstehen zwei Strecken, die einen Winkel im herkömmlichen Sinn einschließen. Auch der Winkel zwischen zwei nicht parallelen Ebenen kann als Diederwinkel verstanden werden. Wenn diese zwei Ebenen orthogonal von einer dritten Ebene geschnitten werden, entstehen zwei Geraden, die zwei Scheitelwinkel im herkömmlichen Sinn einschließen. Diederwinkel werden ebenfalls in Gradmaß oder Bogenmaß angegeben und können maximal 360{°} oder $2 \cdot \pi$ betragen.
+
+Der Raumwinkel ist das dreidimensionale Gegenstück zum zweidimensionalen für die Ebene definierten Winkel. Er beschreibt den Anteil am gesamten dreidimensionalen Raum, der z. B. im Inneren eines gegebenen Kegel- oder Pyramidenmantels liegt.
+
+Der Raumwinkel wird zur Verdeutlichung meist in der Einheit Steradiant (sr) angegeben. Dies entspricht dem Bogenmaß mit der Einheit Radiant (rad) beim ebenen Winkel. Ein Raumwinkel von 1 sr umschließt auf einer Kugel mit dem Radius 1 m eine Fläche von 1 m{²}. Da der Flächeninhalt einer ganzen Kugeloberfläche $A=4\pi r^2$ ist, ist der zugehörige volle Raumwinkel
+
+~~~
+\Omega = 4 \cdot \pi \ \mathrm{sr} \approx 12{,}56637 \ \mathrm{sr}
+~~~
+
+## Winkel nach Geometrien
+
+Üblicherweise werden Winkel im euklidischen Raum betrachtet. Diese Art von Geometrie wird euklidische Geometrie genannt.
+
+Es können jedoch auch Winkel auf der Kugeloberfläche betrachtet und berechnet werden. Dann gelten andere Sätze und Gleichungen für die Winkel und Längen. Für die Berechnung der Winkel eines Kugeldreiecks ist zum Beispiel der Sinussatz für Kugeldreiecke und der Kosinussatz für Kugeldreiecke wichtig. Weitere Sätze sind unter Sphärische Trigonometrie - Kugeldreieck zu finden.
+
+In einem hyperbolischer Raum gelten ebenfalls andere Sätze und Gleichungen für die betrachteten Winkel und Längen. Diese Art von Geometrie wird hyperbolische Geometrie genannt.
+
+# Berechnung von Winkeln
+
+## Winkel im Dreieck
+
+Wenn im rechtwinkligen Dreieck einer der spitzen Winkel $\alpha$ und $\beta$ gegeben ist, ist der andere eindeutig bestimmt, denn es gilt $\alpha + \beta = 90^\circ$.
+
+Sind zwei der drei Seitenlängen $a$, $b$ und $c$ bekannt, dann können die Winkel $\alpha$ und $\beta$ mithilfe einer inversen Winkelfunktion (Arkusfunktion) berechnet werden. Es gilt
+
+~~~
+\alpha = \arcsin \left(\frac{a}{c}\right) = \arccos \left(\frac{b}{c}\right) = \arctan \left(\frac{a}{b}\right) = \arccot \left(\frac{b}{a}\right) = \arcsec \left(\frac{c}{b}\right) = \arccsc \left(\frac{c}{a}\right)
+~~~
+
+~~~
+\beta = \arcsin \left(\frac{b}{c}\right) = \arccos \left(\frac{a}{c}\right) = \arctan \left(\frac{b}{a}\right) = \arccot \left(\frac{a}{b}\right) = \arcsec \left(\frac{c}{a}\right) = \arccsc \left(\frac{c}{b}\right)
+~~~
+
+Wenn im allgemeinen Dreieck zwei der drei Innenwinkel $\alpha$, $\beta$ und $\gamma$ gegeben sind, ist der dritte eindeutig bestimmt, denn es gilt $\alpha + \beta + \gamma = 180^\circ$.
+
+Sind zwei Seitenlängen und ein gegenüberliegender Winkel gegeben, dann kann der andere gegenüberliegende Winkel mithilfe des Sinussatzes berechnet werden. Es gilt zum Beispiel $\sin\alpha = \tfrac{a\, \cdot\, \sin \beta}{b}.$ Anwenden der Umkehrfunktion des Sinus (Arkussinus) auf beiden Seiten der Gleichung ergibt zunächst die beiden Werte
+
+~~~
+\alpha_1 = \arcsin\frac{a\sin\beta}{b} \leq 90^\circ,\qquad
+\alpha_2 = 180^\circ - \alpha_1 \geq 90^\circ.
+~~~
+
+Sind alle drei Seitenlängen gegeben, dann können die Winkel mithilfe des Kosinussatzes berechnet werden. Es gilt zum Beispiel $\cos \alpha = \tfrac{b^2 + c^2 - a^2}{2 \cdot b \cdot c}.$ Anwenden der Umkehrfunktion des Kosinus (Arkuskosinus) auf beiden Seiten der Gleichung ergibt
+
+~~~
+\alpha = \arccos{\frac{b^2 + c^2 - a^2}{2bc}}\,.
+~~~
+
+Sind die kartesischen Koordinaten der drei Ecken $A$, $B$, $C$ eines Dreiecks gegeben, dann können die Innenwinkel als Winkel zwischen zwei Vektoren berechnet werden. Sind $\vec{b} = \overrightarrow{AB}$ und $\vec{c} = \overrightarrow{AC}$ die von $A$ ausgehenden Vektoren, dann ergibt sich der Innenwinkel
+
+~~~
+\alpha = \arccos \frac{\vec b \cdot \vec c}{|\vec b| |\vec c|}\,.
+~~~
+
+Dabei ist $\vec b \cdot \vec c$ das Skalarprodukt und $|\vec b| |\vec c|$ das Produkt der Längen der Vektoren.
+
+Zur Berechnung der Winkel im Kugeldreieck kann entsprechend der Sinussatz für Kugeldreiecke und der Kosinussatz für Kugeldreiecke verwendet werden, indem die Gleichung durch Anwenden von Arkussinus oder Arkuskosinus nach dem gesuchten Winkel aufgelöst wird.
+
+## Winkel im Tetraeder
+
+Im allgemeinen Tetraeder kommen zweidimensionale Winkel vor, zum Beispiel als Innenwinkel der dreieckigen Seitenflächen. Außerdem hat ein Tetraeder Diederwinkel zwischen benachbarten Seitenflächen und Raumwinkel in den Ecken. Das regelmäßige Tetraeder und seine Winkel sind ein Spezialfall des allgemeinen Tetraeders.
+
+## Neigungswinkel einer Geraden
+
+Ist eine Gerade in der Ebene in der allgemeinen Koordinatenform $ax + by = c$ gegeben, dann gilt für den Neigungswinkel $\alpha$ dieser Geraden:
+
+~~~
+\tan \alpha = \frac{a}{b}
+~~~
+
+Das folgt aus der Definition des Tangens. Anwenden der Umkehrfunktion des Tangens (Arkustangens) auf beiden Seiten der Gleichung ergibt
+
+~~~
+\alpha = \arctan \frac{a}{b}
+~~~
+
+Für den Spezialfall $b = 0$ verläuft die Gerade senkrecht und diese Gleichungen sind nicht definiert. Die Funktion $\tan \alpha$ (Tangens) hat Polstellen bei $\alpha = 90^\circ$ und $\alpha = -90^\circ$.
+
+## Schnittwinkel zwischen zwei Geraden
+
+Sind die zwei sich schneidenden Geraden $g_1 = \{\vec p_1 + \lambda \vec r_1\mid \lambda \in \R\}$ und $g_2 = \{\vec p_2 + \lambda \vec r_2 \mid \lambda \in \R\}$ mit den Ortsvektoren $\vec p_1$ und $\vec p_2$ und den linear unabhängigen Richtungsvektoren $\vec p_1$ und $\vec p_2$ gegeben, dann ist der Schnittwinkel $\theta$ zwischen diesen Geraden der Winkel zwischen den Richtungsvektoren:
+
+~~~
+\theta = \arccos \frac{\vec r_1 \cdot \vec r_2}{|\vec r_1| |\vec r_2|}
+~~~
+
+Die Geraden sind orthogonal zueinander, wenn der Schnittwinkel ein rechter Winkel ist, also $\theta = 90^\circ$. Das ist genau dann der Fall, wenn das Skalarprodukt der Richtungsvektoren gleich 0 ist, also $\vec r_1 \cdot \vec r_2 = 0$.
+
+Sind zwei Geraden in der Ebene mit $a_1x + b_1y = c_1$ und $a_2x + b_2y = c_2$ in Koordinatenform gegeben, dann ist der Schnittwinkel $\theta$ die Differenz der Neigungswinkel $\alpha_1$ und $\alpha_2$ der Geraden:
+
+~~~
+\theta = \alpha_1 - \alpha_2
+~~~
+
+Anwenden des Additionstheorems für den Tangens ergibt
+
+~~~
+\tan \theta = \tan(\alpha_1 - \alpha_2) = \frac{\tan \alpha_1 - \tan \alpha_2}{1 + \tan \alpha_1 \tan \alpha_2}
+~~~
+
+Wegen $\tan \alpha_1 = \tfrac{a_1}{b_1}$ und $\tan \alpha_2 = \tfrac{a_2}{b_2}$ folgt daraus
+
+~~~
+\frac{\tan \alpha_1 - \tan \alpha_2}{1 + \tan \alpha_1 \tan \alpha_2} = \frac{\frac{a_1}{b_1} - \frac{a_2}{b_2}}{1 + \frac{a_1a_2}{b_1b_2}} = \frac{a_1b_2 - a_2b_1}{a_1a_2 + b_1b_2}
+~~~
+
+Insgesamt ergibt sich
+
+~~~
+\tan \theta = \frac{a_1b_2 - a_2b_1}{a_1a_2 + b_1b_2}
+~~~
+
+Anwenden der Umkehrfunktion des Tangens (Arkustangens) auf beiden Seiten der Gleichung ergibt
+
+~~~
+\theta = \arctan \frac{a_1b_2 - a_2b_1}{a_1a_2 + b_1b_2}
+~~~
+
+Die Geraden sind genau dann orthogonal zueinander, wenn der Nenner gleich 0 ist, also $a_1a_2 + b_1b_2 = 0$. Für diese Spezialfälle, nämlich für $\theta = 90^\circ$ und $\theta = -90^\circ$, sind die genannten Gleichungen nicht definiert. Die Funktion $\tan \theta$ (Tangens) hat Polstellen bei $\theta = 90^\circ$ und $\theta = -90^\circ$.
+
+## Schnittwinkel einer Geraden mit einer Ebene
+
+Der Schnittwinkel $\alpha$ zwischen einer Gerade mit dem Richtungsvektor $\vec{x}$ und einer Ebene mit dem Normalenvektor $\vec{n}$ ist gegeben durch
+
+~~~
+\sin \alpha = \frac{| \vec{n} \cdot \vec{x} |}{| \vec{n} | | \vec{x} |}.
+~~~
+
+## Schnittwinkel zweier Ebenen
+
+Der Schnittwinkel $\alpha$ zwischen zwei Ebenen mit den Normalenvektoren $\vec{n}$ und $\vec{m}$ ist entsprechend
+
+~~~
+\cos \alpha = \frac{| \vec{n} \cdot \vec{m}|}{| \vec{n} | | \vec{m} |}
+~~~
+
+# Winkelkonstruktion
+
+Einige Winkel kann man allein mit Zirkel und Lineal konstruieren. Dazu gehören der 90-Grad-, 60-Grad-, 72-Grad- und 54-Grad-Winkel, sowie sämtliche Winkel, die durch Verdoppelung, Halbierung, Addition oder Subtraktion (siehe unten) dieser Winkel entstehen.
+
+Die Winkel $0^\circ<\alpha\leq180^\circ$ sind in Dezimalgrad als Näherungskonstruktion mithilfe des dritten Strahlensatzes in Kombination mit Zahlengeraden konstruierbar.
+
+## Konstruktion des 90-Grad-Winkels (rechten Winkels)
+
+Man konstruiert genauer gesagt die Senkrechte zu einer bereits gegebenen Geraden.
+
+Die dazu folgende Beschreibung dient auch der sogenannten Konstruktion ohne vorgegebenen Schnittpunkt, bei der man die Position der zwei Punkte $A$ und $B$ auf einer Geraden beliebig bestimmt.
+
+Die gegebene (bzw. beliebig bestimmte) Strecke $\overline{AB}$ wird halbiert, indem deren Endpunkte $A$ und $B$ als Mittelpunkte zweier gleicher Kreisbögen gewählt werden und abschließend eine Gerade durch die zwei gemeinsamen Kreuzungspunkte $P$ und $Q$ gezogen wird. Der dadurch erzeugte Schnittpunkt $M$ liefert somit die gesuchte Mitte der Strecke $\overline{AB}$.
+
+Man muss die Kreise nicht vollständig zeichnen. Es reicht, wenn die Schnittpunkte erkennbar sind. Prinzipiell wird die Konstruktion umso genauer, je größer der Abstand der beiden Schnittpunkte voneinander ist. Denn mit größerem Abstand werden die Auswirkungen von solchen Fehlern kleiner, die dadurch entstehen, dass die neugezeichnete Gerade oder auch schon die gezeichneten Schnittpunkte nicht genau mit den idealen Schnittpunkten übereinstimmen. Andererseits wird die genaue Erkennbarkeit der Schnittpunkte geringer, je flacher sich die Kreise schneiden, was umso mehr der Fall ist, je weiter die Kreisradien von einem Idealradius entfernt sind, bei dem sich die Kreise senkrecht schneiden.
+
+## Konstruktion eines 60-Grad-Winkels
+
+Die nebenstehende Abbildung (Bild 3) zeigt eine alternative Vorgehensweise, die neben dem gegebenen Punkt $P$ und der gegebenen Geraden $g_1$ nur vier Kreise mit gleichem Radius und die Gerade $g_2$ für die Lösung benötigt. Im Verlauf der Konstruktion werden für das Ziehen eines Kreises stets zwei Punkte genutzt. Der Abstand der beiden Punkte ist gleich dem Kreisradius, aufgrund dessen könnte auch ein sogenannter euklidischer oder kollabierender Zirkel eingesetzt werden.
+
+## Konstruktion eines 45-Grad-Winkels
+
+Eine der kürzesten Lösungen wird mit der Konstruktion des 90-Grad-Winkels als Basis (Bild 4) erreicht.
+
+## Konstruktion eines 30-Grad-Winkels
+
+Der erste Gedanke ist vielleicht, die Konstruktionen des 60-Grad-Winkels zu verwenden, um den 30-Grad-Winkel durch einfache Halbierung des 60-Grad-Winkels zu erreichen. Die ersten beiden im Folgenden beschriebenen Vorgehensweisen zeigen aber, es geht auch mit weniger Konstruktionsschritten.
+
+Die Darstellung im Bild 8 zeigt eine alternative Vorgehensweise. Sie benötigt für die Lösung, neben dem gegebenen Punkt $P$ und der gegebenen Geraden $g_1$, nur fünf Kreise mit gleichem Radius und die Gerade $g_2$. Die Konstruktion ist eine Weiterführung der Konstruktion des 60-Grad-Winkels (Bild 3). Dafür bedarf es nur noch des fünften Kreises, gezogen um Punkt $D$ durch $P$, und schließlich der Geraden $g_2$ durch die Punkte $P$ und $E$. Die Gerade $g_2$ schneidet die Gerade $g_1$ im Scheitelpunkt $F$ und liefert somit den Winkel $AFP$ mit der gesuchten Winkelweite 30{°}.
+
+## Konstruktion eines 72-, 54- oder 18-Grad-Winkels
+
+Die etwas exotischere Konstruktion dieser drei Winkel findet man im regelmäßigen Fünfeck.
+
+## Addition und Subtraktion von Winkeln
+
+Jeder Winkel lässt sich zu einem anderen Winkel konstruktiv, sprich geometrisch, addieren und subtrahieren. Mit anderen Worten, möchte man z. B. (siehe drei Bilder) einen Winkel um die Größe eines anderen vermehren bzw. vermindern, so zeichnet man zunächst um die Scheitelpunkte der Winkel jeweils einen für beide Winkel gleich großen Kreisbogen, der beide Schenkel des jeweiligen Winkels schneidet oder berührt.
+
+Zuerst wird der Kreisbogen $ABC_1$ des ersten Winkels $BAC_1$ über $C_1$ hinaus verlängert, damit darauf auch der zweite Winkel $BAC_2$ genügend Platz findet. Nun nimmt man die Winkelweite $\alpha_2$ am Abstand $|BC_2|$ in den Zirkel und überträgt sie damit, ab dem Schnittpunkt $C_1$, auf den verlängerten Kreisbogen. Es ergibt sich der Schnittpunkt $C_3$. Abschließend wird der neue Winkelschenkel $\overline{AC_3}$ eingezeichnet.
+
+Der somit durch geometrische Addition erzeugte Summenwinkel $BAC_3$ hat die Winkelweite $\alpha_1 + \alpha_2$.
+
+Um den kleineren Winkel $BAC_1$ vom größeren Winkel $BAC_2$ zu subtrahieren (Bild: Winkelweite $\alpha_1$ und $\alpha_2$), nimmt man die Winkelweite $\alpha_1$ am Abstand $|BC_1|$ in den Zirkel und überträgt sie damit, ab dem Schnittpunkt $C_2$, auf den Kreisbogen $ABC_2$. Es ergibt sich der Schnittpunkt $C_3$. Abschließend wird der neue Winkelschenkel $\overline{AC_3}$ eingezeichnet.
+
+Der somit durch geometrische Subtraktion erzeugte Differenzwinkel $BAC_3$ hat die Winkelweite $\alpha_2 - \alpha_1$.
+
+## Winkelteilungen
+
+Ein Winkel besteht stets aus zwei Schenkeln, die sich im Scheitelpunkt treffen. Zieht man nun zwei gleich große Kreise auf je einem Schenkel durch den Scheitelpunkt, so bildet die Strecke zwischen den Kreisschnittpunkten die Winkelhalbierende. Jeder Punkt auf der Winkelhalbierenden ist gleich weit von den Schenkeln entfernt.
+
+Der zuerst gezeichnete Kreisbogen um den Scheitelpunkt $A$, mit einem beliebigen Radius, schneidet die Schenkel des Winkels in $B$ bzw. $C$. Nun wird, entweder mit der gleichen (siehe Bild) oder mit geänderter Zirkelöffnung, um die Schnittpunkte $B$ und $C$ jeweils ein gleich großer Kreisbogen geschlagen. Abschließend zieht man ab dem Scheitelpunkt $A$, durch den zuletzt entstandenen Schnittpunkt $D$, eine Halbgerade und erhält somit die Winkelhalbierende.
+
+Die allgemeine Dreiteilung des Winkels ist mit euklidischen Werkzeugen nicht möglich. Jedoch liegen (Hand-)Zeichengeräte (z. B. Geodreieck) für diese Aufgabe vor. Was allerdings auch möglich ist, sind Näherungskonstruktionen mit geringen Winkelfehlern.
+
+Die beliebige Teilung erfordert ein Hilfsmittel, mit dem ein Winkel proportional auf eine Strecke abgebildet werden kann und umgekehrt, beispielsweise eine Schablone, mit einer als Archimedische Spirale oder Quadratrix des Hippias geformten Kante. Damit lässt sich eine Winkelteilung in eine Streckenteilung überführen. Anwendung findet man in der Konstruktion bestimmter regelmäßiger Polygone, die allein mit Zirkel und Lineal nicht konstruierbar sind, wie z. B. des Elfecks.
+
+## Folgerung (allgemeine Winkelkonstruktionen) und große Winkeltabelle
+
+Konstruiert man die obigen Winkel (90{°}, 60{°}, 72{°} oder 54{°} oder deren Summen bzw. Differenzen), so lassen sich aus diesen per Winkelhalbierung weitere Winkel (45{°}, 30{°}, 36{°} und 27{°} oder den zugehörigen Summen bzw. Differenzen) konstruieren, die und deren Abkömmlinge sich wieder halbieren lassen. Den Winkel von 3{°} erhält man z. B. durch folgende Vorgehensweise: $72^\circ/2\rightarrow36^\circ/2\rightarrow18^\circ-15^\circ=3^\circ$. Generell lassen sich alle Winkel konstruieren, deren Sinus (und damit auch deren Kosinus) durch einen mathematischen Ausdruck dargestellt werden kann, der nur aus ganzen Zahlen, Grundrechenarten und Quadratwurzeln besteht. Das gilt z. B. für ganzzahlige Winkel (Gradmaß), die ein Vielfaches von 3{°} sind:
+
+Die Winkelhalbierung kann durch Substitution der Halbwinkelformeln
+
+~~~
+\sin \frac{\alpha}{2} = \sqrt{\frac{1-\cos \alpha}{2}}
+\cos \frac{\alpha}{2} = \sqrt{\frac{1+\cos \alpha}{2}}
+~~~
+
+ausgedrückt werden. Das Antragen eines Winkels an einen anderen kann durch Substitution der Additionstheoreme
+
+~~~
+\sin ( \alpha \pm \beta ) = \sin \alpha \; \cos \beta \pm \cos \alpha \; \sin \beta
+\cos ( \alpha \pm \beta ) = \cos \alpha \; \cos \beta \mp \sin \alpha \; \sin \beta
+~~~
+
+ausgedrückt werden.
+
+Darüber hinaus hat der Kosinus des Zentriwinkel des 17-Ecks noch den Wert:
+
+~~~
+\cos \frac{360^\circ}{17} = \frac{1}{16} \left( -1 + \sqrt{17} + \sqrt{ 2 \left(17 - \sqrt{17} \right)} + 2 \sqrt{ 17 + 3 \sqrt{17} - \sqrt{2 \left(17- \sqrt{17} \right)} - 2 \sqrt{2 \left(17+ \sqrt{17} \right)} } \right) \ \approx 0{,}93247222940435580457
+~~~
+
+woraus sich seine Konstruierbarkeit ergibt.
+
+# Winkelmessung
+
+Bei der Winkelmessung wird mit Hilfe technischer Einrichtungen ermittelt, in welchem Winkel zwei Geraden oder zwei sonstige Richtungen zueinander stehen.
+
+# Kreiswinkel
+
+Am Kreis liegen verschiedene besondere Winkel, die in der klassischen zweidimensionalen Geometrie wichtig sind, vor, zum Beispiel der Umfangswinkel, Mittelpunktswinkel und der Sehnentangentenwinkel. Wichtige Sätze über diese Winkel sind der Kreiswinkelsatz, Umfangswinkelsatz und Sehnentangentenwinkelsatz.

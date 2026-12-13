@@ -1,0 +1,609 @@
+title: Matrix (Mathematik)
+qid: Q44337
+lang: de
+topic: mathematics
+revision: 272249842
+url: https://de.wikipedia.org/wiki/Matrix_(Mathematik)
+license: CC BY-SA 4.0
+
+In der Mathematik versteht man unter einer Matrix (Plural Matrizen) eine rechteckig angeordnete Tabelle von sogenannten Elementen. Dies sind meist mathematische Objekte, etwa Zahlen. "Rechteckig" bedeutet hier, dass die Anordnung der Elemente in Zeilen und Spalten stattfindet. Die Zeilen und Spalten einer Matrix nennt man zusammengefasst auch Reihen.
+
+Das Element einer Matrix $A$ in der $i$-ten Zeile und $j$-ten Spalte wird mit $a_{ij}$ bezeichnet. Mit den Objekten einer Matrix lässt sich dann in bestimmter Weise rechnen, indem man Matrizen zum Beispiel addiert oder miteinander multipliziert.
+
+Matrizen sind ein Schlüsselkonzept der linearen Algebra und tauchen in fast allen Gebieten der Mathematik auf. Sie stellen Zusammenhänge, in denen Linearkombinationen eine Rolle spielen, übersichtlich dar und erleichtern damit Rechen- und Gedankenvorgänge. Sie werden insbesondere dazu benutzt, lineare Abbildungen darzustellen und lineare Gleichungssysteme zu beschreiben und zu lösen.
+
+Der Name "Matrix" (lateinisch für "Muttertier", "Gebärmutter", abgeleitet von mater "Mutter") wurde 1850 von James Joseph Sylvester geprägt.
+
+Eine Anordnung, wie in nebenstehender Abbildung, von $m \cdot n$ Elementen $a_{ij}$ erfolgt in $m$ Zeilen und $n$ Spalten. Die Verallgemeinerung auf mehr als zwei Indizes wird auch Hypermatrix genannt.
+
+# Begriffe und erste Eigenschaften
+
+## Definition
+
+Vorausgesetzt werden zwei Indexmengen $I$ und $J$. Dabei wird im Normalfall eine endliche Matrix mit Indexmengen $I = \{1,2, \ldots, m \}$ und $J = \{1,2, \ldots, n \}$ für zwei gegebene natürliche Zahlen $m, n \geq 1$ angenommen.
+
+Weiter vorausgesetzt wird (in der Regel) ein Körper $K$, wobei dies manchmal auch nur ein Ring sein kann.
+
+Unter diesen Voraussetzungen versteht man unter einer Matrix $A$ eine Familie
+
+~~~
+A = {\left( a_{ij} \right)}_{ (i,j) \in {I\times J } }
+~~~
+
+von Elementen der Trägermenge von $K$.
+
+## Notation
+
+Eine Matrix besteht im Normalfall aus endlich vielen, quadratisch oder rechteckig angeordneten Elementen (s. u.). Dabei werden diese Elemente entweder einzeln aufgeführt oder aber zusammengefasst in Zeilen beziehungsweise Spalten. Zur Notation der Elemente in Zeilen und Spalten hat sich die Anordnung zwischen zwei - meist großen - öffnenden und schließenden Klammern etabliert. In der Regel verwendet man runde Klammern, es werden aber auch eckige verwendet.
+
+Zum Beispiel bezeichnen
+
+~~~
+\begin{pmatrix} a_{11} & a_{12} & a_{13} \\ a_{21} & a_{22} & a_{23} \end{pmatrix}
+\begin{bmatrix} a_{11} & a_{12} & a_{13} \\ a_{21} & a_{22} & a_{23} \end{bmatrix}
+~~~
+
+Matrizen mit zwei Zeilen und drei Spalten. Matrizen werden üblicherweise mit Großbuchstaben (manchmal fett gedruckt oder, handschriftlich, einfach oder doppelt unterstrichen), vorzugsweise $A$, bezeichnet. Eine Matrix mit $m$ Zeilen und $n$ Spalten nennt man eine Matrix vom Typ $(m,n)$ oder kurz $(m,n)$-Matrix. Auch die Schreibweisen $m \times n$-Matrix und $(m \times n)$-Matrix sind verbreitet. Man schreibt sie
+
+~~~
+A=\boldsymbol A=\underline{A}=\begin{pmatrix} a_{11} & a_{12} & \cdots & a_{1n} \\ a_{21} & a_{22} & \cdots & a_{2n} \\ \vdots & \vdots & & \vdots \\ a_{m1} & a_{m2} & \cdots & a_{mn} \\ \end{pmatrix} = (a_{ij})_{i=1, \dotsc, m; \ j=1, \dotsc, n}
+~~~
+
+## Elemente der Matrix
+
+Ein $a_{ij}$ der obigen Form nennt man Matrixelement oder kurz Element, neuerdings auch Matrixeintrag oder kurz Eintrag.
+
+Auch der Terminus Matrixkomponente - oder kurz Komponente - wird verwendet. Insbesondere im Fall von $(m,1)$- oder $(1,n)$-Matrizen ist der Name Komponente verbreitet.
+
+Liegen Tensoren vor, so spricht man auch von Tensorkoordinate oder kurz Koordinate.
+
+Nicht selten handelt es sich bei den Elementen einer Matrix um reelle oder auch komplexe Zahlen. Aber auch andere mathematische Objekte, z. B. Vektoren, Polynome, Differentiale, andere Formeln oder selbst wieder Matrizen.
+
+Man beschreibt ein bestimmtes Element der Matrix durch seine beiden Indizes, meist ist das Element in der ersten Zeile und der ersten Spalte durch $a_{11}$ beschrieben. Allgemein bezeichnet $a_{ij}$ das Element in der $i$-ten Zeile und der $j$-ten Spalte. Bei der Indizierung wird dabei stets als erstes der Zeilenindex und als zweites der Spaltenindex des Elements genannt. Merkregel: Zeile zuerst, Spalte später. Wenn Verwechslungsgefahr besteht, werden die beiden Indizes mit einem Komma abgetrennt. So wird zum Beispiel das Matrixelement in der ersten Zeile und der elften Spalte mit $a_{1,11}$ bezeichnet.
+
+Einzelne Zeilen und Spalten einer Matrix werden oft als Spalten- oder Zeilenvektoren bezeichnet. Ein Beispiel:
+
+$A = \begin{pmatrix} a_{11} & a_{12} \\ a_{21} & a_{22} \end{pmatrix},$ hier sind $\begin{pmatrix} a_{11} \\ a_{21} \end{pmatrix}$ und $\begin{pmatrix} a_{12} \\ a_{22} \end{pmatrix}$ die Spalten oder Spaltenvektoren sowie $\begin{pmatrix} a_{11} & a_{12} \end{pmatrix}$ und $\begin{pmatrix} a_{21} & a_{22} \end{pmatrix}$ die Zeilen oder Zeilenvektoren.
+
+Bei einzeln stehenden Zeilen- und Spaltenvektoren einer Matrix wird gelegentlich der unveränderliche Index weggelassen. Manchmal werden Spaltenvektoren zur kompakteren Darstellung als transponierte Zeilenvektoren geschrieben, also:
+
+~~~
+\begin{pmatrix} a_{11} \\ a_{21} \end{pmatrix}
+\begin{pmatrix} a_{1} \\ a_{2} \end{pmatrix}
+\begin{pmatrix} a_{11} & a_{21} \end{pmatrix}^\mathsf{T}
+\begin{pmatrix} a_{1} & a_{2} \end{pmatrix}^\mathsf{T}
+~~~
+
+## Typ
+
+Der Typ einer Matrix ergibt sich aus der Anzahl ihrer Zeilen und Spalten. Eine Matrix mit $m$ Zeilen und $n$ Spalten nennt man eine $m \times n$-Matrix (sprich: m-mal-n- oder m-Kreuz-n-Matrix). Stimmen Zeilen- und Spaltenanzahl überein, so spricht man von einer quadratischen Matrix.
+
+Schreibweise für quadratische Matrix A:
+
+$A\in M(n,R)$
+
+Gesprochen: A ist eine Matrix der Menge (Matrizenring) der quadratischen Matrizen mit n Zeilen und Spalten über dem Ring $R$ (in der Regel ist $R$ ein Körper)
+
+Eine Matrix, die aus nur einer Spalte oder nur einer Zeile besteht, wird üblicherweise als Vektor aufgefasst. Einen Vektor mit $n$ Elementen kann man je nach Kontext als einspaltige $n \times 1$-Matrix oder einzeilige $1 \times n$-Matrix darstellen. Neben den Begriffen Spaltenvektor und Zeilenvektor sind hierfür die Begriffe Spaltenmatrix und Zeilenmatrix geläufig. Eine $1 \times 1$-Matrix ist sowohl Spalten- als auch Zeilenmatrix und wird als Skalar angesehen.
+
+## Formale Darstellung
+
+Eine Matrix ist also eine doppelt indizierte Familie. Formal ist dies eine Funktion
+
+~~~
+A\colon \{1, \dotsc, m\}\times\{1, \dotsc, n\} \to K,\quad (i,j) \mapsto a_{ij},
+~~~
+
+die jedem Indexpaar $(i,j)$ als Funktionswert das Element $a_{ij}$ zuordnet. Beispielsweise wird dem Indexpaar $(1,2)$ als Funktionswert das Element $a_{12}$ zugeordnet. Der Funktionswert $a_{ij}$ ist also das Element in der $i$-ten Zeile und der $j$-ten Spalte. Die Variablen $m$ und $n$ entsprechen der Anzahl der Zeilen bzw. Spalten. Nicht zu verwechseln mit dieser formalen Definition einer Matrix als Funktion ist, dass Matrizen selbst lineare Abbildungen beschreiben.
+
+Die Menge $\operatorname{Abb}\left(\{1, \dotsc, m\}\times\{1, \dotsc, n\},K\right)$ aller $m \times n$-Matrizen über der Menge $K$ wird in üblicher mathematischer Notation auch $K^{\{1, \dotsc, m\}\times\{1, \dotsc, n\}}$ geschrieben; hierfür hat sich die Kurznotation $K^{m\times n}$ eingebürgert. Manchmal werden die Schreibweisen $K^{m,n},$ $M(m \times n, K)$ oder seltener ${}^m K^n$ benutzt.
+
+# Addition und Multiplikation
+
+Auf dem Raum der Matrizen werden elementare Rechenoperationen definiert.
+
+## Matrizenaddition
+
+Zwei Matrizen können addiert werden, wenn sie vom selben Typ sind, das heißt, wenn sie dieselbe Anzahl von Zeilen und dieselbe Anzahl von Spalten besitzen. Die Summe zweier $m \times n$-Matrizen ist komponentenweise definiert:
+
+~~~
+A+B := (a_{ij}+b_{ij})_{i=1, \dotsc, m; \ j=1, \dotsc, n}
+~~~
+
+Rechenbeispiel:
+
+~~~
+\left( \begin{array}{r} 1 & -3 & 2 \\ 1 & 2 & 7 \end{array} \right) + \left( \begin{array}{r} 0 & 3 & 5 \\ 2 & 1 & -1 \end{array} \right) = \left( \begin{array}{r} 1+0 & -3+3 & 2+5 \\ 1+2 & 2+1 & 7+(-1) \end{array} \right) = \begin{pmatrix} 1 & 0 & 7 \\ 3 & 3 & 6 \end{pmatrix}
+~~~
+
+In der linearen Algebra sind die Matrixelemente üblicherweise Elemente eines Körpers (Körperelemente), wie der reellen oder komplexen Zahlen. In diesem Fall ist die Matrizenaddition assoziativ, kommutativ und besitzt mit der Nullmatrix ein neutrales Element. Im Allgemeinen besitzt die Matrizenaddition diese Eigenschaften jedoch nur, wenn die Matrixelemente Elemente einer algebraischen Struktur sind, die diese Eigenschaften hat.
+
+## Skalarmultiplikation
+
+Eine Matrix wird mit einem Skalar multipliziert, indem jedes Element der Matrix mit dem Skalar multipliziert wird:
+
+~~~
+c \cdot A := (c \cdot a_{ij})_{i=1, \dotsc, m; \ j=1, \dotsc, n}
+~~~
+
+Rechenbeispiel:
+
+~~~
+5 \cdot \left( \begin{array}{r} 1 & -3 & 2 \\ 1 & 2 & 7 \end{array} \right) = \begin{pmatrix} 5 \cdot 1 & 5 \cdot (-3) & 5 \cdot 2 \\ 5 \cdot 1 & 5 \cdot 2 & 5 \cdot 7 \end{pmatrix} = \left( \begin{array}{r} 5 & -15 & 10 \\ 5 & 10 & 35 \end{array} \right)
+~~~
+
+Die Skalarmultiplikation darf nicht mit dem Skalarprodukt verwechselt werden. Um die Skalarmultiplikation durchführen zu dürfen, müssen der Skalar $c$ und die Matrixelemente demselben Ring $(K,+,\cdot,0)$ entstammen. Die Menge der $m \times n$-Matrizen ist in diesem Fall ein (Links-)Modul über $K.$
+
+## Matrizenmultiplikation
+
+Zwei Matrizen können multipliziert werden, wenn die Spaltenanzahl der linken mit der Zeilenanzahl der rechten Matrix übereinstimmt. Das Produkt einer $l \times m$-Matrix $A = (a_{ij})_{i=1, \dotsc, l,\;j=1, \dotsc, m}$ und einer $m \times n$-Matrix $B = (b_{ij})_{i=1, \dotsc, m,\;j=1, \dotsc, n}$ ist eine $l \times n$-Matrix $C = (c_{ij})_{i=1, \dotsc, l,\;j=1, \dotsc, n},$ deren Elemente berechnet werden, indem die Produktsummenformel, ähnlich dem Skalarprodukt, auf Paare aus einem Zeilenvektor der ersten und einem Spaltenvektor der zweiten Matrix angewandt wird:
+
+~~~
+c_{ij}=\sum_{k=1}^m a_{ik}\cdot b_{kj}
+~~~
+
+Die Matrizenmultiplikation ist nicht kommutativ, d. h., im Allgemeinen gilt $B \cdot A \neq A \cdot B$. Die Matrizenmultiplikation ist allerdings assoziativ, d. h., es gilt stets:
+
+~~~
+(A \cdot B) \cdot C = A \cdot (B \cdot C)
+~~~
+
+Eine Kette von Matrix-Multiplikationen kann daher beliebig geklammert werden. Das Problem, eine Klammerung zu finden, die zu einer Berechnung mit der minimalen Anzahl von elementaren arithmetischen Operationen führt, ist ein Optimierungsproblem. Die Matrizenaddition und Matrizenmultiplikation genügen zudem den beiden Distributivgesetzen:
+
+~~~
+(A + B) \cdot C = A \cdot C + B \cdot C
+~~~
+
+für alle $l \times m$-Matrizen $A, B$ und $m \times n$-Matrizen $C$ sowie
+
+~~~
+A \cdot (B + C) = A \cdot B + A \cdot C
+~~~
+
+für alle $l \times m$-Matrizen $A$ und $m \times n$-Matrizen $B, C.$
+
+Quadratische Matrizen $A\in K^{n\times n}$ können mit sich selbst multipliziert werden; analog zur Potenz bei den reellen Zahlen führt man abkürzend die Matrixpotenz $A^2=A\cdot A$ oder $A^3=A\cdot A\cdot A$ ein. Damit ist es auch sinnvoll, quadratische Matrizen als Elemente in Polynome einzusetzen. Zu weitergehenden Ausführungen hierzu siehe unter Charakteristisches Polynom. Zur einfacheren Berechnung kann hier die jordansche Normalform verwendet werden. Quadratische Matrizen über $\R$ oder $\mathbb C$ kann man darüber hinaus sogar in Potenzreihen einsetzen, vgl. Matrixexponential. Eine besondere Rolle bezüglich der Matrizenmultiplikation spielen die quadratischen Matrizen über einem Ring $R$, also $R^{n \times n}$. Diese bilden selbst mit der Matrizenaddition und -multiplikation wiederum einen Ring, der Matrizenring genannt wird.
+
+# Weitere Rechenoperationen
+
+## Transponierte Matrix
+
+Die Transponierte einer $m\times n$-Matrix $A = \left(a_{ij}\right)$ ist die $n\times m$-Matrix $A^\mathsf{T} = \left(a_{ji}\right)$, das heißt, zu
+
+~~~
+A= \begin{pmatrix} a_{11} & \dots &a_{1n} \\ \vdots & &\vdots \\ a_{m1} & \dots &a_{mn} \end{pmatrix}
+~~~
+
+ist
+
+~~~
+A^\mathsf{T} = \begin{pmatrix} a_{11} & \dots &a_{m1} \\ \vdots & &\vdots \\ a_{1n} & \dots &a_{mn} \end{pmatrix}
+~~~
+
+die Transponierte. Man schreibt also die erste Zeile als erste Spalte, die zweite Zeile als zweite Spalte usw. Die Matrix wird an ihrer Hauptdiagonalen $a_{11}, a_{22}, \dotsc$ gespiegelt. Es gelten die folgenden Rechenregeln:
+
+~~~
+\begin{align} (A+B)^\mathsf{T} &= A^\mathsf{T} + B^\mathsf{T} \\ (c \cdot A)^\mathsf{T} &= c \cdot A^\mathsf{T} \\ \left(A^\mathsf{T}\right)^\mathsf{T} &= A\\ (A \cdot B)^\mathsf{T} &= B^\mathsf{T} \cdot A^\mathsf{T} \\ \left(A^{-1}\right)^\mathsf{T} &= \left(A^\mathsf{T}\right)^{-1} \end{align}
+~~~
+
+Bei Matrizen über $\R$ ist die adjungierte Matrix genau die transponierte Matrix.
+
+## Inverse Matrix
+
+Falls die Determinante einer quadratischen $n\times n$-Matrix $A$ über einem Körper $K$ nicht gleich null ist, d. h., falls $\det(A) \neq 0$, so existiert die zur Matrix $A$ inverse Matrix $A^{-1}$. Für diese gilt
+
+~~~
+A A^{-1} = A^{-1} A = E
+~~~
+
+wobei $E$ die $n\times n$-Einheitsmatrix ist. Matrizen, die eine inverse Matrix besitzen, bezeichnet man als invertierbare oder reguläre Matrizen. Diese haben vollen Rang. Umgekehrt werden nichtinvertierbare Matrizen als singuläre Matrizen bezeichnet. Eine Verallgemeinerung der Inversen für singuläre Matrizen sind sog. pseudoinverse Matrizen.
+
+## Vektor-Vektor-Produkte
+
+Das Matrixprodukt $v \cdot w$ zweier $n \times 1$-Vektoren $v$ und $w$ ist nicht definiert, da die Anzahl $1$ der Spalten von $v$ im Allgemeinen ungleich der Anzahl $n$ der Zeilen von $w$ ist. Die beiden Produkte $v^\mathsf{T} \cdot w$ und $v \cdot w^\mathsf{T}$ existieren jedoch.
+
+Das erste Produkt $v^\mathsf{T} \cdot w$ ist eine $1 \times 1$-Matrix, die als Zahl interpretiert wird; sie wird das Standardskalarprodukt von $v$ und $w$ genannt und mit $\langle v, w \rangle$ oder $\vec v \cdot \vec w$ bezeichnet. Geometrisch entspricht dieses Skalarprodukt in einem kartesischen Koordinatensystem dem Produkt
+
+~~~
+\vec v \cdot \vec w = |\vec v| \cdot |\vec w| \cdot \cos \sphericalangle(\vec v, \vec w)
+~~~
+
+der Beträge der beiden Vektoren und des Kosinus des von den beiden Vektoren eingeschlossenen Winkels. Beispielsweise gilt
+
+~~~
+\begin{pmatrix} 1 \\ 2 \\ 3 \end{pmatrix}^\mathsf{T} \cdot \left( \begin{array}{r} -2 \\ -1 \\ 1 \end{array} \right) = \begin{pmatrix} 1 & 2 & 3 \end{pmatrix} \cdot \left( \begin{array}{r} -2 \\ -1 \\ 1 \end{array} \right) = 1 \cdot (-2) + 2 \cdot (-1) + 3 \cdot 1 = -1
+~~~
+
+Das zweite Produkt $v \cdot w^\mathsf{T}$ ist eine $n \times n$-Matrix und heißt dyadisches Produkt oder Tensorprodukt von $v$ und $w$ (geschrieben $v \otimes w$). Seine Spalten sind skalare Vielfache von $v$, seine Zeilen skalare Vielfache von $w^\mathsf{T}$. Beispielsweise gilt
+
+~~~
+\begin{pmatrix} 1 \\ 2 \\ 3 \end{pmatrix} \cdot \left( \begin{array}{r} -2 \\ -1 \\ 1 \end{array}\right)^\mathsf{T} = \begin{pmatrix} 1 \\ 2 \\ 3 \end{pmatrix} \cdot \begin{pmatrix} -2& -1& 1 \end{pmatrix} = \begin{pmatrix} 1\cdot(-2) & 1\cdot(-1) & 1\cdot 1 \\ 2\cdot(-2) & 2\cdot(-1) & 2\cdot 1 \\ 3\cdot(-2) & 3\cdot(-1) & 3\cdot 1 \end{pmatrix} = \begin{pmatrix} -2 & -1 & 1 \\ -4 & -2 & 2 \\ -6 & -3 & 3 \end{pmatrix} .
+~~~
+
+# Vektorräume von Matrizen
+
+Die Menge der $m \times n$-Matrizen über einem Körper $K$ bildet mit der Matrizenaddition und der Skalarmultiplikation einen $K$-Vektorraum. Dieser Vektorraum $K^{m \times n}$ hat die Dimension $m \cdot n$. Eine Basis von $K^{m \times n}$ ist gegeben durch die Menge der Standardmatrizen $E_{ij}$ mit $i \in \{1, \dotsc, m\}$, $j \in \{1, \dotsc, n\}$. Diese Basis wird manchmal als Standardbasis von $K^{m \times n}$ bezeichnet.
+
+Die Spur des Matrixprodukts $A^\mathsf{T} \cdot B$
+
+~~~
+\left\langle A,B\right\rangle = \operatorname{spur}(A^\mathsf{T}B) =\sum_{j=1}^n\sum_{i=1}^m a_{ij}b_{ij}
+~~~
+
+ist dann im Spezialfall $K=\R$ ein reelles Skalarprodukt. In diesem euklidischen Vektorraum stehen die symmetrischen Matrizen und die schiefsymmetrischen Matrizen senkrecht aufeinander. Ist $A$ eine symmetrische und $B$ eine schiefsymmetrische Matrix, so gilt $\begin{matrix}\left\langle A,B\right\rangle=0\end{matrix}$.
+
+Im Spezialfall $K=\mathbb C$ ist die Spur des Matrixproduktes $\overline{A^\mathsf{T}} \cdot B$
+
+~~~
+\left\langle A,B\right\rangle = \operatorname{spur}(\overline{A^\mathsf{T}}B) =\sum_{j=1}^n\sum_{i=1}^m \overline{a_{ij}}b_{ij}
+~~~
+
+ein komplexes Skalarprodukt und der Matrizenraum wird zu einem unitären Vektorraum. Dieses Skalarprodukt wird Frobenius-Skalarprodukt genannt. Die von dem Frobenius-Skalarprodukt induzierte Norm heißt Frobeniusnorm und mit ihr wird der Matrizenraum zu einem Banachraum.
+
+# Anwendungen
+
+## Zusammenhang mit linearen Abbildungen
+
+Das Besondere an Matrizen über einem Ring $K$ ist der Zusammenhang zu linearen Abbildungen. Zu jeder Matrix $A \in K^{m\times n}$ lässt sich eine lineare Abbildung mit Definitionsbereich $K^n$ (Menge der Spaltenvektoren) und Wertebereich $K^m$ definieren, indem man jeden Spaltenvektor $u\in K^n$ auf $A\cdot u\in K^m$ abbildet. Umgekehrt entspricht jeder linearen Abbildung $f \colon K^n \to K^m$ auf diese Weise genau eine $m \times n$-Matrix $A$; dabei sind die Spalten von $A$ die Bilder der Standard-Basisvektoren $e_1, \dotsc, e_n$ von $K^n$ unter $f$. Diesen Zusammenhang zwischen linearen Abbildungen und Matrizen bezeichnet man auch als (kanonischen) Isomorphismus
+
+~~~
+\operatorname{Hom}_K(K^n,K^m)\simeq K^{m \times n}.
+~~~
+
+Er stellt bei vorgegebenem $K,$ $m$ und $n$ eine Bijektion zwischen der Menge der Matrizen und der Menge der linearen Abbildungen dar. Das Matrixprodukt geht hierbei über in die Komposition (Hintereinanderausführung) linearer Abbildungen. Weil die Klammerung bei der Hintereinanderausführung dreier linearer Abbildungen keine Rolle spielt, gilt dies für die Matrixmultiplikation, diese ist also assoziativ.
+
+Ist $K$ sogar ein Körper, kann man statt der Spaltenvektorräume beliebige endlichdimensionale $K$-Vektorräume $V$ und $W$ (der Dimension $n$ bzw. $m$) betrachten. (Falls $K$ ein kommutativer Ring mit 1 ist, dann kann man analog freie K-Moduln betrachten.) Diese sind nach Wahl von Basen $v=(v_1, \dotsc, v_n)$ von $V$ und $w=(w_1, \dotsc, w_m)$ von $W$ zu den Koordinatenräumen $K^n$ bzw. $K^m$ isomorph, weil zu einem beliebigen Vektor $u\in V$ eine eindeutige Zerlegung in Basisvektoren
+
+~~~
+u = \sum_{j=1}^n \alpha_j v_j
+~~~
+
+existiert und die darin vorkommenden Körperelemente $\alpha_j$ den Koordinatenvektor
+
+~~~
+{}_vu=\begin{pmatrix}\alpha_1 \\ \vdots \\ \alpha_n\end{pmatrix} \in K^n
+~~~
+
+bilden. Jedoch hängt der Koordinatenvektor von der verwendeten Basis $v$ ab, die daher in der Bezeichnung ${}_vu$ vorkommt.
+
+Analog verhält es sich im Vektorraum $W.$ Ist eine lineare Abbildung $f\colon V\to W$ gegeben, so lassen sich die Bilder der Basisvektoren von $V$ eindeutig in die Basisvektoren von $W$ zerlegen in der Form
+
+~~~
+f(v_j) = \sum_{i=1}^m a_{ij}w_i
+~~~
+
+mit Koordinatenvektor
+
+~~~
+{}_wf(v_j)=\begin{pmatrix}a_{1j} \\ \vdots \\ a_{mj}\end{pmatrix} \in K^m.
+~~~
+
+Die Abbildung ist dann vollständig festgelegt durch die sog. Abbildungsmatrix
+
+~~~
+{}_wf_v = \begin{pmatrix} a_{11} & \ldots & a_{1n} \\ \vdots & & \vdots \\ a_{m1} & \ldots & a_{mn} \end{pmatrix} \in K^{m\times n},
+~~~
+
+denn für das Bild des o. g. Vektors $u$ gilt
+
+~~~
+f(u) = \sum_{i=1}^m \sum_{j=1}^n a_{ij}\alpha_j w_i,
+~~~
+
+also ${}_wf(u) = {}_wf_v\cdot {}_vu$ ("Koordinatenvektor = Matrix mal Koordinatenvektor"). (Die Matrix ${}_wf_v$ hängt von den verwendeten Basen $v$ und $w$ ab; bei der Multiplikation wird die Basis $v$, die links und rechts vom Malpunkt steht, "weggekürzt", und die "außen" stehende Basis $w$ bleibt übrig.)
+
+Die Hintereinanderausführung zweier linearer Abbildungen $f\colon V\to W$ und $g\colon W\to X$ (mit Basen $v$, $w$ bzw. $x$) entspricht dabei der Matrixmultiplikation, also
+
+~~~
+{}_x(g\circ f)_v = {}_xg_w \cdot {}_wf_v
+~~~
+
+(auch hier wird die Basis $w$ "weggekürzt").
+
+Somit ist die Menge der linearen Abbildungen von $V$ nach $W$ wieder isomorph zu $K^{m\times n}.$ Der Isomorphismus $f \mapsto {}_wf_v$ hängt aber von den gewählten Basen $v$ und $w$ ab und ist daher nicht kanonisch: Bei Wahl einer anderen Basis $v'$ für $V$ bzw. $w'$ für $W$ wird derselben linearen Abbildung nämlich eine andere Matrix zugeordnet, die aus der alten durch Multiplikation von rechts bzw. links mit einer nur von den beteiligten Basen abhängigen invertierbaren $m \times m$- bzw. $n \times n$-Matrix (sog. Basiswechselmatrix) entsteht. Das folgt durch zweimalige Anwendung der Multiplikationsregel aus dem vorigen Absatz, nämlich
+
+~~~
+{}_{w'}f_{v'} = {}_{w'}e^W_w \cdot {}_wf_v \cdot {}_ve^V_{v'}
+~~~
+
+("Matrix = Basiswechselmatrix mal Matrix mal Basiswechselmatrix"). Dabei bilden die Identitätsabbildungen $e^V$ und $e^W$ jeden Vektor aus $V$ bzw. $W$ auf sich selbst ab.
+
+Bleibt eine Eigenschaft von Matrizen unberührt von solchen Basiswechseln, so ist es sinnvoll, diese Eigenschaft basisunabhängig der entsprechenden linearen Abbildung zuzusprechen.
+
+Im Zusammenhang mit Matrizen oft auftretende Begriffe sind der Rang und die Determinante einer Matrix. Der Rang ist (falls $K$ ein Körper ist) im angeführten Sinne basisunabhängig, und man kann somit vom Rang auch bei linearen Abbildungen sprechen. Die Determinante ist nur für quadratische Matrizen definiert, die dem Fall $V=W$ entsprechen; sie bleibt unverändert, wenn derselbe Basiswechsel im Definitions- und Wertebereich durchgeführt wird, wobei beide Basiswechselmatrizen zueinander invers sind:
+
+~~~
+{}_{v'}f_{v'} = ({}_ve^V_{v'})^{-1} \cdot {}_vf_v \cdot {}_ve^V_{v'}
+~~~
+
+In diesem Sinne ist also die Determinante basisunabhängig.
+
+## Umformen von Matrizengleichungen
+
+Speziell in den multivariaten Verfahren werden häufig Beweisführungen, Herleitungen usw. im Matrizenkalkül durchgeführt.
+
+Gleichungen werden im Prinzip wie algebraische Gleichungen umgeformt, wobei jedoch die Nichtkommutativität der Matrixmultiplikation sowie die Existenz von Nullteilern beachtet werden muss.
+
+Beispiel: Lineares Gleichungssystem als einfache Umformung
+
+Gesucht ist der Lösungsvektor $x$ eines linearen Gleichungssystems
+
+~~~
+A \cdot x=b
+~~~
+
+mit $A$ als $n \times n$-Koeffizientenmatrix. Wenn die inverse Matrix $A^{-1}$ existiert, kann man mit ihr von links multiplizieren:
+
+~~~
+A^{-1} \cdot A \cdot x=A^{-1} \cdot b \Leftrightarrow E \cdot x=A^{-1} \cdot b
+~~~
+
+und man erhält als Lösung
+
+~~~
+x=A^{-1} \cdot b.
+~~~
+
+# Spezielle Matrizen
+
+## Eigenschaften von Endomorphismen
+
+Die folgenden Eigenschaften quadratischer Matrizen entsprechen Eigenschaften von Endomorphismen, die durch sie dargestellt werden.
+
+Eine reelle Matrix $A$ ist orthogonal, wenn die zugehörige lineare Abbildung das Standardskalarprodukt erhält, das heißt, wenn
+
+~~~
+\langle Av,Aw\rangle = \langle v,w\rangle
+~~~
+
+gilt. Diese Bedingung ist äquivalent dazu, dass $A$ die Gleichung
+
+~~~
+A^{-1} = A^\mathsf{T}
+~~~
+
+bzw.
+
+~~~
+A\,A^\mathsf{T} = E
+~~~
+
+erfüllt. Diese Matrizen stellen Spiegelungen, Drehungen und Drehspiegelungen dar.
+
+Sie sind das komplexe Gegenstück zu den orthogonalen Matrizen. Eine komplexe Matrix $A$ ist unitär, wenn die zugehörige Transformation die Normierung erhält, das heißt, wenn
+
+~~~
+\langle Av,Aw\rangle = \langle v,w\rangle
+~~~
+
+gilt. Diese Bedingung ist äquivalent dazu, dass $A$ die Gleichung
+
+~~~
+A^{-1} = A^*
+~~~
+
+erfüllt; dabei bezeichnet $A^*$ die konjugiert-transponierte Matrix zu $A.$ Fasst man den $n$-dimensionalen komplexen Vektorraum als $2n$-dimensionalen reellen Vektorraum auf, so entsprechen die unitären Matrizen genau denjenigen orthogonalen Matrizen, die mit der Multiplikation mit $\mathrm i$ vertauschen.
+
+Eine Matrix ist eine Projektionsmatrix, falls
+
+~~~
+A = A^2
+~~~
+
+gilt, sie also idempotent ist: Das heißt, die mehrfache Anwendung einer Projektionsmatrix auf einen Vektor lässt das Resultat unverändert. Eine idempotente Matrix hat keinen vollen Rang, es sei denn, sie ist die Einheitsmatrix. Geometrisch entsprechen Projektionsmatrizen der Parallelprojektion entlang des Nullraumes der Matrix. Steht der Nullraum senkrecht auf dem Bildraum, so erhält man eine Orthogonalprojektion. Beispiel: Es sei $X$ eine $(m\times n)$-Matrix und damit selbst nicht invertierbar. Falls der Rang von $X$ gleich $n$ ist, dann ist $(X^\mathsf{T}X)$ invertierbar und die $(m\times m)$-Matrix
+
+~~~
+A = X \, (X^\mathsf{T}X)^{-1}X^\mathsf{T}
+~~~
+
+idempotent. Diese Matrix wird beispielsweise in der Methode der kleinsten Quadrate verwendet.
+
+Eine Matrix $N$ heißt nilpotent, falls eine Potenz $N^k$ (und damit auch jede höhere Potenz) die Nullmatrix ergibt.
+
+## Eigenschaften von Bilinearformen
+
+Im Folgenden sind Eigenschaften von Matrizen aufgelistet, die Eigenschaften der zugehörigen Bilinearform
+
+~~~
+(v,w)\mapsto v^\mathsf{T} A w
+~~~
+
+entsprechen. Trotzdem können diese Eigenschaften für die dargestellten Endomorphismen eine eigenständige Bedeutung besitzen.
+
+Eine Matrix $A$ heißt symmetrisch, wenn sie gleich ihrer transponierten Matrix ist:
+
+~~~
+A^\mathsf{T} = A
+~~~
+
+Anschaulich gesprochen sind die Elemente symmetrischer Matrizen symmetrisch zur Hauptdiagonalen. Beispiel:
+
+~~~
+\begin{pmatrix} 1 & 2 & 3 \\ 2 & 4 & 5 \\ 3 & 5 & 6 \end{pmatrix}^\mathsf{T} = \begin{pmatrix} 1 & 2 & 3 \\ 2 & 4 & 5 \\ 3 & 5 & 6 \end{pmatrix}
+~~~
+
+Symmetrische Matrizen entsprechen einerseits symmetrischen Bilinearformen:
+
+~~~
+v^\mathsf{T} A w=w^\mathsf{T} A v,
+~~~
+
+andererseits den selbstadjungierten linearen Abbildungen:
+
+~~~
+\langle Av,w\rangle = \langle v,Aw\rangle
+~~~
+
+Hermitesche Matrizen sind das komplexe Analogon der symmetrischen Matrizen. Sie entsprechen den hermiteschen Sesquilinearformen und den selbstadjungierten Endomorphismen. Eine Matrix $A\in\mathbb C^{n\times n}$ ist hermitesch oder selbstadjungiert, wenn gilt:
+
+~~~
+A = A^*
+~~~
+
+Eine Matrix $A$ heißt schiefsymmetrisch oder antisymmetrisch, wenn gilt:
+
+~~~
+-A^\mathsf{T} = A
+~~~
+
+Um diese Bedingung zu erfüllen, müssen alle Elemente der Hauptdiagonale den Wert Null haben; die restlichen Werte werden an der Hauptdiagonale gespiegelt und mit $-1$ multipliziert. Beispiel:
+
+~~~
+\left( \begin{array}{r} 0 & 1 & 2 \\ -1 & 0 & 3 \\ -2 & -3 & 0 \end{array} \right)
+~~~
+
+Schiefsymmetrische Matrizen entsprechen antisymmetrischen Bilinearformen:
+
+~~~
+v^\mathsf{T}\cdot A\cdot w = -w^\mathsf{T}\cdot A\cdot v
+~~~
+
+und antiselbstadjungierten Endomorphismen:
+
+~~~
+\langle Av,w\rangle = -\langle v,Aw\rangle
+~~~
+
+Eine reelle Matrix ist positiv definit, wenn die zugehörige Bilinearform positiv definit ist, das heißt, wenn für alle Vektoren $v\ne0$ gilt:
+
+~~~
+v^\mathsf{T}\cdot A\cdot v > 0
+~~~
+
+Positiv definite Matrizen definieren verallgemeinerte Skalarprodukte. Hat die Bilinearform keine negativen Werte, heißt die Matrix positiv semidefinit. Analog kann eine Matrix negativ definit beziehungsweise negativ semidefinit heißen, wenn die obige Bilinearform nur negative beziehungsweise keine positiven Werte hat. Matrizen, die keine dieser Eigenschaften erfüllen, heißen indefinit.
+
+## Weitere Konstruktionen
+
+Enthält eine Matrix komplexe Zahlen, erhält man die konjugierte Matrix, indem man ihre Komponenten durch die konjugiert komplexen Elemente ersetzt. Die adjungierte Matrix (auch hermitesch konjugierte Matrix) einer Matrix $A$ wird mit $A^*$ bezeichnet und entspricht der transponierten Matrix, bei der zusätzlich alle Elemente komplex konjugiert werden.
+
+Die komplementäre Matrix $\operatorname{adj}(A)$ einer quadratischen Matrix $A$ setzt sich aus deren Unterdeterminanten zusammen, wobei eine Unterdeterminante Minor genannt wird. Für die Ermittlung der Unterdeterminanten $\det(A_{ij})$ werden die $i$-te Zeile und $j$-te Spalte von $A$ gestrichen. Aus der resultierenden $(n-1) \times (n-1)$-Matrix wird dann die Determinante $\det (A_{ij})$ berechnet. Die komplementäre Matrix hat dann die Elemente $(-1)^{i+j}\det (A_{ji}).$ Diese Matrix wird manchmal auch als Matrix der Kofaktoren bezeichnet. Man verwendet die komplementäre Matrix beispielsweise zur Berechnung der Inversen einer Matrix $A$, denn nach dem Laplaceschen Entwicklungssatz gilt:
+
+~~~
+\operatorname{adj}(A)\cdot A=A\cdot \operatorname{adj}(A)=\det(A)\cdot E_n
+~~~
+
+Damit ist die Inverse $A^{-1}=\frac{1}{\det(A)}\cdot \operatorname{adj}(A),$ wenn $\det(A) \neq 0.$
+
+Eine Übergangs- oder stochastische Matrix ist eine Matrix, deren Elemente alle zwischen 0 und 1 liegen und deren Zeilen- oder Spaltensummen 1 ergeben. Sie dienen in der Stochastik zur Charakterisierung zeitlich diskreter Markow-Ketten mit endlichem Zustandsraum. Ein Spezialfall hiervon sind die doppelt-stochastischen Matrizen, bei denen Zeilen- und Spaltensummen 1 ergeben.
+
+# Unendlichdimensionale Räume
+
+Für unendlichdimensionale Vektorräume (sogar über Schiefkörpern) gilt, dass jede lineare Abbildung $f\colon U\to V$ eindeutig durch die Bilder $f(u)$ der Elemente $u$ einer Basis $\mathcal{B}_U\subset U$ bestimmt ist und diese beliebig gewählt werden und zu einer linearen Abbildung auf ganz $U$ fortgesetzt werden können. Ist nun $\mathcal{B}_V$ eine Basis von $V$, so lässt sich $f(u)$ eindeutig als (endliche) Linearkombination von Basisvektoren schreiben, d. h., es existieren eindeutige Koeffizienten $f(u)_b\in K$ für $b\in\mathcal{B}_V$, von denen nur endlich viele von null verschieden sind, sodass $f(u)=\sum_{b\in\mathcal{B}_V}f(u)_b b$. Dementsprechend lässt sich jede lineare Abbildung als möglicherweise unendliche Matrix auffassen, wobei jedoch in jeder Spalte ($\mathcal{B}_U$ "nummeriere" die Spalten und die Spalte zu $u$ bestehe dann aus den von den Elementen von $\mathcal{B}_V$ nummerierten Koordinaten $f(u)_b$) nur endlich viele Elemente von null verschieden sind, und umgekehrt. Die entsprechend definierte Matrixmultiplikation entspricht wiederum der Komposition linearer Abbildungen.
+
+In der Funktionalanalysis betrachtet man topologische Vektorräume, d. h. Vektorräume, auf denen man von Konvergenz sprechen und dementsprechend unendliche Summen bilden kann. Auf solchen können Matrizen mit unendlich vielen von null verschiedenen Elementen in einer Spalte unter Umständen als lineare Abbildungen verstanden werden, wobei auch andere Basis-Begriffe zugrunde liegen.
+
+Einen speziellen Fall bilden Hilberträume. Seien also $U, V$ Hilberträume und $(u_i)_{i\in I}, (v_i)_{i\in I}$ Orthonormalbasen von $U$ bzw. $V$. Dann erhält man eine Matrixdarstellung eines linearen Operators $f\colon U\to V$ (für lediglich dicht definierte Operatoren funktioniert es ebenso, falls der Definitionsbereich eine Orthonormalbasis besitzt, was im abzählbardimensionalen Fall stets zutrifft), indem man die Matrixelemente $f_{i,k} :=\langle u_i, f u_k\rangle$ definiert; dabei ist $\langle u,v\rangle$ das Skalarprodukt im betrachteten Hilbertraum (im komplexen Fall semilinear im ersten Argument).
+
+Dieses sogenannte Hilbert-Schmidt-Skalarprodukt lässt sich im unendlichdimensionalen Fall nur noch für eine bestimmte Teilklasse von linearen Operatoren, die sogenannten Hilbert-Schmidt-Operatoren, definieren, bei denen die Reihe, über die dieses Skalarprodukt definiert ist, stets konvergiert.
+
+# Matrizen in "klassischen" Programmiersprachen
+
+Matrizen können in den meisten höheren Programmiersprachen deklariert und gespeichert werden. Eine Matrix wird in Programmiersprachen in einer Datenstruktur-Variante gespeichert, die in der deutschsprachigen Fachliteratur meist Datenfeld oder kurz Feld (englisch array) genannt wird. Das Feld erhält einen Feldnamen, für den in den Beispielen FeldX gewählt wurde. Der Zugriff auf bestimmte Inhalte eines Felds erfolgt mit Hilfe von Indizes, die dessen Position bezeichnen. Bei mehrdimensionalen Feldern gibt es für jede Dimension einen Index. Alle Elemente eines Felds haben in der Regel den gleichen Datentyp, sind also zum Beispiel alle entweder ganze Zahlen, natürliche Zahlen oder Gleitkommazahlen. In Computeralgebrasystemen können es auch symbolische Ausdrücke (wie Variable, Funktionen oder Polynome) sein.
+
+Beim Deklarieren werden Felder in einer sprachspezifischen Syntax formuliert. Beispiele:
+
+Die so deklarierten "Platzhalter" werden in dem jeweiligen Programm mit "Werten" befüllt. Matrizenmanipulationen muss der Anwender selbst programmieren.
+
+# Matrizen in Tabellenkalkulationen
+
+Eine Tabellenkalkulation (englisch Spreadsheet) ist eine Software zur interaktiven Eingabe und Bearbeitung von numerischen und alphanumerischen Daten in Form einer Tabelle. Wer mit der Matrizenrechnung vertraut ist und sich dann in eine Tabellenkalkulation einarbeitet, findet zunächst etwas Vertrautes vor: Das Tabellenblatt, die regelmäßige Unterteilung einer Fläche in Kästchen, die hier nicht Elemente, sondern Zellen genannt werden. Eine Zelle wird ebenfalls durch "Koordinaten" adressiert, durch die Spalte und die Zeile in der sie sich befindet. Hier endet das Vertraute. Die Spalten werden üblicherweise mit Buchstaben oder Buchstabenfolgen, die Zeilen mit Zahlen festgelegt. Die Reihenfolge ist vertauscht: Spalte zuerst, dann die Zeile. Die Adresse B3 ist also die Zelle in der zweiten Spalte und der dritten Zeile. Ein rechteckiger Bereich von Zellen wird durch die Adressen der Zellen in der linken oberen Ecke und in der rechten unteren Ecke festgelegt, durch ein bis-Zeichen, etwa einen Doppelpunkt (:), getrennt. Zum Beispiel adressiert B3:D5 einen quadratischen Zellenbereich mit drei Zeilen und drei Spalten. Einem solchen Zellenbereich kann auch ein Name zugeordnet werden, zum Beispiel der Name FeldX.
+
+Jede Tabellenkalkulation enthält eine Vielzahl von Funktionen, die in Formeln verwendet werden.
+
+## Matrizen in Tabellenkalkulationsprogrammen
+
+In Microsoft Excel und dem freien LibreOffice Calc kann jeder rechteckige Bereich, der Zahlen enthält, als Matrix interpretiert werden. Eine Matrix kann sich an beliebiger Stelle auf dem Tabellenblatt befinden. Wie in den "klassischen" Programmiersprachen können die Matrixelemente nur Zahlen sein. Excel und Calc enthalten Funktionen speziell für Matrizen. Bei Excel (Calc) sind dies die folgenden Funktionen:
+
+Der Screenshot zeigt ein Beispiel für eine Matrix, das Produkt der Matrix mit sich selbst, ihre inverse Matrix und ihre Determinante. Mit der inversen Matrix kann auch ein lineares Gleichungssystem kompakt gelöst werden.
+
+Die Formel muss als Matrixformel eingegeben werden, damit sie richtig funktioniert. Nach Eingabe der Formel muss bei der Version Microsoft 365 die EINGABETASTE gedrückt werden, ansonsten die Tastenkombination STRG+UMSCHALT+EINGABETASTE.
+
+In beiden Tabellenkalkulationen gibt es Programmiersprachen, mit denen den Matrixelementen Werte zugewiesen werden können, wie in anderen "klassischen" Programmiersprachen auch. Es gibt aber noch eine weitere Möglichkeit, die es dort nicht gibt. Die Werte für die Matrixelemente können auch von einem Tabellenblatt gelesen und nach der Ausführung einer Berechnung auf ein Tabellenblatt geschrieben werden. Dies kann helfen, den Berechnungsvorgang transparenter zu machen.
+
+# Matrizen in Computeralgebrasystemen
+
+Ein Computeralgebrasystem ist ein Computerprogramm, das vorrangig der Bearbeitung algebraischer Ausdrücke dient. Es löst nicht nur mathematische Aufgaben mit Zahlen (wie die "klassischen" Programmiersprachen oder ein einfacher Taschenrechner), sondern auch solche mit symbolischen Ausdrücken (wie Variablen, Funktionen, Polynomen und Matrizen).
+
+## Matrizen in Mathematica
+
+In Computeralgebrasysteme Mathematica entfällt die separate Deklaration des Felds, das nachfolgend ebenfalls FeldX genannt wird. Die Matrixelemente können sowohl Zahlen als auch Symbole sein. Verwenden wir im nachfolgenden Beispiel Symbole. Die Matrixelemente werden in einer speziellen Syntax Zeile für Zeile eingegeben. Mit der Funktion MatrixForm wird die Matrix in der üblichen Form angezeigt. Präfixe werden von Mathematica in kleiner Schrift und in der Farbe blau ausgeschrieben (sind also keine Links). In den Klammern (* ... *) stehen erläuternde Kommentare:
+
+~~~
+\begin{pmatrix} a & b & 0 \\ c & a & b \\ 0 & c & a \\ \end{pmatrix}
+~~~
+
+Für die Matrizenmultiplikation wird zwischen die Feldnamen ein schlichter Punkt (.) gesetzt. Zum Beispiel für die Multiplikation des Felds FeldX mit sich selbst sieht die Syntax so aus:
+
+~~~
+\begin{pmatrix} a^2+bc & 2ab & b^2 \\ 2ac & a^2+2bc & 2ab \\ c^2 & 2ac & a^2+bc \\ \end{pmatrix}
+~~~
+
+Mathematica enthält eine Vielzahl von Funktionen, um Matrizen zu erzeugen, etwa eine Hilbert-Matrix oder eine Hankel-Matrix, und solche, um Matrizen zu manipulieren, zum Beispiel auch exotische, wie die, die einer Matrix Zeilen/Spalten oder den Teil oberhalb/unterhalb der Diagonalen entnehmen.
+
+## Matrizen in Maple
+
+In der Computeralgebrasystem Maple wird eine Matrix als zweidimensionales Datenfeld mit Zeilen- und Spaltenindizes dargestellt, die von 1 aus indiziert werden. Matrizen können entweder direkt als zweidimensionales Datenfeld mit dem Befehl array oder mit dem Befehl matrix des Pakets für lineare Algebra linalg eingegeben werden. Das Paket für lineare Algebra ist speziell für das Rechnen mit Vektoren und Matrizen bestimmt. Beispielsweise erstellt der Befehl array(1..m,1..n) eine leere (m x n)-Matrix und der Befehl array(1..10,1..10,identity) eine (10 x 10)-Einheitsmatrix. Spezielle Funktionen erlauben es, bestimmte Eigenschaften der Matrix abzufragen: Ist die Matrix symmetrisch, antisymmetrisch, diagonal, dünn besetzt? Das Paket für lineare Algebra enthält außerdem eine Reihe von Befehlen, um spezielle Matrizen zu erzeugen, zum Beispiel eine Bezout-, Hilbert-, Jacobi-, Sylvester-, Toeplitz- oder Vandermonde-Matrix.
+
+Die Syntax von Maple ist benutzerfreundlich. Die Eingabe eines Befehls wird mit der Taste Enter abgeschlossen und nicht, wie im Fall von Mathematica, mit der Tastenkombination Shift+Enter. Hier drei Eingabemöglichkeiten einer Matrix in Maple:
+
+> FeldX:=array([[a,b,0],[c,a,b],[0,c,a]]);
+
+oder
+
+> FeldX:=array(1..3,1..3,[[a,b,0], [c,a,b], [0,c,a]]);
+
+oder
+
+> FeldX:=linalg[matrix](3,3,[a,b,0, c,a,b, 0,c,a]);
+
+Die Ausschrift nach Drücken der Taste Enter ist für alle drei Eingabevarianten gleich:
+
+~~~
+FeldX:= \begin{bmatrix} a & b & 0 \\ c & a & b \\ 0 & c & a \\ \end{bmatrix}
+~~~
+
+Für die Multiplikation des Felds FeldX mit sich selbst sieht die Syntax so aus:
+
+> evalm(FeldX &* FeldX);
+
+Das Ergebnis ist
+
+~~~
+\begin{bmatrix} a^2+bc & 2ab & b^2 \\ 2ca & 2bc+a^2 & 2ab \\ c^2 & 2ca & a^2+bc \\ \end{bmatrix}.
+~~~
+
+Der Befehl evalm interpretiert den Operator &* als den Matrixmultiplikationsoperator.
+
+## Matrizen in Mathcad
+
+Mathcad ist ein kommerzielles Computeralgebrasystem, das ursprünglich von der Firma Mathsoft für rein numerische Berechnungen entwickelt wurde. Für symbolische Berechnungen wird seit der Version 3 (1991) eine Minimalvariante des Computeralgebrasystems Maple verwendet. Die Stärke von Mathcad liegt darin, dass die Eingabe von Formeln, der Arbeitsablauf und die Dokumentation dem normalen Arbeitsablauf von Technikern, Wirtschafts- und Naturwissenschaftlern angepasst wurden. So gibt es zum Beispiel für Matrizen eine eigene Symbolleiste mit einer Matrixschablone (Platzhalter), so dass keine programmspezifische Syntax für die Eingabe von Matrizen erlernt werden muss, wie dies bei den Programmen Mathematica und Maple der Fall ist. Auch das Erlernen einer Programmiersprache ist nicht erforderlich.
+
+Die Symbolleiste Matrix von Mathcad vereinfacht außerdem
+
+Eine Besonderheit aus physikalischer Sicht ist, dass Mathcad Einheitensysteme verwenden und umrechnen kann. Aufgrund des Kompromisses zwischen einfacher Bedienung und mathematischer Leistungsfähigkeit wird das Programm auch häufig in Schulen eingesetzt.
+
+# Matrizen in Auszeichnungssprachen
+
+In den Auszeichnungssprachen geht es nicht darum, mit Matrizen zu rechnen, sondern sie zunächst unabhängig von ihrer grafischen Darstellung in ihrer logischen Struktur zu speichern, um sie dann wie gewohnt auf dem Bildschirm darstellen und ausdrucken zu können.
+
+## Matrizen in TeX
+
+Die Auszeichnungssprache TeX (englisch TeX-Markup) wird unter anderem in der Wikipedia für Formeln verwendet. Die folgende Tabelle zeigt eine Matrix in dieser Auszeichnungssprache, links die Eingabe, rechts das Ergebnis nach dem Rendern:
+
+Das Tag-Paar <math> ... </math> eröffnet den Math-Modus für Formeln und schließt ihn ab. \\begin\{pmatrix\} ... \\end\{pmatrix\} kennzeichnet, dass eine Matrix dargestellt werden soll, die von runden Klammern (englisch parentheses) umschlossen ist. Der Übergang zum nächsten Matrixelemente der Zeile wird durch das Et-Zeichen & und der Zeilenwechsel durch das Zeichenpaar \\\\ bewirkt.
+
+Die in der Wikipedia verwendete Syntax unterscheidet sich geringfügig von der originalen Auszeichnungssprache TeX, die für den Buchdruck gedacht ist. In Letzterer sähe das Beispiel so aus:
+
+Das Tag \\cr steht für den Zeilenwechsel (englisch carriage return).
+
+## Matrizen in Wikitext
+
+Aber auch ohne den Math-Modus lassen sich in der Auszeichnungssprache Wikitext (englisch wiki markup) mittels Tabellen matrixähnliche Strukturen erzeugen, wie sie zum Beispiel im Artikel Falksches Schema für die Matrizenmultiplikation verwendet werden. Die folgende Tabelle zeigt eine einfache Tabelle in der Auszeichnungssprache Wikitext:
+
+In dieser Auszeichnungssprache werden andere Zeichen für das Springen von Zelle zu Zelle (Element zu Element) und für den Zeilenumbruch verwendet als im Math-Modus. Dies zeigt, dass die verwendeten Zeichen keiner tieferen Logik folgen, sondern auf die Intentionen der ursprünglichen Entwickler zurückgehen.
+
+## Matrizen in MathML
+
+Die Mathematical Markup Language (MathML) ist eine weitere Auszeichnungssprache zur Darstellung mathematischer Formeln. Sie gehört zur Familie der XML-Sprachen. MathML wurde ursprünglich als universelle Spezifikation für Browser, Office-Suiten, Computeralgebrasysteme, EPUB-Reader und LaTeX-basierte Generatoren entwickelt. Die Matrix des Beispiels wird in MathML in folgender Syntax formuliert:
+
+Die Bedeutung der Tags dürfte selbsterklärend sein. Browser wie Firefox und Safari unterstützten eine Teilmenge von MathML, das sogenannte MathML Core.

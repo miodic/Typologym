@@ -1,0 +1,303 @@
+# The articles of the corpus, one per line: `topic: English Wikipedia title`.
+# The German article comes through the language link of the English one.
+
+biology: Photosynthesis
+biology: DNA
+biology: Evolution
+biology: Cell (biology)
+biology: Gene
+biology: Protein
+biology: Enzyme
+biology: Chromosome
+biology: Mitosis
+biology: Bacteria
+biology: Species
+biology: Natural selection
+biology: Ecosystem
+biology: Cell membrane
+biology: RNA
+biology: Mutation
+biology: Meiosis
+biology: Fungus
+biology: Plant
+biology: Animal
+biology: Neuron
+biology: Metabolism
+biology: Mitochondria
+biology: Cellular respiration
+biology: Biodiversity
+biology: Ribosome
+biology: Archaea
+biology: Eukaryote
+biology: Cell nucleus
+biology: Chloroplast
+biology: Genetics
+biology: Allele
+biology: Genome
+biology: Genetic code
+biology: Transcription (biology)
+biology: Translation (biology)
+biology: Lipid
+biology: Carbohydrate
+biology: Amino acid
+biology: Taxonomy (biology)
+biology: Ecology
+biology: Biome
+biology: Symbiosis
+biology: Insect
+biology: Mammal
+biology: Vertebrate
+biology: Flower
+biology: Seed
+biology: Adenosine triphosphate
+biology: Homeostasis
+biology: Algae
+physics: Black hole
+physics: Entropy
+physics: Atom
+physics: Electron
+physics: Force
+physics: Energy
+physics: Gravity
+physics: Light
+physics: Electromagnetism
+physics: Thermodynamics
+physics: Quantum mechanics
+physics: Theory of relativity
+physics: Mass
+physics: Momentum
+physics: Acceleration
+physics: Newton's laws of motion
+physics: Wave
+physics: Sound
+physics: Temperature
+physics: Electric charge
+physics: Photon
+physics: Sun
+physics: Star
+physics: Galaxy
+physics: Big Bang
+physics: Proton
+physics: Neutron
+physics: Atomic nucleus
+physics: Quark
+physics: Neutrino
+physics: Standard Model
+physics: Velocity
+physics: Speed of light
+physics: Pressure
+physics: Heat
+physics: Friction
+physics: Supernova
+physics: Electric current
+physics: Voltage
+physics: Radioactive decay
+physics: Nuclear fission
+physics: Nuclear fusion
+physics: Frequency
+physics: Optics
+physics: Refraction
+physics: Planet
+physics: Solar System
+physics: Moon
+physics: Universe
+physics: Dark matter
+chemistry: Periodic table
+chemistry: Chemical element
+chemistry: Molecule
+chemistry: Ion
+chemistry: Chemical compound
+chemistry: Chemical bond
+chemistry: Covalent bond
+chemistry: Chemical reaction
+chemistry: Acid
+chemistry: Redox
+chemistry: Catalysis
+chemistry: Isotope
+chemistry: Water
+chemistry: Oxygen
+chemistry: Carbon
+chemistry: Hydrogen
+chemistry: Metal
+chemistry: Salt (chemistry)
+chemistry: Base (chemistry)
+chemistry: PH
+chemistry: Organic chemistry
+chemistry: Mole (unit)
+chemistry: Polymer
+chemistry: Solution (chemistry)
+chemistry: Ionic bonding
+chemistry: Hydrogen bond
+chemistry: Electronegativity
+chemistry: Ammonia
+chemistry: Chemical equilibrium
+chemistry: Mixture
+chemistry: Stoichiometry
+chemistry: Oxidation state
+chemistry: Electrolysis
+chemistry: Inorganic chemistry
+chemistry: Hydrocarbon
+chemistry: Alcohol (chemistry)
+chemistry: Benzene
+chemistry: Nitrogen
+chemistry: Iron
+chemistry: Noble gas
+chemistry: Halogen
+chemistry: Alkali metal
+chemistry: Atomic orbital
+chemistry: State of matter
+chemistry: Crystal
+chemistry: Combustion
+chemistry: Distillation
+chemistry: Carbon dioxide
+chemistry: Chemical formula
+earth-science: Plate tectonics
+earth-science: Earth
+earth-science: Atmosphere of Earth
+earth-science: Weather
+earth-science: Climate
+earth-science: Ocean
+earth-science: Mineral
+earth-science: Rock (geology)
+earth-science: Erosion
+earth-science: Volcano
+earth-science: Earthquake
+earth-science: Mountain
+earth-science: River
+earth-science: Glacier
+earth-science: Soil
+earth-science: Water cycle
+earth-science: Sedimentary rock
+earth-science: Igneous rock
+earth-science: Continent
+earth-science: Desert
+earth-science: Cloud
+earth-science: Wind
+earth-science: Fossil
+earth-science: Ice age
+earth-science: Geology
+earth-science: Geologic time scale
+earth-science: Metamorphic rock
+earth-science: Rock cycle
+earth-science: Magma
+earth-science: Weathering
+earth-science: Fault (geology)
+earth-science: Pangaea
+earth-science: Tsunami
+earth-science: Cave
+earth-science: Valley
+earth-science: Island
+earth-science: Lake
+earth-science: Groundwater
+earth-science: Tide
+earth-science: Ocean current
+earth-science: Meteorology
+earth-science: Precipitation
+earth-science: Thunderstorm
+earth-science: Tornado
+earth-science: Tropical cyclone
+earth-science: Ozone layer
+earth-science: Greenhouse effect
+earth-science: Carbon cycle
+earth-science: Climate change
+mathematics: Pythagorean theorem
+mathematics: Prime number
+mathematics: Set (mathematics)
+mathematics: Real number
+mathematics: Function (mathematics)
+mathematics: Logarithm
+mathematics: Geometry
+mathematics: Matrix (mathematics)
+mathematics: Probability
+mathematics: Algebra
+mathematics: Derivative
+mathematics: Integral
+mathematics: Integer
+mathematics: Rational number
+mathematics: Complex number
+mathematics: Polynomial
+mathematics: Triangle
+mathematics: Circle
+mathematics: Pi
+mathematics: Trigonometry
+mathematics: Mathematical proof
+mathematics: Group (mathematics)
+mathematics: Equation
+mathematics: Vector space
+mathematics: Graph theory
+mathematics: Natural number
+mathematics: Fraction
+mathematics: Arithmetic
+mathematics: Addition
+mathematics: Multiplication
+mathematics: Exponentiation
+mathematics: Square root
+mathematics: 0
+mathematics: Infinity
+mathematics: Sequence
+mathematics: E (mathematical constant)
+mathematics: Differential equation
+mathematics: Linear algebra
+mathematics: Number theory
+mathematics: Combinatorics
+mathematics: Topology
+mathematics: Fractal
+mathematics: Statistics
+mathematics: Normal distribution
+mathematics: Angle
+mathematics: Polygon
+mathematics: Sphere
+mathematics: Cartesian coordinate system
+mathematics: Axiom
+mathematics: Mathematical logic
+computer-science: Turing machine
+computer-science: Compiler
+computer-science: Quicksort
+computer-science: Computer
+computer-science: Central processing unit
+computer-science: Operating system
+computer-science: Programming language
+computer-science: Algorithm
+computer-science: Data structure
+computer-science: Sorting algorithm
+computer-science: Database
+computer-science: Computer network
+computer-science: Cryptography
+computer-science: Internet
+computer-science: World Wide Web
+computer-science: Software
+computer-science: Bit
+computer-science: Boolean algebra
+computer-science: Artificial intelligence
+computer-science: Machine learning
+computer-science: Recursion (computer science)
+computer-science: Hash function
+computer-science: Binary search
+computer-science: Linked list
+computer-science: Computational complexity theory
+computer-science: Source code
+computer-science: Computer science
+computer-science: Computer programming
+computer-science: Logic gate
+computer-science: Integrated circuit
+computer-science: Random-access memory
+computer-science: File system
+computer-science: Graphical user interface
+computer-science: Assembly language
+computer-science: Object-oriented programming
+computer-science: Functional programming
+computer-science: Array (data structure)
+computer-science: Stack (abstract data type)
+computer-science: Queue (abstract data type)
+computer-science: Regular expression
+computer-science: Big O notation
+computer-science: Lambda calculus
+computer-science: Formal language
+computer-science: Finite-state machine
+computer-science: Information theory
+computer-science: Neural network (machine learning)
+computer-science: Public-key cryptography
+computer-science: Internet protocol suite
+computer-science: Computer security
+computer-science: Computer graphics
+computer-science: Unicode

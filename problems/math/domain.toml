@@ -1,0 +1,7 @@
+id = "math"
+name.de = "Mathematik"
+name.en = "Math"
+description.de = "Kleine Rechenaufgaben: Flächen, Folgen, Teiler und Primzahlen."
+description.en = "Small arithmetic tasks: areas, sequences, divisors, and primes."
+license = "MIT OR Apache-2.0"
+license_url = "https://opensource.org/licenses/MIT"

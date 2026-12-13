@@ -1,0 +1,456 @@
+title: Kugel
+qid: Q12507
+lang: de
+topic: mathematics
+revision: 269565817
+url: https://de.wikipedia.org/wiki/Kugel
+license: CC BY-SA 4.0
+
+Eine Kugel ist in der Geometrie die Kurzbezeichnung für Kugelfläche bzw. Kugelkörper.
+
+# Differenzierung zwischen Kugelfläche und Kugelkörper
+
+Die Kugelfläche, auch Kugeloberfläche oder Sphäre, ist die bei der Drehung einer Kreislinie um einen Kreisdurchmesser entstehende Fläche. Sie ist eine Rotationsfläche sowie eine spezielle Fläche zweiter Ordnung und wird beschrieben als die Menge (der geometrische Ort) aller Punkte im dreidimensionalen euklidischen Raum, die den gleichen Abstand $r$ von einem festen Punkt des Raumes haben. Der feste Punkt wird als Mittelpunkt oder Zentrum der Kugel bezeichnet, die Zahl $r$ als Radius der Kugel. Die Kugelfläche teilt den Raum in zwei getrennte offene Untermengen, von denen genau eine konvex ist. Diese Menge heißt das Innere der Kugel. Die Vereinigungsmenge einer Kugelfläche und ihres Inneren wird Kugelkörper oder Vollkugel (auch Ball) genannt.
+
+Sowohl Kugelfläche als auch Kugelkörper werden oft kurz als Kugel bezeichnet, wobei aus dem Zusammenhang klar sein muss, welche der beiden Bedeutungen gemeint ist.
+
+Eine Kugelfläche mit Mittelpunkt ($x_M, y_M, z_M$) und Radius $r$ ist die Menge aller Punkte ($x, y, z$), für welche die Gleichung
+
+~~~
+(x - x_M)^2 + (y - y_M)^2 + (z - z_M)^2 = r^2
+~~~
+
+erfüllt ist.
+
+In Vektorschreibweise mit $\vec{x} = \begin{pmatrix}x \\ y \\ z\end{pmatrix}$, $\vec{m} = \begin{pmatrix}x_M \\ y_M \\ z_M\end{pmatrix}$:
+
+~~~
+(\vec x - \vec m) \cdot (\vec x - \vec m) = r^2
+~~~
+
+~~~
+(\vec x - \vec m)^2 = r^2
+~~~
+
+~~~
+|\vec x - \vec m|^2 = r^2
+~~~
+
+~~~
+|\vec x - \vec m| = r
+~~~
+
+Die Punkte auf der Kugelfläche mit dem Radius $r$ und dem Zentrum im Ursprung können durch Kugelkoordinaten wie folgt parametrisiert werden:
+
+~~~
+x = r \cdot \sin \theta \cdot \cos \varphi
+y = r \cdot \sin \theta \cdot \sin \varphi
+z = r \cdot \cos \theta
+~~~
+
+mit $0 \le \theta \le \pi$ und $0 \le \varphi < 2 \pi$.
+
+# Kurven auf einer Kugel
+
+## Kreise
+
+Ist der Schnitt ein Kreis, so lässt er sich in Parameterform $\;\vec x =(\vec e_0+\vec e_1 \cos t +\vec e_2 \sin t)^T \;$ darstellen: s. Ebene Schnitt eines Ellipsoids.
+
+Allerdings kann eine Kugel auch kompliziertere Flächen in einem Kreis schneiden:
+
+Im Bild schneidet eine Kugel einen Zylinder in zwei Kreisen. Wäre der Radius des Zylinders gleich dem Kugelradius, bestünde der Schnitt aus einem Berührkreis. Ein Rotations-Ellipsoid mit demselben Mittelpunkt wie die Kugel und dem Kugelradius als großer Halbachse würde die Kugel in zwei Punkten (Scheiteln) berühren.
+
+Diese Eigenschaft wird in der darstellenden Geometrie zur Konstruktion von Punkten der Schnittkurve von Rotationsflächen verwendet (siehe Hilfskugelverfahren.)
+
+## Clelia-Kurven
+
+Ist die Kugel in Parameterform
+
+~~~
+\vec x=(r\cos \theta \cos\varphi, r\cos\theta \sin\varphi, r\sin\theta)^T
+~~~
+
+gegeben, so erhält man Clelia-Kurven, wenn man
+
+setzt. Spezialfälle davon sind: vivianische Kurven ($c=1$) und Kugelspiralen ($c>2$).
+
+## Loxodrome
+
+Die Kurve auf der Erdkugel, welche die Meridiane (Längskreise) immer unter dem gleichen Winkel schneidet, ist eine Loxodrome. Sie schlingt sich spiralartig um die Pole, die ihre beiden asymptotischen Punkte sind, d. h. sie enthält nicht die Pole. Sie ist keine Kugelspirale im obigen Sinne. Es besteht kein einfacher Zusammenhang zwischen den Winkeln $\varphi$ und $\theta$.
+
+## Schnitte mit anderen Quadriken
+
+Wird eine Kugel von einer anderen Quadrik (Zylinder, Kegel, ...) geschnitten, so entstehen Schnittkurven.
+
+Die Schnittkurve der Kugel mit der Gleichung $x^2+y^2+z^2 = r^2$ und dem Zylinder mit der Gleichung $(y-y_0)^2+z^2 = a^2$ besteht aus den Lösungen des nichtlinearen Gleichungssystems
+
+~~~
+x^2+y^2+z^2-r^2=0
+(y-y_0)^2+z^2-a^2=0\ .
+~~~
+
+(s. implizite Kurve, Bild)
+
+# Formeln
+
+## Volumen
+
+Das Kugelvolumen ist der Rauminhalt einer Kugel, der durch die Kugeloberfläche begrenzt wird.
+
+Nach einer Überlegung des griechischen Mathematikers Archimedes gibt es zu einer Halbkugel mit Radius $r$ einen Vergleichskörper, dessen Volumen mit dem der Halbkugel übereinstimmt, aber einfach zu berechnen ist. Dieser Vergleichskörper entsteht dadurch, dass man aus einem Zylinder (genauer: einem geraden Kreiszylinder) mit Grundflächenradius $r$ und Höhe $r$ einen Kegel (genauer: einen geraden Kreiskegel) mit Grundflächenradius $r$ und Höhe $r$ entfernt.
+
+Zum Nachweis, dass die Halbkugel und der Vergleichskörper gleiches Volumen haben, kann man das Prinzip von Cavalieri heranziehen. Dieses Prinzip beruht auf der Idee, die betrachteten Körper in unendlich viele Scheiben infinitesimaler (unendlich kleiner) Dicke zu zerlegen. (Eine Alternative zu diesem Verfahren wäre die Anwendung der Integralrechnung.) Nach dem erwähnten Prinzip untersucht man für beide Körper die Schnittflächen mit den Ebenen, die zur jeweiligen Grundfläche parallel sind und von dieser einen vorgegebenen Abstand $h$ haben.
+
+Im Falle der Halbkugel ist die Schnittfläche eine Kreisfläche. Der Radius $s$ dieser Kreisfläche ergibt sich aus dem Satz des Pythagoras:
+
+~~~
+s^2 + h^2 = r^2
+~~~
+
+Damit erhält man für den Inhalt der Schnittfläche
+
+~~~
+A_1 = \pi s^2 = \pi (r^2 - h^2) = \pi r^2 - \pi h^2
+~~~
+
+Im Falle des Vergleichskörpers ist die Schnittfläche dagegen ein Kreisring mit Außenradius $r$ und Innenradius $h$. Der Flächeninhalt dieser Schnittfläche ist demzufolge
+
+~~~
+A_2 = \pi r^2 - \pi h^2
+~~~
+
+Für einen beliebigen Abstand $h$ zur Grundfläche stimmen die beiden Schnittflächen also im Flächeninhalt überein. Damit folgt mit dem Prinzip von Cavalieri, dass die Halbkugel und der Vergleichskörper das gleiche Volumen haben.
+
+Das Volumen des Vergleichskörpers und damit auch der Halbkugel lässt sich nun leicht berechnen:
+
+Man subtrahiert vom Zylindervolumen das Kegelvolumen.
+
+~~~
+V_\text{Zylinder} = \pi r^2 \cdot r = \pi r^3
+V_\text{Kegel} = \frac{1}{3} \pi r^2 \cdot r = \frac{1}{3} \pi r^3
+V_\text{Halbkugel} = V_\text{Vergleichskörper} = \pi r^3 - \frac{1}{3} \pi r^3 = \frac{2}{3} \pi r^3
+~~~
+
+Daher gilt für das Volumen der (Voll-)Kugel:
+
+~~~
+V_\text{Kugel} = 2 \cdot V_\text{Halbkugel} = \frac{4}{3} \pi r^3
+~~~
+
+Die Kugel kann in unendlich viele Pyramiden mit der Höhe $r$ zerteilt werden (Spitzen im Mittelpunkt der Kugel), deren gesamte Grundfläche der Oberfläche der Kugel (siehe weiter unten) entspricht. Damit beträgt das gesamte Volumen aller Pyramiden: $V=\frac{O\,r}{3} = \frac{(4 \pi r^2)r}{3} = \frac{4}{3} \pi r^3$.
+
+Radius im Abstand $x$:
+
+~~~
+s = \sqrt{r^2 - x^2}
+~~~
+
+Kreisfläche im Abstand $x$:
+
+~~~
+A_x = \pi s^2
+~~~
+
+Volumen der Kugel $V$:
+
+~~~
+V = \int_{- r}^r {A_x \,\mathrm dx} = \int_{- r}^r {\pi s^2 \,\mathrm dx} = \int_{-r}^r {\left( {r^2 - x^2 } \right)} \pi \,\mathrm dx = \int_{-r}^r \pi {r^2} \,\mathrm dx - \int_{-r}^r \pi {x^2 } \,\mathrm dx
+~~~
+
+~~~
+V = \pi r^2 \left[ x \right]_{-r}^r - \frac{1}{3}\pi \left[ {x^3 } \right]_{-r}^r
+~~~
+
+~~~
+V = \pi r^2 \left[ r - (-r)\right] - \frac{1}{3}\pi \left[r^3-(-r)^3\right] = 2\pi r^3 - \frac{2}{3}\pi r^3 = \frac{4}{3}\pi r^3
+~~~
+
+Auf die gleiche Art kann man das Volumen eines Kugelsegments $V_\mathrm{KS}$ der Höhe $h$ berechnen:
+
+~~~
+V_\mathrm{KS} = \int_{r - h}^r {A_x \,\mathrm{d}x} = \pi r^2 \left[x \right]_{r - h}^r - \frac{1}{3}\pi \left[ {x^3 } \right]_{r - h}^r
+~~~
+
+~~~
+V_\mathrm{KS} = \pi r^2 \left[r - (r - h) \right] - \frac{1}{3}\pi \left[r^3 - (r - h)^3 \right] = \pi r^2 h - \frac{1}{3}\pi \left[r^3 - (r^3 - 3r^2 h + 3r h^2 - h^3) \right]
+~~~
+
+~~~
+V_\mathrm{KS} = \pi r^2 h - \pi r^2 h + \pi r h^2 - \frac{1}{3}\pi h^3 = \frac{\pi h^2}{3} (3r - h)
+~~~
+
+Eine Kugel mit Radius $R$, deren Mittelpunkt im Koordinatenursprung liegt, lässt sich durch die Gleichung
+
+~~~
+K: ~ x^2 + y^2 + z^2 \leq R^2
+~~~
+
+beschreiben, wobei $x,\ y,\ z$ die Raumkoordinaten sind.
+
+Über die Integralrechnung lässt sich dieses Problem auf zwei Arten lösen:
+
+Wir parametrisieren die Kugel bis auf eine Lebesgue-Nullmenge durch
+
+~~~
+\begin{pmatrix} x \\ y \\ z \end{pmatrix} = \begin{pmatrix} r ~ \sin\vartheta ~ \cos \varphi \\ r ~ \sin\vartheta ~ \sin\varphi \\ r ~ \cos \vartheta \end{pmatrix} \qquad (0 \le r \le R,\ 0 \leq \vartheta \leq \pi ,\ 0 \leq \varphi \leq 2\pi)
+~~~
+
+Mit der Funktionaldeterminante
+
+~~~
+\det\frac{\partial(x,y,z)}{\partial(r,\vartheta,\varphi)} = r^2 \sin\vartheta
+~~~
+
+ergibt sich das benötigte Volumenelement $\mathrm{d}V$ als
+
+~~~
+\mathrm{d}V = r^2 \sin\vartheta\;\mathrm dr\,\mathrm d\varphi\,\mathrm d\vartheta
+~~~
+
+Das Volumen der Kugel ergibt sich daher als
+
+~~~
+\begin{align} \int_K\mathrm dV &= \int_0^\pi \int_0^{2\pi} \int_0^R r^2 \sin \vartheta\; \mathrm dr\,\mathrm d\varphi\,\mathrm d\vartheta\\ &= \int_0^R r^2 \mathrm dr \int_0^{2\pi} \mathrm d\varphi \int_0^\pi \sin \vartheta\;\mathrm d\vartheta\\ &= \frac{R^3}{3}\cdot 2\pi \cdot 2\\ &= \frac{4}{3}\pi R^3.\\ \end{align}
+~~~
+
+Eine weitere Möglichkeit besteht über die Polarkoordinaten:
+
+~~~
+\begin{align} \int_K \!\mathrm dV &= \iint\limits_{x^2 + y^2 \leq R^2}\left(\int\limits_{-\sqrt{R^2 - x^2 - y^2}}^{\sqrt{R^2 - x^2 - y^2}}\mathrm dz\right)\mathrm dy\,\mathrm dx\\ &= \iint\limits_{x^2 + y^2 \leq R^2}2\sqrt{R^2 - x^2 - y^2}\,\mathrm dy\,\mathrm dx. \end{align}
+~~~
+
+Nun wird das kartesische Koordinatensystem in das Polarkoordinatensystem transformiert, was bedeutet, dass die Integration nach dem "Wechsel" des Koordinatensystems mittels der Variablen $\,\!\varphi$ und $\,\! r$ fortgeführt wird, anstatt wie zuvor durch $\,\! x$ und $\,\! y$. Motivation dieser Transformation ist die erhebliche Vereinfachung der Rechnung im weiteren Verlauf. Für das Differential bedeutet das: $\mathrm dy \,\mathrm dx\;\xrightarrow{\text{wird zu}}\;r\,\mathrm dr\,\mathrm d\varphi$ (Stichwort: Flächenelement)
+
+~~~
+\begin{align} \int_K \!\mathrm dV &= \int\limits_0^{2\pi}\int\limits_0^R 2\sqrt{R^2 - r^2} \;r\,\mathrm dr\,\mathrm d\varphi\\ &= 2\pi\int\limits_0^R 2\sqrt{R^2 - r^2}\;r\,\mathrm dr\\ &= 2\pi (-1) \frac{2}{3} \left[\sqrt{(R^2 - r^2)^3}\right]_{r = 0}^R\\ &= \frac{4}{3}\pi R^3. \end{align}
+~~~
+
+Weiterer Weg mit Hilfe der Formel für Rotationskörper
+
+Lässt man ein Flächenstück um eine feste Raumachse rotieren, erhält man einen Körper mit einem bestimmten Volumen. Bei einer Kreisfläche entsteht so eine Kugel. Anschaulich kann man sich das als eine rotierende Münze vorstellen.
+
+Die allgemeine Formel für Rotationskörper, die um die x-Achse rotieren, ergibt
+
+~~~
+V = \pi \int_ {a}^b [f(x)]^2\mathrm{d}x = \pi \int_ {a}^b y^2\,\mathrm{d}x
+~~~
+
+Die Gleichung für den Kreis ist
+
+~~~
+(x-x_M)^2 + (y-y_M)^2 = r^2
+~~~
+
+mit Mittelpunkt
+
+~~~
+M=\begin{pmatrix} x_M \\ y_M \end{pmatrix}=\begin{pmatrix} 0 \\ 0 \end{pmatrix}
+~~~
+
+Eingesetzt in die Gleichung für den Kreis erhalten wir
+
+~~~
+x^2 + y^2 = r^2 \Leftrightarrow y^2 = r^2 - x^2
+~~~
+
+Durch Einsetzen in die Formel für Drehkörper um die x-Achse erhält man
+
+~~~
+\begin{align} V_\text{Kugel} &= \pi \int_{-r}^r \left( r^2 - x^2\right)\,\mathrm{d}x\\ &= \pi \left[r^2x - \frac{1}{3} x^3\right]_{-r}^r\\ &= \pi \left(r^3 - \frac{1}{3} r^3\right) - \pi \left(r^2\cdot(-r) - \frac{1}{3}(-r)^3\right)\\ &= \pi \left[\left(\frac{2}{3} r^3\right)-\left(-\frac{2}{3}r^3\right)\right]\\ &= \frac{4}{3}\pi r^3.\\ \end{align}
+~~~
+
+## Oberflächeninhalt
+
+Die Kugeloberfläche ist die zweidimensionale Fläche, die den Rand der Kugel bildet. Sie ist also die Menge aller Punkte, deren Abstand zum Kugelmittelpunkt einen festen Wert $r$ hat. Sie ist eine geschlossene, zweidimensionale Mannigfaltigkeit.
+
+Ihr Flächeninhalt ist ${A} = 4 \pi {r^2}$ und damit gleich groß wie der der Mantelfläche des Kreiszylinders, der die Kugel umhüllt.
+
+Die Kugel hat bei gegebenem Volumen die kleinste Oberfläche - und damit das kleinste A/V-Verhältnis - aller möglichen Körper.
+
+Teilt man eine Kugel auf in:
+
+und lässt man $d$ nach $0$ streben,
+
+Dies wird aus der oberen Zeichnung rechts deutlich: $x$ ist der Abstand des Tangentialpunktes zur Mittelachse. Die Tangente liegt senkrecht zur "Speiche" $r$ und die beiden (rechtwinkligen) Dreiecke sind einander ähnlich. Demnach gilt:
+
+~~~
+c = \frac{r}{x}\ {d}
+~~~
+
+Dies ergibt sich direkt aus der unteren Zeichnung, "Ansicht von oben".
+
+Die Länge multipliziert mit der Breite ist demzufolge stets gleich groß, d. h. alle viereckigen Felder haben denselben Flächeninhalt.
+
+Der Flächeninhalt am Äquator beträgt $d^2$ ($c \cdot d$ wobei $c$ gegen $d$ strebt, da $\frac{r}{x}$ am Äquator schneller gegen $1$ strebt als $d$ gegen $0$).
+
+Da alle Felder also den Inhalt $d^2$ haben und es insgesamt (Anzahl der Felder in horizontaler Richtung multipliziert mit der Anzahl der Felder in vertikaler Richtung, also) $\frac{\text{Umfang}}{{d}} \cdot \frac{\text{Durchmesser}}{{d}} = \frac{2 \pi r \cdot 2 r}{d^2}$ Felder gibt, beträgt der Gesamtflächeninhalt aller Felder: ${A} = {4} \pi {r^2}$.
+
+Eine Kugel kann man sich aus unendlich vielen, infinitesimalen (unendlich kleinen) Pyramiden zusammengesetzt vorstellen. Die Grundflächen dieser Pyramiden ergeben zusammen die Kugeloberfläche; die Höhen der Pyramiden sind jeweils gleich dem Kugelradius $r$. Da das Pyramiden-Volumen durch die Formel $V_P = \tfrac{1}{3}G h$ gegeben ist, gilt eine entsprechende Beziehung für das Gesamtvolumen aller Pyramiden, also das Kugelvolumen:
+
+~~~
+V = \frac{1}{3} A_O r
+A_O
+~~~
+
+Wegen $V = \tfrac{4}{3} \pi r^3$ ergibt sich:
+
+~~~
+\frac{4}{3} \pi r^3 = \frac{1}{3} A_O r
+A_O = 4 \pi r^2
+~~~
+
+Da das Kugelvolumen mit
+
+~~~
+V = \frac{4}{3} \pi r^3
+~~~
+
+definiert ist und andererseits die Oberfläche eine Veränderung des Volumens laut
+
+~~~
+A_O = \frac{\mathrm dV}{\mathrm dr} = 4 \pi r^2
+~~~
+
+ist, ergibt sich die Oberflächenformel sofort aus der Ableitung der Volumenformel.
+
+Aus der ersten Guldin'schen Regel
+
+~~~
+A_O = 2 \pi \int\limits_a^b f(x) \sqrt{1 + (f'(x))^2} \, \mathrm{d}x
+~~~
+
+für die Mantelfläche eines Rotationskörpers ergibt sich:
+
+~~~
+\begin{align} A_O &= 2 \pi \int\limits_{-r}^r \sqrt{r^2 - x^2} \sqrt{1 + \left(\frac{-x}{\sqrt{r^2 - x^2}} \right)^2} \, \mathrm{d}x\\ &= 2 \pi \int\limits_{-r}^r \sqrt{r^2 - x^2} \sqrt{\frac{r^2}{r^2-x^2}} \, \mathrm{d}x \\ &= 2 \pi \int\limits_{-r}^r r \, \mathrm{d}x \\ &= 2 \pi r \int\limits_{-r}^r 1 \, \mathrm{d}x \\ &= 4 \pi r^2 \end{align}
+~~~
+
+Für das Flächenelement auf Flächen $r$ = konstant gilt in Kugelkoordinaten:
+
+~~~
+\mathrm{d}A=r^2 \sin \theta \, \mathrm{d}\theta\, \mathrm{d}\varphi
+~~~
+
+Damit lässt sich die Oberfläche einfach berechnen:
+
+~~~
+\begin{align} A_O &= \int\limits_{0}^{2\pi} \int\limits_{0}^{\pi} 1 \, \mathrm{d}A\\ &= \int\limits_{0}^{2\pi} \int\limits_{0}^{\pi} r^2 \sin \theta \, \mathrm{d}\theta\, \mathrm{d}\varphi \\ &= 2 \pi r^2 \int\limits_{0}^{\pi} \sin \theta \, \mathrm{d}\theta \\ &= 4 \pi r^2 \end{align}
+~~~
+
+# Verallgemeinerung
+
+## Höherdimensionale euklidische Räume
+
+Der Begriff der Kugel lässt sich auf Räume anderer Dimension übertragen. Analog zur dreidimensionalen Vollkugel ist für eine natürliche Zahl $n$ eine $n$-dimensionale Kugel definiert als Menge aller Punkte des $n$-dimensionalen euklidischen Raumes, deren Abstand zu einem gegebenen Punkt (dem Mittelpunkt) kleiner gleich einer positiven reellen Zahl $r$ (dem Radius) ist. Den Rand der $n$-dimensionalen Kugel, also die Menge aller Punkte, deren Abstand vom Mittelpunkt gleich $r$ ist, bezeichnet man als $(n-1)$-dimensionale Sphäre oder kurz $(n-1)$-Sphäre. Wenn man ohne weitere Angaben von der $n$-dimensionalen Kugel spricht, meint man meist die $n$-dimensionale Einheitskugel; in diesem Fall liegt der Mittelpunkt im Ursprung des Koordinatensystems und der Radius ist gleich 1.
+
+Nach dieser Definition ist eine dreidimensionale Kugel also eine gewöhnliche Kugel; ihre Oberfläche entspricht einer 2-Sphäre. Eine zweidimensionale Kugel ist eine Kreisfläche, der zugehörige Kreisrand eine 1-Sphäre. Eine eindimensionale Kugel schließlich ist eine Strecke, wobei die beiden Streckenendpunkte als 0-Sphäre aufgefasst werden können.
+
+Hinweis: Diese Begriffe werden nicht einheitlich verwendet. Sphären im Sinne der hier gegebenen Definition werden zuweilen Kugeln genannt. Außerdem sprechen manche Autoren von $n$-Sphären, wenn sie $(n-1)$-dimensionale Sphären im $n$-dimensionalen Raum meinen.
+
+Das $n$-dimensionale Volumen einer $n$-dimensionalen Kugel mit dem Radius $r$ ist
+
+~~~
+V_n(r)=r^n \frac{\pi^{n/2}}{\Gamma(\frac{n}{2}+1)}
+~~~
+
+Hier ist $\Gamma$ die Gammafunktion, eine kontinuierliche Erweiterung der Fakultät.
+
+Die Schnittfläche einer $n$-dimensionalen Kugel im $n$-dimensionalen euklidischen Raum mit einer $(n-1)$-dimensionalen Hyperebene ist eine $(n-1)$-dimensionale Kugel mit dem Radius $\sqrt{r^2 - x^2}$, wobei $x$ der Abstand der Hyperebene vom Mittelpunkt der Kugel ist. Das Volumen der $n$-dimensionalen Kugel ist daher das Integral über allen parallelen Schnittflächen:
+
+~~~
+V_n(r) = \int_{-r}^{r} V_{n-1} \left(\sqrt{r^2 - x^2}\right) \mathrm{d}x = r^{n-1} \int_{-r}^{r} V_{n-1}\left(\sqrt{1 - \left(\frac{x}{r}\right)^2}\right) \mathrm{d}x
+~~~
+
+Aus der Substitution $t:=\tfrac{x}{r}$ folgt
+
+~~~
+V_n(r) = r^n \int_{-1}^1 V_{n-1} \left(\sqrt{1 - t^2}\right) dt = r^n V_n(1)
+~~~
+
+Also ist das Volumen $V_n(r)$ proportial zu $r^n$. Mit vollständiger Induktion über $n$ folgt, dass das Volumen für alle Dimensionen $n$ proportial zu $r^n$ ist.
+
+Ein Beweis der Rekursionsformel, die das Volumen einer $n$-dimensionalen Kugel mit dem einer $n - 2$-dimensionalen Kugel verknüpft, lässt sich mithilfe der obigen Formel und Integration in Zylinderkoordinaten führen. Man legt eine Ebene durch den Mittelpunkt der Kugel. Sei $r$ der Abstand zwischen einem Punkt in der Ebene und dem Mittelpunkt der Kugel, und $\theta$ der Azimut. Der Schnitt der $n$-dimensionalen Kugel mit der $n - 2$-dimensionalen Ebene, die durch einen festen Radius und einen festen Azimut definiert ist, ergibt eine $n - 2$-dimensionale Kugel mit Radius $\sqrt{r^2 - x^2}$. Das Volumen der Kugel lässt sich daher als iteriertes Integral der Volumina der $n - 2$-dimensionalen Kugeln über die möglichen Radien und Azimute darstellen.
+
+~~~
+\begin{align} V_n(r) = \int_0^{2\pi} \int_0^r V_{n-2}\left(\sqrt{r^2 - x^2}\right) x \, \mathrm dx \, \mathrm d\theta \\ = 2\pi V_{n-2}(r) \int_0^r \left(1 - \left(\frac{x}{r}\right)^2\right)^\frac{n-2}{2} x \, \mathrm dx \\ \end{align}
+~~~
+
+Das Integral kann durch die Substitution $t := 1 - \left(\tfrac{x}{r}\right)^2$ ausgewertet werden. Dadurch erhält man
+
+~~~
+\begin{align} V_n(r) &= 2\pi V_{n-2}(r) \cdot \left[\frac{1}{\frac{n}{2}}\left(1 - \left(\frac{x}{r}\right)^2\right)^{\frac{n}{2}} x \left(\frac{1}{\frac{-2 \cdot x}{r^2}}\right) \right]_0^r \\ &= 2\pi V_{n-2}(r) \cdot \left[-\frac{x^2}{n}\left(1 - \left(\frac{x}{r}\right)^2\right)^{\frac{n}{2}}\right]_0^r \\ &= \frac{2\pi r^2}{n} V_{n-2}(R) \\ \end{align}
+~~~
+
+Ebenso lässt sich die Volumenformel mit vollständiger Induktion beweisen. Die Induktionsanfangsfälle sind die 0-dimensionale Kugel und die 1-dimensionale Kugel, deren Existenz sich direkt mit $\Gamma(1) = 1$ und $\Gamma\left(\tfrac{3}{2}\right) = \tfrac{1}{2} \cdot \Gamma\left(\tfrac{1}{2}\right) = \tfrac{\sqrt{\pi}}{2}$ überprüfen lässt. Der Induktionsschritt ist analog, nur dass anstelle der Proportionalität der Volumina der $n - 2$-dimensionalen Kugeln die Induktionsvoraussetzung angewendet wird.
+
+Den $(n-1)$-dimensionalen Inhalt der $(n-1)$-dimensionalen Oberfläche, also der $(n-1)$-Sphäre erhält man durch Ableitung des Volumens nach dem Radius:
+
+~~~
+O_n(r)=n r^{n-1} \frac{\pi^{n/2}}{\Gamma(\frac{n}{2}+1)} = 2 r^{n-1} \frac{\pi^{n/2}}{\Gamma(\frac{n}{2})}
+~~~
+
+Für eine Einheitskugel in $n$ Dimensionen findet man also folgende Volumen und Oberflächeninhalte:
+
+Eine $n$-Sphäre ist ein Beispiel einer kompakten $n$-Mannigfaltigkeit.
+
+## Metrische Räume
+
+Den Begriff der Kugel kann man auf alle Räume verallgemeinern, in denen man einen Abstandsbegriff hat (also auf alle metrischen Räume).
+
+Ist $(X,d)$ ein metrischer Raum, $a \in X$ und $r \in \R$, $r > 0$, so nennt man
+
+~~~
+B(a,r) = \{ x \in X \mid d(a,x) < r\}
+~~~
+
+die offene Kugel mit Mittelpunkt $a$ und Radius $r$. Die Menge:
+
+~~~
+\overline B(a,r) = \{ x \in X \mid d(a,x) \le r\}
+~~~
+
+heißt abgeschlossene Kugel.
+
+Manche Autoren schreiben auch $U(a,r)$ für die offenen und $B(a,r)$ für die abgeschlossenen Kugeln. Andere Schreibweisen für die offenen Kugeln sind $B_r(a)$ und $U_r(a)$.
+
+# Dichteste Kugelpackung
+
+Die dichteste Kugelpackung ist diejenige gegenseitige Anordnung gleich großer Kugeln, die den kleinsten Raum beansprucht. Der leere Raum zwischen den dichtest gepackten Kugeln nimmt nur etwa 26 % des Gesamtraumes ein, bzw. die Packungsdichte beträgt etwa 74 %:
+
+~~~
+\frac{\pi}{3\sqrt 2} \approx 0{,}74048 \approx 74\,\%
+~~~
+
+Diese Anordnung kann auf zweierlei Art beschrieben werden: Sie besteht aus ebenen Schichten aus sich berührenden Kugeln,
+
+von denen jede von sechs benachbarten Kugeln und von je drei Kugeln aus der Schicht darüber und aus der darunter berührt wird, oder von denen jede von vier benachbarten Kugeln und von je vier Kugeln aus der Schicht darüber und aus der darunter berührt wird.
+
+Die erste der beiden Beschreibungen ist die bevorzugt gebrauchte. Die darin enthaltene Schicht wird als hexagonale (regelmäßig sechseckige) Kugel-Schicht, die im zweiten Fall als tetragonale (quadratische) Kugel-Schicht bezeichnet.
+
+# Symbolik
+
+Die Kugelform gilt seit altersher als "vollkommene Form". Erst seit dem Aufkommen der Drechseltechniken war sie - zumindest aus Holz oder weichem Stein - nahezu perfekt herzustellen. Später wurde sie zu einem Sinnbild der Unendlichkeit (manchmal auch des Kosmos). Mit dem Aufkommen von Feuerwaffen wurden Kanonen- und Gewehrkugeln immer mehr auch zu einem Inbegriff von Stärke und Macht (siehe auch: Kugel (Heraldik)). Im Bereich der Waffentechnik benutzt man den Begriff Kugel auch heute noch für Büchsenmunition, obwohl diese oft nicht mehr die geometrische Form einer Kugel aufweisen.
+
+# Anwendungsbeispiele
+
+## Erde, Mond und Mars
+
+Die Erde, der Mond und der Mars haben annähernd die Form einer Kugel.
+
+Die Erde hat den mittleren Durchmesser 12742 km, also den mittleren Radius $r = 6371 \, \mathrm{km}$. Die Masse der Erde beträgt etwa 5,9724 {·} 10^24 kg. Daraus ergibt sich mithilfe der oben genannten Formeln für das Volumen, die mittlere Dichte und die Oberfläche:
+
+Die Erde hat also im Durchschnitt eine etwa fünfeinhalb Mal so hohe Dichte wie Wasser unter Standardbedingungen.
+
+Der Mond hat den mittleren Durchmesser 3474 km, also den mittleren Radius $r = 1737 \, \mathrm{km}$. Die Masse des Mondes beträgt etwa 7,346 {·} 10^22 kg. Daraus ergibt sich:
+
+Der Mond hat also im Durchschnitt eine gut 3,3 Mal so hohe Dichte wie Wasser unter Standardbedingungen.
+
+Der Mars hat den mittleren Durchmesser 6780 km, also den mittleren Radius $r = 3390 \, \mathrm{km}$. Die Masse des Mars beträgt etwa 6,417 {·} 10^23 kg. Daraus ergibt sich:
+
+Der Mars hat also im Durchschnitt eine knapp vier Mal so hohe Dichte wie Wasser unter Standardbedingungen.
+
+## Der Fußball und andere Bälle
+
+Ein Fußball ist kugelförmig und hat einen Umfang von etwa 68 Zentimetern, also einen Radius von $r = \frac{68 \, \mathrm{cm}}{2 \cdot \pi} \approx 10{,}8 \, \mathrm{cm}$. Die Masse eines Fußballs beträgt etwa 410 Gramm. Daraus ergibt sich:
+
+Die folgende Tabelle zeigt den Umfang, das Volumen, die Masse und die mittlere Dichte (ungefähre Werte) von verschiedenen Bällen im Vergleich:

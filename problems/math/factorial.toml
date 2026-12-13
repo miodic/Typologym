@@ -1,0 +1,32 @@
+id = "factorial"
+domain = "math"
+title.de = "Fakultät"
+title.en = "Factorial"
+task.de = "Gib die Fakultät von `n` zurück, also das Produkt 1 · 2 · … · n. Die Fakultät von 0 ist 1."
+task.en = "Return the factorial of `n`, the product 1 · 2 · … · n. The factorial of 0 is 1."
+difficulty = 1
+function = "factorial"
+params = ["n"]
+starter = '''
+def factorial(n):
+    pass
+'''
+target_instructions = 300
+
+[[tests]]
+args = [0]
+expected = 1
+edge = true
+
+[[tests]]
+args = [1]
+expected = 1
+edge = true
+
+[[tests]]
+args = [5]
+expected = 120
+
+[[tests]]
+args = [20]
+expected = 2432902008176640000

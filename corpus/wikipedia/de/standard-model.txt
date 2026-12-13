@@ -1,0 +1,57 @@
+title: Standardmodell
+qid: Q18338
+lang: de
+topic: physics
+revision: 269067689
+url: https://de.wikipedia.org/wiki/Standardmodell
+license: CC BY-SA 4.0
+
+Das Standardmodell der Elementarteilchenphysik (auch Standardmodell der Teilchenphysik, kurz Standardmodell (SM)) fasst die wesentlichen Erkenntnisse der Teilchenphysik nach heutigem Stand zusammen. Es beschreibt alle bekannten Elementarteilchen und die wichtigen Wechselwirkungen zwischen ihnen: die starke Wechselwirkung, beschrieben durch die Quantenchromodynamik, die schwache Wechselwirkung und die elektromagnetische Wechselwirkung, vereinheitlicht beschrieben durch die Elektroschwache Wechselwirkung. Nur die (vergleichsweise sehr schwache) Gravitation wird nicht berücksichtigt.
+
+In theoretischer Hinsicht ist das Standardmodell eine Quantenfeldtheorie. Seine fundamentalen Objekte sind daher Felder, die nur in diskreten Paketen verändert werden; diese diskreten Pakete entsprechen den beobachtbaren Teilchen. Das Standardmodell ist so gebaut, dass seine Teilchen und Felder die Gesetze der speziellen Relativitätstheorie und der Quantenmechanik erfüllen.
+
+Viele Voraussagen des Standardmodells wurden durch Experimente der Teilchenphysik bestätigt, und keine wurde widerlegt. Insbesondere sagte das Modell bis dahin unbekannte Elementarteilchen voraus, deren Existenz dann erfolgreich nachgewiesen wurde und deren gemessenen quantitativen Eigenschaften sehr gut mit der Theorie übereinstimmen. Ein besonders deutliches Beispiel für die dabei erzielte Genauigkeit ist der g-Faktor des Elektrons.
+
+Es gibt dennoch Gründe für die Annahme, dass das Standardmodell nur ein Aspekt einer noch umfassenderen Theorie ist. Dunkle Materie und Dunkle Energie werden vom Standardmodell nicht beschrieben. Seine Aussagen führen bei hohen Energien, wie sie beim Urknall auftraten, zu Widersprüchen mit der allgemeinen Relativitätstheorie. Es enthält 18 freie Parameter, deren Werte nicht aus der Theorie hervorgehen, sondern anhand von experimentellen Ergebnissen festgelegt werden müssen. Es gibt zahlreiche Bemühungen, das Standardmodell zu erweitern oder abzulösen.
+
+Auf dem Standardmodell bauen zahlreiche sog. effektive Theorien auf, die für die theoretische Beschreibung der beobachtbaren Phänomene in der Praxis geeigneter sind, zum Beispiel je nach dem gerade interessierenden physikalische Umfeld bei der Beschreibung von Sternen, Flüssigkeiten, Festkörpern, Atomen, Atomkernen etc.
+
+# Wechselwirkungen
+
+Im Standardmodell wird die Wechselwirkung der Materiefelder durch abstrakte (mathematische) Eichsymmetrien beschrieben, wodurch das Standardmodell auch eine Eichtheorie ist. Die Eichgruppen des SMs sind $U(1)_Y$, $SU(2)_L$ und $SU(3)_c$. Die jeweiligen Ladungen dieser Symmetrien sind die (schwache) Hyperladung, der (schwache) Isospin und die Farbladung. Die drei üblicherweise als Wechselwirkungen des Standardmodells aufgezählten Wechselwirkungen (die elektromagnetische Wechselwirkung, die schwache Wechselwirkung und die starke Wechselwirkung) ergeben sich aus diesen Eichgruppen:
+
+# Elementarteilchen
+
+## Fermionen: Materie-Teilchen
+
+Die Fermionen des Standardmodells und nichtelementare Teilchen, die aus ihnen aufgebaut sind, sind per Konvention die Teilchen, die als "Materie" bezeichnet werden. Fermionen, die der Farbwechselwirkung unterliegen, werden "Quarks" genannt; die anderen Fermionen sind "Leptonen" (leichte Teilchen). Sowohl Leptonen als auch Quarks werden aus praktischen Gründen in drei "Generationen" mit je einem Paar Teilchen unterteilt. Die Teilchen eines Paares unterscheiden sich in ihrem Verhalten bezüglich der $SU(2)_L$-Eichgruppe und damit in ihrer elektroschwachen Wechselwirkung - besonders nennenswert ist dabei ihre unterschiedliche elektrische Ladung. Äquivalente Teilchen verschiedener Generationen haben nahezu identische Eigenschaften, der deutlichste Unterschied ist die mit der Generation zunehmende Masse.
+
+## Vektorbosonen: Wechselwirkungs-Teilchen
+
+Die bosonischen Elementarteilchen des Standardmodells unterscheiden sich in ihrem Spin; die Vektorbosonen (Photon, W, Z, Gluon) haben die Spinquantenzahl 1, das Higgs-Boson die Spinquantenzahl 0. Die Existenz der Vektorbosonen ist mathematisch eine notwendige Folge der Eichsymmetrien des Standardmodells. Sie vermitteln die Wechselwirkungen zwischen Teilchen, können aber prinzipiell auch als eigenständige Teilchen auftreten (insbesondere das Photon, das als Elementarteilchen eine "Quantengröße" elektromagnetischer Wellen darstellt).
+
+Die Gluonen sind Eichbosonen und repräsentieren direkt die Freiheitsgrade der Eichgruppe $SU(3)$ der starken Kraft. Die W- und Z-Bosonen und die Photonen hingegen repräsentieren nicht direkt die Freiheitsgrade der übrigen Eichgruppe $SU(2)_L \times U(1)$, werden aber gelegentlich trotzdem als Eichbosonen bezeichnet. Die Vektorbosonen des Standardmodells werden auch "Botenteilchen" oder "Austauschteilchen" genannt.
+
+Im Sektor der Eichfeldtheorien des Standardmodells, die bis auf die U(1) Komponenten nicht-abelsche Eichfeldtheorien sind, bei denen die geladenen Eichbosonen miteinander wechselwirken und die deshalb auf nichtlineare, störungstheoretisch nur in Grenzfällen behandelbare Feldgleichungen führen, spielen topologische Feldanregungen eine Rolle. Sie spielen zum Beispiel als Sphaleron im elektroschwachen Sektor bei der Erklärung der Baryogenese eine Rolle und als Instantonen in der QCD in der Beschreibung des Bereichs, der nicht der Eigenschaft der asymptotischen Freiheit unterliegt. Letzterer tritt in Hochenergiestreuexperimenten auf, das theoretisch ungelöste und schwierig zu behandelnde Problem des Confinement in der QCD (der Tatsache, dass in der gegenwärtigen Phase des Universums nur farbneutrale freie Hadronen vorkommen) liegt aber im nichtstörungstheoretischen Bereich, der entweder mit Simulation über Gittereichtheorien behandelt wird oder analytisch auf Basis von nichtlinearen, störungstheoretisch nicht beschreibbaren Anregungen des Feldes. Deshalb spielen im Standardmodell nicht nur die Elementarteilchen selbst eine Rolle, sondern auch nichtlineare Feldanregungen.
+
+## Higgs-Boson
+
+Das Higgs-Boson ist keine direkte Folge einer Eichsymmetrie, vermittelt daher keine Wechselwirkung im Sinne des Standardmodells und wird daher auch nicht als Austauschteilchen angesehen. Das Higgs-Boson wird jedoch "benötigt", um die elektroschwache $SU(2) \times U(1)$-Symmetrie zu brechen und so sowohl dem Z- als auch den W-Bosonen Masse zu verleihen. Am 4. Juli 2012 wurde in einem Seminar am CERN bekanntgegeben, dass durch Experimente am Large Hadron Collider ein Boson nachgewiesen wurde, das in allen bisher untersuchten Eigenschaften mit dem Higgs-Boson übereinstimmt, was weitere Messungen bestätigen konnten.
+
+# Physikmodelle neben dem Standardmodell
+
+Das Standardmodell der Teilchenphysik kann nahezu alle bisher beobachteten teilchenphysikalischen Beobachtungen erklären. Allerdings ist es unvollständig, da es die gravitative Wechselwirkung nicht beschreibt. Außerdem gibt es auch innerhalb der Teilchenphysik einige offene Fragen, die das Standardmodell nicht lösen kann, wie z. B. das Hierarchieproblem und die Vereinigung der drei Grundkräfte. Auch die inzwischen bestätigte, von Null verschiedene Masse der Neutrinos führt über die Theorie des Standardmodells hinaus.
+
+Es existiert eine Vielzahl alternativer Modelle, aufgrund derer das etablierte Standardmodell lediglich um weitere Ansätze erweitert wird, um einige Probleme besser beschreiben zu können, ohne sein Fundament zu verändern. Die bekanntesten Ansätze für neue Modelle sind Versuche zur Vereinigung der drei im Standardmodell vorkommenden Wechselwirkungen in einer Großen vereinheitlichten Theorie (GUT). Solche Modelle beinhalten häufig auch Supersymmetrie, eine Symmetrie zwischen Bosonen und Fermionen. Diese Theorien postulieren zu jedem Teilchen des Standardmodells Partnerteilchen mit vom Originalteilchen unterschiedlichen Spin, von denen bisher jedoch noch keines nachgewiesen werden konnte. Ein anderer Ansatz zur Erweiterung des Standardmodells ergibt Theorien der Quantengravitation. Solche Ansätze beinhalten beispielsweise die Stringtheorien, die auch GUT-Modelle enthalten, sowie die Schleifenquantengravitation.
+
+Die konkreten Modelle von Erweiterungen des Standardmodells sollten trotz des Namens nicht mit dem Fachbegriff Standardmodellerweiterung (Standard-Model Extension, SME) verwechselt werden. Die Standardmodellerweiterung beschreibt ein allgemeines Schema zur Bewertung von etwaigen Verletzungen von Symmetrien, die für das Standardmodell grundlegend sind, wie CPT und Lorentz-Invarianz.
+
+Zusammenfassend gibt es noch folgende offene Fragen im Standardmodell:
+
+2021 verdichteten sich Hinweise auf Abweichungen vom Standardmodell in Präzisionsexperimenten sowohl am Muon g-2 Experiment des Fermilab (g-Faktor des Muons) als auch bei der Leptonenuniversalität in B-Meson-Zerfällen am LHCb-Experiment am CERN.
+
+Doch 2025 wurde mit verbesserter Methodik eine neue theoretische Berechnung möglich, die nun dem experimentell ermittelten Wert zu entsprechen scheint.
+
+# Trivia
+
+Der bekannte theoretische Physiker und Wissenschaftsjournalist Michio Kaku wird auch für seine pointierten Formulierungen geschätzt. So schreibt er in seinem 2023 erschienenem Buch Wettlauf um die Zukunft im Kapitel Standardmodell der Teilchen: "Es ist eine Theorie, die nur eine Mutter lieben kann. Das ist so, als würde man ein Erdferkel, ein Schnabeltier und einen Wal mit Tesafilm zusammenkleben und es als die beste Schöpfung der Natur bezeichnen, das Endprodukt von Millionen Jahren Evolution. Schlimmer noch: Die Theorie erwähnt weder die Schwerkraft, noch kann sie die dunkle Materie und dunkle Energie erklären, die den größten Teil des bekannten Universums ausmachen."

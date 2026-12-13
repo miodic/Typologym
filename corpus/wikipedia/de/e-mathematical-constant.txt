@@ -1,0 +1,478 @@
+title: Eulersche Zahl
+qid: Q82435
+lang: de
+topic: mathematics
+revision: 272945858
+url: https://de.wikipedia.org/wiki/Eulersche_Zahl
+license: CC BY-SA 4.0
+
+Die Eulersche Zahl, mit dem Symbol $e$ bezeichnet, ist eine mathematische Konstante, die in der gesamten Höheren Mathematik und nicht zuletzt in der Analysis sowie allen damit verbundenen Teilgebieten der Mathematik, besonders in der Differential- und Integralrechnung, aber auch in der Stochastik (Kombinatorik, Normalverteilung), eine zentrale Rolle spielt.
+
+$e$ ist eine transzendente und somit auch irrationale reelle Zahl. Sie ist die Basis des natürlichen Logarithmus und der (natürlichen) Exponentialfunktion. Ihre Darstellung als unendlicher Dezimalbruch ist
+
+~~~
+e
+~~~
+
+In der angewandten Mathematik spielt die Exponentialfunktion und somit $e$ eine wesentliche Rolle bei der Beschreibung von Vorgängen wie dem radioaktiven Zerfall und dem exponentiellen Wachstum.
+
+Es gibt zahlreiche äquivalente Definitionen von $e$, die bekannteste lautet:
+
+~~~
+e = 1 + \frac{1}{1} + \frac{1}{1 \cdot 2} + \frac{1}{1 \cdot 2 \cdot 3} + \frac{1}{1 \cdot 2 \cdot 3 \cdot 4} + \dotsb = \sum_{k=0}^{\infty}{\frac{1}{k!}}
+~~~
+
+Die Zahl wurde nach dem Schweizer Mathematiker Leonhard Euler (1707-1783) benannt, der zahlreiche Eigenschaften von $e$ beschrieb. Gelegentlich wird sie auch nach dem schottischen Mathematiker John Napier als Napiers Konstante (oder Nepersche Konstante) bezeichnet. Sie gehört zu den wichtigsten Konstanten der Mathematik.
+
+# Definition
+
+Die Zahl $e$ wurde von Leonhard Euler durch die folgende Reihe definiert:
+
+~~~
+\begin{align} e &= 1 + \frac{1}{1} + \frac{1}{1 \cdot 2} + \frac{1}{1 \cdot 2 \cdot 3} + \frac{1}{1 \cdot 2 \cdot 3 \cdot 4} + \dotsb \\ &= \frac{1}{0!} + \frac{1}{1!} + \frac{1}{2!} + \frac{1}{3!} + \frac{1}{4!} + \dotsb \\ &= \sum_{k=0}^{\infty}{\frac{1}{k!}} \\ \end{align}
+~~~
+
+Für $k \in \N_0$ ist dabei $k!$ die Fakultät von $k$, also im Falle $k > 0$ das Produkt $k! = 1 \cdot 2 \cdot \ldots \cdot k$ der natürlichen Zahlen von $1$ bis $k$, während $0! := 1$ definiert ist.
+
+Wie schon Euler bewies, erhält man die Eulersche Zahl $e$ auch als funktionalen Grenzwert.
+
+Die Zahl $e$ kann auch als Grenzwert der Folge $(a_n)_{n \in \N}$ mit $a_n := \left(1 + \frac{1}{n}\right)^n$ geschrieben werden:
+
+~~~
+e = \lim_{n\to\infty} \left(1+\frac{1}{n}\right)^n
+~~~
+
+Dem liegt zugrunde, dass
+
+~~~
+e = \exp(1) = e^1
+~~~
+
+gilt, $e$ also der Funktionswert der Exponentialfunktion (oder auch "$e$-Funktion") an der Stelle $1$ ist. Die obige Reihendarstellung von $e$ ergibt sich in diesem Zusammenhang dadurch, dass man die Taylorreihe der Exponentialfunktion um die Entwicklungsstelle $0$ an der Stelle $1$ auswertet.
+
+Ein alternativer Zugang zur Definition der Eulerschen Zahl ist derjenige über Intervallschachtelungen, etwa in der Weise, wie es in Theorie und Anwendung der unendlichen Reihen von Konrad Knopp dargestellt wird. Danach gilt für alle $n \in \N$:
+
+~~~
+\left(1 + \frac{1}{n}\right)^n < e < \left(1 + \frac{1}{n}\right)^{n+1}
+~~~
+
+Die Entstehung der Zahl $e$ lässt sich auch grafisch veranschaulichen. Aus der Abbildung ergibt sich folgender Zusammenhang:
+
+~~~
+\text{blaue Fläche} \le \text{blaue und rote Fläche} \le \text{blaue, rote und grüne Fläche}
+~~~
+
+~~~
+\frac{1}{n} \cdot \frac{n}{n+1} \le \int_1^{1+\frac{1}{n}} \frac{1}{x}\,\mathrm dx \le \frac{1}{n} \cdot 1
+~~~
+
+~~~
+\Leftrightarrow \frac{1}{n} \cdot \frac{n}{n+1} \le \ln \left( 1+\frac{1}{n} \right) \le \frac{1}{n} \cdot 1
+~~~
+
+~~~
+\Leftrightarrow \frac{n}{n+1} \le n \cdot \ln \left( 1+\frac{1}{n} \right) \le 1
+~~~
+
+~~~
+\Leftrightarrow \frac{n}{n+1} \le \ln \left( 1+\frac{1}{n} \right)^n \le 1
+~~~
+
+~~~
+\Leftrightarrow \lim_{n \to \infty} \frac{n}{n+1} \le \lim_{n \to \infty} \left( \ln \left( 1+\frac{1}{n} \right)^n \right) \le 1
+~~~
+
+~~~
+\Leftrightarrow \ln \left( \lim_{n \to \infty} \left( 1+\frac{1}{n} \right)^n \right) = 1
+~~~
+
+~~~
+\Leftrightarrow e=\lim_{n \to \infty} \left( 1+\frac{1}{n} \right)^n
+~~~
+
+# Die Vorgeschichte vor Euler
+
+Die Geschichte der Eulerschen Zahl $e$ beginnt bereits im 16. Jahrhundert mit drei Problembereichen, in denen eine Zahl auftaucht, der sich damals die Mathematiker näherten und die später $e$ genannt wurde:
+
+# Herkunft des Symbols e
+
+Als frühestes Dokument, das die Verwendung des Buchstabens $e$ für diese Zahl durch Leonhard Euler aufweist, gilt ein Brief Eulers an Christian Goldbach vom 25. November 1731. Noch früher, 1727 oder 1728, begann Euler, den Buchstaben $e$ zu benutzen, und zwar im Artikel "Meditatio in experimenta explosione tormentorum nuper instituta" über Explosivkräfte in Kanonen, der allerdings erst 1862 veröffentlicht wurde. Als nächste gesicherte Quelle für die Verwendung dieses Buchstabens gilt Eulers Werk Mechanica sive motus scientia analytice exposita, II aus dem Jahre 1736. In der im Jahre 1748 erschienenen Introductio in analysin infinitorum greift Euler diese Bezeichnung wieder auf.
+
+Es gibt keine Hinweise darauf, dass diese Wahl des Buchstabens $e$ in Anlehnung an seinen Namen geschah. Unklar ist auch, ob er dies in Anlehnung an die Exponentialfunktion oder aus praktischen Erwägungen der Abgrenzung zu den viel benutzten Buchstaben a, b, c oder d machte. Obwohl auch andere Bezeichnungen in Gebrauch waren, etwa c in d'Alemberts Histoire de l'Academie, hat sich $e$ durchgesetzt.
+
+Im Formelsatz wird $e$ nach DIN 1338 und ISO 80000-2 nicht kursiv gesetzt, um die Zahl von einer Variablen zu unterscheiden. Allerdings ist auch die kursive Schreibweise verbreitet.
+
+# Eigenschaften
+
+Die Eulersche Zahl $e$ ist eine irrationale (Beweis mit Kettenbrüchen für $e^2$ und somit $e$ bereits 1737 von Euler) und sogar eine transzendente Zahl (Beweis nach Charles Hermite 1873, Beweis im Beweisarchiv bzw. Artikel). Sie lässt sich also nicht als Bruch zweier natürlicher Zahlen und darüber hinaus (wie auch die Kreiszahl $\pi$ nach Ferdinand von Lindemann 1882) nicht einmal als Lösung einer algebraischen Gleichung darstellen; ihre Dezimalbruchentwicklung ist folglich unendlich und nichtperiodisch. Das Irrationalitätsmaß von $e$ ist 2 und somit so klein wie möglich für eine irrationale Zahl, insbesondere ist $e$ nicht liouvillesch. Es ist nicht bekannt, ob $e$ zu irgendeiner Basis normal ist.
+
+In der Eulerschen Identität
+
+~~~
+e^{\mathrm i\cdot\pi} = -1
+~~~
+
+werden fundamentale mathematische Konstanten in Zusammenhang gesetzt: die ganze Zahl 1, die Eulersche Zahl $e$, die imaginäre Einheit $\mathrm i$ der komplexen Zahlen und die Kreiszahl $\pi$.
+
+Die Eulersche Zahl tritt auch in der asymptotischen Abschätzung der Fakultät auf (siehe Stirlingformel):
+
+~~~
+\sqrt{2\pi n} \left( \frac{n}{e} \right)^n \leq n! \leq \sqrt{2\pi n} \left( \frac{n}{e} \right)^n \cdot e^{\frac{1}{12n}}
+~~~
+
+Die Cauchy-Produktformel für die beiden (jeweils absolut konvergenten) Reihen und der binomische Lehrsatz ergeben
+
+~~~
+\sum_{k=0}^\infty \frac{1}{k!} \cdot \sum_{k=0}^\infty \frac{(-1)^k}{k!} = \sum_{k=0}^\infty \sum_{j=0}^k \frac{1}{j!} \frac{(-1)^{k-j}}{(k-j)!} = \sum_{k=0}^\infty \frac{1}{k!} \sum_{j=0}^k \binom{k}{j} 1^j (-1)^{k-j} = \sum_{k=0}^\infty \frac{(1+(-1))^k}{k!} = \sum_{k=0}^\infty \frac{0^k}{k!} = \frac{0^0}{0!} = \frac 11 = 1 = e \cdot e^{-1}
+~~~
+
+und daraus folgt sofort:
+
+~~~
+e^{-1} = \frac{1}{e} = \sum_{k=0}^{\infty}{\frac{(-1)^k}{k!}}
+~~~
+
+# Geometrische Interpretation
+
+Eine geometrische Interpretation der Eulerschen Zahl liefert die Integralrechnung. Danach ist $e$ diejenige eindeutig bestimmte Zahl $b > 1$, für die der Inhalt der Fläche unterhalb des Funktionsgraphen der reellen Kehrwertfunktion $y = \tfrac{1}{x}$ im Intervall $[1, b]$ exakt gleich $1$ ist:
+
+~~~
+\int_1^e {\frac{1}{x}} \,\mathrm dx = 1
+~~~
+
+# Weitere Darstellungen für die Eulersche Zahl
+
+Die Eulersche Zahl lässt sich auch durch
+
+~~~
+e = \lim_{n\to\infty} \frac{n}{\sqrt[n]{n!}}
+~~~
+
+oder durch den Grenzwert des Quotienten aus Fakultät und Subfakultät beschreiben:
+
+~~~
+e = \lim_{n\to\infty} \frac{n!}{!n}
+~~~
+
+Eine Verbindung zur Verteilung der Primzahlen wird über die Formeln
+
+~~~
+e = \lim_{n \to \infty} (\sqrt[n]{n})^{\pi(n)}
+e = \lim_{n \to \infty} \sqrt[n]{n\#}
+~~~
+
+deutlich, wobei $\pi(n)$ die Primzahlfunktion und das Symbol $n\#$ das Primorial der Zahl $n$ bedeutet.
+
+Auch eher von exotischem Reiz als von praktischer Bedeutung ist die catalansche Darstellung
+
+~~~
+e = \sqrt[1]{\frac{2}{1}}\cdot\sqrt[2]{\frac{4}{3}}\cdot\sqrt[4]{\frac{6\cdot 8}{5\cdot 7}}\cdot\sqrt[8]{\frac{10\cdot 12\cdot 14\cdot 16}{9\cdot 11\cdot 13\cdot 15}}\cdots
+~~~
+
+# Kettenbruchentwicklungen
+
+Im Zusammenhang mit der Zahl $e$ gibt es spätestens seit dem Erscheinen von Leonhard Eulers Introductio in Analysin Infinitorum im Jahre 1748 eine große Anzahl Kettenbruchentwicklungen für $e$ und aus $e$ ableitbare Größen.
+
+So hat Euler die folgende klassische Identität für $e$ gefunden:
+
+~~~
+(1) \begin{align} e &= [2; 1, 2, 1, 1, 4, 1, 1, 6, 1, 1, 8, 1, 1, 10, 1, \dotsc] \\ &= 2+\cfrac{1}{1+\cfrac{1}{2+\cfrac{1}{1+\cfrac{1}{1+\cfrac{1}{4+\cfrac{1}{1+\cfrac{1}{1+\cfrac{1}{6+\dotsb}}}}}}}} \end{align}
+~~~
+
+Die Identität (1) weist offenbar ein regelmäßiges Muster auf, das sich bis ins Unendliche fortsetzt. Sie gibt einen regulären Kettenbruch wieder, der von Euler aus dem folgenden abgeleitet wurde:
+
+~~~
+(2) \begin{align} \frac{e + 1}{e - 1} &= [2; 6, 10, 14, \dotsc] \\ &= {2+\cfrac{1}{6+\cfrac{1}{10+\cfrac{1}{14+\cfrac{1}{\;\,\ddots}}}}} \\ & \approx 2{,}1639534137386 \end{align}
+~~~
+
+Dieser Kettenbruch ist seinerseits ein Spezialfall des folgenden mit $k = 2$:
+
+~~~
+(3) \begin{align} {\coth {\frac{1}{k}}} &= \frac{e^{\frac{2}{k}} + 1}{e^{\frac{2}{k}} - 1} \\ &= [k; 3k, 5k, 7k, \dots] \\ &= {k+\cfrac{1}{3k+\cfrac{1}{5k+\cfrac{1}{7k+\cfrac{1}{\;\,\ddots}}}}} \\ \end{align}
+( k = 1,2,3,\dots )
+~~~
+
+Eine andere klassische Kettenbruchentwicklung, die jedoch nicht regelmäßig ist, stammt ebenfalls von Euler:
+
+~~~
+(4) \begin{align} \frac{1}{e - 1} &= {0+\cfrac{1}{1+\cfrac{2}{2+\cfrac{3}{3+\cfrac{4}{\;\,\ddots}}}} } \approx 0{,}58197670686932 \end{align}
+~~~
+
+Auf Euler und Ernesto Cesaro geht eine weitere Kettenbruchentwicklung der Eulerschen Zahl zurück, die von anderem Muster als in (1) ist:
+
+~~~
+(5) \begin{align} e &= 2+\cfrac{1}{1+\cfrac{1}{2+\cfrac{2}{3+\cfrac{3}{4+\cfrac{4}{5+\cfrac{5}{6+\cfrac{6}{7+\cfrac{7}{8+\dotsb}}}}}}}} \end{align}
+~~~
+
+Im Zusammenhang mit der Eulerschen Zahl existieren darüber hinaus viele allgemeine kettenbruchtheoretische Funktionalgleichungen. So nennt Oskar Perron als eine von mehreren die folgende allgemeingültige Darstellung der $e$-Funktion:
+
+~~~
+(6) \begin{align} {e^z} &= 1+\cfrac{z}{1-\cfrac{1 z}{2+z-\cfrac{2 z}{3+z-\cfrac{3 z}{4+z-\cfrac{4 z}{5+z-\cfrac{5 z}{6+z-\cfrac{6 z}{7+z-\cfrac{7 z}{8+z-\dotsb}}}}}}}} \end{align}
+(z \in \Complex )
+~~~
+
+Ein weiteres Beispiel hierfür ist die von Johann Heinrich Lambert stammende Entwicklung des Tangens hyperbolicus, die zu den lambertschen Kettenbrüchen gerechnet wird:
+
+~~~
+(7) \begin{align} {\tanh z} &= {\frac{e^z - e^{-z}}{e^z + e^{-z}} } \\ &= {\frac{e^{2z}-1}{e^{2z}+1} } \\ &= 0+\cfrac{z}{1+\cfrac{z^2}{3+\cfrac{z^2}{5+\cfrac{z^2}{7+\cfrac{z^2}{9+\cfrac{z^2}{11+\cfrac{z^2}{13+\cfrac{z^2}{15+\dotsb}}}}}}}} \end{align}
+\left(z \in \Complex \setminus \left\{ \frac{\mathrm{i}\pi}{2} + k \pi\colon k = 0, 1, 2, 3, \dotsc \right\} \right)
+~~~
+
+Erst 2019 wurde mit Hilfe eines Computerprogrammes, das nach Srinivasa Ramanujan als Ramanujan-Maschine benannt wurde, letztlich basierend auf einer Trial-and-error-Methode, durch ein Team um Gal Raayoni am Technion eine weitere und bisher unbekannte Kettenbruchentwicklung für die Eulersche Zahl gefunden. Gegenüber allen bisher bekannten Kettenbruchentwicklungen, die alle von einer beliebigen ganzzahligen Zahl, die kleiner als die Eulersche Zahl ist, aufsteigen, handelt es sich hier erstmals um eine, die von der ganzen Zahl 3, einer ganzen Zahl, die größer ist als die Eulersche Zahl, absteigt. Allein das Auffinden eines (einzigen) solchen absteigenden Kettenbruchs von einer ganzen Zahl größer als die Eulersche Zahl $(3 > e)$ legt die Vermutung nahe, dass es unendlich viele solcher absteigenden Kettenbrüche von ganzen Zahlen $n$ mit $n > e$ gibt, die ebenfalls auf die Eulersche Zahl führen.
+
+~~~
+(8) \begin{align} e &= 3+\cfrac{-1}{4+\cfrac{-2}{5+\cfrac{-3}{6+\cfrac{-4}{7+\cfrac{-5}{8+\dotsb}}}}} \end{align}
+~~~
+
+# Anschauliche Interpretationen der Eulerschen Zahl
+
+## Zinseszinsrechnung
+
+Das folgende Beispiel macht die Berechnung der Eulerschen Zahl nicht nur anschaulicher, sondern es beschreibt auch die Geschichte der Entdeckung der Eulerschen Zahl: Ihre ersten Stellen wurden von Jakob Bernoulli bei der Untersuchung der Zinseszinsrechnung gefunden.
+
+Den Grenzwert der Folge $a_n := \left(1 + \frac{1}{n}\right)^n$ mit $(a_n)_{n \in \N}$ für $n\to\infty$ kann man folgendermaßen deuten: Man zahlt am 1. Januar einen Euro auf einer Bank ein. Die Bank gewährt eine Verzinsung zu einem Zinssatz von $z=100\,\%$ pro Jahr. Die Bank erlaubt aber auch die Anlage über einen kürzeren Zeitraum, zum Beispiel einem halben Jahr, mit der Möglichkeit der erneuten Anlage für den Rest des Jahres. Dies ermöglicht über ein Jahr einen höheren Zinsertrag durch die Ausnutzung des Zinseszins, das heißt der Wiederanlage des Euro zuzüglich zu der im vorigen Zeitraum bereits erzielten Zinsen. Durch immer kürzere Zeiträume und Wiederanlage mit Ausnutzung des Zinseszins kann somit offenbar der Gesamtertrag weiter erhöht werden. Wie groß kann das Guthaben über ein Jahr werden, wenn die Zeiträume beliebig kurz werden können, oder anders gesagt, die Bank eine momentane Verzinsung ermöglicht?
+
+Nach der Zinseszinsformel wird aus dem Startkapital $K_0$ nach $n$ Verzinsungen mit Zinssatz $z$ das Kapital
+
+~~~
+K_n = K_0 (1+z)^n.
+~~~
+
+In diesem Beispiel sind $K_0 = 1$ und $z = 100\,\% = 1$, wenn der Zinszuschlag jährlich erfolgt, oder $z=1/n$, wenn der Zinszuschlag $n$-mal im Jahr erfolgt, also bei unterjähriger Verzinsung.
+
+Bei jährlichem Zuschlag wäre
+
+~~~
+K_1 = 1 \cdot(1+1)^1 = 2{,}\color{red}0
+~~~
+
+Bei halbjährlichem Zuschlag hat man $z = {\tfrac{1}{2}}$,
+
+~~~
+K_2 = 1 \cdot \left(1+{\frac{1}{2}} \right)^{\!2} = 2{,}\color{red}25
+~~~
+
+also schon etwas mehr. Bei täglicher Verzinsung mit $z = {\tfrac{1}{365}}$ erhält man
+
+~~~
+K_{365} = 1 \cdot \left(1+{\frac{1}{365}} \right)^{\!365} = 2{,}71\color{red}4567482\ldots
+~~~
+
+also noch mehr. Bei sekündlicher Verzinsung mit $z = {\tfrac{1}{365\,\cdot\,86400}}$ erhält man
+
+~~~
+K_{365 \cdot 86400} = 1 \cdot \left(1+{\frac{1}{365 \cdot 86400}} \right)^{\!365\,\cdot\,86400} = 2{,}718281\color{red}78536\ldots
+~~~
+
+Wenn die Verzinsung kontinuierlich in jedem Augenblick erfolgt, wird $n$ unendlich groß, und man definiert $e$ als den Grenzwert:
+
+~~~
+e = \lim_{n\to\infty} \left(1+\frac{1}{n}\right)^n
+~~~
+
+## Wahrscheinlichkeitsrechnung
+
+$e$ ist auch häufig in der Wahrscheinlichkeitstheorie anzutreffen: Beispielsweise sei angenommen, dass ein Bäcker für jedes Brötchen eine Rosine in den Teig gibt und diesen gut durchknetet. Danach enthält statistisch gesehen jedes $e$-te Brötchen keine Rosine. Die Wahrscheinlichkeit $p$, dass bei $n$ Brötchen keine der $n$ Rosinen in einem fest gewählten ist, ergibt im Grenzwert für $n\to\infty$ (37-Prozent-Regel):
+
+~~~
+p = \lim_{n\to\infty}\left(\frac {n-1}{n}\right)^n = \lim_{n\to\infty}\left(1-\frac {1}{n}\right)^n = \frac{1}{e}.
+~~~
+
+Es werden Briefe und die zugehörigen Briefumschläge mit den Adressen unabhängig voneinander geschrieben. Dann werden ohne hinzusehen, also rein zufällig, die Briefe in die Briefumschläge gesteckt. Wie groß ist die Wahrscheinlichkeit, dass kein Brief im richtigen Umschlag steckt? Euler löste diese Aufgabe und veröffentlichte sie 1751 im Aufsatz "Calcul de la probabilite dans le jeu de rencontre". Bemerkenswert ist, dass sich ab einer Anzahl von sieben Briefen die Wahrscheinlichkeit fast nicht mehr ändert. Sie wird sehr gut durch $1/e = 0{,}367879 \dots \approx 36{,}7879\,\%$ angenähert, den Grenzwert der Wahrscheinlichkeiten, wenn die Anzahl an Briefen immer größer wird.
+
+Ähnlich gelagert ist folgendes Problem: Einem Jäger stehe laut Annahme ein einziger Schuss zur Verfügung und er soll aus einer Schar Tauben, deren Anzahl $n$ er kennt und die in zufälliger Reihenfolge an ihm vorbeifliegen, die größte schießen. Mit welcher Strategie hat er die beste Chance, die größte Taube zu treffen?
+
+Dieses Taubenproblem wurde vom amerikanischen Mathematiker Herbert Robbins formuliert. Ein gleichwertiges Entscheidungsproblem besteht auch bei der Anstellung einer besten Mitarbeiterin bei $n$ Bewerberinnen (Sekretärinnenproblem) und ähnlichen Einkleidungen.
+
+Die Lösung des Problems, eine optimale Strategie zu finden, besteht darin, ein günstiges $k < n$ zu bestimmen, wobei der Jäger erst $k$ Tauben vorbeifliegen lässt und dann auf diejenige nächste Taube schießt, welche größer als alle bisher vorbeigeflogenen ist, oder auf die allerletzte, wenn bis dahin keine größere vorbeigeflogen war. Die Wahrscheinlichkeit, die größte Taube zu erwischen, beträgt bei dieser optimalen Strategie ungefähr $1/e$ unabhängig von $n$, das jedoch nicht zu klein sein sollte. Wenn wir $k/n$ als Schätzwert für $1/e$ wählen, dann folgt $k \approx 1/e \cdot n$. Also sollte man bei 27 Tauben erst 10 vorbeifliegen lassen. Bemerkenswert ist, dass man bei rund $2/3$ aller Fälle nicht die gewünschte optimale Lösung erhält.
+
+Bei der Poisson-, der Exponential- und der Normalverteilung wird $e$ neben anderen Größen zur Beschreibung der Verteilung benutzt.
+
+# Bedeutung in der Mathematik
+
+Die Eulersche Zahl taucht an verschiedenen wichtigen Stellen in der Mathematik auf:
+
+Die Exponentialfunktion zur Basis der Eulerschen Zahl lautet:
+
+~~~
+f(x) = e^x
+~~~
+
+Die Ableitungsfunktion lautet:
+
+~~~
+f'(x) = \frac {\mathrm{d} }{\mathrm{d} x} e^x = e^x
+~~~
+
+Daraus folgt, dass diese Exponentialfunktion mit ihrer Ableitungsfunktion identisch ist:
+
+~~~
+f(x) = f'(x)
+~~~
+
+Dies bedeutet anschaulich, dass die Steigung dieser Exponentialfunktion an jeder Stelle genauso groß ist wie der Funktionswert.
+
+Auch in der Differentialrechnung kommt die Eulersche Zahl vor. An der Stelle $e$ liegt das Maximum der Funktion $f(x) = x^\tfrac{1}{x} = e^{\tfrac{\ln(x)}{x}}$. Außerdem befindet sich an der Stelle $e^{-1}$ das Minimum der Funktion $f(x) = x^x = e^{x\cdot\ln(x)}$. Das kann jeweils mithilfe der Ableitungsfunktion gezeigt werden.
+
+# Charakterisierung der Eulerschen Zahl nach Steiner
+
+Im vierzigsten Band von Crelles Journal aus dem Jahre 1850 gibt der Schweizer Mathematiker Jakob Steiner eine Charakterisierung der Eulerschen Zahl $e$, wonach $e$ als Lösung einer Extremwertaufgabe verstanden werden kann. Steiner zeigte nämlich, dass die Zahl $e$ charakterisierbar ist als diejenige eindeutig bestimmte positive reelle Zahl, die beim Wurzelziehen mit sich selbst die größte Wurzel liefert. Wörtlich schreibt Steiner: "Wird jede Zahl durch sich selbst radicirt, so gewährt die Zahl e die allergrößte Wurzel."
+
+Steiner behandelt hier die Frage, ob für die Funktion
+
+~~~
+f\colon (0,\infty) \to (0,\infty) ,\; x \mapsto f(x) = \sqrt[x]{x} = x^{ \frac{1}{x} }
+~~~
+
+das globale Maximum existiert und wie es zu bestimmen ist. Seine Aussage ist, dass es existiert und dass es angenommen wird in und nur in $x_\mathrm{max} = e$.
+
+In seinem Buch Triumph der Mathematik gibt Heinrich Dörrie eine elementare Lösung dieser Extremwertaufgabe. Sein Ansatz geht von der folgenden wahren Aussage über die reelle Exponentialfunktion aus:
+
+~~~
+\forall y\in \R \setminus \{ 0 \}\colon e^y > 1 + y
+~~~
+
+Nach der Substitution $y=\frac{x-e}{e}$ folgt für alle reellen Zahlen $x \neq e$
+
+~~~
+e^{ \frac{x - e}{e} } > 1 + \frac{x - e}{e},
+~~~
+
+mittels einfacher Umformungen weiter
+
+~~~
+e^{ \frac{x}{e} } > x
+~~~
+
+und schließlich für alle positiven $x \neq e$ durch Radizieren
+
+~~~
+\sqrt[e]{e} > \sqrt[x]{x}.
+~~~
+
+# Bruchnäherungen
+
+Für die Zahl $e$ und daraus abgeleitete Größen gibt es verschiedene näherungsweise Darstellungen mittels Brüchen. So fand Charles Hermite die folgenden Bruchnäherungen:
+
+~~~
+e \approx \frac {58291}{21444} \approx 2{,}718289498
+e^2 \approx \frac{158452}{21444} \approx 7{,}38910651
+~~~
+
+Hier weicht der erstgenannte Bruch um weniger als 0,0003 Prozent von $e$ ab.
+
+Die optimale Bruchnäherung im dreistelligen Zahlenbereich, also die optimale Bruchnäherung $e \approx \frac{Z_0}{N_0}$ mit $N_0, Z_0 < 1000$, ist
+
+~~~
+e \approx \frac{878}{323} \approx 2{,}718266254
+~~~
+
+Diese Näherung ist jedoch nicht die beste Bruchnäherung im Sinne der Forderung, dass der Nenner höchstens dreistellig sein soll. Die in diesem Sinne beste Bruchnäherung ergibt sich als 9. Näherungsbruch der Kettenbruchentwicklung der Eulerschen Zahl:
+
+~~~
+e \approx \frac{1457}{536} \approx 2{,}71828358 \dots
+~~~
+
+Aus den Näherungsbrüchen der zu $e$ gehörenden Kettenbruchentwicklungen (s. o.) ergeben sich Bruchnäherungen beliebiger Genauigkeit für $e$ und daraus abgeleitete Größen. Mit diesen findet man sehr effizient beste Bruchnäherungen der Eulerschen Zahl in beliebigen Zahlenbereichen. So erhält etwa im fünfstelligen Zahlenbereich die beste Bruchnäherung
+
+~~~
+e \approx \frac{49171}{18089} \approx 2{,}718281828735 \dots
+~~~
+
+die zeigt, dass die von Charles Hermite für die Eulersche Zahl im fünfstelligen Zahlenbereich gefundene Bruchnäherung noch nicht optimal war.
+
+In gleicher Weise hat etwa C. D. Olds gezeigt, dass durch die Näherung
+
+~~~
+\frac {e - 1}{2} \approx \frac{342762}{398959}
+~~~
+
+für die Eulersche Zahl eine weitere Verbesserung, nämlich
+
+~~~
+e \approx \frac{1084483}{398959} \approx 2{,}7182818284585 \dots
+~~~
+
+zu erzielen ist.
+
+Insgesamt beginnt die Folge der besten Näherungsbrüche der Eulerschen Zahl, die sich aus ihrer regelmäßigen Kettenbruchdarstellung ergeben, folgendermaßen:
+
+~~~
+\frac{p_0}{q_0} = [2] = \frac{2}{1}
+~~~
+
+~~~
+\frac{p_1}{q_1} = [2; 1] = \frac{3}{1}
+~~~
+
+~~~
+\frac{p_2}{q_2} = [2; 1, 2] = \frac{8}{3}
+~~~
+
+~~~
+\frac{p_3}{q_3} = [2; 1, 2, 1] = \frac{11}{4}
+~~~
+
+~~~
+\frac{p_4}{q_4} = [2; 1, 2, 1, 1] = \frac{19}{7}
+~~~
+
+~~~
+\frac{p_5}{q_5} = [2; 1, 2, 1, 1, 4] = \frac{87}{32}
+~~~
+
+~~~
+\frac{p_6}{q_6} = [2; 1, 2, 1, 1, 4, 1] = \frac{106}{39}
+~~~
+
+~~~
+\frac{p_7}{q_7} = [2; 1, 2, 1, 1, 4, 1, 1] = \frac{193}{71}
+~~~
+
+~~~
+\frac{p_8}{q_8} = [2; 1, 2, 1, 1, 4, 1, 1, 6] = \frac{1264}{465}
+~~~
+
+~~~
+\frac{p_9}{q_9} = [2; 1, 2, 1, 1, 4, 1, 1, 6, 1] = \frac{1457}{536}
+~~~
+
+~~~
+\frac{p_{10}}{q_{10}} = [2; 1, 2, 1, 1, 4, 1, 1, 6, 1, 1] = \frac{2721}{1001}
+~~~
+
+~~~
+\frac{p_{11}}{q_{11}} = [2; 1, 2, 1, 1, 4, 1, 1, 6, 1, 1, 8] = \frac{23225}{8544}
+~~~
+
+~~~
+\dots
+~~~
+
+~~~
+\frac{p_{20}}{q_{20}} = [2; 1, 2, 1, 1, 4, 1, 1, 6, 1, 1, 8, 1, 1, 10, 1, 1, 12, 1, 1, 14] = \frac{410105312}{150869313}
+~~~
+
+~~~
+\dots
+~~~
+
+# Berechnung der Nachkommastellen
+
+Zur Berechnung der Nachkommastellen wird meist die Reihendarstellung
+
+~~~
+e = \sum_{k=0}^{\infty}{\frac{1}{k!}} = \frac{1}{0!} + \frac{1}{1!} + \frac{1}{2!} + \frac{1}{3!} + \frac{1}{4!} + \dotsb = 1 + 1 + \frac{1}{2} + \frac{1}{6} + \frac{1}{24} + \dotsb
+~~~
+
+ausgewertet, die schnell konvergiert. Wichtig bei der Implementierung ist dabei Langzahlarithmetik, damit die Rundungsfehler nicht das Ergebnis verfälschen. Ein Verfahren, das ebenfalls auf dieser Formel beruht, aber ohne aufwendige Implementierung auskommt, ist der Tröpfelalgorithmus zur Berechnung der Nachkommastellen von $e$, den A. H. J. Sale fand.
+
+# Die Eulersche Zahl in den Medien
+
+In den Fernsehserien Die Simpsons und Futurama kommen viele mathematische Bezüge vor, einige haben auch mit der Eulerschen Zahl $e$ und Euler zu tun.
+
+1995 gewährte in der Fernsehserie Akte X - Die unheimlichen Fälle des FBI die Zahlenreihe 2-7-1-8-2-8 zwei FBI-Agenten den Zutritt zu einem geheimen Archiv. Dort war nicht von der Eulerschen Zahl, sondern von Napiers Konstante die Rede.
+
+# Trivia
+
+Es gibt internationale Tage der Eulerschen Zahl $e$. In Ländern, in denen wie in Deutschland beim Datum der Tag vor dem Monat (27.1.) geschrieben wird, wird der Tag der Eulerschen Zahl am 27. Januar begangen, in Ländern, in denen wie in den USA der Monat vor dem Tag geschrieben wird (2/7), am 7. Februar.

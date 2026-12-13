@@ -4,7 +4,7 @@ use std::env;
 use std::fs;
 use std::process::ExitCode;
 
-use server::{AppState, Config, CorpusIndex, Error, Store, USAGE, router};
+use server::{AppState, Config, CorpusIndex, Error, Judge, ProblemSet, Store, USAGE, router};
 use tokio::net::TcpListener;
 use tokio::signal::unix::{SignalKind, signal};
 
@@ -31,8 +31,15 @@ fn main() -> ExitCode {
                 | Error::SchemaTooNew { .. }
                 | Error::ReadCorpus { .. }
                 | Error::ParseCorpus { .. }
+                | Error::Manifest { .. }
+                | Error::DomainMismatch { .. }
+                | Error::UnknownTopic { .. }
                 | Error::LangMismatch { .. }
                 | Error::DuplicateArticle { .. }
+                | Error::ReadProblems { .. }
+                | Error::ParseProblem { .. }
+                | Error::ProblemMismatch { .. }
+                | Error::ProblemWithoutTests { .. }
                 | Error::Runtime(_)
                 | Error::Signal(_)
                 | Error::Bind { .. }
@@ -50,8 +57,37 @@ fn run() -> Result<(), Error> {
     })?;
     let store = Store::open(&config.database())?;
     let corpus = CorpusIndex::load(&config.corpus_dir)?;
+    for skipped in corpus.skipped() {
+        eprintln!(
+            "warn skipped a corpus directory without domain.toml path={}",
+            skipped.display()
+        );
+    }
+    for domain in corpus.empty() {
+        eprintln!("warn skipped a corpus domain without articles id={domain}");
+    }
+    for domain in corpus.domains() {
+        eprintln!(
+            "domain loaded id={} topics={} articles={}",
+            domain.id,
+            domain.topics.len(),
+            corpus.articles_of(domain.id)
+        );
+    }
+    let problems = ProblemSet::load(&config.problems_dir)?;
+    for skipped in problems.skipped() {
+        eprintln!(
+            "warn skipped a problems directory without domain.toml path={}",
+            skipped.display()
+        );
+    }
+    for (domain, count) in problems.domains() {
+        eprintln!("code domain loaded id={} problems={count}", domain.id);
+    }
     let articles = corpus.len();
-    let state = AppState::new(store, corpus, config.site_dir.clone());
+    let judge = Judge::new(config.judge_socket.clone());
+    eprintln!("judge socket path={}", judge.socket().display());
+    let state = AppState::new(store, corpus, problems, judge, config.site_dir.clone());
     let runtime = server::runtime()?;
     runtime.block_on(async {
         let mut interrupt = signal(SignalKind::interrupt()).map_err(Error::Signal)?;

@@ -1,0 +1,32 @@
+id = "unique"
+domain = "lists"
+title.de = "Doppelte entfernen"
+title.en = "Remove duplicates"
+task.de = "Gib eine neue Liste zurück, die jedes Element von `items` nur einmal enthält, in der Reihenfolge seines ersten Auftretens."
+task.en = "Return a new list that holds every element of `items` once, in the order of its first appearance."
+difficulty = 2
+function = "unique"
+params = ["items"]
+starter = '''
+def unique(items):
+    pass
+'''
+target_instructions = 250
+
+[[tests]]
+args = [[1, 2, 1, 3, 2]]
+expected = [1, 2, 3]
+
+[[tests]]
+args = [["b", "a", "b"]]
+expected = ["b", "a"]
+
+[[tests]]
+args = [[5, 5, 5]]
+expected = [5]
+edge = true
+
+[[tests]]
+args = [[]]
+expected = []
+edge = true

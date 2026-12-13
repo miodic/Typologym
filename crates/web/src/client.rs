@@ -1,13 +1,15 @@
 //! One async function per endpoint of the server's JSON API, over gloo-net.
 //!
-//! An answer outside 2xx carries an `api::Error`, and every other failure, a dropped connection or a body that does not parse, is `Failure::Network`.
+//! An answer outside 2xx carries an `api::Error`, and one whose body is no `api::Error` is `Failure::Network`, as is a dropped connection.
+//! A 2xx answer whose body does not parse is `Failure::Unexpected`.
 
 use alloc::string::String;
 use alloc::vec::Vec;
 
 use api::{
-    ArticleSummary, AttemptResult, ErrorCode, LeaderboardEntry, NewAttempt, NewPlayer,
-    ParagraphIdx, PassageId, PassageResponse, Player, PlayerId, Resume, SetLang, Stats,
+    AchievementState, AttemptResult, ChallengeRequest, Domain, DomainId, DomainLibrary, ErrorCode,
+    LeaderboardEntry, NewAttempt, NewPlayer, ParagraphIdx, PassageId, PassageResponse, Player,
+    PlayerId, Profile, Resume, SetLang,
 };
 use corpus::Lang;
 use gloo_net::http::{Request, RequestBuilder};
@@ -23,11 +25,11 @@ pub(crate) enum Failure {
 
 pub(crate) type Result<T> = core::result::Result<T, Failure>;
 
-async fn send<T: DeserializeOwned>(request: RequestBuilder) -> Result<T> {
+pub(crate) async fn send<T: DeserializeOwned>(request: RequestBuilder) -> Result<T> {
     fetch(request.build().map_err(|_| Failure::Network)?).await
 }
 
-async fn send_json<T: DeserializeOwned>(
+pub(crate) async fn send_json<T: DeserializeOwned>(
     request: RequestBuilder,
     body: &(impl Serialize + ?Sized),
 ) -> Result<T> {
@@ -63,8 +65,34 @@ pub(crate) async fn set_lang(player: PlayerId, lang: Lang) -> Result<Player> {
     send_json(Request::put(&url), &SetLang { lang }).await
 }
 
-pub(crate) async fn articles(lang: Lang) -> Result<Vec<ArticleSummary>> {
-    send(Request::get("/api/articles").query([("lang", lang.as_str())])).await
+pub(crate) async fn domains() -> Result<Vec<Domain>> {
+    send(Request::get("/api/domains")).await
+}
+
+/// The articles of `domain` in `lang`, with the marks of `player` and of their challenge.
+pub(crate) async fn library(
+    domain: DomainId,
+    player: Option<PlayerId>,
+    lang: Lang,
+) -> Result<DomainLibrary> {
+    let url = alloc::format!("/api/domains/{domain}/library");
+    let player = player.map(|id| alloc::format!("{id}"));
+    let request = Request::get(&url)
+        .query([("lang", lang.as_str())])
+        .query(player.as_deref().map(|id| ("player", id)));
+    send(request).await
+}
+
+pub(crate) async fn set_challenge(player: PlayerId, challenge: Option<PlayerId>) -> Result<Player> {
+    let url = alloc::format!("/api/players/{player}/challenge");
+    send_json(Request::put(&url), &ChallengeRequest { challenge }).await
+}
+
+pub(crate) async fn achievements(player: PlayerId) -> Result<Vec<AchievementState>> {
+    send(Request::get(&alloc::format!(
+        "/api/players/{player}/achievements"
+    )))
+    .await
 }
 
 pub(crate) async fn passage(id: PassageId, from: Option<ParagraphIdx>) -> Result<PassageResponse> {
@@ -79,13 +107,13 @@ pub(crate) async fn record(attempt: NewAttempt) -> Result<AttemptResult> {
     send_json(Request::post("/api/attempts"), &attempt).await
 }
 
-pub(crate) async fn stats(player: PlayerId) -> Result<Stats> {
+pub(crate) async fn stats(player: PlayerId) -> Result<Profile> {
     send(Request::get(&alloc::format!("/api/players/{player}/stats"))).await
 }
 
-pub(crate) async fn resume(player: PlayerId, lang: Lang) -> Result<Vec<Resume>> {
+pub(crate) async fn resume(player: PlayerId, domain: DomainId, lang: Lang) -> Result<Vec<Resume>> {
     let url = alloc::format!("/api/players/{player}/resume");
-    send(Request::get(&url).query([("lang", lang.as_str())])).await
+    send(Request::get(&url).query([("lang", lang.as_str()), ("domain", domain.as_str())])).await
 }
 
 pub(crate) async fn leaderboard(id: PassageId) -> Result<Vec<LeaderboardEntry>> {

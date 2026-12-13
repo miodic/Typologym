@@ -1,0 +1,153 @@
+title: Säuren
+qid: Q11158
+lang: de
+topic: chemistry
+revision: 272258143
+url: https://de.wikipedia.org/wiki/S%C3%A4uren
+license: CC BY-SA 4.0
+
+Säuren sind chemische Verbindungen, die in der Lage sind, ein oder auch mehrere ihrer gebundenen Wasserstoff-Atome als Proton (H^+) an einen Reaktionspartner zu übertragen, der für jedes zu bindende Proton ein freies Elektronenpaar zur Verfügung stellen muss. Dies wird als Protonenübertragungsreaktion bezeichnet. Dementsprechend werden die Moleküle, die Protonen binden können, auch als Protonenakzeptoren bezeichnet.
+
+Zu bedenken bleibt, dass an unterschiedliche Atome gebundene H-Atome auch unterschiedlich leicht als Protonen abgegeben werden können. Pauschal wird dann von mehr oder weniger stark sauren Protonen oder Verbindungen gesprochen.
+
+In rein wässrigen Lösungen steht als Reaktionspartner, der die Protonen aufnehmen kann, nur das Lösungsmittel Wasser zur Verfügung. Es bilden sich dann Oxonium-Ionen, die auch Hydroniumionen genannt werden (H3O^+), und der pH-Wert der Lösung sinkt. Säuren reagieren mit sogenannten Basen unter Bildung von Wasser und Salzen. Eine Base ist somit das Gegenstück zu einer Säure und vermag die Säure zu neutralisieren.
+
+Im weiteren Sinn beschreiben verschiedene Säure-Base-Konzepte wesentlich breitere Paletten von chemischen Reaktionen, die weit über die bisher erwähnten Reaktionen hinausreichen können.
+
+# Geschichte
+
+Das Wort "Säure" selbst (lateinisch: acidum) ist im Sprachgebrauch sehr alt und wurde zuerst als Sammelbezeichnung für saure Pflanzensäfte angewendet. Die wohl älteste bekannte Säure (lat. acidum) ist Essig (lat. acetum), eine etwa fünfprozentige wässrige Lösung der Verbindung Essigsäure. Bei den Griechen und Römern war das Wort für "sauer" (oxys bzw. acidus) von dem für Essig (oxos bzw. acetum) abgeleitet, eine Säure (lat. acidum) also etwas Essigartiges.
+
+Saure Pflanzensäfte wurden bis in die Neuzeit als eine Art Essig betrachtet bzw. wurde in der Pflanze ein gewisser Essiggehalt angenommen. Dies führte dazu, dass sich die Konzeption einer Universalsäure oder eines Säurestoffs bilden konnte, die alle Säuren als Varianten einer einzigen Ursäure betrachtete. Die hervorstechendste Eigenschaft der Säuren bestand in ihrer Auflösungswirkung bzw. im Aufschäumen mit kalkhaltigen Stoffen (Kalk bzw. Carbonate) sowie in ihrer ätzenden Wirkung und dem brennenden Geschmack. Die wichtigsten Mineralsäuren waren etwa seit 1200 bekannt, und bis zur Mitte des 17. Jahrhunderts wurden Säuren allein durch ihren sauren Geschmack, ihre Wasserlöslichkeit und ihr großes Auflösungsvermögen charakterisiert. Robert Boyle gab eine Reihe anderer Kennzeichen für Säuren (Pflanzenfarbstoffe, Na2S2 usw.) an und entwarf die Vorstellung, dass die spitze Form der Säureteilchen die Ursache für deren saure Eigenschaften, wie etwa den stechenden Geschmack, darstellten.
+
+Andere (Johan Baptista van Helmont und der westfälische Chemiker Otto Tachenius) legten im Gegensatz zu Boyle besonderes Gewicht auf die Fähigkeit der Säuren, Alkalien oder alkalische Erden unter Salzbildung zu neutralisieren. Tachenius fasste Säure und Base als zwei gegensätzliche Prinzipien auf. Als Folge wurde Kieselerde zu den Säuren gezählt, weil sie beim Schmelzen mit Alkali ein wasserlösliches, salzähnliches Glas liefert (Wasserglas), aus dem die Kieselsäure mit einer stärkeren Säure ausgetrieben werden kann. Franciscus Sylvius äußerte um 1660 in mehreren Schriften die Vermutung, die Säuren erhielten ihre Eigenschaften durch einen Gehalt an Feuermaterie, ebenso wie die Alkalien.
+
+Boyles mehr spekulative Vorstellungen über die Form der Säuren wurden von anderen Forschern weiterentwickelt und erreichten ihren Höhepunkt mit Nicolas Lemery, welcher meinte, dass alle Basen poröse Körper seien und dass der Neutralisationsprozeß zwischen einer Säure und einer Base einfach darin bestehe, dass die Säurespitzen in die Poren der Basenstoffe eindringen.
+
+Eine analoge Annahme vertrat auch John Mayow, der aber darüber hinaus noch einen gemeinsamen Bestandteil aller Säuren postulierte, einen in der Luft enthaltenen Spiritus nitro-aereus. Dieser Weiterführung der Idee eines einheitlichen Säurestoffs schloss sich auch Johann Joachim Becher an, der aus der Mischung einer "elementaren Erde" mit Wasser eine "Ursäure" (Acidum primigenium, A. universale) hervorgehen ließ. Dieser Ansatz wurde von Georg Ernst Stahl und der Phlogistontheorie übernommen und weitergeführt und war bis zu deren Ablösung durch die Sauerstofftheorie Antoine Laurent Lavoisiers vorherrschend. Die unterschiedliche Stärke der Säuren wurde wohl zuerst von Johann Rudolf Glauber bemerkt, der die Schwefelsäure korrekt als die stärkste der bekannten Säuren ausmachte.
+
+Frühe Kenntnisse bezüglich Säuren wurden früher dem im 8. Jahrhundert lebenden, arabischen Autor wissenschaftlicher Schriften, Geber, zugeschrieben, der auf Schriften früherer Autoren, der sogenannten Pseudo-Geber, zurückgreifen konnte. Als gesichert kann jedoch gelten, dass die Mineralsäuren erst im lateinischen Mittelalter entdeckt wurden. Wenn in älteren Schriften der arabischen Alchemisten von "scharfen Wässern" die Rede ist, sind damit ätzende Alkalien gemeint. Bei Pseudo-Geber ist von einem auflösenden Wasser (aqua dissolutiva) die Rede, das aus Vitriol, Salpeter und Alaun hergestellt wurde und demnach Salpetersäure darstellt. Es werde noch viel schärfer, wenn Salmiak darin aufgelöst werde, denn dann löse es auch Gold, Schwefel und Silber auf. Diese Dokumente werden aber heute auf das 13. Jahrhundert datiert.
+
+Die Entdeckung der Mineralsäuren ist schlecht dokumentiert, d. h., es gibt nur wenige Quellen, die eine eindeutige Identifizierung der Säuren und eine einigermaßen genaue Datierung erlauben.
+
+Der wichtige Begriff Base als phänomenologisches Gegenstück zur Säure wurde im 17. Jahrhundert von Alchimisten und Chemikern wie G. E. Stahl, Gottfried Rothe, R. Boyle und G. F. Rouelle verwendet, weil "basische" Stoffe die nichtflüchtige Grundlage zur Fixierung flüchtiger Säuren bildeten und die (ätzende) Wirkung von Säuren aufheben konnten. Grundlegende Schritte in die Chemie gelangen A. L. Lavoisier im 18. Jahrhundert, der bestimmten chemischen Verbindungen bestimmte Eigenschaften zuwies. Er dachte, dass Säuren stets aus Nichtmetalloxiden und Wasser sowie Basen aus Metalloxiden und Wasser entstünden. Humphry Davy fand 1808 ein Gegenbeispiel (Chlorwasserstoff) und erkannte Wasserstoff als notwendigen Bestandteil von Säuren. Dies lehnte Lavoisier jedoch ab, wodurch sich die These von Davy erst später durchsetzte. Auch J. von Liebig sah 1838 Säuren als Wasserstoff-Verbindungen, die sich durch Metalle in Salze überführen lassen.
+
+1884 definierte S. Arrhenius Säuren als Stoffe, die beim Auflösen in Wasser unter Abgabe von Protonen (H^+) dissoziieren, und Basen als Stoffe, die beim Auflösen in Wasser unter Abgabe von Hydroxidionen (OH^-) dissoziieren. Werden Säuren und Basen zusammengegeben, so neutralisieren sie sich unter Bildung von Wasser. Die Theorie war jedoch noch unzureichend, da Verbindungen ohne Sauerstoff nicht einbezogen wurden: Auch Ammoniak neutralisiert eine Säure. Außerdem blieb unklar, aus welchen Gründen Säure-Moleküle sich in Ionen aufspalten oder durch welche Kräfte sie gespalten werden, also dissoziieren, und warum es manche Säuren nur zu einem gewissen Grad tun. J. N. Bronsted und Martin Lowry beschrieben 1923 unabhängig voneinander die heute noch wichtigste Definition von Säuren und Basen. Sie bilden die Basis der unten erläuterten Erklärungen zur Säure.
+
+# Was sind Säuren?
+
+Im Folgenden wird als Einstieg eine mögliche und übliche Betrachtungsweise von Säuren beschrieben. In engem Zusammenhang mit Säuren stehen in der Regel und häufig ohne ausdrückliche Erwähnung die Anwesenheit und bestimmte Eigenschaften des Wassers. Reines Wasser unterliegt einer sogenannten Autoprotolyse. Hierbei entstehen aus dem Wasser in sehr kleinen und gleichen Mengen Oxoniumionen (H3O^+) und Hydroxidionen (OH^-):
+
+~~~
+\mathrm{1. \ H_2O + H_2O \ \rightleftharpoons \ H_3O^+ + OH^-}
+~~~
+
+In dieser Reaktionsgleichung des Wassers zeigt sich die Eigenschaft einer Säure, nämlich die Fähigkeit der Bildung von H3O^+-Ionen in Wasser. Gleichzeitig bilden sich OH^--Ionen in Wasser - eine der Eigenschaften, über die eine Base verfügen kann. Wasser wird jedoch weder als eine Base noch als eine Säure bezeichnet, sein Verhalten wird neutral genannt. Dies bezieht sich auf den pH-Wert, der die Konzentration der H3O^+-Ionen in Wasser angibt. Reines Wasser hat den pH-Wert von 7, also eine sehr kleine Konzentration von Oxoniumionen. Diese Reaktion ist, wie alle in diesem Abschnitt beschriebenen Reaktionen, eine Gleichgewichtsreaktion: Die Bildung der Ionen sowie deren Vereinigung zu Wasser findet ständig und mit gleicher Häufigkeit statt. Neutral heißt also nicht, dass nichts passiert.
+
+Als Säuren können chemische Verbindungen bezeichnet werden, die in einer bestimmten Wechselwirkung mit Wasser stehen können. Sie verfügen über Wasserstoffatome, die ionenähnlich (ionogen) gebunden sind. So reagiert reine Essigsäure (H3C-COOH) mit Wasser und bildet dabei weitere H3O^+-Ionen. Tritt eine solche Reaktion auf, kann diese Verbindung als Säure bezeichnet werden. Neben dem Oxoniumion entstehen auch das Acetat-Anion H3C-COO^-:
+
+~~~
+\mathrm{2. \ H_3C{-}COOH + H_2O \ \rightleftharpoons \ H_3C{-}COO^- + H_3O^+}
+~~~
+
+Essigsäure ist eine Carbonsäure und im Vergleich zu anorganischen Säuren wie Chlorwasserstoff eine eher schwache Säure. In wässriger Lösung liegen ein guter Teil der Moleküle undissoziiert als H3C-COOH vor. Auch hier stellt sich zügig ein Gleichgewicht ein. Die obige Reaktionsgleichung (2) lässt sich aus diesem Grund mit gleicher Berechtigung von rechts nach links lesen. Ein Acetat-Anion reagiert mit einem Oxoniumion zu Wasser und Essigsäure. In dieser Leserichtung findet eine basische Reaktion statt: die Umsetzung von Hydroxoniumionen zu Wassermolekülen. Wird einer Essigsäurelösung in geeigneter Menge Acetat-Anionen, beispielsweise in Form des gut löslichen Natriumacetats, zugesetzt, kann die saure Eigenschaft der Essigsäure vollständig durch die basische Eigenschaft des Acetat-Ions kompensiert werden. Die wässrige Lösung wird neutralisiert. Neutral heißt auch hier keineswegs, dass nichts in der Lösung passiert. Nur die Konzentration der H3O^+-Ionen ist so gering wie in reinem Wasser.
+
+Ergänzend soll nun die basische Reaktion betrachtet werden, die auftritt, wenn Natriumacetat in reinem Wasser gelöst wird (das Na^+-Kation ist in der Reaktionsgleichung weggelassen):
+
+~~~
+\mathrm{3. \ H_3C{-}COO^- + H_2O \ \rightleftharpoons \ OH^- + H_3C{-}COOH}
+~~~
+
+Hier bilden sich Hydroxidionen (OH^-). Wird dieser Acetatlösung eine geeignete Menge an wässriger Essigsäurelösung zugefügt, wird die Lösung neutral. Es stellt sich zwischen H3O^+ und OH^- das Gleichgewicht (1) ein, das zu Anfang als Grundeigenschaft von Wasser vorgestellt wurde und hier als Gleichung (1a) andersherum dargestellt ist.
+
+~~~
+\mathrm{1a) \ H_3O^+ + OH^- \ \rightleftharpoons \ H_2O + H_2O}
+~~~
+
+Eine Säure kann als chemische Verbindung aufgefasst werden, die über die Fähigkeit verfügt, in wässriger Lösung H3O^+-Ionen zu bilden oder OH^--Ionen zu Wassermolekülen zu überführen. Eine Base hingegen verfügt in wässriger Lösung über die Fähigkeit, OH^--Ionen zu bilden oder H3O^+ zu H2O zu überführen.
+
+Viele als Säure bezeichnete Substanzen sind von vornherein wässrige Lösungen und können nicht ohne weiteres als chemische Verbindungen verstanden werden, die über ionogen gebundene Wasserstoffatome verfügen. Salzsäure ist eine wässrige Lösung des Gases Chlorwasserstoff (HCl) und gilt als eine starke Säure. In dieser Lösung liegt - vor jeder praktischen Verwendung der Säure - bereits die Gleichgewichtsreaktion (4) vor, bei der das Gleichgewicht fast vollständig auf der rechten Seite liegt.
+
+~~~
+\mathrm{4. \ HCl + H_2O \ \rightleftharpoons \ H_3O^+ + Cl^-}
+~~~
+
+Der Chlorwasserstoff hat sein Potential, eine Säure zu sein, schon längst ausgespielt, und es haben sich H3O^+-Ionen gebildet. Die chemischen Auswirkungen, die durch eine praktische Anwendung der Salzsäure auftreten, sind auf Reaktionen der H3O^+-Ionen zurückzuführen. Die Säure ist das H3O^+-Ion. Das Maß für den Säuregehalt (Konzentration) ist hier der pH-Wert, während bei schwächeren Säuren, wie Essigsäure, das Maß für die Säurestärke, der pKS-Wert, im Vordergrund steht. Starke und schwache Säuren unterscheiden sich durch ihre Tendenz, "gerne" oder "weniger gerne" H3O^+-Ionen in Wasser zu bilden. Im Abschnitt Säure-Base-Gleichgewicht werden diese Tendenzen näher beschrieben.
+
+## Säuren in verschiedenen Säure-Base-Konzepten
+
+In der Chemie haben sich um die Begriffe Säure und Base verschiedene Säure-Base-Konzepte entwickelt, die auf unterschiedlichen Begriffsdefinitionen beruhen.
+
+## Säure-Base-Gleichgewicht
+
+Bei der Protolyse nimmt ein Reaktionspartner (in der Regel Wasser) das von der Säure abgegebene Proton auf. Dies ist abzugrenzen von den Redoxreaktionen, bei denen Elektronenübergänge stattfinden.
+
+Die allgemeine Gleichgewichtsreaktion einer Säure HA in wässriger Lösung lautet:
+
+~~~
+\mathrm{5. \ HA + H_2O \ \rightleftharpoons \ H_3O^+ + A^-}
+~~~
+
+Die Säuren unterscheiden sich in ihrer Tendenz, H^+-Ionen an Wasser zu übertragen. Diese wird als Säurestärke KS bezeichnet und gibt die Gleichgewichtskonstante (Säurekonstante) der Säurereaktion an. Die Säurekonstante wird häufig in Form des pKS-Wertes angegeben, der als negativer dekadischer Logarithmus der Säurekonstante definiert ist.
+
+~~~
+K_\mathrm{S} = \frac{c(\mathrm{H}_3\mathrm{O}^+) \cdot c(\mathrm{A}^-)}{c(\mathrm{HA})}
+~~~
+
+~~~
+\mathrm{p}K_\mathrm{S} = -\log K_\mathrm{S}
+~~~
+
+Säuren mit großem KS-Wert (kleinem pKS-Wert) sind starke Säuren. Liegt ein pH-Wert einer Lösung, die eine Säure enthält, zwei Einheiten unter dem pKS-Wert, wird nur noch ein Hundertstel der H3O^+-Ionen gebildet.
+
+## Mehrprotonige Säuren
+
+Säuren, die mehrere Protonen abspalten können, werden mehrprotonige Säuren oder auch mehrbasige Säuren genannt. Schwefelsäure (H2SO4) ist eine zweiprotonige (auch diprotonige), Phosphorsäure (H3PO4) eine dreiprotonige (auch triprotonige) Säure. Das Bestreben der Abgabe der einzelnen Protonen (Protolyse) ist unterschiedlich groß und lässt sich durch die Säurekonstante (Ks) beschreiben. Für die einzelnen Protolyseschritte gilt allgemein: KS(I) > KS(II) > KS(III) (bzw. pKS(I) < pKS(II) < pKS(III)).
+
+Für Phosphorsäure gilt:
+
+~~~
+\mathrm{H}_3\mathrm{PO_4 + H_2O \ \rightleftharpoons \ H_2PO_4^- + H_3O^+}
+K_\mathrm{S} = 7{,}4 \cdot 10^{-3}
+\mathrm{p}K_\mathrm{S} = 2{,}23 \ 
+\mathrm{H_2PO_4^- + H_2O \ \rightleftharpoons \ HPO_4^{2-} + H_3O^+}
+K_\mathrm{S} = 6{,}3 \cdot 10^{-8}
+\mathrm{p}K_\mathrm{S} = 7{,}20 \ 
+\mathrm{HPO_4^{2-} + H_2O \ \rightleftharpoons \ PO_4^{3-} + H_3O^+}
+K_\mathrm{S} = 4{,}4 \cdot 10^{-13}
+\mathrm{p}K_\mathrm{S} = 12{,}36 \ 
+~~~
+
+## pKS-Werte wichtiger Säuren
+
+Siehe pKS- und pKB-Werte einiger Verbindungen.
+
+# Eigenschaften
+
+Die Eigenschaften von Säuren, insbesondere die von ihnen ausgehenden Gefahren, sind sehr unterschiedlich. Als Beispiele seien hier Salpetersäure (Hauptgefahr: ätzend), Blausäure (starkes Gift) und Pikrinsäure (ein Sprengstoff) genannt.
+
+# Säure-Base-Reaktionen ohne Wasser
+
+Analog zu den Säure-Base-Reaktionen, die in wässrigen Lösungen und unter Beteiligung des Wassers ablaufen, existieren Reaktionen in anderen Medien, wie zum Beispiel Alkoholen. In wasserfreiem Ethanol findet mit Chlorwasserstoff eine Reaktion statt, bei dem Ethanol die Rolle einer Base übernimmt:
+
+~~~
+\mathrm{H_3C{-}CH_2{-}OH + HCl \ \rightleftharpoons \ H_3C{-}CH_2{-}OH_2^+ + Cl^-}
+~~~
+
+In der Gasphase reagieren die Gase Ammoniak und Chlorwasserstoff unter Bildung des Salzes Ammoniumchlorid:
+
+~~~
+\mathrm{NH_3 + HCl \ \rightleftharpoons \ NH_4Cl}
+~~~
+
+In Säure-Base-Reaktionen können neben Wasser auch andere hinreichend polare Lösungsmittel als Reaktionspartner wirken. Ein gutes Beispiel ist die Autoprotolyse des flüssigen Ammoniaks:
+
+~~~
+\mathrm{NH_3 + NH_3 \ \rightleftharpoons \ NH_4^+ + NH_2^-}
+~~~
+
+# Beispiele für Säuren
+
+Wichtige Säuren sind:
+
+Auch Salze mehrprotoniger Säuren können als Säuren wirken ("saure Salze"), beispielsweise

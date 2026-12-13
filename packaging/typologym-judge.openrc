@@ -1,0 +1,12 @@
+#!/sbin/openrc-run
+# shellcheck shell=sh disable=SC2034
+
+description="Typologym judge for coding submissions"
+supervisor=supervise-daemon
+command=/usr/local/bin/typologym-judge
+command_args="--python @PYTHON@"
+command_user="@USER@"
+
+start_pre() {
+	checkpath -d -m 0755 -o @USER@ /run/typologym
+}

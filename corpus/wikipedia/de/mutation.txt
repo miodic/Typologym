@@ -1,0 +1,61 @@
+title: Mutation
+qid: Q42918
+lang: de
+topic: biology
+revision: 271851229
+url: https://de.wikipedia.org/wiki/Mutation
+license: CC BY-SA 4.0
+
+Als Mutation (von lateinisch mutatio, von mutare "ändern/verändern, verwandeln") wird in der Biologie eine spontan auftretende, dauerhafte Veränderung des Erbgutes bezeichnet. Die zuerst von Hugo de Vries und Thomas Hunt Morgan als "Mutation" bezeichnete Veränderung betrifft zunächst das Erbgut nur einer Zelle, wird aber an deren Tochterzellen weitergegeben. Bei mehrzelligen Tieren unterscheidet man Keimbahn-Mutationen, die durch Vererbung an die Nachkommen weitergegeben werden können, von Mutationen in somatischen Zellen, die nicht in den Keimzellen (Gameten), sondern nur in den übrigen Geweben des Körpers vorliegen. Ein Organismus mit einem neuen, durch Mutation entstandenen Merkmal wird als Mutant, das neue Merkmal als Mutante bezeichnet.
+
+Eine Mutation kann Auswirkungen auf die Merkmale eines Organismus haben oder auch nicht (stille Mutation). Abweichende Merkmalsausprägungen können negative, positive oder auch gar keine Folgen hinsichtlich der Lebensfähigkeit und/oder des Fortpflanzungsvermögens haben. Prägt sich eine Mutation als deutlich unterschiedener Phänotyp aus, der in einer Population zu einem gewissen Anteil (über 1 %) stabil erhalten bleibt, spricht man in der Biologie auch von Polymorphismus. Polymorphismus ist eine wesentliche Voraussetzung für die Entstehung neuer Arten (Biodiversität).
+
+Manchmal wird das unerwartete phänotypische Auftreten sehr seltener rezessiver Erbanlagen, die von unauffälligen mischerbigen (heterozygoten) Vorfahren (als Konduktoren) an den gemeinsamen Nachkommen vererbt wurden, fälschlich für eine Mutation gehalten.
+
+Echte Mutationen können spontan (stochastisch) auftreten oder durch äußere Einflüsse verursacht werden, wie mutagene Strahlung (z. B. UV-Strahlung oder ionisierende Strahlung) oder erbgutverändernde Chemikalien (Mutagene).
+
+In der klassischen Zytogenetik werden Mutationen nach ihrem Umfang eingeteilt: Genommutationen sind Veränderungen der Anzahl der Chromosomen, Chromosomenmutationen sind Veränderungen der Chromosomenstruktur, die bei Chromosomenpräparaten lichtmikroskopisch erkennbar sind. Genmutationen sind dagegen an solchen Präparaten mikroskopisch nicht erkennbar und können nur durch DNA-Analyse festgestellt werden. Eine Genmutation kann darin bestehen, dass neue Nukleotidsequenzen entstehen oder dass zuvor vorhandene Erbinformation verloren geht oder beides.
+
+Mutationen in Genen, deren Genprodukte für die Aufrechterhaltung einer intakten DNA erforderlich sind, zum Beispiel Tumorsuppressorgene, können weitere Mutationen nach sich ziehen (Mutatorphänotyp).
+
+Der Begriff der Mutation wurde von dem Botaniker Hugo de Vries, der auch die Lehre von den Mutationen begründete, 1901 geprägt.
+
+# Arten der Mutation
+
+## Unterscheidung nach Folgen für das Protein
+
+Für Gain-of-function-Mutationen bei Viren und Bakterien in vitro siehe
+
+# Häufigkeit von Mutationen
+
+Beim Menschen hat man die Zahl von Neumutationen (De-novo-Mutationen) durch Sequenzierung der DNA von Vater, Mutter und dem entsprechenden Kind bestimmt. Im Durchschnitt fand man 45 Neumutationen, wobei etwa 80 % der Mutationen aus den Spermien des Vaters stammen. Da die Spermienbildung (Spermatogenese) beim Mann kontinuierlich verläuft und somit die Zahl der Replikationen der DNA mit dem Alter zunimmt, ist es nicht erstaunlich, dass die Zahl der Neumutationen mit dem Alter des Vaters ansteigt. Ein junger Vater von 20 Jahren trägt 20 Mutationen bei, während ein älterer Vater von 40 Jahren 40 Mutationen beisteuert. Obwohl die Eizellen der Frau schon alle in der Embryonalentwicklung vor der Geburt ausgebildet sind und somit keine weitere Replikation der DNA stattfindet, konnte bei Frauen von 40 Jahren im Vergleich zu 20-jährigen Frauen ein Anstieg der Neumutationen von 7 auf 12 beobachtet werden. Offensichtlich treten die Neumutationen nicht nur bei der Replikation der DNA auf.
+
+Die große Häufigkeit an Mutationen wurde in einer Sequenzanalyse der proteincodierenden DNA des Menschen bei 60.706 Personen aufgezeigt. Die Studie deckte 7,4 Millionen Varianten auf, was im Schnitt einer Mutation an jedem 8. Basenpaar der DNA des Menschen entspricht.
+
+# Folgen
+
+## Keine Folgen - neutrale Mutationen
+
+Viele Mutationen führen zu Veränderungen in DNA-Abschnitten, die keine Konsequenzen für den Organismus nach sich ziehen. Dies ist der Fall, wenn die mutierte Stelle im Genom nicht für genetisch relevante Information benutzt wird (siehe Pseudogen, nichtcodierende DNA). Auch wenn die veränderte Stelle benutzt wird, kann es sein, dass der Informationsgehalt des Gens sich nicht verändert hat, da eine Reihe von Aminosäuren identisch codiert sind (siehe genetischer Code). Daher werden diese Mutationen stille oder stumme Mutationen genannt. Selbst Mutationen, die die Aminosäurensequenz eines Proteins verändern, können neutral oder fast neutral sein, wenn sich hierdurch die Struktur des Proteins kaum ändert.
+
+Neutrale Mutationen tragen dazu bei, dass innerhalb einer Gruppe von Organismen funktional gleiche Gene unterschiedliche genetische "Buchstaben" innerhalb ihrer Nukleotid-Sequenz besitzen. Diese Unterschiede, die Polymorphismen heißen, lassen sich ausnutzen, um Verwandtschaftsbeziehungen zwischen Individuen abzuleiten, oder auch um eine durchschnittliche Mutationsrate abzuschätzen.
+
+Zusätzlich kommt noch zum Tragen, dass nicht nur beim diploiden Chromosomensatz oft mehrere Gene die gleichen genetischen Eigenschaften codieren, so dass sich eine Mutation aus diesem Grunde nicht sofort bemerkbar machen muss.
+
+Die neutrale Theorie der molekularen Evolution besagt, dass die meisten genetischen Änderungen neutraler Art sind. Diese Hypothese ist umstritten und Gegenstand aktueller Forschung.
+
+## Negative Folgen
+
+Besonders größere Veränderungen im Erbgut führen oft zu nachteiligen Veränderungen im Stoffwechsel oder auch zu Fehlbildungen und anderen Besonderheiten.
+
+Es gibt verschiedene Erbkrankheiten, die entweder vererbt sind oder durch Mutation neu auftreten können. Beispiele dafür sind:
+
+## Positive Folgen
+
+Mutationen sind einer der Evolutionsfaktoren und damit für die Entwicklung des Lebens und der Artenvielfalt auf der Erde mitverantwortlich. Zwar sind Mutationen mit positiven Folgen der Wahrscheinlichkeit ihres Eintretens nach wesentlich seltener als solche neutraler oder negativer Auswirkung. Doch wenn eine positive Mutation auftritt, kann natürliche Selektion dazu beitragen, dass diese sich in einer Population ausbreiten kann. So sind beispielsweise die Folgen der Malaria bei heterozygoten Merkmalsträgern einer Sichelzellenanämie weniger schlimm. Diese Mutation ist daher in von Malaria betroffenen Gebieten häufiger verbreitet.
+
+Der Mensch macht sich den genomverändernden Effekt ionisierender Strahlen zunutze, um Mutationen künstlich auszulösen. Dass durch Röntgenstrahlung Mutationen ausgelöst werden können, hatte Hermann Joseph Muller 1927 experimentell nachgewiesen. Eine Anwendung besteht in der Bestrahlung von Blumen- und Pflanzensamen, um bisher unbekannte Formen zu erzeugen und wirtschaftlich zu nutzen. Das Verfahren hat aufgrund der breitgestreuten, zu umfangreichen und ungezielten Veränderung des Erbmaterials meist eine sehr geringe Erfolgsquote.
+
+# Gartenbau
+
+Im Gartenbau wird eine Mutation, aus der eine neue Sorte entsteht, auch "Abart" oder "Sport" genannt.

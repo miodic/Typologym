@@ -10,17 +10,19 @@ extern crate alloc;
 
 mod app;
 mod client;
+mod code;
 mod figures;
 mod i18n;
 mod layout;
 mod library;
 mod players;
+mod prefs;
 mod profile;
 mod result;
 mod runs;
 mod typing_view;
 
-use leptos::either::EitherOf5;
+use leptos::either::EitherOf7;
 use leptos::prelude::*;
 
 use crate::app::{Ctx, Screen};
@@ -42,11 +44,13 @@ pub fn App() -> impl IntoView {
             let screen = ctx.screen.get();
             // Why: building a screen must not subscribe the screen switch to the signals it reads.
             untrack(move || match screen {
-                Screen::Players => EitherOf5::A(players::screen(ctx, auto_pick)),
-                Screen::Library => EitherOf5::B(library::screen(ctx)),
-                Screen::Typing { id, from } => EitherOf5::C(app::typing_screen(ctx, id, from)),
-                Screen::Result(result) => EitherOf5::D(result::screen(ctx, result)),
-                Screen::Profile => EitherOf5::E(profile::screen(ctx)),
+                Screen::Players => EitherOf7::A(players::screen(ctx, auto_pick)),
+                Screen::Library => EitherOf7::B(library::screen(ctx)),
+                Screen::Typing { id, from } => EitherOf7::C(app::typing_screen(ctx, id, from)),
+                Screen::Result(result) => EitherOf7::D(result::screen(ctx, result)),
+                Screen::Profile => EitherOf7::E(profile::screen(ctx)),
+                Screen::Code => EitherOf7::F(code::home_page(ctx)),
+                Screen::CodeProblem { domain, problem } => EitherOf7::G(code::problem_page(ctx, domain, problem)),
             })
         }}
     }
