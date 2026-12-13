@@ -44,7 +44,7 @@ impl Store {
             return Ok(None);
         }
         let previous = best_of(&transaction, run.player, run.domain, run.problem)?;
-        let first_submission = first_since_solve(&transaction, run)?;
+        let first_submission = first_submission(&transaction, run)?;
         transaction.execute(
             "INSERT INTO code_runs (player_id, domain, problem, verdict, elapsed_ms,
                  first_submission, created_ms)
@@ -121,21 +121,17 @@ impl Store {
     }
 }
 
-fn first_since_solve(connection: &Connection, run: &Run<'_>) -> rusqlite::Result<bool> {
+fn first_submission(connection: &Connection, run: &Run<'_>) -> rusqlite::Result<bool> {
     connection.query_row(
         "SELECT NOT EXISTS (
              SELECT 1 FROM code_runs
-             WHERE player_id = ?1 AND domain = ?2 AND problem = ?3
-               AND id > COALESCE(
-                   (SELECT MAX(id) FROM code_runs
-                    WHERE player_id = ?1 AND domain = ?2 AND problem = ?3 AND verdict = ?4),
-                   0)
+             WHERE player_id = ?1 AND domain = ?2 AND problem = ?3 AND verdict <> ?4
          )",
         params![
             run.player.get(),
             run.domain.as_str(),
             run.problem.as_str(),
-            VerdictKind::Accepted.as_str()
+            VerdictKind::JudgeError.as_str()
         ],
         |row| row.get(0),
     )
