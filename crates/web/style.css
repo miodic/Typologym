@@ -404,6 +404,7 @@ h1, h2, h3 { line-height: 1.25; }
 .topic-count { font-size: 0.82rem; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .shelf-title { margin-bottom: 0.6rem !important; }
 .rows { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
+.show-all { margin-top: 1rem; }
 .row {
   display: grid; grid-template-columns: minmax(12rem, 1fr) minmax(0, 3fr); gap: 1.25rem; align-items: center;
   padding: 0.55rem 0.25rem; border-bottom: 1px solid var(--line);

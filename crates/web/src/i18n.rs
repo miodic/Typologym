@@ -181,6 +181,14 @@ pub(crate) fn target_of(lang: Lang, name: &str) -> alloc::string::String {
     }
 }
 
+pub(crate) fn show_all(lang: Lang, n: usize) -> alloc::string::String {
+    let n = crate::figures::thousands(u64::try_from(n).unwrap_or(u64::MAX), lang);
+    match lang {
+        Lang::De => alloc::format!("Alle {n} anzeigen"),
+        Lang::En => alloc::format!("Show all {n}"),
+    }
+}
+
 pub(crate) fn localized(lang: Lang, text: &LocalizedText) -> &str {
     match lang {
         Lang::De => &text.de,
