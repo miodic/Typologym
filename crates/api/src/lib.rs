@@ -241,6 +241,7 @@ pub struct AttemptResult {
     pub previous_best_wpm: Option<f64>,
     pub earned: Vec<Achievement>,
     pub challenge_met: Option<bool>,
+    pub challenge_mark: Option<Mark>,
 }
 
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]

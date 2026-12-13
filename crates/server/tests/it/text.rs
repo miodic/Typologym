@@ -1047,11 +1047,9 @@ async fn library_marks() {
     let bob_run = finished(&router, bob, id, 60).await;
     record(&router, &bob_run).await;
     let first = finished(&router, ada, id, 120).await;
-    assert_eq!(
-        record(&router, &first).await.challenge_met,
-        None,
-        "no challenge is set"
-    );
+    let unset = record(&router, &first).await;
+    assert_eq!(unset.challenge_met, None, "no challenge is set");
+    assert_eq!(unset.challenge_mark, None, "no challenge is set");
     let response = put(
         &router,
         &format!("/api/players/{ada}/challenge"),
@@ -1060,17 +1058,21 @@ async fn library_marks() {
     .await;
     assert_eq!(response.status, StatusCode::OK);
     let slow = finished(&router, ada, id, 90).await;
-    assert_eq!(record(&router, &slow).await.challenge_met, Some(false));
+    let missed = record(&router, &slow).await;
+    assert_eq!(missed.challenge_met, Some(false));
+    assert_eq!(closes(missed.challenge_mark), Some(mark(&bob_run)));
     let fast = finished(&router, ada, id, 30).await;
     let result = record(&router, &fast).await;
     assert_eq!(result.challenge_met, Some(true));
+    assert_eq!(closes(result.challenge_mark), Some(mark(&bob_run)));
     assert!(earned(&result).contains(&"challenge-met"));
     let medium = finished(&router, ada, "wikipedia/Q11982/en/medium", 600).await;
+    let untried = record(&router, &medium).await;
     assert_eq!(
-        record(&router, &medium).await.challenge_met,
-        None,
+        untried.challenge_met, None,
         "the challenge has no best on the medium passage"
     );
+    assert_eq!(untried.challenge_mark, None);
 
     let library = |uri: String| {
         let router = router.clone();
