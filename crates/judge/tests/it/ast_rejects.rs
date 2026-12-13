@@ -59,3 +59,20 @@ fn allowed_imports_and_underscore_loop_variable_pass() {
     let verdict = submit(&sandbox(), code, &problem);
     assert!(matches!(verdict, Verdict::Accepted { .. }), "{verdict:?}");
 }
+
+#[test]
+fn guarded_import_holds_past_the_ast_check() {
+    let problem = problem("f", vec![(vec![], text("ok"))]);
+    let code = "import functools\nseen = {}\nHolder = type(\"Holder\", (), {\"__globals__\": seen})\ndef f():\n    functools.update_wrapper(Holder(), f, assigned=(), updated=(\"__globals__\",))\n    return seen[\"__builtins__\"][\"__import__\"](\"os\").name\n";
+    let verdict = submit(&sandbox(), code, &problem);
+    let Verdict::RuntimeError {
+        test: Some(0),
+        kind,
+        message,
+    } = &verdict
+    else {
+        panic!("the guarded import was reached and passed: {verdict:?}");
+    };
+    assert_eq!(kind, "ImportError", "{message}");
+    assert!(message.contains("'os'"), "{message}");
+}

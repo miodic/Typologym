@@ -1,5 +1,7 @@
-use alloc::string::{String, ToString};
+use alloc::borrow::Cow;
+use alloc::string::String;
 use alloc::vec::Vec;
+use core::cmp::Reverse;
 use core::fmt;
 use core::ops::Range;
 
@@ -302,8 +304,14 @@ impl Article {
 
 enum Piece<'a> {
     Type(char, Style),
-    Show(&'a str, Style),
+    Show(Cow<'a, str>, Style),
     ParagraphStart,
+}
+
+#[derive(Debug, Clone, Copy)]
+enum Item<'a> {
+    Char(char, Style),
+    Shown(&'a str),
 }
 
 fn paragraphs(blocks: &[Block]) -> u32 {
@@ -325,22 +333,12 @@ fn walk<'a>(blocks: &'a [Block], mut emit: impl FnMut(Piece<'a>)) {
                     HeadingLevel::Section => Style::Section,
                     HeadingLevel::Subsection => Style::Subsection,
                 };
-                emit(Piece::Show(text, style));
+                emit(Piece::Show(Cow::Borrowed(text), style));
             }
-            Block::Skip(text) => emit(Piece::Show(text, Style::Skipped)),
+            Block::Skip(text) => emit(Piece::Show(Cow::Borrowed(text), Style::Skipped)),
             Block::Paragraph(spans) => {
                 emit(Piece::ParagraphStart);
-                for span in spans {
-                    match span {
-                        Span::Text(text) => text
-                            .chars()
-                            .for_each(|ch| emit(Piece::Type(ch, Style::Text))),
-                        Span::Math(latex) => latex
-                            .chars()
-                            .for_each(|ch| emit(Piece::Type(ch, Style::Math))),
-                        Span::Shown(text) => emit(Piece::Show(text, Style::Shown)),
-                    }
-                }
+                paragraph(spans, &mut emit);
                 if Some(idx) != last_paragraph {
                     emit(Piece::Type('\n', Style::Break));
                 }
@@ -349,13 +347,108 @@ fn walk<'a>(blocks: &'a [Block], mut emit: impl FnMut(Piece<'a>)) {
     }
 }
 
+fn paragraph<'a>(spans: &'a [Span], emit: &mut impl FnMut(Piece<'a>)) {
+    let items = spans.iter().flat_map(|span| {
+        let (text, style) = match span {
+            Span::Text(text) => (text.as_str(), Style::Text),
+            Span::Math(latex) => (latex.as_str(), Style::Math),
+            Span::Shown(text) => (text.as_str(), Style::Shown),
+        };
+        let shown = (style == Style::Shown).then_some(Item::Shown(text));
+        let chars = text
+            .chars()
+            .filter(move |_| style != Style::Shown)
+            .map(move |ch| Item::Char(ch, style));
+        shown.into_iter().chain(chars)
+    });
+    if !spans.iter().any(|span| matches!(span, Span::Shown(_))) {
+        items.for_each(|item| emit_item(item, emit));
+        return;
+    }
+    let items: Vec<Item<'a>> = items.collect();
+    let mut groups = shown_groups(&items).into_iter().peekable();
+    let mut idx = 0;
+    while let Some(&item) = items.get(idx) {
+        if let Some(group) = groups.next_if(|group| group.start == idx) {
+            let text = items.get(group.clone()).unwrap_or_default().iter().fold(
+                String::new(),
+                |mut text, item| {
+                    match *item {
+                        Item::Char(ch, _) => text.push(ch),
+                        Item::Shown(shown) => text.push_str(shown),
+                    }
+                    text
+                },
+            );
+            emit(Piece::Show(Cow::Owned(text), Style::Shown));
+            idx = group.end;
+        } else {
+            emit_item(item, emit);
+            idx += 1;
+        }
+    }
+}
+
+fn emit_item<'a>(item: Item<'a>, emit: &mut impl FnMut(Piece<'a>)) {
+    match item {
+        Item::Char(ch, style) => emit(Piece::Type(ch, style)),
+        Item::Shown(text) => emit(Piece::Show(Cow::Borrowed(text), Style::Shown)),
+    }
+}
+
+fn shown_groups(items: &[Item<'_>]) -> Vec<Range<usize>> {
+    let word =
+        |item: Option<&Item<'_>>| matches!(item, Some(Item::Char(ch, _)) if ch.is_alphanumeric());
+    let mut groups = Vec::new();
+    let mut brackets = Vec::new();
+    let mut slash = None;
+    for (idx, item) in items.iter().enumerate() {
+        let Item::Char(ch, Style::Text) = *item else {
+            continue;
+        };
+        match ch {
+            '[' => brackets.push(idx),
+            ']' => {
+                if let Some(open) = brackets.pop() {
+                    groups.push(open..idx + 1);
+                }
+            }
+            '/' => {
+                let before = idx.checked_sub(1).and_then(|before| items.get(before));
+                match slash {
+                    Some(open) if !word(items.get(idx + 1)) => {
+                        groups.push(open..idx + 1);
+                        slash = None;
+                    }
+                    None if !word(before) => slash = Some(idx),
+                    Some(_) | None => {}
+                }
+            }
+            _ => {}
+        }
+    }
+    groups.retain(|group| {
+        items
+            .get(group.clone())
+            .is_some_and(|inside| inside.iter().any(|item| matches!(item, Item::Shown(_))))
+    });
+    groups.sort_by_key(|group| (group.start, Reverse(group.end)));
+    let mut outermost: Vec<Range<usize>> = Vec::new();
+    for group in groups {
+        if outermost.last().is_none_or(|last| group.start >= last.end) {
+            outermost.push(group);
+        }
+    }
+    outermost
+}
+
 fn build(blocks: &[Block], first_paragraph: ParagraphIdx) -> Passage {
     let mut tokens = Vec::new();
     let mut paragraph_starts = Vec::new();
     walk(blocks, |piece| match piece {
         Piece::Type(ch, style) => tokens.push(Token::Type { ch, style }),
         Piece::Show(text, style) => tokens.push(Token::Show {
-            text: text.to_string(),
+            text: text.into_owned(),
             style,
         }),
         Piece::ParagraphStart => paragraph_starts.push(tokens.len()),
@@ -371,6 +464,7 @@ fn build(blocks: &[Block], first_paragraph: ParagraphIdx) -> Passage {
 mod tests {
     use super::*;
     use crate::{Header, Lang, Revision};
+    use alloc::string::ToString;
     use alloc::vec;
 
     fn article(blocks: Vec<Block>) -> Article {
@@ -653,6 +747,63 @@ mod tests {
             ),
             "{json}"
         );
+    }
+
+    fn spelled(passage: &Passage) -> String {
+        let mut out = String::new();
+        for token in passage.tokens() {
+            match token {
+                Token::Type { ch, .. } => out.push(*ch),
+                Token::Show { text, style } => {
+                    assert_eq!(*style, Style::Shown, "{text}");
+                    out.push('{');
+                    out.push_str(text);
+                    out.push('}');
+                }
+            }
+        }
+        out
+    }
+
+    #[test]
+    fn bracket_groups_with_a_shown_span_merge() {
+        let rows: [(&str, &str); 14] = [
+            ("Shqiperi [{ʃ}cip{əˈɾ}i] ist", "Shqiperi {[ʃcipəˈɾi]} ist"),
+            (
+                "Redox (/{ˈ}r{ɛ}d{ɒ}ks/ RED-oks) is",
+                "Redox ({/ˈrɛdɒks/} RED-oks) is",
+            ),
+            ("[{ʃ}] und /{ʃ}/", "{[ʃ]} und {/ʃ/}"),
+            ("Krieg [25] und [a, b]", "Krieg [25] und [a, b]"),
+            ("a/b und c/d", "a/b und c/d"),
+            ("a/b {x} c/d", "a/b {x} c/d"),
+            ("{x} [a] /b/", "{x} [a] /b/"),
+            ("[[{x}] y] z", "{[[x] y]} z"),
+            ("[a /{x}/ b]", "{[a /x/ b]}"),
+            ("[{x}", "[{x}"),
+            ("{x}]", "{x}]"),
+            ("[$a$ {b}]", "{[a b]}"),
+            ("[{a}] [b] [{c} d]", "{[a]} [b] {[c d]}"),
+            ("(/{a}/)", "({/a/})"),
+        ];
+        for (line, want) in rows {
+            let src = alloc::format!(
+                "title: T\nqid: Q1\nlang: en\ntopic: physics\nrevision: 1\nurl: https://example.org\nlicense: CC0 1.0\n\n{line}\n"
+            );
+            let article = crate::parse(&src).unwrap();
+            let passage = article.passage(Category::Marathon).unwrap();
+            assert_eq!(spelled(&passage), want, "{line}");
+            let typable = want.chars().count()
+                - passage
+                    .tokens()
+                    .iter()
+                    .map(|token| match token {
+                        Token::Show { text, .. } => text.chars().count() + 2,
+                        Token::Type { .. } => 0,
+                    })
+                    .sum::<usize>();
+            assert_eq!(passage.typable_len(), typable, "{line}");
+        }
     }
 
     fn wire_sample() -> Passage {

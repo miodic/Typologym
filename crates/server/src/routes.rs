@@ -453,6 +453,7 @@ async fn record(
                 .filter(|achievement| recorded.earned.contains(&achievement.id))
                 .collect(),
             challenge_met: recorded.challenge_met,
+            challenge_mark: recorded.challenge_mark,
         }))
     })
     .await

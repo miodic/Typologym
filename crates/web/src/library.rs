@@ -11,7 +11,7 @@ use api::{
     ArticleRow, CategoryMark, DomainId, DomainLibrary, PassageId, Resume, TopicId, TopicInfo,
     TopicProgress,
 };
-use corpus::{Category, Lang};
+use corpus::{Category, Lang, Qid};
 use leptos::either::{Either, EitherOf5};
 use leptos::prelude::*;
 
@@ -69,24 +69,54 @@ impl Sort {
 pub(crate) fn fold(s: &str) -> String {
     let mut out = String::with_capacity(s.len());
     for ch in s.chars().flat_map(char::to_lowercase) {
-        match ch {
-            'à' | 'á' | 'â' | 'ã' | 'ä' | 'å' | 'ā' => out.push('a'),
-            'ç' | 'č' | 'ć' => out.push('c'),
-            'è' | 'é' | 'ê' | 'ë' | 'ē' => out.push('e'),
-            'ì' | 'í' | 'î' | 'ï' => out.push('i'),
-            'ñ' | 'ń' => out.push('n'),
-            'ò' | 'ó' | 'ô' | 'õ' | 'ö' | 'ø' | 'ō' => out.push('o'),
-            'š' | 'ś' => out.push('s'),
-            'ù' | 'ú' | 'û' | 'ü' | 'ū' => out.push('u'),
-            'ý' | 'ÿ' => out.push('y'),
-            'ž' | 'ź' | 'ż' => out.push('z'),
-            'ß' => out.push_str("ss"),
-            'æ' => out.push_str("ae"),
-            'œ' => out.push_str("oe"),
-            ch => out.push(ch),
+        match base(ch) {
+            Some(base) => out.push_str(base),
+            None if ('\u{300}'..='\u{36f}').contains(&ch) => {}
+            None => out.push(ch),
         }
     }
     out
+}
+
+const fn base(ch: char) -> Option<&'static str> {
+    Some(match ch {
+        'à' | 'á' | 'â' | 'ã' | 'ä' | 'å' | 'ā' | 'ă' | 'ą' | 'ǎ' | 'ǟ' | 'ǡ' | 'ǻ' | 'ȁ' | 'ȃ'
+        | 'ȧ' => "a",
+        'ƀ' => "b",
+        'ç' | 'ć' | 'ĉ' | 'ċ' | 'č' | 'ƈ' | 'ȼ' => "c",
+        'ð' | 'ď' | 'đ' | 'ƌ' => "d",
+        'è' | 'é' | 'ê' | 'ë' | 'ē' | 'ĕ' | 'ė' | 'ę' | 'ě' | 'ȅ' | 'ȇ' | 'ȩ' | 'ɇ' => {
+            "e"
+        }
+        'ƒ' => "f",
+        'ĝ' | 'ğ' | 'ġ' | 'ģ' | 'ǥ' | 'ǧ' | 'ǵ' => "g",
+        'ĥ' | 'ħ' | 'ȟ' => "h",
+        'ì' | 'í' | 'î' | 'ï' | 'ĩ' | 'ī' | 'ĭ' | 'į' | 'ı' | 'ǐ' | 'ȉ' | 'ȋ' => "i",
+        'ĵ' | 'ǰ' | 'ȷ' | 'ɉ' => "j",
+        'ķ' | 'ĸ' | 'ƙ' | 'ǩ' => "k",
+        'ĺ' | 'ļ' | 'ľ' | 'ŀ' | 'ł' | 'ƚ' => "l",
+        'ñ' | 'ń' | 'ņ' | 'ň' | 'ŉ' | 'ŋ' | 'ǹ' => "n",
+        'ò' | 'ó' | 'ô' | 'õ' | 'ö' | 'ø' | 'ō' | 'ŏ' | 'ő' | 'ơ' | 'ǒ' | 'ǫ' | 'ǭ' | 'ǿ' | 'ȍ'
+        | 'ȏ' | 'ȫ' | 'ȭ' | 'ȯ' | 'ȱ' => "o",
+        'ƥ' => "p",
+        'ŕ' | 'ŗ' | 'ř' | 'ȑ' | 'ȓ' | 'ɍ' => "r",
+        'ś' | 'ŝ' | 'ş' | 'š' | 'ſ' | 'ș' => "s",
+        'ţ' | 'ť' | 'ŧ' | 'ƫ' | 'ƭ' | 'ț' => "t",
+        'ù' | 'ú' | 'û' | 'ü' | 'ũ' | 'ū' | 'ŭ' | 'ů' | 'ű' | 'ų' | 'ư' | 'ǔ' | 'ǖ' | 'ǘ' | 'ǚ'
+        | 'ǜ' | 'ȕ' | 'ȗ' => "u",
+        'ŵ' => "w",
+        'ý' | 'ÿ' | 'ŷ' | 'ƴ' | 'ȳ' | 'ɏ' => "y",
+        'ź' | 'ż' | 'ž' | 'ƶ' => "z",
+        'ß' => "ss",
+        'æ' | 'ǣ' | 'ǽ' => "ae",
+        'œ' => "oe",
+        'ĳ' => "ij",
+        'ǆ' | 'ǳ' => "dz",
+        'ǉ' => "lj",
+        'ǌ' => "nj",
+        'þ' => "th",
+        _ => return None,
+    })
 }
 
 /// The rows the library shows, as indices into `rows`, in `sort` order.
@@ -158,6 +188,44 @@ fn stored_topic() -> Option<(DomainId, TopicId)> {
 }
 
 type Loaded = Option<Result<Option<DomainLibrary>, client::Failure>>;
+
+const ROW_CAP: usize = 200;
+
+const fn visible(len: usize, expanded: bool) -> usize {
+    if expanded || len < ROW_CAP {
+        len
+    } else {
+        ROW_CAP
+    }
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+enum Shelf {
+    Loading,
+    Failed(client::Failure),
+    NoTexts,
+    NoMatches,
+    Rows,
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]
+struct RowKey {
+    epoch: u64,
+    qid: Qid,
+    lang: Lang,
+    searching: bool,
+}
+
+#[derive(Debug, Clone, PartialEq)]
+struct ShownRow {
+    key: RowKey,
+    domain: DomainId,
+    row: ArticleRow,
+    resume: Option<Resume>,
+    topic: Option<TopicInfo>,
+    target_name: Option<String>,
+    wpm: f64,
+}
 
 pub(crate) fn screen(ctx: Ctx) -> impl IntoView {
     let domains = LocalResource::new(client::domains);
@@ -233,11 +301,13 @@ pub(crate) fn screen(ctx: Ctx) -> impl IntoView {
             .unwrap_or(Sort::Alphabetical),
     );
     let query = RwSignal::new(String::new());
+    let expanded = RwSignal::new(false);
 
     let pick_domain = move |id: DomainId| {
         prefs::save(prefs::DOMAIN, id.as_str());
         chosen.set(Some(id));
         query.set(String::new());
+        expanded.set(false);
     };
     let pick_topic = move |topic: TopicId| {
         if let Some(domain) = domain.get_untracked() {
@@ -245,6 +315,7 @@ pub(crate) fn screen(ctx: Ctx) -> impl IntoView {
             picked.set(Some((domain, topic)));
         }
         query.set(String::new());
+        expanded.set(false);
     };
     let pick_sort = move |order: Sort| {
         prefs::save(prefs::SORT, order.key());
@@ -347,52 +418,107 @@ pub(crate) fn screen(ctx: Ctx) -> impl IntoView {
         })
     };
 
-    let shelf = move || {
+    let arranged = Memo::new(move |_| {
         let current = topic.get();
         let order = sort.get();
-        let text = query.get();
+        query.with(|text| {
+            library.with(|loaded: &Loaded| match loaded {
+                Some(Ok(Some(library))) => arrange(&library.articles, current, text, order),
+                None | Some(Ok(None) | Err(_)) => Vec::new(),
+            })
+        })
+    });
+    let status = Memo::new(move |_| {
+        library.with(|loaded: &Loaded| match loaded {
+            None => Shelf::Loading,
+            Some(Err(failure)) => Shelf::Failed(*failure),
+            Some(Ok(None)) => Shelf::NoTexts,
+            Some(Ok(Some(library))) if library.articles.is_empty() => Shelf::NoTexts,
+            Some(Ok(Some(_))) if arranged.with(Vec::is_empty) => Shelf::NoMatches,
+            Some(Ok(Some(_))) => Shelf::Rows,
+        })
+    });
+    let searching = Memo::new(move |_| query.with(|q| !q.trim().is_empty()));
+    let epoch = Memo::new(move |previous: Option<&u64>| {
+        library.with(|_| ());
+        resume.with(|_| ());
+        challenger.track();
+        topic_names.track();
+        previous.map_or(0, |epoch| epoch.wrapping_add(1))
+    });
+    let shown_rows = Memo::new(move |_| {
+        let epoch = epoch.get();
+        let searching = searching.get();
+        let expanded = expanded.get();
         let resume = resume.get().and_then(Result::ok).unwrap_or_default();
         let target_name = challenger.get();
         let names = topic_names.get();
-        library.with(|loaded: &Loaded| match loaded {
-            None => EitherOf5::A(muted(ctx, Msg::Loading)),
-            Some(Err(failure)) => {
-                let failure = *failure;
-                EitherOf5::B(view! { <p class="error">{move || ctx.failure_text(failure)}</p> })
-            }
-            Some(Ok(None)) => EitherOf5::C(muted(ctx, Msg::NoTextsInLang)),
-            Some(Ok(Some(library))) if library.articles.is_empty() => {
-                EitherOf5::C(muted(ctx, Msg::NoTextsInLang))
-            }
-            Some(Ok(Some(library))) => {
-                let shown = arrange(&library.articles, current, &text, order);
-                if shown.is_empty() {
-                    return EitherOf5::D(muted(ctx, Msg::NoMatches));
-                }
-                let searching = !text.trim().is_empty();
+        arranged.with(|shown| {
+            library.with(|loaded: &Loaded| {
+                let Some(Ok(Some(library))) = loaded else {
+                    return Vec::new();
+                };
                 let wpm = estimate_wpm(library.articles.iter().flat_map(|row| {
                     row.categories
                         .iter()
                         .filter_map(|(_, _, mark)| mark.mine.map(|m| m.wpm))
                 }));
-                let rows = shown
-                    .into_iter()
-                    .filter_map(|idx| library.articles.get(idx))
-                    .map(|row| {
-                        let resume = resume
+                shown
+                    .iter()
+                    .take(visible(shown.len(), expanded))
+                    .filter_map(|&idx| library.articles.get(idx))
+                    .map(|row| ShownRow {
+                        key: RowKey {
+                            epoch,
+                            qid: row.qid,
+                            lang: row.lang,
+                            searching,
+                        },
+                        domain: library.domain,
+                        row: row.clone(),
+                        resume: resume
                             .iter()
                             .find(|r| r.qid == row.qid && r.lang == row.lang)
-                            .copied();
-                        let topic_name = searching.then(|| names.iter().find(|t| t.id == row.topic).cloned()).flatten();
-                        article_row(ctx, library.domain, row, resume, topic_name, target_name.as_deref(), wpm)
+                            .copied(),
+                        topic: searching
+                            .then(|| names.iter().find(|t| t.id == row.topic).cloned())
+                            .flatten(),
+                        target_name: target_name.clone(),
+                        wpm,
                     })
-                    .collect_view();
-                EitherOf5::E(view! {
-                    {searching.then(|| view! { <h2 class="shelf-title">{move || ctx.text(Msg::AllTopicsMatches)}</h2> })}
-                    <ul class="rows">{rows}</ul>
-                })
+                    .collect::<Vec<_>>()
+            })
+        })
+    });
+    let show_all = move || {
+        let total = arranged.with(Vec::len);
+        (!expanded.get() && total > ROW_CAP).then(|| {
+            view! {
+                <button class="button show-all" on:click=move |_| expanded.set(true)>
+                    {move || i18n::show_all(ctx.lang.get(), total)}
+                </button>
             }
         })
+    };
+
+    let shelf = move || match status.get() {
+        Shelf::Loading => EitherOf5::A(muted(ctx, Msg::Loading)),
+        Shelf::Failed(failure) => {
+            EitherOf5::B(view! { <p class="error">{move || ctx.failure_text(failure)}</p> })
+        }
+        Shelf::NoTexts => EitherOf5::C(muted(ctx, Msg::NoTextsInLang)),
+        Shelf::NoMatches => EitherOf5::D(muted(ctx, Msg::NoMatches)),
+        Shelf::Rows => EitherOf5::E(view! {
+            {move || searching.get().then(|| view! { <h2 class="shelf-title">{move || ctx.text(Msg::AllTopicsMatches)}</h2> })}
+            <ul class="rows">
+                <For
+                    each=move || shown_rows.get()
+                    key=|shown: &ShownRow| shown.key
+                    children=move |shown: ShownRow| article_row(ctx, shown)
+                />
+            </ul>
+            {show_all}
+        }),
     };
 
     let resume_failed = move || {
@@ -416,7 +542,10 @@ pub(crate) fn screen(ctx: Ctx) -> impl IntoView {
                     placeholder=move || ctx.text(Msg::SearchTitles)
                     aria-label=move || ctx.text(Msg::SearchTitles)
                     prop:value=move || query.get()
-                    on:input=move |ev| query.set(event_target_value(&ev))
+                    on:input=move |ev| {
+                        query.set(event_target_value(&ev));
+                        expanded.set(false);
+                    }
                 />
                 <div class="segmented" role="group" aria-label=move || ctx.text(Msg::SortBy)>{sort_buttons}</div>
                 {legend}
@@ -429,15 +558,16 @@ pub(crate) fn screen(ctx: Ctx) -> impl IntoView {
     }
 }
 
-fn article_row(
-    ctx: Ctx,
-    domain: DomainId,
-    row: &ArticleRow,
-    resume: Option<Resume>,
-    topic: Option<TopicInfo>,
-    target_name: Option<&str>,
-    wpm: f64,
-) -> impl IntoView + use<> {
+fn article_row(ctx: Ctx, shown: ShownRow) -> impl IntoView + use<> {
+    let ShownRow {
+        domain,
+        row,
+        resume,
+        topic,
+        target_name,
+        wpm,
+        ..
+    } = shown;
     let chips = row
         .categories
         .iter()
@@ -449,18 +579,10 @@ fn article_row(
                 category,
             };
             let resume = resume.filter(|_| category == Category::Marathon);
-            chip(
-                ctx,
-                id,
-                chars,
-                mark,
-                resume,
-                target_name.map(String::from),
-                wpm,
-            )
+            chip(ctx, id, chars, mark, resume, target_name.clone(), wpm)
         })
         .collect_view();
-    let title = row.title.clone();
+    let title = row.title;
     view! {
         <li class="row">
             <div class="row-title">
@@ -598,6 +720,67 @@ mod tests {
         assert_eq!(fold("ÄÖÜ éçñ Æon"), "aou ecn aeon");
         assert_eq!(fold("x² + π"), "x² + π");
         assert_eq!(fold(""), "");
+    }
+
+    #[test]
+    fn rows_cap_until_expanded() {
+        let rows: [(usize, bool, usize); 6] = [
+            (0, false, 0),
+            (1, false, 1),
+            (ROW_CAP, false, ROW_CAP),
+            (ROW_CAP + 1, false, ROW_CAP),
+            (1270, false, ROW_CAP),
+            (1270, true, 1270),
+        ];
+        for (len, expanded, want) in rows {
+            assert_eq!(visible(len, expanded), want, "{len} {expanded}");
+        }
+        assert_eq!(i18n::show_all(Lang::De, 1270), "Alle 1.270 anzeigen");
+        assert_eq!(i18n::show_all(Lang::En, 1270), "Show all 1,270");
+    }
+
+    #[test]
+    fn fold_covers_latin_extended() {
+        let rows = [
+            ("ĀāĂăĄąǍǎǞǟǠǡǺǻȀȁȂȃȦȧ", "aaaaaaaaaaaaaaaaaaaa"),
+            ("ƀ", "b"),
+            ("ĆćĈĉĊċČčƈȼ", "cccccccccc"),
+            ("ĎďĐđƌÐð", "ddddddd"),
+            ("ĒēĔĕĖėĘęĚěȄȅȆȇȨȩɇ", "eeeeeeeeeeeeeeeee"),
+            ("ƒ", "f"),
+            ("ĜĝĞğĠġĢģǤǥǦǧǴǵ", "gggggggggggggg"),
+            ("ĤĥĦħȞȟ", "hhhhhh"),
+            ("ĨĩĪīĬĭĮįİıǏǐȈȉȊȋ", "iiiiiiiiiiiiiiii"),
+            ("ĴĵǰȷɈɉ", "jjjjjj"),
+            ("ĶķĸƙǨǩ", "kkkkkk"),
+            ("ĹĺĻļĽľĿŀŁłƚ", "lllllllllll"),
+            ("ŃńŅņŇňŉŊŋǸǹ", "nnnnnnnnnnn"),
+            (
+                "ŌōŎŏŐőƠơǑǒǪǫǬǭǾǿȌȍȎȏȪȫȬȭȮȯȰȱ",
+                "oooooooooooooooooooooooooooo",
+            ),
+            ("ƥ", "p"),
+            ("ŔŕŖŗŘřȐȑȒȓɌɍ", "rrrrrrrrrrrr"),
+            ("ŚśŜŝŞşŠšſȘș", "sssssssssss"),
+            ("ŢţŤťŦŧƫƭȚț", "tttttttttt"),
+            (
+                "ŨũŪūŬŭŮůŰűŲųƯưǓǔǕǖǗǘǙǚǛǜȔȕȖȗ",
+                "uuuuuuuuuuuuuuuuuuuuuuuuuuuu",
+            ),
+            ("Ŵŵ", "ww"),
+            ("ŶŷŸƴȲȳɎɏ", "yyyyyyyy"),
+            ("ŹźŻżŽžƵƶ", "zzzzzzzz"),
+            ("Ĳĳ Ǆǅǆ Ǉǈǉ Ǌǋǌ Ǳǲǳ", "ijij dzdzdz ljljlj njnjnj dzdzdz"),
+            ("ǢǣǼǽ Þþ", "aeaeaeae thth"),
+            (
+                "Ștefan Țara Łódź Ağrı Kőrösi Dvořák Věra Ėlė Ąę",
+                "stefan tara lodz agri korosi dvorak vera ele ae",
+            ),
+            ("a\u{301}e\u{308}", "ae"),
+        ];
+        for (input, want) in rows {
+            assert_eq!(fold(input), want, "{input}");
+        }
     }
 
     #[test]

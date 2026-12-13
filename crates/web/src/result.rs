@@ -3,7 +3,7 @@
 use alloc::string::String;
 use alloc::vec::Vec;
 
-use api::{Achievement, AttemptResult, Mark, PassageId, PlayerId};
+use api::{Achievement, AttemptResult, PlayerId};
 use corpus::Category;
 use leptos::either::{Either, EitherOf3};
 use leptos::prelude::*;
@@ -21,6 +21,7 @@ pub(crate) fn screen(ctx: Ctx, result: AttemptResult) -> impl IntoView {
         previous_best_wpm,
         earned,
         challenge_met,
+        challenge_mark,
     } = result;
     let id = attempt.passage;
     let marathon = id.category == Category::Marathon;
@@ -106,17 +107,15 @@ pub(crate) fn screen(ctx: Ctx, result: AttemptResult) -> impl IntoView {
 
     let challenge = ctx
         .player
-        .with_untracked(|p| p.as_ref().map(|p| (p.id, p.challenge)));
+        .with_untracked(|p| p.as_ref().and_then(|p| p.challenge));
     let target = LocalResource::new(move || async move {
-        let (player, Some(challenge)) = challenge? else {
-            return None;
-        };
-        challenge_met?;
-        target_of(player, challenge, id).await
+        challenge_mark?;
+        challenger_name(challenge?).await
     });
     let challenge_line = move || {
         let met = challenge_met?;
-        let (name, mark) = target.get().flatten()?;
+        let mark = challenge_mark?;
+        let name = target.get().flatten()?;
         Some(view! {
             <p class="challenge-line">
                 {move || {
@@ -172,22 +171,10 @@ pub(crate) fn screen(ctx: Ctx, result: AttemptResult) -> impl IntoView {
     }
 }
 
-/// The name of `challenge` and their best on `id`, as the library of `player` shows it.
-async fn target_of(player: PlayerId, challenge: PlayerId, id: PassageId) -> Option<(String, Mark)> {
+async fn challenger_name(challenge: PlayerId) -> Option<String> {
     let players = client::players().await.ok()?;
-    let name = players.into_iter().find(|p| p.id == challenge)?.name;
-    let library = client::library(id.domain, Some(player), id.lang)
-        .await
-        .ok()?;
-    let row = library
-        .articles
-        .into_iter()
-        .find(|row| row.qid == id.qid && row.lang == id.lang)?;
-    let (_, _, mark) = row
-        .categories
-        .into_iter()
-        .find(|&(category, _, _)| category == id.category)?;
-    Some((String::from(name.as_str()), mark.challenge?))
+    let player = players.into_iter().find(|p| p.id == challenge)?;
+    Some(String::from(player.name.as_str()))
 }
 
 /// The achievements this session earned, as a quiet list.

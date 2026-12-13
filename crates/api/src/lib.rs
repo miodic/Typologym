@@ -14,6 +14,7 @@ use serde::{Deserialize, Serialize};
 pub use achievements::{Achievement, AchievementId};
 pub use coding::{
     Difficulty, Domain as CodeDomain, DomainId as CodeDomainId, ProblemId, Value, Verdict,
+    VerdictKind,
 };
 pub use corpus::{
     Category, Domain, DomainId, InvalidValue, Lang, LocalizedText, ParagraphIdx, Passage, Qid,
@@ -240,6 +241,7 @@ pub struct AttemptResult {
     pub previous_best_wpm: Option<f64>,
     pub earned: Vec<Achievement>,
     pub challenge_met: Option<bool>,
+    pub challenge_mark: Option<Mark>,
 }
 
 #[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
@@ -263,7 +265,7 @@ pub struct Stats {
     pub domain: DomainId,
     pub history: Vec<Attempt>,
     pub bests: Vec<Best>,
-    pub category_bests: Vec<(Category, f64)>,
+    pub category_bests: Vec<(Lang, Category, f64)>,
     pub collection: Vec<Collected>,
 }
 

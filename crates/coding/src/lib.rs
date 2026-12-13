@@ -13,7 +13,7 @@ use serde::{Deserialize, Serialize};
 
 pub use corpus::LocalizedText;
 pub use problem::{Difficulty, InvalidDifficulty, Problem, TestCase, Value};
-pub use verdict::{HarnessReport, JudgeRequest, TestOutcome, Verdict, judge_compare};
+pub use verdict::{HarnessReport, JudgeRequest, TestOutcome, Verdict, VerdictKind, judge_compare};
 
 pub const SLUG_MAX_CHARS: usize = 32;
 

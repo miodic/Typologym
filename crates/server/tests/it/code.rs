@@ -369,9 +369,19 @@ async fn first_try_is_derived() {
         got: Value::Str(String::new()),
     };
     let accepted = Verdict::Accepted { instructions: 10 };
+    let broken = Verdict::JudgeError {
+        reason: "judge unavailable".into(),
+    };
     let (socket, _) = fake_judge(
         "first_try_is_derived",
-        vec![wrong, accepted.clone(), accepted.clone(), accepted],
+        vec![
+            broken.clone(),
+            wrong,
+            accepted.clone(),
+            accepted.clone(),
+            broken,
+            accepted,
+        ],
     );
     let dir = Path::new(env!("CARGO_TARGET_TMPDIR")).join("first_try_is_derived");
     let _ = fs::remove_dir_all(&dir);
@@ -381,6 +391,8 @@ async fn first_try_is_derived() {
     let router = code_app(&store, Judge::new(socket));
     let ada = new_player(&router, "Ada").await.id;
     let bob = new_player(&router, "Bob").await.id;
+    let broken = submit(&router, &submission(ada, "strings", "reverse")).await;
+    assert!(matches!(broken.verdict, Verdict::JudgeError { .. }));
     let wrong = submit(&router, &submission(ada, "strings", "reverse")).await;
     assert!(matches!(wrong.verdict, Verdict::WrongAnswer { .. }));
     let late = submit(&router, &submission(ada, "strings", "reverse")).await;
@@ -389,16 +401,18 @@ async fn first_try_is_derived() {
         "{:?}",
         late.earned
     );
-    let again = submit(&router, &submission(ada, "strings", "reverse")).await;
+    let resubmitted = submit(&router, &submission(ada, "strings", "reverse")).await;
     assert!(
-        ids(&again.earned).contains(&"first-try"),
-        "{:?}",
-        again.earned
+        !ids(&resubmitted.earned).contains(&"first-try"),
+        "a resubmission after a solve is not a first try: {:?}",
+        resubmitted.earned
     );
+    let broken = submit(&router, &submission(bob, "strings", "reverse")).await;
+    assert!(matches!(broken.verdict, Verdict::JudgeError { .. }));
     let fresh = submit(&router, &submission(bob, "strings", "reverse")).await;
     assert!(
         ids(&fresh.earned).contains(&"first-try"),
-        "{:?}",
+        "a judge error does not use up the first try: {:?}",
         fresh.earned
     );
     let column = |sql: &str| -> Vec<bool> {
@@ -412,11 +426,11 @@ async fn first_try_is_derived() {
     };
     assert_eq!(
         column("SELECT first_submission FROM code_runs ORDER BY id"),
-        [true, false, true, true]
+        [true, true, false, false, true, true]
     );
     assert_eq!(
         column("SELECT first_try FROM code_solves ORDER BY id"),
-        [false, true, true]
+        [false, false, true]
     );
 }
 

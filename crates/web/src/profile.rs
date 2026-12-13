@@ -4,7 +4,7 @@ use alloc::string::{String, ToString};
 use alloc::vec::Vec;
 use core::fmt::Write;
 
-use api::{AchievementState, Attempt, Domain, Player, PlayerId, Stats, TopicInfo, Totals};
+use api::{AchievementState, Domain, Player, PlayerId, Stats, TopicInfo, Totals};
 use corpus::{Category, Lang};
 use leptos::either::{Either, EitherOf3};
 use leptos::prelude::*;
@@ -288,24 +288,31 @@ fn sections(ctx: Ctx, stats: Stats, domains: &[Domain]) -> impl IntoView + use<>
         return Either::Left(muted(ctx, Msg::NoHistory));
     }
     let wpms: Vec<f64> = history.iter().rev().map(|a| a.wpm).collect();
-    let recent: Vec<Attempt> = history.into_iter().take(RECENT).collect();
 
-    let category_rows = Category::ALL
-        .into_iter()
-        .filter_map(|category| {
-            let wpm = category_bests
-                .iter()
-                .find(|(c, _)| *c == category)
-                .map(|&(_, wpm)| wpm)?;
-            Some(view! {
-                <li class="stat-tile">
-                    <span class="tile-label">{move || category_name(ctx, category)}</span>
-                    <b>{figures::wpm(wpm)}</b>
-                    <span class="tile-unit">{move || ctx.text(Msg::Wpm)}</span>
-                </li>
+    let category_rows = move || {
+        let lang = ctx.lang.get();
+        let tiles: Vec<_> = Category::ALL
+            .into_iter()
+            .filter_map(|category| {
+                let wpm = category_bests
+                    .iter()
+                    .find(|&&(l, c, _)| l == lang && c == category)
+                    .map(|&(_, _, wpm)| wpm)?;
+                Some(view! {
+                    <li class="stat-tile">
+                        <span class="tile-label">{move || category_name(ctx, category)}</span>
+                        <b>{figures::wpm(wpm)}</b>
+                        <span class="tile-unit">{move || ctx.text(Msg::Wpm)}</span>
+                    </li>
+                })
             })
-        })
-        .collect_view();
+            .collect();
+        if tiles.is_empty() {
+            Either::Left(muted(ctx, Msg::NoEntries))
+        } else {
+            Either::Right(view! { <ul class="tiles">{tiles}</ul> })
+        }
+    };
 
     let passage_rows = move || {
         let lang = ctx.lang.get();
@@ -332,25 +339,36 @@ fn sections(ctx: Ctx, stats: Stats, domains: &[Domain]) -> impl IntoView + use<>
         }
     };
 
-    let recent_rows = recent
-        .into_iter()
-        .map(|attempt| {
-            let permille = figures::accuracy_permille(attempt.counts.typed, attempt.counts.errors);
-            let category = attempt.passage.category;
-            let completed = attempt.completed;
-            view! {
-                <tr>
-                    <td>{attempt.title}</td>
-                    <td class="muted">
-                        {move || category_name(ctx, category)}
-                        {move || (!completed).then(|| alloc::format!(" · {}", ctx.text(Msg::Stopped)))}
-                    </td>
-                    <td class="num">{figures::wpm(attempt.wpm)}" "{move || ctx.text(Msg::Wpm)}</td>
-                    <td class="num muted">{move || figures::percent(permille, ctx.lang.get())}</td>
-                </tr>
-            }
-        })
-        .collect_view();
+    let recent_rows = move || {
+        let lang = ctx.lang.get();
+        let rows: Vec<_> = history
+            .iter()
+            .filter(|attempt| attempt.passage.lang == lang)
+            .take(RECENT)
+            .map(|attempt| {
+                let permille =
+                    figures::accuracy_permille(attempt.counts.typed, attempt.counts.errors);
+                let category = attempt.passage.category;
+                let completed = attempt.completed;
+                view! {
+                    <tr>
+                        <td>{attempt.title.clone()}</td>
+                        <td class="muted">
+                            {move || category_name(ctx, category)}
+                            {move || (!completed).then(|| alloc::format!(" · {}", ctx.text(Msg::Stopped)))}
+                        </td>
+                        <td class="num">{figures::wpm(attempt.wpm)}" "{move || ctx.text(Msg::Wpm)}</td>
+                        <td class="num muted">{move || figures::percent(permille, lang)}</td>
+                    </tr>
+                }
+            })
+            .collect();
+        if rows.is_empty() {
+            Either::Left(muted(ctx, Msg::NoEntries))
+        } else {
+            Either::Right(view! { <table class="table">{rows}</table> })
+        }
+    };
 
     let mut topics: Vec<&TopicInfo> = Vec::new();
     for topic in domains.iter().flat_map(|domain| &domain.topics) {
@@ -394,7 +412,7 @@ fn sections(ctx: Ctx, stats: Stats, domains: &[Domain]) -> impl IntoView + use<>
         </section>
         <section class="card">
             <h2>{move || ctx.text(Msg::BestsByLength)}</h2>
-            <ul class="tiles">{category_rows}</ul>
+            {category_rows}
         </section>
         <section class="card">
             <h2>{move || ctx.text(Msg::BestsByPassage)}</h2>
@@ -407,7 +425,7 @@ fn sections(ctx: Ctx, stats: Stats, domains: &[Domain]) -> impl IntoView + use<>
         </section>
         <section class="card">
             <h2>{move || ctx.text(Msg::Recent)}</h2>
-            <table class="table">{recent_rows}</table>
+            {recent_rows}
             <button class="button" on:click=move |_| ctx.go(Screen::Library)>{move || ctx.text(Msg::Library)}</button>
         </section>
     })

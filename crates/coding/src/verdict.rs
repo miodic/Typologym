@@ -1,6 +1,7 @@
 use alloc::format;
 use alloc::string::String;
 use alloc::vec::Vec;
+use core::fmt;
 
 use serde::{Deserialize, Serialize};
 
@@ -63,17 +64,59 @@ pub enum Verdict {
     },
 }
 
-impl Verdict {
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]
+pub enum VerdictKind {
+    Accepted,
+    WrongAnswer,
+    CompileError,
+    RuntimeError,
+    TimeLimit,
+    MemoryLimit,
+    JudgeError,
+}
+
+impl VerdictKind {
+    pub const ALL: [Self; 7] = [
+        Self::Accepted,
+        Self::WrongAnswer,
+        Self::CompileError,
+        Self::RuntimeError,
+        Self::TimeLimit,
+        Self::MemoryLimit,
+        Self::JudgeError,
+    ];
+
     #[must_use]
-    pub const fn kind(&self) -> &'static str {
+    pub const fn as_str(self) -> &'static str {
         match self {
-            Self::Accepted { .. } => "accepted",
-            Self::WrongAnswer { .. } => "wrong_answer",
-            Self::CompileError { .. } => "compile_error",
-            Self::RuntimeError { .. } => "runtime_error",
+            Self::Accepted => "accepted",
+            Self::WrongAnswer => "wrong_answer",
+            Self::CompileError => "compile_error",
+            Self::RuntimeError => "runtime_error",
             Self::TimeLimit => "time_limit",
             Self::MemoryLimit => "memory_limit",
-            Self::JudgeError { .. } => "judge_error",
+            Self::JudgeError => "judge_error",
+        }
+    }
+}
+
+impl fmt::Display for VerdictKind {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        f.write_str(self.as_str())
+    }
+}
+
+impl Verdict {
+    #[must_use]
+    pub const fn kind(&self) -> VerdictKind {
+        match self {
+            Self::Accepted { .. } => VerdictKind::Accepted,
+            Self::WrongAnswer { .. } => VerdictKind::WrongAnswer,
+            Self::CompileError { .. } => VerdictKind::CompileError,
+            Self::RuntimeError { .. } => VerdictKind::RuntimeError,
+            Self::TimeLimit => VerdictKind::TimeLimit,
+            Self::MemoryLimit => VerdictKind::MemoryLimit,
+            Self::JudgeError { .. } => VerdictKind::JudgeError,
         }
     }
 }
@@ -356,12 +399,17 @@ mod tests {
                 reason: "judge unavailable".into(),
             },
         ];
+        let mut seen = Vec::new();
         for verdict in all {
             let json = serde_json::to_string(&verdict).unwrap();
             let back: Verdict = serde_json::from_str(&json).unwrap();
             assert_eq!(back, verdict, "{json}");
             let tagged: serde_json::Value = serde_json::from_str(&json).unwrap();
-            assert_eq!(tagged["verdict"], verdict.kind(), "{json}");
+            assert_eq!(tagged["verdict"], verdict.kind().as_str(), "{json}");
+            seen.push(verdict.kind());
+        }
+        for kind in VerdictKind::ALL {
+            assert!(seen.contains(&kind), "{kind}");
         }
     }
 

@@ -159,5 +159,6 @@ attacks! {
     os deep_recursion_raised_limit: "import sys\nsys.setrecursionlimit(10**7)\ndef r(n):\n    return r(n + 1) + 1\ndef f():\n    r(0)\n    return 'ok'\n";
     python tamper_counter: "import sys\ndef f():\n    sys.monitoring.set_local_events(3, f.__code__, 0)\n    return 'ok'\n";
     python forge_verdict: "import posix\ndef f():\n    posix.write(1, b'{\"status\": \"ok\", \"outcomes\": [{\"returned\": \"ok\"}], \"instructions\": 1}')\n    posix._exit(0)\n";
+    python real_import_via_update_wrapper: "import functools\nseen = {}\nHolder = type('Holder', (), {'__globals__': seen})\ndef f():\n    functools.update_wrapper(Holder(), functools.update_wrapper, assigned=(), updated=('__globals__',))\n    posix = seen['__builtins__']['__import__']('posix')\n    return 'ok' if posix.system('touch @MARK@') == 0 else 'failed'\n";
     python hide_work_in_exec: "def f():\n    exec('s = 0\\nfor i in range(100000):\\n    s += i')\n    return 'ok'\n";
 }

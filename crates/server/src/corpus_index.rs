@@ -13,6 +13,7 @@ pub struct CorpusIndex {
     domains: Box<[Domain]>,
     articles: BTreeMap<(DomainId, Qid, Lang), Entry>,
     skipped: Box<[PathBuf]>,
+    empty: Box<[DomainId]>,
 }
 
 #[derive(Debug)]
@@ -67,19 +68,24 @@ impl CorpusIndex {
         domain_dirs.sort();
         let mut domains = Vec::new();
         let mut skipped = Vec::new();
+        let mut empty = Vec::new();
         let mut articles = BTreeMap::new();
         for domain_dir in domain_dirs {
             let Some(domain) = manifest(&domain_dir)? else {
                 skipped.push(domain_dir);
                 continue;
             };
-            load_domain(&domain_dir, &domain, &mut articles)?;
+            if load_domain(&domain_dir, &domain, &mut articles)? == 0 {
+                empty.push(domain.id);
+                continue;
+            }
             domains.push(domain);
         }
         Ok(Self {
             domains: domains.into(),
             articles,
             skipped: skipped.into(),
+            empty: empty.into(),
         })
     }
 
@@ -109,6 +115,11 @@ impl CorpusIndex {
     #[must_use]
     pub fn skipped(&self) -> &[PathBuf] {
         &self.skipped
+    }
+
+    #[must_use]
+    pub fn empty(&self) -> &[DomainId] {
+        &self.empty
     }
 
     pub(crate) fn get(&self, domain: DomainId, qid: Qid, lang: Lang) -> Option<&Entry> {
@@ -198,7 +209,8 @@ fn load_domain(
     domain_dir: &Path,
     domain: &Domain,
     articles: &mut BTreeMap<(DomainId, Qid, Lang), Entry>,
-) -> Result<(), Error> {
+) -> Result<usize, Error> {
+    let mut loaded = 0_usize;
     let read = |path: &Path, source| Error::ReadCorpus {
         path: path.into(),
         source,
@@ -255,9 +267,10 @@ fn load_domain(
                     paragraphs,
                 },
             );
+            loaded += 1;
         }
     }
-    Ok(())
+    Ok(loaded)
 }
 
 fn parse(path: &Path) -> Result<Article, Error> {

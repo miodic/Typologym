@@ -100,6 +100,7 @@ pub(crate) struct Recorded {
     pub(crate) previous_best_wpm: Option<f64>,
     pub(crate) earned: Vec<AchievementId>,
     pub(crate) challenge_met: Option<bool>,
+    pub(crate) challenge_mark: Option<Mark>,
 }
 
 #[derive(Debug, Clone, Copy, PartialEq)]
@@ -358,6 +359,7 @@ impl Store {
         let personal_best =
             attempt.counts_for_best() && previous_best.is_none_or(|(best, _)| score > best);
         let challenge_met = challenge_best.map(|(best, _)| score >= best);
+        let challenge_mark = challenge_best.map(|(_, mark)| mark);
         let mut counts = text_counts(&transaction, attempt.player(), topic_of)?;
         counts.improved = personal_best && previous_best.is_some();
         counts.challenge_met = challenge_met == Some(true);
@@ -370,9 +372,10 @@ impl Store {
         transaction.commit()?;
         Ok(Some(Recorded {
             personal_best,
-            previous_best_wpm: previous_best.map(|(_, wpm)| wpm),
+            previous_best_wpm: previous_best.map(|(_, mark)| mark.wpm),
             earned,
             challenge_met,
+            challenge_mark,
         }))
     }
 
@@ -524,10 +527,10 @@ fn best_of(
     player_id: i64,
     id: PassageId,
     revision: i64,
-) -> rusqlite::Result<Option<(Score, f64)>> {
+) -> rusqlite::Result<Option<(Score, Mark)>> {
     connection
         .query_row(
-            "SELECT typed, errors, elapsed_ms, wpm FROM attempts
+            "SELECT typed, errors, elapsed_ms, wpm, accuracy FROM attempts
              WHERE player_id = ?1 AND domain = ?2 AND qid = ?3 AND lang = ?4 AND category = ?5
                AND revision = ?6 AND completed = 1
              ORDER BY accuracy DESC, wpm DESC
@@ -546,7 +549,11 @@ fn best_of(
                     errors: row.get(1)?,
                     elapsed: Duration::from_millis(row.get(2)?),
                 };
-                Ok((Score::of(&counts), row.get(3)?))
+                let mark = Mark {
+                    wpm: row.get(3)?,
+                    accuracy: row.get(4)?,
+                };
+                Ok((Score::of(&counts), mark))
             },
         )
         .optional()

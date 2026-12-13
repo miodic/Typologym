@@ -428,18 +428,23 @@ async fn stats() {
         Close(en_short_fast.counts.accuracy())
     );
 
-    let short_best = de_short.counts.wpm().max(en_short_fast.counts.wpm());
     let medium_best = en_medium.counts.wpm().max(entropy.counts.wpm());
     assert_eq!(
         stats
             .category_bests
             .iter()
-            .map(|&(category, wpm)| (category, Close(wpm)))
+            .map(|&(lang, category, wpm)| (lang, category, Close(wpm)))
             .collect::<Vec<_>>(),
         [
-            (Category::Short, Close(short_best)),
-            (Category::Medium, Close(medium_best))
-        ]
+            (api::Lang::De, Category::Short, Close(de_short.counts.wpm())),
+            (
+                api::Lang::En,
+                Category::Short,
+                Close(en_short_fast.counts.wpm())
+            ),
+            (api::Lang::En, Category::Medium, Close(medium_best))
+        ],
+        "each language has its own bests by length"
     );
 
     let collection: Vec<(String, &str, Category)> = stats
@@ -707,6 +712,14 @@ fn two_domains(test: &str) -> PathBuf {
     fs::create_dir_all(dir.join("en")).expect("the target tmpdir is writable");
     fs::write(dir.join("en").join("stray.txt"), "not an article")
         .expect("the target tmpdir is writable");
+    let empty = dir.join("empty");
+    fs::create_dir_all(empty.join("de")).expect("the target tmpdir is writable");
+    fs::write(
+        empty.join("domain.toml"),
+        POETRY.replace("id = \"poetry\"", "id = \"empty\""),
+    )
+    .expect("the target tmpdir is writable");
+    fs::write(empty.join("sources.txt"), "Q1\n").expect("the target tmpdir is writable");
     dir
 }
 
@@ -730,11 +743,20 @@ async fn domain_layout() {
     let ids: Vec<&str> = index.domains().iter().map(|d| d.id.as_str()).collect();
     assert_eq!(ids, ["poetry", "wikipedia"]);
     assert_eq!(index.skipped(), [dir.join("en")]);
+    let empty: Vec<&str> = index.empty().iter().map(|d| d.as_str()).collect();
+    assert_eq!(empty, ["empty"]);
 
     let store = Store::open_in_memory().unwrap();
     let router = app(&store, &dir);
     let domains: Vec<api::Domain> = get(&router, "/api/domains").await.json();
+    assert_eq!(domains.len(), 2);
     assert_eq!(domains[0].name.en, "Poems");
+    assert_eq!(
+        get(&router, "/api/domains/empty/library?lang=de")
+            .await
+            .status,
+        StatusCode::NOT_FOUND
+    );
     let topics: Vec<&str> = domains[1].topics.iter().map(|t| t.id.as_str()).collect();
     assert_eq!(
         topics,
@@ -1030,11 +1052,9 @@ async fn library_marks() {
     let bob_run = finished(&router, bob, id, 60).await;
     record(&router, &bob_run).await;
     let first = finished(&router, ada, id, 120).await;
-    assert_eq!(
-        record(&router, &first).await.challenge_met,
-        None,
-        "no challenge is set"
-    );
+    let unset = record(&router, &first).await;
+    assert_eq!(unset.challenge_met, None, "no challenge is set");
+    assert_eq!(unset.challenge_mark, None, "no challenge is set");
     let response = put(
         &router,
         &format!("/api/players/{ada}/challenge"),
@@ -1043,17 +1063,21 @@ async fn library_marks() {
     .await;
     assert_eq!(response.status, StatusCode::OK);
     let slow = finished(&router, ada, id, 90).await;
-    assert_eq!(record(&router, &slow).await.challenge_met, Some(false));
+    let missed = record(&router, &slow).await;
+    assert_eq!(missed.challenge_met, Some(false));
+    assert_eq!(closes(missed.challenge_mark), Some(mark(&bob_run)));
     let fast = finished(&router, ada, id, 30).await;
     let result = record(&router, &fast).await;
     assert_eq!(result.challenge_met, Some(true));
+    assert_eq!(closes(result.challenge_mark), Some(mark(&bob_run)));
     assert!(earned(&result).contains(&"challenge-met"));
     let medium = finished(&router, ada, "wikipedia/Q11982/en/medium", 600).await;
+    let untried = record(&router, &medium).await;
     assert_eq!(
-        record(&router, &medium).await.challenge_met,
-        None,
+        untried.challenge_met, None,
         "the challenge has no best on the medium passage"
     );
+    assert_eq!(untried.challenge_mark, None);
 
     let library = |uri: String| {
         let router = router.clone();
