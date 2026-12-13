@@ -265,7 +265,7 @@ pub struct Stats {
     pub domain: DomainId,
     pub history: Vec<Attempt>,
     pub bests: Vec<Best>,
-    pub category_bests: Vec<(Category, f64)>,
+    pub category_bests: Vec<(Lang, Category, f64)>,
     pub collection: Vec<Collected>,
 }
 

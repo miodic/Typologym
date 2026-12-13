@@ -76,9 +76,9 @@ fn build(
             .and_modify(|category| *category = (*category).max(id.category))
             .or_insert(id.category);
     }
-    let mut category_bests: BTreeMap<Category, f64> = BTreeMap::new();
+    let mut category_bests: BTreeMap<(Lang, Category), f64> = BTreeMap::new();
     for (id, &(_, wpm, _)) in &bests {
-        let best = category_bests.entry(id.category).or_insert(wpm);
+        let best = category_bests.entry((id.lang, id.category)).or_insert(wpm);
         *best = best.max(wpm);
     }
     let collection = longest
@@ -123,7 +123,10 @@ fn build(
                 accuracy,
             })
             .collect(),
-        category_bests: category_bests.into_iter().collect(),
+        category_bests: category_bests
+            .into_iter()
+            .map(|((lang, category), wpm)| (lang, category, wpm))
+            .collect(),
         collection,
     }
 }

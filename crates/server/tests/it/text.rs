@@ -428,18 +428,23 @@ async fn stats() {
         Close(en_short_fast.counts.accuracy())
     );
 
-    let short_best = de_short.counts.wpm().max(en_short_fast.counts.wpm());
     let medium_best = en_medium.counts.wpm().max(entropy.counts.wpm());
     assert_eq!(
         stats
             .category_bests
             .iter()
-            .map(|&(category, wpm)| (category, Close(wpm)))
+            .map(|&(lang, category, wpm)| (lang, category, Close(wpm)))
             .collect::<Vec<_>>(),
         [
-            (Category::Short, Close(short_best)),
-            (Category::Medium, Close(medium_best))
-        ]
+            (api::Lang::De, Category::Short, Close(de_short.counts.wpm())),
+            (
+                api::Lang::En,
+                Category::Short,
+                Close(en_short_fast.counts.wpm())
+            ),
+            (api::Lang::En, Category::Medium, Close(medium_best))
+        ],
+        "each language has its own bests by length"
     );
 
     let collection: Vec<(String, &str, Category)> = stats
