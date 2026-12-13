@@ -69,24 +69,54 @@ impl Sort {
 pub(crate) fn fold(s: &str) -> String {
     let mut out = String::with_capacity(s.len());
     for ch in s.chars().flat_map(char::to_lowercase) {
-        match ch {
-            'à' | 'á' | 'â' | 'ã' | 'ä' | 'å' | 'ā' => out.push('a'),
-            'ç' | 'č' | 'ć' => out.push('c'),
-            'è' | 'é' | 'ê' | 'ë' | 'ē' => out.push('e'),
-            'ì' | 'í' | 'î' | 'ï' => out.push('i'),
-            'ñ' | 'ń' => out.push('n'),
-            'ò' | 'ó' | 'ô' | 'õ' | 'ö' | 'ø' | 'ō' => out.push('o'),
-            'š' | 'ś' => out.push('s'),
-            'ù' | 'ú' | 'û' | 'ü' | 'ū' => out.push('u'),
-            'ý' | 'ÿ' => out.push('y'),
-            'ž' | 'ź' | 'ż' => out.push('z'),
-            'ß' => out.push_str("ss"),
-            'æ' => out.push_str("ae"),
-            'œ' => out.push_str("oe"),
-            ch => out.push(ch),
+        match base(ch) {
+            Some(base) => out.push_str(base),
+            None if ('\u{300}'..='\u{36f}').contains(&ch) => {}
+            None => out.push(ch),
         }
     }
     out
+}
+
+const fn base(ch: char) -> Option<&'static str> {
+    Some(match ch {
+        'à' | 'á' | 'â' | 'ã' | 'ä' | 'å' | 'ā' | 'ă' | 'ą' | 'ǎ' | 'ǟ' | 'ǡ' | 'ǻ' | 'ȁ' | 'ȃ'
+        | 'ȧ' => "a",
+        'ƀ' => "b",
+        'ç' | 'ć' | 'ĉ' | 'ċ' | 'č' | 'ƈ' | 'ȼ' => "c",
+        'ð' | 'ď' | 'đ' | 'ƌ' => "d",
+        'è' | 'é' | 'ê' | 'ë' | 'ē' | 'ĕ' | 'ė' | 'ę' | 'ě' | 'ȅ' | 'ȇ' | 'ȩ' | 'ɇ' => {
+            "e"
+        }
+        'ƒ' => "f",
+        'ĝ' | 'ğ' | 'ġ' | 'ģ' | 'ǥ' | 'ǧ' | 'ǵ' => "g",
+        'ĥ' | 'ħ' | 'ȟ' => "h",
+        'ì' | 'í' | 'î' | 'ï' | 'ĩ' | 'ī' | 'ĭ' | 'į' | 'ı' | 'ǐ' | 'ȉ' | 'ȋ' => "i",
+        'ĵ' | 'ǰ' | 'ȷ' | 'ɉ' => "j",
+        'ķ' | 'ĸ' | 'ƙ' | 'ǩ' => "k",
+        'ĺ' | 'ļ' | 'ľ' | 'ŀ' | 'ł' | 'ƚ' => "l",
+        'ñ' | 'ń' | 'ņ' | 'ň' | 'ŉ' | 'ŋ' | 'ǹ' => "n",
+        'ò' | 'ó' | 'ô' | 'õ' | 'ö' | 'ø' | 'ō' | 'ŏ' | 'ő' | 'ơ' | 'ǒ' | 'ǫ' | 'ǭ' | 'ǿ' | 'ȍ'
+        | 'ȏ' | 'ȫ' | 'ȭ' | 'ȯ' | 'ȱ' => "o",
+        'ƥ' => "p",
+        'ŕ' | 'ŗ' | 'ř' | 'ȑ' | 'ȓ' | 'ɍ' => "r",
+        'ś' | 'ŝ' | 'ş' | 'š' | 'ſ' | 'ș' => "s",
+        'ţ' | 'ť' | 'ŧ' | 'ƫ' | 'ƭ' | 'ț' => "t",
+        'ù' | 'ú' | 'û' | 'ü' | 'ũ' | 'ū' | 'ŭ' | 'ů' | 'ű' | 'ų' | 'ư' | 'ǔ' | 'ǖ' | 'ǘ' | 'ǚ'
+        | 'ǜ' | 'ȕ' | 'ȗ' => "u",
+        'ŵ' => "w",
+        'ý' | 'ÿ' | 'ŷ' | 'ƴ' | 'ȳ' | 'ɏ' => "y",
+        'ź' | 'ż' | 'ž' | 'ƶ' => "z",
+        'ß' => "ss",
+        'æ' | 'ǣ' | 'ǽ' => "ae",
+        'œ' => "oe",
+        'ĳ' => "ij",
+        'ǆ' | 'ǳ' => "dz",
+        'ǉ' => "lj",
+        'ǌ' => "nj",
+        'þ' => "th",
+        _ => return None,
+    })
 }
 
 /// The rows the library shows, as indices into `rows`, in `sort` order.
@@ -598,6 +628,50 @@ mod tests {
         assert_eq!(fold("ÄÖÜ éçñ Æon"), "aou ecn aeon");
         assert_eq!(fold("x² + π"), "x² + π");
         assert_eq!(fold(""), "");
+    }
+
+    #[test]
+    fn fold_covers_latin_extended() {
+        let rows = [
+            ("ĀāĂăĄąǍǎǞǟǠǡǺǻȀȁȂȃȦȧ", "aaaaaaaaaaaaaaaaaaaa"),
+            ("ƀ", "b"),
+            ("ĆćĈĉĊċČčƈȼ", "cccccccccc"),
+            ("ĎďĐđƌÐð", "ddddddd"),
+            ("ĒēĔĕĖėĘęĚěȄȅȆȇȨȩɇ", "eeeeeeeeeeeeeeeee"),
+            ("ƒ", "f"),
+            ("ĜĝĞğĠġĢģǤǥǦǧǴǵ", "gggggggggggggg"),
+            ("ĤĥĦħȞȟ", "hhhhhh"),
+            ("ĨĩĪīĬĭĮįİıǏǐȈȉȊȋ", "iiiiiiiiiiiiiiii"),
+            ("ĴĵǰȷɈɉ", "jjjjjj"),
+            ("ĶķĸƙǨǩ", "kkkkkk"),
+            ("ĹĺĻļĽľĿŀŁłƚ", "lllllllllll"),
+            ("ŃńŅņŇňŉŊŋǸǹ", "nnnnnnnnnnn"),
+            (
+                "ŌōŎŏŐőƠơǑǒǪǫǬǭǾǿȌȍȎȏȪȫȬȭȮȯȰȱ",
+                "oooooooooooooooooooooooooooo",
+            ),
+            ("ƥ", "p"),
+            ("ŔŕŖŗŘřȐȑȒȓɌɍ", "rrrrrrrrrrrr"),
+            ("ŚśŜŝŞşŠšſȘș", "sssssssssss"),
+            ("ŢţŤťŦŧƫƭȚț", "tttttttttt"),
+            (
+                "ŨũŪūŬŭŮůŰűŲųƯưǓǔǕǖǗǘǙǚǛǜȔȕȖȗ",
+                "uuuuuuuuuuuuuuuuuuuuuuuuuuuu",
+            ),
+            ("Ŵŵ", "ww"),
+            ("ŶŷŸƴȲȳɎɏ", "yyyyyyyy"),
+            ("ŹźŻżŽžƵƶ", "zzzzzzzz"),
+            ("Ĳĳ Ǆǅǆ Ǉǈǉ Ǌǋǌ Ǳǲǳ", "ijij dzdzdz ljljlj njnjnj dzdzdz"),
+            ("ǢǣǼǽ Þþ", "aeaeaeae thth"),
+            (
+                "Ștefan Țara Łódź Ağrı Kőrösi Dvořák Věra Ėlė Ąę",
+                "stefan tara lodz agri korosi dvorak vera ele ae",
+            ),
+            ("a\u{301}e\u{308}", "ae"),
+        ];
+        for (input, want) in rows {
+            assert_eq!(fold(input), want, "{input}");
+        }
     }
 
     #[test]
