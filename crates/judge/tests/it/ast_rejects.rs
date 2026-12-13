@@ -32,6 +32,12 @@ fn ast_rejects() {
         ),
         ("def f():\n    return getattr(1, 'real')\n", 2, "`getattr`"),
         ("import string\ndef f():\n    return 1\n", 1, "`string`"),
+        (
+            "import functools\nseen = {}\nHolder = type('Holder', (), {'__globals__': seen})\ndef f():\n    return 1\n",
+            3,
+            "'__globals__'",
+        ),
+        ("def f():\n    return 1 if 'x' else f'__{1}'\n", 2, "'__'"),
     ];
     std::thread::scope(|scope| {
         for (code, line, construct) in table {
@@ -63,7 +69,7 @@ fn allowed_imports_and_underscore_loop_variable_pass() {
 #[test]
 fn guarded_import_holds_past_the_ast_check() {
     let problem = problem("f", vec![(vec![], text("ok"))]);
-    let code = "import functools\nseen = {}\nHolder = type(\"Holder\", (), {\"__globals__\": seen})\ndef f():\n    functools.update_wrapper(Holder(), f, assigned=(), updated=(\"__globals__\",))\n    return seen[\"__builtins__\"][\"__import__\"](\"os\").name\n";
+    let code = "import functools\nseen = {}\ndunder = \"_\" * 2\nHolder = type(\"Holder\", (), {dunder + \"globals__\": seen})\ndef f():\n    functools.update_wrapper(Holder(), f, assigned=(), updated=(dunder + \"globals__\",))\n    return seen[dunder + \"builtins__\"][dunder + \"import__\"](\"os\").name\n";
     let verdict = submit(&sandbox(), code, &problem);
     let Verdict::RuntimeError {
         test: Some(0),

@@ -102,6 +102,8 @@ def rejected(tree):
                 return line, "`%s` is not allowed" % name
             if name.startswith("_") and name != "_":
                 return line, "the name `%s` starts with an underscore, which is not allowed" % name
+        if isinstance(node, ast.Constant) and isinstance(node.value, str) and node.value.startswith("__"):
+            return line, "the string %r starts with two underscores, which is not allowed" % node.value
         if isinstance(node, ast.ImportFrom):
             if node.level:
                 return line, "a relative import is not allowed"
