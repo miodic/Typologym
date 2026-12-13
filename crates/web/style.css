@@ -157,7 +157,7 @@ h1, h2, h3 { line-height: 1.25; }
 .para.brk-err::after { color: var(--wrong); opacity: 1; }
 
 .math { font-family: var(--mono); font-size: 0.88em; }
-.skip { color: var(--muted); font-style: italic; }
+.skip { color: var(--muted); font-style: italic; white-space: nowrap; }
 .done { color: var(--done); }
 .err { text-decoration: underline wavy var(--wrong); text-decoration-thickness: 1px; text-underline-offset: 0.25em; }
 .done.err { background: var(--err-bg); border-radius: 2px; }
